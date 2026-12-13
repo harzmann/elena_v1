@@ -73,9 +73,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 9529,
-      "sha256": "4f98f43a1845f1b7523eaa468164eadae200452c8538ae8cd8139671ed387570",
-      "git_blob_sha1": "f14857a8efcadba8eb9021d8f743029841d4998b"
+      "bytes": 9884,
+      "sha256": "38ccf99d24e8c2a19c32b3bedf2d17ee9d4295b3645e6cceceda8a7b07efc174",
+      "git_blob_sha1": "c91fbdca4be7d2fe49d2d998bcafc4fbed4fa00c"
     },
     {
       "path": "START_HIER.txt",
@@ -18247,9 +18247,9 @@
     },
     {
       "path": "tools/prepare_cop_publication_v01.py",
-      "bytes": 6269,
-      "sha256": "4c75b89ff6a437a2243323fd0a3e781ddae357388739f7a02941363a0168be8f",
-      "git_blob_sha1": "5bb6889e8c9902d6a013896cb18e274831a898e2"
+      "bytes": 6624,
+      "sha256": "a9b64bab7b7f97345c62aab3bdc5a724d1bc9d0f062cdc0cda0fe8993e4cb46d",
+      "git_blob_sha1": "b18943f47768623542bc75bb129e9b45e9bc7313"
     },
     {
       "path": "tools/prepare_pcb_projects_v02.py",

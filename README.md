@@ -31,6 +31,10 @@ Die neue Sprechstelle verwendet BOPLA 78010505.S2 mit physischem Notruftaster un
 
 [**COP-E: vollständige A3-Unterlagen**](output/elena_cop_v01/PDF/ELENA_COP_E_Gesamt_A3_V01.pdf) · [**COP-XE: vollständige A3-Unterlagen**](output/elena_cop_v01/PDF/ELENA_COP_XE_Gesamt_A3_V01.pdf) · [Einzel-PDFs / druckbare Explosionen](output/elena_cop_v01/PDF/)
 
+[Offline-Viewer COP-E](output/elena_cop_v01/ELENA_COP_E_Interaktiv.html) · [Offline-Viewer COP-XE](output/elena_cop_v01/ELENA_COP_XE_Interaktiv.html)
+
+Für die Offline-Nutzung die HTML-Datei über „Download raw file“ herunterladen und lokal im Browser öffnen. Sämtliche Ressourcen sind enthalten; die Offline-Version benötigt GitHub Pages nicht.
+
 COP-E ist für den Einbau anstelle einer 2N919640E vorgesehen, COP-XE anstelle einer919640XE. Beide verwenden dasselbe65×130×24-mm-Modul, vierM4 im Raster57×122mm und eine vollständig geroutete gemeinsame Hauptplatine. E integriert Lautsprecher/Mikrofon/LEDs, XE verwendet abgesetzte Audioteile und1-m-Kabel. Zwei Adern übertragen SPE-Daten, Sprache und zentrale Versorgung einschließlich Notlicht, vorläufig12V/max3W. Die analoge Telefonleitung wird ersetzt.
 
 Beide native KiCad-Projekte bestehen ERC sowie DRC mit jeweils **0 Fehlern, 0 Warnungen, 0 offenen Verbindungen und 0 Schaltplanabweichungen**. Enthalten sind Stromlaufpläne, Layouts, Stücklisten/Padzuordnung, Gerber/Bohrdaten, Halter-STLs, DXF/SVG, Produktansichten und Offline-Viewer. Fertigung: sechslagiges1+4+1-HDI mit gefüllten/überkupferten VIP- und Laservias.
