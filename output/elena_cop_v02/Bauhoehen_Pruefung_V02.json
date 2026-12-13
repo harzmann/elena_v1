@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-13",
+  "reference": "Kunden-Kurzhandbuch 2N Lift1 COP: Technische Parameter, Abmessungen 65 x 130 x 24 mm",
+  "scope": "Assembled module target geometry; no prototype measurement; external controls, light pipes and leads excluded",
+  "results": [
+    {
+      "variant": "E",
+      "sharedAssemblyModel": true,
+      "units": "mm",
+      "size": [
+        65,
+        130,
+        23.6
+      ],
+      "min": [
+        0,
+        0,
+        0
+      ],
+      "max": [
+        65,
+        130,
+        23.6
+      ],
+      "target": [
+        65,
+        130,
+        24
+      ],
+      "withinEnvelope": true,
+      "source": "Native V02 PCB positions; mechanical design, no prototype measurement; external controls, light pipes, cables, print graphics and XE audio excluded"
+    },
+    {
+      "variant": "XE",
+      "sharedAssemblyModel": true,
+      "units": "mm",
+      "size": [
+        65,
+        130,
+        23.6
+      ],
+      "min": [
+        0,
+        0,
+        0
+      ],
+      "max": [
+        65,
+        130,
+        23.6
+      ],
+      "target": [
+        65,
+        130,
+        24
+      ],
+      "withinEnvelope": true,
+      "source": "Native V02 PCB positions; mechanical design, no prototype measurement; external controls, light pipes, cables, print graphics and XE audio excluded"
+    }
+  ]
+}

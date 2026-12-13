@@ -1,0 +1,11052 @@
+[
+  {
+    "ref": "R509",
+    "value": "100k",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      20.0,
+      49.0
+    ],
+    "origin": [
+      20.0,
+      49.0
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      18.295,
+      48.025,
+      21.705,
+      49.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q47-B)",
+        "x": 20.9125,
+        "y": 49.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 19.0875,
+        "y": 49.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C503",
+    "value": "2u2 / 10V",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      16.0,
+      47.5
+    ],
+    "origin": [
+      16.0,
+      47.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      14.275,
+      46.495,
+      17.725,
+      48.505
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U40-CLASSV)",
+        "x": 15.05,
+        "y": 47.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 16.95,
+        "y": 47.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U701",
+    "value": "TLV70018DDCR",
+    "footprint": "Package_TO_SOT_SMD_SOT-23-5",
+    "center": [
+      24.0,
+      118.0
+    ],
+    "origin": [
+      24.0,
+      118.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      21.925,
+      116.275,
+      26.075,
+      119.725
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 22.8625,
+        "y": 117.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 22.8625,
+        "y": 118.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "+3V3",
+        "x": 22.8625,
+        "y": 118.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "unconnected-(U701-NC-Pad4)",
+        "x": 25.1375,
+        "y": 118.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "+1V8",
+        "x": 25.1375,
+        "y": 117.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C223",
+    "value": "100n",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      49.5,
+      42.0
+    ],
+    "origin": [
+      49.5,
+      42.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      47.775,
+      40.995,
+      51.225,
+      43.005
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U20-DLDO_1P1)",
+        "x": 48.55,
+        "y": 42.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(U20-DLDO_1P1)",
+        "x": 48.55,
+        "y": 42.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 50.45,
+        "y": 42.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C111",
+    "value": "100n / 16V",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      36.0,
+      62.0
+    ],
+    "origin": [
+      36.0,
+      62.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      34.995,
+      60.275,
+      37.005,
+      63.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 36.0,
+        "y": 62.95,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 36.0,
+        "y": 62.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 36.0,
+        "y": 61.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D820",
+    "value": "BAS21H /200V",
+    "footprint": "Diode_SMD_D_SOD-123F_alias",
+    "center": [
+      47.0,
+      6.5
+    ],
+    "origin": [
+      47.0,
+      6.5
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      45.825,
+      4.275,
+      48.175,
+      8.725
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J820-PIN1)",
+        "x": 47.0,
+        "y": 7.9,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(D820-Pad2)",
+        "x": 47.0,
+        "y": 5.1,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D42",
+    "value": "PMEG10020AELRX",
+    "footprint": "NotrufS_Diode_SMD_Nexperia_CFP3_SOD-123W",
+    "center": [
+      12.5,
+      46.0
+    ],
+    "origin": [
+      12.5,
+      46.0
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      11.375,
+      43.725,
+      13.625,
+      48.275
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q45-D)",
+        "x": 12.5,
+        "y": 44.6,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/PD_SNS2",
+        "x": 12.5,
+        "y": 47.4,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C707",
+    "value": "100n /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      35.5,
+      108.5
+    ],
+    "origin": [
+      35.5,
+      108.5
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      33.775,
+      107.495,
+      37.225,
+      109.505
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 36.45,
+        "y": 108.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 36.45,
+        "y": 108.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 34.55,
+        "y": 108.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D803",
+    "value": "BAS21H /200V",
+    "footprint": "Diode_SMD_D_SOD-123F_alias",
+    "center": [
+      38.0,
+      6.5
+    ],
+    "origin": [
+      38.0,
+      6.5
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      36.825,
+      4.275,
+      39.175,
+      8.725
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U800-K)",
+        "x": 38.0,
+        "y": 5.1,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J800-PIN2)",
+        "x": 38.0,
+        "y": 7.9,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R123",
+    "value": "2k2",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      43.5,
+      65.5
+    ],
+    "origin": [
+      43.5,
+      65.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      41.795,
+      64.525,
+      45.205,
+      66.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 42.5875,
+        "y": 65.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/I2C_SCL",
+        "x": 44.4125,
+        "y": 65.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "Q950",
+    "value": "DMN2056U-7",
+    "footprint": "Package_TO_SOT_SMD_SOT-23",
+    "center": [
+      25.5,
+      114.0
+    ],
+    "origin": [
+      25.5,
+      114.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      23.545,
+      112.275,
+      27.455,
+      115.725
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/RELAY_REMOTE",
+        "x": 24.5625,
+        "y": 113.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 24.5625,
+        "y": 114.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "Net-(K2-COIL-)",
+        "x": 26.4375,
+        "y": 114.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R503",
+    "value": "10k",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      20.5,
+      57.0
+    ],
+    "origin": [
+      20.5,
+      57.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      18.795,
+      56.025,
+      22.205,
+      57.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q45-G)",
+        "x": 19.5875,
+        "y": 57.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(C502-Pad1)",
+        "x": 21.4125,
+        "y": 57.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C500",
+    "value": "47n / 100V",
+    "footprint": "NotrufS_Capacitor_SMD_C_1206_3216Metric",
+    "center": [
+      7.5,
+      57.0
+    ],
+    "origin": [
+      7.5,
+      57.0
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      5.175,
+      55.825,
+      9.825,
+      58.175
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q45-D)",
+        "x": 8.975,
+        "y": 57.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 6.025,
+        "y": 57.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J910",
+    "value": "LEDGRUEN5mm /2mA",
+    "footprint": "Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias",
+    "center": [
+      14.0,
+      115.0
+    ],
+    "origin": [
+      14.0,
+      115.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      10.495,
+      111.775,
+      17.505,
+      118.225
+    ],
+    "height_mm": 4.1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/GRUEN_A",
+        "x": 13.375,
+        "y": 113.15,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/GRUEN_K",
+        "x": 14.625,
+        "y": 113.15,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "Q47",
+    "value": "BC847B",
+    "footprint": "NotrufS_Package_TO_SOT_SMD_SOT-23",
+    "center": [
+      16.5,
+      55.0
+    ],
+    "origin": [
+      16.5,
+      55.0
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      14.775,
+      53.045,
+      18.225,
+      56.955
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q47-B)",
+        "x": 17.45,
+        "y": 54.0625,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 15.55,
+        "y": 54.0625,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "Net-(Q47-C)",
+        "x": 16.5,
+        "y": 55.9375,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D760",
+    "value": "PESD3V3S1BA",
+    "footprint": "Diode_SMD_D_SOD-323",
+    "center": [
+      55.5,
+      61.0
+    ],
+    "origin": [
+      55.5,
+      61.0
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      54.525,
+      59.375,
+      56.475,
+      62.625
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J760-PIN2)",
+        "x": 55.5,
+        "y": 59.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 55.5,
+        "y": 62.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C700",
+    "value": "1u /10V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      27.5,
+      118.0
+    ],
+    "origin": [
+      27.5,
+      118.0
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      26.495,
+      116.275,
+      28.505,
+      119.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+1V8",
+        "x": 27.5,
+        "y": 117.05,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+1V8",
+        "x": 27.5,
+        "y": 117.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 27.5,
+        "y": 118.95,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R410",
+    "value": "49R9 / 1%",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      38.0,
+      32.5
+    ],
+    "origin": [
+      38.0,
+      32.5
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      37.025,
+      30.795,
+      38.975,
+      34.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PHY_TXP",
+        "x": 38.0,
+        "y": 33.4125,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "/PHY_TXP",
+        "x": 38.0,
+        "y": 33.4125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(T400-P_DOT)",
+        "x": 38.0,
+        "y": 31.5875,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(T400-P_DOT)",
+        "x": 38.0,
+        "y": 31.5875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R413",
+    "value": "5k1 / 1%",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      33.5,
+      36.5
+    ],
+    "origin": [
+      33.5,
+      36.5
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      32.525,
+      34.795,
+      34.475,
+      38.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PHY_RXN",
+        "x": 33.5,
+        "y": 35.5875,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "/PHY_RXN",
+        "x": 33.5,
+        "y": 35.5875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(T400-P_END)",
+        "x": 33.5,
+        "y": 37.4125,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(T400-P_END)",
+        "x": 33.5,
+        "y": 37.4125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C110",
+    "value": "1u",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      33.5,
+      62.0
+    ],
+    "origin": [
+      33.5,
+      62.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      32.495,
+      60.275,
+      34.505,
+      63.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/ESP_EN",
+        "x": 33.5,
+        "y": 62.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 33.5,
+        "y": 61.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C704",
+    "value": "100n /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      36.5,
+      111.0
+    ],
+    "origin": [
+      36.5,
+      111.0
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      34.775,
+      109.995,
+      38.225,
+      112.005
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 37.45,
+        "y": 111.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 37.45,
+        "y": 111.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 35.55,
+        "y": 111.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C622",
+    "value": "22u /10V",
+    "footprint": "Capacitor_SMD_C_1206_3216Metric_VIP1",
+    "center": [
+      21.5,
+      100.0
+    ],
+    "origin": [
+      21.5,
+      100.0
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      19.175,
+      98.825,
+      23.825,
+      101.175
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 22.975,
+        "y": 100.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 22.975,
+        "y": 100.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 20.025,
+        "y": 100.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R101",
+    "value": "5k1",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      11.0,
+      108.0
+    ],
+    "origin": [
+      11.0,
+      108.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      9.295,
+      107.025,
+      12.705,
+      108.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J100-CC2)",
+        "x": 10.0875,
+        "y": 108.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 11.9125,
+        "y": 108.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "FB20",
+    "value": "Ferrit / ADI-BOM",
+    "footprint": "NotrufS_Inductor_SMD_L_0805_2012Metric",
+    "center": [
+      44.5,
+      36.0
+    ],
+    "origin": [
+      44.5,
+      36.0
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      42.725,
+      35.125,
+      46.275,
+      36.875
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 45.5625,
+        "y": 36.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(C210-Pad1)",
+        "x": 43.4375,
+        "y": 36.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C702",
+    "value": "100n /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      29.5,
+      114.0
+    ],
+    "origin": [
+      29.5,
+      114.0
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      28.495,
+      112.275,
+      30.505,
+      115.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 29.5,
+        "y": 113.05,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 29.5,
+        "y": 113.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 29.5,
+        "y": 114.95,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C930",
+    "value": "100n /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      48.0,
+      57.0
+    ],
+    "origin": [
+      48.0,
+      57.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      46.995,
+      55.275,
+      49.005,
+      58.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 48.0,
+        "y": 57.95,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 48.0,
+        "y": 57.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 48.0,
+        "y": 56.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D823",
+    "value": "BAS21H /200V",
+    "footprint": "Diode_SMD_D_SOD-123F_alias",
+    "center": [
+      51.0,
+      15.5
+    ],
+    "origin": [
+      51.0,
+      15.5
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      49.825,
+      13.275,
+      52.175,
+      17.725
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U820-K)",
+        "x": 51.0,
+        "y": 14.1,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J820-PIN2)",
+        "x": 51.0,
+        "y": 16.9,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C854",
+    "value": "100n /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      36.0,
+      58.0
+    ],
+    "origin": [
+      36.0,
+      58.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      34.995,
+      56.275,
+      37.005,
+      59.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/ADC12V",
+        "x": 36.0,
+        "y": 58.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 36.0,
+        "y": 57.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R202",
+    "value": "4k7",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      42.5,
+      46.0
+    ],
+    "origin": [
+      42.5,
+      46.0
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      41.525,
+      44.295,
+      43.475,
+      47.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U20-SPI_CFG1)",
+        "x": 42.5,
+        "y": 45.0875,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(U20-SPI_CFG1)",
+        "x": 42.5,
+        "y": 45.0875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 42.5,
+        "y": 46.9125,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 42.5,
+        "y": 46.9125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C212",
+    "value": "10n",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      40.5,
+      33.0
+    ],
+    "origin": [
+      40.5,
+      33.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      39.495,
+      31.275,
+      41.505,
+      34.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(C210-Pad1)",
+        "x": 40.5,
+        "y": 33.95,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(C210-Pad1)",
+        "x": 40.5,
+        "y": 33.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 40.5,
+        "y": 32.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R751",
+    "value": "10k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      44.0,
+      51.0
+    ],
+    "origin": [
+      44.0,
+      51.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      42.295,
+      50.025,
+      45.705,
+      51.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 43.0875,
+        "y": 51.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/BTN_CALL",
+        "x": 44.9125,
+        "y": 51.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R875",
+    "value": "100k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      51.0,
+      101.5
+    ],
+    "origin": [
+      51.0,
+      101.5
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      50.025,
+      99.795,
+      51.975,
+      103.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 51.0,
+        "y": 102.4125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U870-DELAY)",
+        "x": 51.0,
+        "y": 100.5875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U620",
+    "value": "TPS54302DDCR",
+    "footprint": "Package_TO_SOT_SMD_SOT-23-6",
+    "center": [
+      34.0,
+      100.0
+    ],
+    "origin": [
+      34.0,
+      100.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      31.925,
+      98.275,
+      36.075,
+      101.725
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "GND",
+        "x": 32.8625,
+        "y": 99.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U620-SW)",
+        "x": 32.8625,
+        "y": 100.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "+5V",
+        "x": 32.8625,
+        "y": 100.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(U620-FB)",
+        "x": 35.1375,
+        "y": 100.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "unconnected-(U620-EN-Pad5)",
+        "x": 35.1375,
+        "y": 100.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "6",
+        "net": "Net-(U620-BOOT)",
+        "x": 35.1375,
+        "y": 99.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R750",
+    "value": "1k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      48.0,
+      50.0
+    ],
+    "origin": [
+      48.0,
+      50.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      46.295,
+      49.025,
+      49.705,
+      50.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J750-PIN2)",
+        "x": 47.0875,
+        "y": 50.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/BTN_CALL",
+        "x": 48.9125,
+        "y": 50.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C211",
+    "value": "100n",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      45.5,
+      33.0
+    ],
+    "origin": [
+      45.5,
+      33.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      44.495,
+      31.275,
+      46.505,
+      34.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(C210-Pad1)",
+        "x": 45.5,
+        "y": 33.95,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(C210-Pad1)",
+        "x": 45.5,
+        "y": 33.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 45.5,
+        "y": 32.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C711",
+    "value": "1n /50V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      40.0,
+      118.5
+    ],
+    "origin": [
+      40.0,
+      118.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      38.275,
+      117.495,
+      41.725,
+      119.505
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/SPK_N",
+        "x": 39.05,
+        "y": 118.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 40.95,
+        "y": 118.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R204",
+    "value": "4k7",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      46.0,
+      47.0
+    ],
+    "origin": [
+      46.0,
+      47.0
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      44.295,
+      46.025,
+      47.705,
+      47.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 46.9125,
+        "y": 47.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 46.9125,
+        "y": 47.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U20-SWPD_EN)",
+        "x": 45.0875,
+        "y": 47.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U20-SWPD_EN)",
+        "x": 45.0875,
+        "y": 47.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R885",
+    "value": "100k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      51.0,
+      109.5
+    ],
+    "origin": [
+      51.0,
+      109.5
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      50.025,
+      107.795,
+      51.975,
+      111.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 51.0,
+        "y": 110.4125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U880-DELAY)",
+        "x": 51.0,
+        "y": 108.5875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R103",
+    "value": "22R",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      35.0,
+      53.0
+    ],
+    "origin": [
+      35.0,
+      53.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      34.025,
+      51.295,
+      35.975,
+      54.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J100-D--PadA7)",
+        "x": 35.0,
+        "y": 53.9125,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(J100-D--PadA7)",
+        "x": 35.0,
+        "y": 53.9125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U10-IO19)",
+        "x": 35.0,
+        "y": 52.0875,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U10-IO19)",
+        "x": 35.0,
+        "y": 52.0875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C620",
+    "value": "100n /25V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      34.0,
+      96.0
+    ],
+    "origin": [
+      34.0,
+      96.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      32.995,
+      94.275,
+      35.005,
+      97.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U620-BOOT)",
+        "x": 34.0,
+        "y": 96.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U620-SW)",
+        "x": 34.0,
+        "y": 95.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R401",
+    "value": "10k / 1206",
+    "footprint": "NotrufS_Resistor_SMD_R_1206_3216Metric",
+    "center": [
+      15.0,
+      22.5
+    ],
+    "origin": [
+      15.0,
+      22.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      12.695,
+      21.345,
+      17.305,
+      23.655
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/SPE_B",
+        "x": 13.5375,
+        "y": 22.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(L400-B_END)",
+        "x": 16.4625,
+        "y": 22.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R771",
+    "value": "10k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      51.5,
+      60.5
+    ],
+    "origin": [
+      51.5,
+      60.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      49.795,
+      59.525,
+      53.205,
+      61.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 50.5875,
+        "y": 60.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/CANCEL_DRY_N",
+        "x": 52.4125,
+        "y": 60.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D43",
+    "value": "PTVS58VP1UTP",
+    "footprint": "NotrufS_Diode_SMD_D_SOD-128",
+    "center": [
+      8.5,
+      52.0
+    ],
+    "origin": [
+      8.5,
+      52.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      6.975,
+      48.825,
+      10.025,
+      55.175
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q45-D)",
+        "x": 8.5,
+        "y": 54.2,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 8.5,
+        "y": 49.8,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R853",
+    "value": "100k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      32.5,
+      53.0
+    ],
+    "origin": [
+      32.5,
+      53.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      31.525,
+      51.295,
+      33.475,
+      54.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 32.5,
+        "y": 53.9125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/ADC12V",
+        "x": 32.5,
+        "y": 52.0875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "Y20",
+    "value": "25MHz / CL=10pF",
+    "footprint": "NotrufS_Crystal_Crystal_SMD_5032-2Pin_5.0x3.2mm",
+    "center": [
+      38.0,
+      37.5
+    ],
+    "origin": [
+      38.0,
+      37.5
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      34.875,
+      35.375,
+      41.125,
+      39.625
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U20-XTAL_I)",
+        "x": 39.85,
+        "y": 37.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U20-XTAL_O)",
+        "x": 36.15,
+        "y": 37.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R121",
+    "value": "10k",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      38.0,
+      41.0
+    ],
+    "origin": [
+      38.0,
+      41.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      36.295,
+      40.025,
+      39.705,
+      41.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 37.0875,
+        "y": 41.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 37.0875,
+        "y": 41.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/PHY_RST_N",
+        "x": 38.9125,
+        "y": 41.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "/PHY_RST_N",
+        "x": 38.9125,
+        "y": 41.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C770",
+    "value": "100n /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      46.5,
+      53.5
+    ],
+    "origin": [
+      46.5,
+      53.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      44.775,
+      52.495,
+      48.225,
+      54.505
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/CANCEL_DRY_N",
+        "x": 45.55,
+        "y": 53.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 47.45,
+        "y": 53.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R102",
+    "value": "22R",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      33.5,
+      49.0
+    ],
+    "origin": [
+      33.5,
+      49.0
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      32.525,
+      47.295,
+      34.475,
+      50.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J100-D+-PadA6)",
+        "x": 33.5,
+        "y": 48.0875,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(J100-D+-PadA6)",
+        "x": 33.5,
+        "y": 48.0875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U10-IO20)",
+        "x": 33.5,
+        "y": 49.9125,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U10-IO20)",
+        "x": 33.5,
+        "y": 49.9125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R991",
+    "value": "953R /1% /1W",
+    "footprint": "Resistor_SMD_R_2010_5025Metric",
+    "center": [
+      14.0,
+      50.5
+    ],
+    "origin": [
+      14.0,
+      50.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      10.795,
+      48.895,
+      17.205,
+      52.105
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(R990-Pad2)",
+        "x": 11.6875,
+        "y": 50.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(R991-Pad2)",
+        "x": 16.3125,
+        "y": 50.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R411",
+    "value": "49R9 / 1%",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      35.5,
+      32.5
+    ],
+    "origin": [
+      35.5,
+      32.5
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      34.525,
+      30.795,
+      36.475,
+      34.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PHY_TXN",
+        "x": 35.5,
+        "y": 33.4125,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "/PHY_TXN",
+        "x": 35.5,
+        "y": 33.4125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(T400-P_END)",
+        "x": 35.5,
+        "y": 31.5875,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(T400-P_END)",
+        "x": 35.5,
+        "y": 31.5875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "L620",
+    "value": "4u7 / >=3A / Isat>=4A",
+    "footprint": "Inductor_SMD_L_Bourns_SRP5030T",
+    "center": [
+      28.0,
+      100.0
+    ],
+    "origin": [
+      28.0,
+      100.0
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      24.475,
+      97.125,
+      31.525,
+      102.875
+    ],
+    "height_mm": 3,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U620-SW)",
+        "x": 30.25,
+        "y": 100.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "+3V3",
+        "x": 25.75,
+        "y": 100.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U41",
+    "value": "THN30-4812WI / isoliert12V",
+    "footprint": "NotrufS_Converter_DCDC_Converter_DCDC_TRACO_THN30-xxxx_THT",
+    "center": [
+      32.5,
+      80.0
+    ],
+    "origin": [
+      22.38,
+      82.5
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      19.525,
+      67.025,
+      45.475,
+      92.975
+    ],
+    "height_mm": 10.2,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PD_OUT",
+        "x": 22.38,
+        "y": 82.5,
+        "drill_mm": 1.24
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 22.38,
+        "y": 77.42,
+        "drill_mm": 1.24
+      },
+      {
+        "pin": "3",
+        "net": "+12V_ISO",
+        "x": 42.7,
+        "y": 90.12,
+        "drill_mm": 1.24
+      },
+      {
+        "pin": "4",
+        "net": "unconnected-(U41-TRIM-Pad4)",
+        "x": 42.7,
+        "y": 79.96,
+        "drill_mm": 1.24
+      },
+      {
+        "pin": "5",
+        "net": "GND",
+        "x": 42.7,
+        "y": 69.8,
+        "drill_mm": 1.24
+      },
+      {
+        "pin": "6",
+        "net": "Net-(Q47-C)",
+        "x": 22.38,
+        "y": 69.8,
+        "drill_mm": 1.24
+      }
+    ]
+  },
+  {
+    "ref": "C213",
+    "value": "1u",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      49.0,
+      37.0
+    ],
+    "origin": [
+      49.0,
+      37.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      47.275,
+      35.995,
+      50.725,
+      38.005
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U20-AVDD_L)",
+        "x": 48.05,
+        "y": 37.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(U20-AVDD_L)",
+        "x": 48.05,
+        "y": 37.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 49.95,
+        "y": 37.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C224",
+    "value": "100n / 16V",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      43.0,
+      42.0
+    ],
+    "origin": [
+      43.0,
+      42.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      41.995,
+      40.275,
+      44.005,
+      43.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 43.0,
+        "y": 42.95,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 43.0,
+        "y": 42.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 43.0,
+        "y": 41.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R100",
+    "value": "5k1",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      11.0,
+      105.0
+    ],
+    "origin": [
+      11.0,
+      105.0
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      9.295,
+      104.025,
+      12.705,
+      105.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J100-CC1)",
+        "x": 11.9125,
+        "y": 105.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 10.0875,
+        "y": 105.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R501",
+    "value": "3R3 / 0.25W",
+    "footprint": "NotrufS_Resistor_SMD_R_1206_3216Metric",
+    "center": [
+      21.0,
+      54.5
+    ],
+    "origin": [
+      21.0,
+      54.5
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      18.695,
+      53.345,
+      23.305,
+      55.655
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q43-S)",
+        "x": 22.4625,
+        "y": 54.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 19.5375,
+        "y": 54.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R770",
+    "value": "1k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      48.5,
+      65.0
+    ],
+    "origin": [
+      48.5,
+      65.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      47.525,
+      63.295,
+      49.475,
+      66.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J770-PIN2)",
+        "x": 48.5,
+        "y": 65.9125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/CANCEL_DRY_N",
+        "x": 48.5,
+        "y": 64.0875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C750",
+    "value": "100n /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      42.5,
+      53.5
+    ],
+    "origin": [
+      42.5,
+      53.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      40.775,
+      52.495,
+      44.225,
+      54.505
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/BTN_CALL",
+        "x": 41.55,
+        "y": 53.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 43.45,
+        "y": 53.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R201",
+    "value": "4k7",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      39.0,
+      43.5
+    ],
+    "origin": [
+      39.0,
+      43.5
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      37.295,
+      42.525,
+      40.705,
+      44.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/SPI_MISO",
+        "x": 39.9125,
+        "y": 43.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "/SPI_MISO",
+        "x": 39.9125,
+        "y": 43.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 38.0875,
+        "y": 43.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 38.0875,
+        "y": 43.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C113",
+    "value": "22u / 6V3",
+    "footprint": "NotrufS_Capacitor_SMD_C_1206_3216Metric_VIP1",
+    "center": [
+      35.0,
+      65.5
+    ],
+    "origin": [
+      35.0,
+      65.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      32.675,
+      64.325,
+      37.325,
+      66.675
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 33.525,
+        "y": 65.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 33.525,
+        "y": 65.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 36.475,
+        "y": 65.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R120",
+    "value": "10k",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      49.5,
+      44.5
+    ],
+    "origin": [
+      49.5,
+      44.5
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      47.795,
+      43.525,
+      51.205,
+      45.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 50.4125,
+        "y": 44.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 50.4125,
+        "y": 44.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/PHY_CS_N",
+        "x": 48.5875,
+        "y": 44.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "/PHY_CS_N",
+        "x": 48.5875,
+        "y": 44.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D822",
+    "value": "BAS21H /200V",
+    "footprint": "Diode_SMD_D_SOD-123F_alias",
+    "center": [
+      50.0,
+      6.5
+    ],
+    "origin": [
+      50.0,
+      6.5
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      48.825,
+      4.275,
+      51.175,
+      8.725
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U820-K)",
+        "x": 50.0,
+        "y": 5.1,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J820-PIN1)",
+        "x": 50.0,
+        "y": 7.9,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J700",
+    "value": "MIC /2-Draht Elektret / geschirmt",
+    "footprint": "Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias",
+    "center": [
+      34.4,
+      116.0
+    ],
+    "origin": [
+      34.4,
+      116.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      30.895,
+      112.775,
+      37.905,
+      119.225
+    ],
+    "height_mm": 4.1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/MIC_RAW",
+        "x": 33.775,
+        "y": 114.15,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 35.025,
+        "y": 114.15,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J900",
+    "value": "LEDGELB5mm /2mA",
+    "footprint": "Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias",
+    "center": [
+      14.0,
+      100.0
+    ],
+    "origin": [
+      14.0,
+      100.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      10.495,
+      96.775,
+      17.505,
+      103.225
+    ],
+    "height_mm": 4.1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/GELB_A",
+        "x": 13.375,
+        "y": 98.15,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/GELB_K",
+        "x": 14.625,
+        "y": 98.15,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "FB21",
+    "value": "Ferrit / ADI-BOM",
+    "footprint": "NotrufS_Inductor_SMD_L_0805_2012Metric",
+    "center": [
+      46.0,
+      39.0
+    ],
+    "origin": [
+      46.0,
+      39.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      45.125,
+      37.225,
+      46.875,
+      40.775
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 46.0,
+        "y": 40.0625,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U20-AVDD_L)",
+        "x": 46.0,
+        "y": 37.9375,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C3",
+    "value": "10u / 10V",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      23.0,
+      96.5
+    ],
+    "origin": [
+      23.0,
+      96.5
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      21.995,
+      94.775,
+      24.005,
+      98.225
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 23.0,
+        "y": 97.45,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 23.0,
+        "y": 97.45,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 23.0,
+        "y": 95.55,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R105",
+    "value": "150k",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      33.5,
+      57.0
+    ],
+    "origin": [
+      33.5,
+      57.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      32.525,
+      55.295,
+      34.475,
+      58.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U10-IO15)",
+        "x": 33.5,
+        "y": 57.9125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 33.5,
+        "y": 56.0875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "Q42",
+    "value": "BUK9M120-100E / Gleichrichter",
+    "footprint": "NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias",
+    "center": [
+      12.5,
+      55.0
+    ],
+    "origin": [
+      12.5,
+      55.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      10.575,
+      52.775,
+      14.425,
+      57.225
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "PD_GND",
+        "x": 11.525,
+        "y": 56.535,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 12.175,
+        "y": 56.535,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "PD_GND",
+        "x": 12.825,
+        "y": 56.535,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(Q42-G)",
+        "x": 13.475,
+        "y": 56.535,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "mb",
+        "net": "/PD_SNS2",
+        "x": 12.5,
+        "y": 54.595,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C501",
+    "value": "47u / 100V",
+    "footprint": "NotrufS_Capacitor_SMD_CP_Elec_10x10.5",
+    "center": [
+      11.0,
+      65.0
+    ],
+    "origin": [
+      11.0,
+      65.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      4.325,
+      59.475,
+      17.675,
+      70.525
+    ],
+    "height_mm": 10.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PD_OUT",
+        "x": 6.8,
+        "y": 65.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 15.2,
+        "y": 65.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C621",
+    "value": "10u /25V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      33.0,
+      104.0
+    ],
+    "origin": [
+      33.0,
+      104.0
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      31.995,
+      102.275,
+      34.005,
+      105.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 33.0,
+        "y": 103.05,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 33.0,
+        "y": 103.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 33.0,
+        "y": 104.95,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R200",
+    "value": "1k5",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      53.0,
+      38.5
+    ],
+    "origin": [
+      53.0,
+      38.5
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      51.295,
+      37.525,
+      54.705,
+      39.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 53.9125,
+        "y": 38.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 53.9125,
+        "y": 38.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/PHY_IRQ_N",
+        "x": 52.0875,
+        "y": 38.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "/PHY_IRQ_N",
+        "x": 52.0875,
+        "y": 38.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R865",
+    "value": "100k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      49.0,
+      89.0
+    ],
+    "origin": [
+      49.0,
+      89.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      47.295,
+      88.025,
+      50.705,
+      89.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 48.0875,
+        "y": 89.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U860-DELAY)",
+        "x": 49.9125,
+        "y": 89.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R821",
+    "value": "1k1 /0.5W",
+    "footprint": "Resistor_SMD_R_1210_3225Metric",
+    "center": [
+      47.0,
+      15.0
+    ],
+    "origin": [
+      47.0,
+      15.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      44.695,
+      13.395,
+      49.305,
+      16.605
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(R820-Pad2)",
+        "x": 45.5375,
+        "y": 15.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U820-A)",
+        "x": 48.4625,
+        "y": 15.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R703",
+    "value": "1R1 /1% /0.5W",
+    "footprint": "Resistor_SMD_R_1210_3225Metric",
+    "center": [
+      41.0,
+      105.5
+    ],
+    "origin": [
+      41.0,
+      105.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      38.695,
+      103.895,
+      43.305,
+      107.105
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(FB700-Pad2)",
+        "x": 39.5375,
+        "y": 105.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/SPK_P",
+        "x": 42.4625,
+        "y": 105.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R761",
+    "value": "10k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      40.0,
+      51.0
+    ],
+    "origin": [
+      40.0,
+      51.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      38.295,
+      50.025,
+      41.705,
+      51.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 39.0875,
+        "y": 51.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/ALARM2_N",
+        "x": 40.9125,
+        "y": 51.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C502",
+    "value": "22n / 100V C0G",
+    "footprint": "NotrufS_Capacitor_SMD_C_1206_3216Metric",
+    "center": [
+      20.0,
+      51.5
+    ],
+    "origin": [
+      20.0,
+      51.5
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      17.675,
+      50.325,
+      22.325,
+      52.675
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(C502-Pad1)",
+        "x": 21.475,
+        "y": 51.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 18.525,
+        "y": 51.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R931",
+    "value": "4k7",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      45.5,
+      57.0
+    ],
+    "origin": [
+      45.5,
+      57.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      44.525,
+      55.295,
+      46.475,
+      58.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/LINK_HEALTHY",
+        "x": 45.5,
+        "y": 57.9125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 45.5,
+        "y": 56.0875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J30",
+    "value": "Lautsprecher8Ohm /BTL /max1W",
+    "footprint": "Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias",
+    "center": [
+      27.1,
+      108.6
+    ],
+    "origin": [
+      27.1,
+      108.6
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      23.595,
+      105.375,
+      30.605,
+      111.825
+    ],
+    "height_mm": 4.1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/SPK_P",
+        "x": 26.475,
+        "y": 106.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/SPK_N",
+        "x": 27.725,
+        "y": 106.75,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C1",
+    "value": "220u / 10V",
+    "footprint": "NotrufS_Capacitor_SMD_CP_Elec_6.3x7.7_VIP1",
+    "center": [
+      40.5,
+      98.5
+    ],
+    "origin": [
+      40.5,
+      98.5
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      36.925,
+      93.775,
+      44.075,
+      103.225
+    ],
+    "height_mm": 8.0,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 40.5,
+        "y": 95.8,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 40.5,
+        "y": 95.8,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 40.5,
+        "y": 101.2,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R414",
+    "value": "10k2 / 1%",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      33.0,
+      32.5
+    ],
+    "origin": [
+      33.0,
+      32.5
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      32.025,
+      30.795,
+      33.975,
+      34.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PHY_RXP",
+        "x": 33.0,
+        "y": 31.5875,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "/PHY_RXP",
+        "x": 33.0,
+        "y": 31.5875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/PHY_TXN",
+        "x": 33.0,
+        "y": 33.4125,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "/PHY_TXN",
+        "x": 33.0,
+        "y": 33.4125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C210",
+    "value": "1u",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      43.0,
+      33.0
+    ],
+    "origin": [
+      43.0,
+      33.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      41.995,
+      31.275,
+      44.005,
+      34.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(C210-Pad1)",
+        "x": 43.0,
+        "y": 33.95,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(C210-Pad1)",
+        "x": 43.0,
+        "y": 33.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 43.0,
+        "y": 32.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J970",
+    "value": "AUDIO AUX /externer Schleifenverstärker",
+    "footprint": "Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias",
+    "center": [
+      49.599999999999994,
+      94.0
+    ],
+    "origin": [
+      49.6,
+      94.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      46.095,
+      90.775,
+      53.105,
+      97.225
+    ],
+    "height_mm": 4.1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J970-PIN1)",
+        "x": 48.975,
+        "y": 92.15,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 50.225,
+        "y": 92.15,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C701",
+    "value": "1u /10V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      22.0,
+      114.0
+    ],
+    "origin": [
+      22.0,
+      114.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      20.995,
+      112.275,
+      23.005,
+      115.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 22.0,
+        "y": 114.95,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 22.0,
+        "y": 114.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 22.0,
+        "y": 113.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C222",
+    "value": "680n",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      46.0,
+      43.0
+    ],
+    "origin": [
+      46.0,
+      43.0
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      44.995,
+      41.275,
+      47.005,
+      44.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U20-DLDO_1P1)",
+        "x": 46.0,
+        "y": 42.05,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(U20-DLDO_1P1)",
+        "x": 46.0,
+        "y": 42.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 46.0,
+        "y": 43.95,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D802",
+    "value": "BAS21H /200V",
+    "footprint": "Diode_SMD_D_SOD-123F_alias",
+    "center": [
+      39.0,
+      14.5
+    ],
+    "origin": [
+      39.0,
+      14.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      36.775,
+      13.325,
+      41.225,
+      15.675
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U800-K)",
+        "x": 40.4,
+        "y": 14.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J800-PIN1)",
+        "x": 37.6,
+        "y": 14.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C214",
+    "value": "100n",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      49.0,
+      39.5
+    ],
+    "origin": [
+      49.0,
+      39.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      47.275,
+      38.495,
+      50.725,
+      40.505
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U20-AVDD_L)",
+        "x": 48.05,
+        "y": 39.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(U20-AVDD_L)",
+        "x": 48.05,
+        "y": 39.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 49.95,
+        "y": 39.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C708",
+    "value": "1u /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      36.5,
+      106.0
+    ],
+    "origin": [
+      36.5,
+      106.0
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      34.775,
+      104.995,
+      38.225,
+      107.005
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/MIC_RAW",
+        "x": 37.45,
+        "y": 106.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U700-MIC1LP)",
+        "x": 35.55,
+        "y": 106.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "FB701",
+    "value": "BLM21PG221SN1 /2A",
+    "footprint": "Inductor_SMD_L_0805_2012Metric",
+    "center": [
+      43.0,
+      115.5
+    ],
+    "origin": [
+      43.0,
+      115.5
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      42.125,
+      113.725,
+      43.875,
+      117.275
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(FB701-Pad1)",
+        "x": 43.0,
+        "y": 114.4375,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(FB701-Pad2)",
+        "x": 43.0,
+        "y": 116.5625,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C712",
+    "value": "100n /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      40.0,
+      116.0
+    ],
+    "origin": [
+      40.0,
+      116.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      38.275,
+      114.995,
+      41.725,
+      117.005
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 39.05,
+        "y": 116.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 39.05,
+        "y": 116.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 40.95,
+        "y": 116.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R802",
+    "value": "47k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      39.0,
+      46.0
+    ],
+    "origin": [
+      39.0,
+      46.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      37.295,
+      45.025,
+      40.705,
+      46.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 38.0875,
+        "y": 46.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/ALARM1_V_N",
+        "x": 39.9125,
+        "y": 46.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R402",
+    "value": "1M / 1206",
+    "footprint": "NotrufS_Resistor_SMD_R_1206_3216Metric",
+    "center": [
+      18.0,
+      31.0
+    ],
+    "origin": [
+      18.0,
+      31.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      15.695,
+      29.845,
+      20.305,
+      32.155
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(L400-A_END)",
+        "x": 16.5375,
+        "y": 31.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(T400-S_DOT)",
+        "x": 19.4625,
+        "y": 31.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C220",
+    "value": "100n",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      49.0,
+      32.0
+    ],
+    "origin": [
+      49.0,
+      32.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      47.275,
+      30.995,
+      50.725,
+      33.005
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U20-CEXT2)",
+        "x": 48.05,
+        "y": 32.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(U20-CEXT2)",
+        "x": 48.05,
+        "y": 32.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 49.95,
+        "y": 32.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "SW110",
+    "value": "RESET (NO)",
+    "footprint": "NotrufS_Button_Switch_SMD_SW_SPST_TL3342",
+    "center": [
+      40.5,
+      59.5
+    ],
+    "origin": [
+      40.5,
+      59.5
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      37.475,
+      55.225,
+      43.525,
+      63.775
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/ESP_EN",
+        "x": 38.6,
+        "y": 62.65,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "1",
+        "net": "/ESP_EN",
+        "x": 38.6,
+        "y": 56.35,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 42.4,
+        "y": 62.65,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 42.4,
+        "y": 56.35,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C112",
+    "value": "100n / 16V",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      39.5,
+      65.5
+    ],
+    "origin": [
+      39.5,
+      65.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      37.775,
+      64.495,
+      41.225,
+      66.505
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 38.55,
+        "y": 65.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 38.55,
+        "y": 65.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 40.45,
+        "y": 65.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U930",
+    "value": "SN74LVC1G08DBVR",
+    "footprint": "Package_TO_SOT_SMD_SOT-23-5",
+    "center": [
+      47.0,
+      61.0
+    ],
+    "origin": [
+      47.0,
+      61.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      44.925,
+      59.275,
+      49.075,
+      62.725
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/LINK_HEALTHY",
+        "x": 45.8625,
+        "y": 60.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/ESP_EN",
+        "x": 45.8625,
+        "y": 61.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "GND",
+        "x": 45.8625,
+        "y": 61.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(Q940-G)",
+        "x": 48.1375,
+        "y": 61.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "+3V3",
+        "x": 48.1375,
+        "y": 60.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C760",
+    "value": "100n /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      38.5,
+      53.5
+    ],
+    "origin": [
+      38.5,
+      53.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      36.775,
+      52.495,
+      40.225,
+      54.505
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/ALARM2_N",
+        "x": 37.55,
+        "y": 53.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 39.45,
+        "y": 53.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D801",
+    "value": "BAS21H /200V",
+    "footprint": "Diode_SMD_D_SOD-123F_alias",
+    "center": [
+      34.0,
+      14.5
+    ],
+    "origin": [
+      34.0,
+      14.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      31.775,
+      13.325,
+      36.225,
+      15.675
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J800-PIN2)",
+        "x": 35.4,
+        "y": 14.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(D800-Pad2)",
+        "x": 32.6,
+        "y": 14.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C705",
+    "value": "100n /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      40.0,
+      113.5
+    ],
+    "origin": [
+      40.0,
+      113.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      38.275,
+      112.495,
+      41.725,
+      114.505
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 39.05,
+        "y": 113.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 39.05,
+        "y": 113.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 40.95,
+        "y": 113.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "SW111",
+    "value": "BOOT (NO)",
+    "footprint": "NotrufS_Button_Switch_SMD_SW_SPST_TL3342",
+    "center": [
+      54.5,
+      49.5
+    ],
+    "origin": [
+      54.5,
+      49.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      50.225,
+      46.475,
+      58.775,
+      52.525
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U10-IO0)",
+        "x": 51.35,
+        "y": 47.6,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "1",
+        "net": "Net-(U10-IO0)",
+        "x": 57.65,
+        "y": 47.6,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 51.35,
+        "y": 51.4,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 57.65,
+        "y": 51.4,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R704",
+    "value": "1R1 /1% /0.5W",
+    "footprint": "Resistor_SMD_R_1210_3225Metric",
+    "center": [
+      44.0,
+      111.0
+    ],
+    "origin": [
+      44.0,
+      111.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      42.395,
+      108.695,
+      45.605,
+      113.305
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(FB701-Pad2)",
+        "x": 44.0,
+        "y": 112.4625,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/SPK_N",
+        "x": 44.0,
+        "y": 109.5375,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C713",
+    "value": "1u /10V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      39.5,
+      108.5
+    ],
+    "origin": [
+      39.5,
+      108.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      37.775,
+      107.495,
+      41.225,
+      109.505
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 38.55,
+        "y": 108.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 38.55,
+        "y": 108.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 40.45,
+        "y": 108.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R403",
+    "value": "1M / 1206",
+    "footprint": "NotrufS_Resistor_SMD_R_1206_3216Metric",
+    "center": [
+      18.0,
+      28.0
+    ],
+    "origin": [
+      18.0,
+      28.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      15.695,
+      26.845,
+      20.305,
+      29.155
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(L400-B_END)",
+        "x": 16.5375,
+        "y": 28.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(T400-S_END)",
+        "x": 19.4625,
+        "y": 28.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R506",
+    "value": "47k",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      9.0,
+      47.5
+    ],
+    "origin": [
+      9.0,
+      47.5
+    ],
+    "angle": 180.0,
+    "side": "F",
+    "courtyard": [
+      7.295,
+      46.525,
+      10.705,
+      48.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U40-EN)",
+        "x": 9.9125,
+        "y": 47.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(Q46-G)",
+        "x": 8.0875,
+        "y": 47.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U640",
+    "value": "TPS3828-33DBVR",
+    "footprint": "Package_TO_SOT_SMD_SOT-23-5",
+    "center": [
+      52.0,
+      64.0
+    ],
+    "origin": [
+      52.0,
+      64.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      49.925,
+      62.275,
+      54.075,
+      65.725
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/ESP_EN",
+        "x": 50.8625,
+        "y": 63.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 50.8625,
+        "y": 64.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "+3V3",
+        "x": 50.8625,
+        "y": 64.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(JP640-WD_PIN)",
+        "x": 53.1375,
+        "y": 64.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "+3V3",
+        "x": 53.1375,
+        "y": 63.05,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C703",
+    "value": "100n /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      32.0,
+      108.5
+    ],
+    "origin": [
+      32.0,
+      108.5
+    ],
+    "angle": -90.0,
+    "side": "F",
+    "courtyard": [
+      30.995,
+      106.775,
+      33.005,
+      110.225
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+1V8",
+        "x": 32.0,
+        "y": 107.55,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+1V8",
+        "x": 32.0,
+        "y": 107.55,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 32.0,
+        "y": 109.45,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C215",
+    "value": "10n",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      49.0,
+      34.5
+    ],
+    "origin": [
+      49.0,
+      34.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      47.275,
+      33.495,
+      50.725,
+      35.505
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U20-AVDD_L)",
+        "x": 48.05,
+        "y": 34.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(U20-AVDD_L)",
+        "x": 48.05,
+        "y": 34.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 49.95,
+        "y": 34.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R801",
+    "value": "1k1 /0.5W",
+    "footprint": "Resistor_SMD_R_1210_3225Metric",
+    "center": [
+      34.0,
+      7.0
+    ],
+    "origin": [
+      34.0,
+      7.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      31.695,
+      5.395,
+      36.305,
+      8.605
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(R800-Pad2)",
+        "x": 32.5375,
+        "y": 7.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U800-A)",
+        "x": 35.4625,
+        "y": 7.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D940",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD_D_SOD-123_alias",
+    "center": [
+      21.5,
+      103.0
+    ],
+    "origin": [
+      21.5,
+      103.0
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      19.125,
+      101.825,
+      23.875,
+      104.175
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(K1-COIL-)",
+        "x": 23.15,
+        "y": 103.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "+5V",
+        "x": 19.85,
+        "y": 103.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R854",
+    "value": "22k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      37.0,
+      48.5
+    ],
+    "origin": [
+      37.0,
+      48.5
+    ],
+    "angle": 0.0,
+    "side": "F",
+    "courtyard": [
+      35.295,
+      47.525,
+      38.705,
+      49.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/ADC12V",
+        "x": 36.0875,
+        "y": 48.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 37.9125,
+        "y": 48.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R760",
+    "value": "1k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      50.5,
+      57.0
+    ],
+    "origin": [
+      50.5,
+      57.0
+    ],
+    "angle": 90.0,
+    "side": "F",
+    "courtyard": [
+      49.525,
+      55.295,
+      51.475,
+      58.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J760-PIN2)",
+        "x": 50.5,
+        "y": 57.9125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/ALARM2_N",
+        "x": 50.5,
+        "y": 56.0875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R601",
+    "value": "13k7 /1%",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      40.5,
+      98.0
+    ],
+    "origin": [
+      40.5,
+      98.0
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      39.525,
+      96.295,
+      41.475,
+      99.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U600-FB)",
+        "x": 40.5,
+        "y": 97.0875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 40.5,
+        "y": 98.9125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D821",
+    "value": "BAS21H /200V",
+    "footprint": "Diode_SMD_D_SOD-123F_alias",
+    "center": [
+      52.0,
+      15.0
+    ],
+    "origin": [
+      52.0,
+      15.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      49.775,
+      13.825,
+      54.225,
+      16.175
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J820-PIN2)",
+        "x": 53.4,
+        "y": 15.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(D820-Pad2)",
+        "x": 50.6,
+        "y": 15.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C400",
+    "value": "220n / 100V X7R",
+    "footprint": "NotrufS_Capacitor_SMD_C_1210_3225Metric",
+    "center": [
+      21.0,
+      32.0
+    ],
+    "origin": [
+      21.0,
+      32.0
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      19.375,
+      29.675,
+      22.625,
+      34.325
+    ],
+    "height_mm": 2.8,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(L400-A_END)",
+        "x": 21.0,
+        "y": 33.475,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(T400-S_DOT)",
+        "x": 21.0,
+        "y": 30.525,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R850",
+    "value": "5k62 /1%",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      44.5,
+      86.5
+    ],
+    "origin": [
+      44.5,
+      86.5
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      43.525,
+      84.795,
+      45.475,
+      88.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U850-CL)",
+        "x": 44.5,
+        "y": 85.5875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 44.5,
+        "y": 87.4125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R971",
+    "value": "100k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      46.0,
+      98.0
+    ],
+    "origin": [
+      46.0,
+      98.0
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      44.295,
+      97.025,
+      47.705,
+      98.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J970-PIN1)",
+        "x": 46.9125,
+        "y": 98.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 45.0875,
+        "y": 98.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "Q900",
+    "value": "DMN2056U-7",
+    "footprint": "Package_TO_SOT_SMD_SOT-23",
+    "center": [
+      13.5,
+      98.0
+    ],
+    "origin": [
+      13.5,
+      98.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      11.545,
+      96.275,
+      15.455,
+      99.725
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/LED_CALL",
+        "x": 12.5625,
+        "y": 98.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 12.5625,
+        "y": 97.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "/GELB_K",
+        "x": 14.4375,
+        "y": 98.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J850",
+    "value": "12V / NOTLICHT-Y-G-AUX / gemeinsame isolierte Versorgung",
+    "footprint": "Connector_Phoenix_MC_PhoenixContact_MC_1_5_8-G-3.81_1x08_P3.81mm_Horizontal",
+    "center": [
+      58.0,
+      100.0
+    ],
+    "origin": [
+      54.9,
+      86.72
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      52.575,
+      83.485,
+      63.425,
+      116.515
+    ],
+    "height_mm": 7.25,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "LIGHT_12V",
+        "x": 54.9,
+        "y": 86.72,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 54.9,
+        "y": 90.53,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "3",
+        "net": "PICTO_Y",
+        "x": 54.9,
+        "y": 94.34,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "4",
+        "net": "GND",
+        "x": 54.9,
+        "y": 98.15,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "5",
+        "net": "PICTO_G",
+        "x": 54.9,
+        "y": 101.96,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "6",
+        "net": "GND",
+        "x": 54.9,
+        "y": 105.77,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "7",
+        "net": "AUX_12V",
+        "x": 54.9,
+        "y": 109.58,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "8",
+        "net": "GND",
+        "x": 54.9,
+        "y": 113.39,
+        "drill_mm": 1.2
+      }
+    ]
+  },
+  {
+    "ref": "R911",
+    "value": "1k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      13.5,
+      109.0
+    ],
+    "origin": [
+      13.5,
+      109.0
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      12.525,
+      107.295,
+      14.475,
+      110.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 13.5,
+        "y": 108.0875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/GRUEN_A",
+        "x": 13.5,
+        "y": 109.9125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "L400",
+    "value": "SRF0905A-471Y / Class14 CMC",
+    "footprint": "Filter_Filter_Bourns_SRF0905_6.0x9.2mm_alias",
+    "center": [
+      13.0,
+      21.0
+    ],
+    "origin": [
+      13.0,
+      21.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      7.975,
+      17.725,
+      18.025,
+      24.275
+    ],
+    "height_mm": 5.5,
+    "pads": [
+      {
+        "pin": "A1",
+        "net": "/SPE_A",
+        "x": 9.25,
+        "y": 22.27,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "A2",
+        "net": "Net-(L400-A_END)",
+        "x": 16.75,
+        "y": 22.27,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "B1",
+        "net": "/SPE_B",
+        "x": 9.25,
+        "y": 19.73,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "B2",
+        "net": "Net-(L400-B_END)",
+        "x": 16.75,
+        "y": 19.73,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J800",
+    "value": "ALARM16–30VDC /bipolar",
+    "footprint": "Connector_Phoenix_MC_PhoenixContact_MC_1_5_2-G-3.81_1x02_P3.81mm_Horizontal",
+    "center": [
+      36.0,
+      8.0
+    ],
+    "origin": [
+      34.15,
+      11.1
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      30.915,
+      2.575,
+      41.085,
+      13.425
+    ],
+    "height_mm": 7.25,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J800-PIN1)",
+        "x": 34.15,
+        "y": 11.1,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J800-PIN2)",
+        "x": 37.96,
+        "y": 11.1,
+        "drill_mm": 1.2
+      }
+    ]
+  },
+  {
+    "ref": "C602",
+    "value": "22u /10V",
+    "footprint": "Capacitor_SMD_C_1206_3216Metric_VIP1",
+    "center": [
+      36.0,
+      81.5
+    ],
+    "origin": [
+      36.0,
+      81.5
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      34.825,
+      79.175,
+      37.175,
+      83.825
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 36.0,
+        "y": 82.975,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 36.0,
+        "y": 82.975,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 36.0,
+        "y": 80.025,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "Q43",
+    "value": "BSS123LT1G",
+    "footprint": "NotrufS_Package_TO_SOT_SMD_SOT-23",
+    "center": [
+      13.5,
+      59.0
+    ],
+    "origin": [
+      13.5,
+      59.0
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      11.775,
+      57.045,
+      15.225,
+      60.955
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q43-G)",
+        "x": 14.45,
+        "y": 59.9375,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(Q43-S)",
+        "x": 12.55,
+        "y": 59.9375,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "/PD_SNS1",
+        "x": 13.5,
+        "y": 58.0625,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R205",
+    "value": "1k5 / TEST1 Pflicht-Pull-up",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      51.0,
+      36.5
+    ],
+    "origin": [
+      51.0,
+      36.5
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      50.025,
+      34.795,
+      51.975,
+      38.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 51.0,
+        "y": 35.5875,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 51.0,
+        "y": 35.5875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U20-TEST1)",
+        "x": 51.0,
+        "y": 37.4125,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U20-TEST1)",
+        "x": 51.0,
+        "y": 37.4125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R992",
+    "value": "953R /1% /1W",
+    "footprint": "Resistor_SMD_R_2010_5025Metric",
+    "center": [
+      19.0,
+      49.0
+    ],
+    "origin": [
+      19.0,
+      49.0
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      15.795,
+      47.395,
+      22.205,
+      50.605
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(R991-Pad2)",
+        "x": 21.3125,
+        "y": 49.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 16.6875,
+        "y": 49.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D800",
+    "value": "BAS21H /200V",
+    "footprint": "Diode_SMD_D_SOD-123F_alias",
+    "center": [
+      38.0,
+      16.0
+    ],
+    "origin": [
+      38.0,
+      16.0
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      36.825,
+      13.775,
+      39.175,
+      18.225
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J800-PIN1)",
+        "x": 38.0,
+        "y": 14.6,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(D800-Pad2)",
+        "x": 38.0,
+        "y": 17.4,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "Q46",
+    "value": "DMN2056U-7",
+    "footprint": "NotrufS_Package_TO_SOT_SMD_SOT-23",
+    "center": [
+      18.5,
+      53.0
+    ],
+    "origin": [
+      18.5,
+      53.0
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      16.775,
+      51.045,
+      20.225,
+      54.955
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q46-G)",
+        "x": 19.45,
+        "y": 53.9375,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 17.55,
+        "y": 53.9375,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "/PD_INV",
+        "x": 18.5,
+        "y": 52.0625,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R505",
+    "value": "100R",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      20.5,
+      60.0
+    ],
+    "origin": [
+      20.5,
+      60.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      18.795,
+      59.025,
+      22.205,
+      60.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PD_SNS1",
+        "x": 19.5875,
+        "y": 60.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(C505-Pad1)",
+        "x": 21.4125,
+        "y": 60.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "DZ508",
+    "value": "BZT52C12 /12V",
+    "footprint": "Diode_SMD_D_SOD-123_alias",
+    "center": [
+      10.0,
+      60.5
+    ],
+    "origin": [
+      10.0,
+      60.5
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      8.825,
+      58.125,
+      11.175,
+      62.875
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "PD_GND",
+        "x": 10.0,
+        "y": 58.85,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/PD_INV",
+        "x": 10.0,
+        "y": 62.15,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C709",
+    "value": "100p /C0G",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      37.0,
+      116.0
+    ],
+    "origin": [
+      37.0,
+      116.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      35.275,
+      114.995,
+      38.725,
+      117.005
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/MIC_RAW",
+        "x": 36.05,
+        "y": 116.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 37.95,
+        "y": 116.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C623",
+    "value": "22u /10V",
+    "footprint": "Capacitor_SMD_C_1206_3216Metric_VIP1",
+    "center": [
+      30.5,
+      95.5
+    ],
+    "origin": [
+      30.5,
+      95.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      28.175,
+      94.325,
+      32.825,
+      96.675
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 29.025,
+        "y": 95.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 29.025,
+        "y": 95.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 31.975,
+        "y": 95.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C881",
+    "value": "1u /25V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      51.0,
+      113.5
+    ],
+    "origin": [
+      51.0,
+      113.5
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      49.995,
+      111.775,
+      52.005,
+      115.225
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 51.0,
+        "y": 112.55,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 51.0,
+        "y": 112.55,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 51.0,
+        "y": 114.45,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R860",
+    "value": "7k5 /1%",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      46.0,
+      90.5
+    ],
+    "origin": [
+      46.0,
+      90.5
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      45.025,
+      88.795,
+      46.975,
+      92.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U860-CL)",
+        "x": 46.0,
+        "y": 91.4125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 46.0,
+        "y": 89.5875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C970",
+    "value": "1u /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      48.5,
+      90.5
+    ],
+    "origin": [
+      48.5,
+      90.5
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      47.495,
+      88.775,
+      49.505,
+      92.225
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/LOOP_LINE",
+        "x": 48.5,
+        "y": 91.45,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(C970-Pad2)",
+        "x": 48.5,
+        "y": 89.55,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J750",
+    "value": "ALARM1 potentialfreier NO/NC",
+    "footprint": "Connector_Phoenix_MC_PhoenixContact_MC_1_5_2-G-3.81_1x02_P3.81mm_Horizontal",
+    "center": [
+      58.0,
+      43.0
+    ],
+    "origin": [
+      54.9,
+      41.15
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      52.575,
+      37.915,
+      63.425,
+      48.085
+    ],
+    "height_mm": 7.25,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "GND",
+        "x": 54.9,
+        "y": 41.15,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J750-PIN2)",
+        "x": 54.9,
+        "y": 44.96,
+        "drill_mm": 1.2
+      }
+    ]
+  },
+  {
+    "ref": "R701",
+    "value": "2k2",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      34.5,
+      106.5
+    ],
+    "origin": [
+      34.5,
+      106.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      32.795,
+      105.525,
+      36.205,
+      107.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U700-MICBIAS)",
+        "x": 33.5875,
+        "y": 106.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/MIC_RAW",
+        "x": 35.4125,
+        "y": 106.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R800",
+    "value": "1k1 /0.5W",
+    "footprint": "Resistor_SMD_R_1210_3225Metric",
+    "center": [
+      34.0,
+      15.5
+    ],
+    "origin": [
+      34.0,
+      15.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      31.695,
+      13.895,
+      36.305,
+      17.105
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(D800-Pad2)",
+        "x": 32.5375,
+        "y": 15.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(R800-Pad2)",
+        "x": 35.4625,
+        "y": 15.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C861",
+    "value": "1u /25V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      50.0,
+      98.0
+    ],
+    "origin": [
+      50.0,
+      98.0
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      48.275,
+      96.995,
+      51.725,
+      99.005
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 50.95,
+        "y": 98.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 50.95,
+        "y": 98.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 49.05,
+        "y": 98.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "T400",
+    "value": "ICI70CGI-222N / 1:1",
+    "footprint": "NotrufS_NotrufV02_TDK_ICI70CGI_V03alias",
+    "center": [
+      29.5,
+      40.0
+    ],
+    "origin": [
+      29.5,
+      40.0
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      24.275,
+      36.475,
+      34.725,
+      43.525
+    ],
+    "height_mm": 4.8,
+    "pads": [
+      {
+        "pin": "P1",
+        "net": "Net-(T400-P_DOT)",
+        "x": 33.175,
+        "y": 38.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "P2",
+        "net": "Net-(T400-P_END)",
+        "x": 33.175,
+        "y": 41.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "S1",
+        "net": "Net-(T400-S_DOT)",
+        "x": 25.825,
+        "y": 38.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "S2",
+        "net": "Net-(T400-S_END)",
+        "x": 25.825,
+        "y": 41.25,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C401",
+    "value": "220n / 100V X7R",
+    "footprint": "NotrufS_Capacitor_SMD_C_1210_3225Metric",
+    "center": [
+      18.5,
+      27.0
+    ],
+    "origin": [
+      18.5,
+      27.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      16.175,
+      25.375,
+      20.825,
+      28.625
+    ],
+    "height_mm": 2.8,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(L400-B_END)",
+        "x": 17.025,
+        "y": 27.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(T400-S_END)",
+        "x": 19.975,
+        "y": 27.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "Q44",
+    "value": "BSS123LT1G",
+    "footprint": "NotrufS_Package_TO_SOT_SMD_SOT-23",
+    "center": [
+      13.5,
+      49.0
+    ],
+    "origin": [
+      13.5,
+      49.0
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      11.775,
+      47.045,
+      15.225,
+      50.955
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q43-G)",
+        "x": 12.55,
+        "y": 48.0625,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(Q44-S)",
+        "x": 14.45,
+        "y": 48.0625,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "/PD_SNS2",
+        "x": 13.5,
+        "y": 49.9375,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R110",
+    "value": "10k",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      34.5,
+      69.5
+    ],
+    "origin": [
+      34.5,
+      69.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      32.795,
+      68.525,
+      36.205,
+      70.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 33.5875,
+        "y": 69.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/ESP_EN",
+        "x": 35.4125,
+        "y": 69.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J770",
+    "value": "CANCEL potentialfreier NO/NC",
+    "footprint": "Connector_Phoenix_MC_PhoenixContact_MC_1_5_2-G-3.81_1x02_P3.81mm_Horizontal",
+    "center": [
+      58.0,
+      69.0
+    ],
+    "origin": [
+      54.9,
+      67.15
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      52.575,
+      63.915,
+      63.425,
+      74.085
+    ],
+    "height_mm": 7.25,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "GND",
+        "x": 54.9,
+        "y": 67.15,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J770-PIN2)",
+        "x": 54.9,
+        "y": 70.96,
+        "drill_mm": 1.2
+      }
+    ]
+  },
+  {
+    "ref": "R111",
+    "value": "10k",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      38.5,
+      69.5
+    ],
+    "origin": [
+      38.5,
+      69.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      36.795,
+      68.525,
+      40.205,
+      70.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 37.5875,
+        "y": 69.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U10-IO0)",
+        "x": 39.4125,
+        "y": 69.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C800",
+    "value": "10n /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      40.0,
+      45.0
+    ],
+    "origin": [
+      40.0,
+      45.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      38.275,
+      43.995,
+      41.725,
+      46.005
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/ALARM1_V_N",
+        "x": 39.05,
+        "y": 45.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 40.95,
+        "y": 45.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R640",
+    "value": "1k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      46.0,
+      69.5
+    ],
+    "origin": [
+      46.0,
+      69.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      44.295,
+      68.525,
+      47.705,
+      70.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/WDI",
+        "x": 45.0875,
+        "y": 69.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 46.9125,
+        "y": 69.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U800",
+    "value": "VOS618A-3T",
+    "footprint": "NotrufV02_Vishay_VOS618A_SSOP4",
+    "center": [
+      38.0,
+      25.0
+    ],
+    "origin": [
+      38.0,
+      25.0
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      36.175,
+      20.975,
+      39.825,
+      29.025
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U800-A)",
+        "x": 37.4,
+        "y": 21.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U800-K)",
+        "x": 38.6,
+        "y": 21.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "GND",
+        "x": 38.6,
+        "y": 28.125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "/ALARM1_V_N",
+        "x": 37.4,
+        "y": 28.125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U870",
+    "value": "TPS1H200AQDGNRQ1",
+    "footprint": "Package_SO_MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias",
+    "center": [
+      49.0,
+      101.5
+    ],
+    "origin": [
+      49.0,
+      101.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      45.845,
+      99.725,
+      52.155,
+      103.275
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/LED_READY",
+        "x": 46.8375,
+        "y": 102.475,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "+3V3",
+        "x": 46.8375,
+        "y": 101.825,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "unconnected-(U870-FAULT_N-Pad3)",
+        "x": 46.8375,
+        "y": 101.175,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(U870-CL)",
+        "x": 46.8375,
+        "y": 100.525,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "Net-(U870-DELAY)",
+        "x": 51.1625,
+        "y": 100.525,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "6",
+        "net": "GND",
+        "x": 51.1625,
+        "y": 101.175,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "7",
+        "net": "PICTO_G",
+        "x": 51.1625,
+        "y": 101.825,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "8",
+        "net": "+12V_ISO",
+        "x": 51.1625,
+        "y": 102.475,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 48.45,
+        "y": 100.85,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 48.45,
+        "y": 102.15,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.0,
+        "y": 101.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.0,
+        "y": 101.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.55,
+        "y": 100.85,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.55,
+        "y": 102.15,
+        "drill_mm": 0.3
+      }
+    ]
+  },
+  {
+    "ref": "C200",
+    "value": "15p / C0G (CL pruefen)",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      37.0,
+      37.5
+    ],
+    "origin": [
+      37.0,
+      37.5
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      35.275,
+      36.495,
+      38.725,
+      38.505
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U20-XTAL_I)",
+        "x": 37.95,
+        "y": 37.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 36.05,
+        "y": 37.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R104",
+    "value": "100k",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      39.5,
+      122.5
+    ],
+    "origin": [
+      39.5,
+      122.5
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      38.525,
+      120.795,
+      40.475,
+      124.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U100-VBUS)",
+        "x": 39.5,
+        "y": 121.5875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U10-IO15)",
+        "x": 39.5,
+        "y": 123.4125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J100",
+    "value": "USB-C USB2 / Konfiguration",
+    "footprint": "NotrufS_Connector_USB_USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+    "center": [
+      4.75,
+      112.0
+    ],
+    "origin": [
+      4.19,
+      112.0
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      0.015,
+      106.655,
+      9.485,
+      117.345
+    ],
+    "height_mm": 3.26,
+    "pads": [
+      {
+        "pin": "A1",
+        "net": "GND",
+        "x": 8.235,
+        "y": 115.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "A4",
+        "net": "Net-(U100-VBUS)",
+        "x": 8.235,
+        "y": 114.45,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "A5",
+        "net": "Net-(J100-CC1)",
+        "x": 8.235,
+        "y": 113.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "A6",
+        "net": "Net-(J100-D+-PadA6)",
+        "x": 8.235,
+        "y": 112.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "A7",
+        "net": "Net-(J100-D--PadA7)",
+        "x": 8.235,
+        "y": 111.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "A8",
+        "net": "unconnected-(J100-SBU1-PadA8)",
+        "x": 8.235,
+        "y": 110.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "A9",
+        "net": "Net-(U100-VBUS)",
+        "x": 8.235,
+        "y": 109.55,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "A12",
+        "net": "GND",
+        "x": 8.235,
+        "y": 108.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "B1",
+        "net": "GND",
+        "x": 8.235,
+        "y": 108.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "B4",
+        "net": "Net-(U100-VBUS)",
+        "x": 8.235,
+        "y": 109.55,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "B5",
+        "net": "Net-(J100-CC2)",
+        "x": 8.235,
+        "y": 110.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "B6",
+        "net": "Net-(J100-D+-PadA6)",
+        "x": 8.235,
+        "y": 111.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "B7",
+        "net": "Net-(J100-D--PadA7)",
+        "x": 8.235,
+        "y": 112.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "B8",
+        "net": "unconnected-(J100-SBU2-PadB8)",
+        "x": 8.235,
+        "y": 113.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "B9",
+        "net": "Net-(U100-VBUS)",
+        "x": 8.235,
+        "y": 114.45,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "B12",
+        "net": "GND",
+        "x": 8.235,
+        "y": 115.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "S1",
+        "net": "CHASSIS",
+        "x": 3.14,
+        "y": 116.32,
+        "drill_mm": 0.6
+      },
+      {
+        "pin": "S1",
+        "net": "CHASSIS",
+        "x": 7.32,
+        "y": 116.32,
+        "drill_mm": 0.6
+      },
+      {
+        "pin": "S1",
+        "net": "CHASSIS",
+        "x": 3.14,
+        "y": 107.68,
+        "drill_mm": 0.6
+      },
+      {
+        "pin": "S1",
+        "net": "CHASSIS",
+        "x": 7.32,
+        "y": 107.68,
+        "drill_mm": 0.6
+      }
+    ]
+  },
+  {
+    "ref": "U700",
+    "value": "TLV320AIC3100IRHBR",
+    "footprint": "Package_DFN_QFN_Texas_RHB0032E_VQFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm",
+    "center": [
+      34.0,
+      111.0
+    ],
+    "origin": [
+      34.0,
+      111.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      30.845,
+      107.845,
+      37.155,
+      114.155
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "GND",
+        "x": 31.5625,
+        "y": 112.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "+3V3",
+        "x": 31.5625,
+        "y": 112.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "+1V8",
+        "x": 31.5625,
+        "y": 111.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "/I2S_RX",
+        "x": 31.5625,
+        "y": 111.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "/I2S_TX",
+        "x": 31.5625,
+        "y": 110.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "6",
+        "net": "/I2S_WS",
+        "x": 31.5625,
+        "y": 110.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "7",
+        "net": "/I2S_BCLK",
+        "x": 31.5625,
+        "y": 109.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "8",
+        "net": "/AUDIO_MCLK",
+        "x": 31.5625,
+        "y": 109.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "/I2C_SDA",
+        "x": 32.25,
+        "y": 108.5625,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "10",
+        "net": "/I2C_SCL",
+        "x": 32.75,
+        "y": 108.5625,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "11",
+        "net": "unconnected-(U700-VOL_MICDET-Pad11)",
+        "x": 33.25,
+        "y": 108.5625,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "12",
+        "net": "Net-(U700-MICBIAS)",
+        "x": 33.75,
+        "y": 108.5625,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "13",
+        "net": "Net-(U700-MIC1LP)",
+        "x": 34.25,
+        "y": 108.5625,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "14",
+        "net": "unconnected-(U700-MIC1RP-Pad14)",
+        "x": 34.75,
+        "y": 108.5625,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "15",
+        "net": "unconnected-(U700-MIC1LM-Pad15)",
+        "x": 35.25,
+        "y": 108.5625,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "16",
+        "net": "GND",
+        "x": 35.75,
+        "y": 108.5625,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "17",
+        "net": "+3V3",
+        "x": 36.4375,
+        "y": 109.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "18",
+        "net": "GND",
+        "x": 36.4375,
+        "y": 109.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "19",
+        "net": "Net-(FB701-Pad1)",
+        "x": 36.4375,
+        "y": 110.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "20",
+        "net": "GND",
+        "x": 36.4375,
+        "y": 110.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "21",
+        "net": "+5V",
+        "x": 36.4375,
+        "y": 111.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "22",
+        "net": "Net-(FB700-Pad1)",
+        "x": 36.4375,
+        "y": 111.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "23",
+        "net": "Net-(FB701-Pad1)",
+        "x": 36.4375,
+        "y": 112.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "24",
+        "net": "+5V",
+        "x": 36.4375,
+        "y": 112.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "25",
+        "net": "GND",
+        "x": 35.75,
+        "y": 113.4375,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "26",
+        "net": "Net-(FB700-Pad1)",
+        "x": 35.25,
+        "y": 113.4375,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "27",
+        "net": "/LOOP_LINE",
+        "x": 34.75,
+        "y": 113.4375,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "28",
+        "net": "+3V3",
+        "x": 34.25,
+        "y": 113.4375,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "29",
+        "net": "GND",
+        "x": 33.75,
+        "y": 113.4375,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "30",
+        "net": "unconnected-(U700-HPR-Pad30)",
+        "x": 33.25,
+        "y": 113.4375,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "31",
+        "net": "/CODEC_RST_N",
+        "x": 32.75,
+        "y": 113.4375,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "32",
+        "net": "unconnected-(U700-GPIO1-Pad32)",
+        "x": 32.25,
+        "y": 113.4375,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "33",
+        "net": "GND",
+        "x": 34.0,
+        "y": 111.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "K2",
+    "value": "G6K-2F-Y DC5",
+    "footprint": "Relay_SMD_Relay_DPDT_Omron_G6K-2F-Y",
+    "center": [
+      23.0,
+      111.0
+    ],
+    "origin": [
+      23.0,
+      111.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      18.325,
+      105.725,
+      27.675,
+      116.275
+    ],
+    "height_mm": 5.2,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 19.5,
+        "y": 114.8,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J950-PIN3)",
+        "x": 19.5,
+        "y": 111.6,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "Net-(J950-PIN1)",
+        "x": 19.5,
+        "y": 109.4,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(J950-PIN2)",
+        "x": 19.5,
+        "y": 107.2,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "unconnected-(K2-NO2-Pad5)",
+        "x": 26.5,
+        "y": 107.2,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "6",
+        "net": "unconnected-(K2-COM2-Pad6)",
+        "x": 26.5,
+        "y": 109.4,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "7",
+        "net": "unconnected-(K2-NC2-Pad7)",
+        "x": 26.5,
+        "y": 111.6,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "8",
+        "net": "Net-(K2-COIL-)",
+        "x": 26.5,
+        "y": 114.8,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "K1",
+    "value": "G6K-2F-Y DC5",
+    "footprint": "Relay_SMD_Relay_DPDT_Omron_G6K-2F-Y",
+    "center": [
+      23.0,
+      99.0
+    ],
+    "origin": [
+      23.0,
+      99.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      18.325,
+      93.725,
+      27.675,
+      104.275
+    ],
+    "height_mm": 5.2,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 19.5,
+        "y": 102.8,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J940-PIN3)",
+        "x": 19.5,
+        "y": 99.6,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "Net-(J940-PIN1)",
+        "x": 19.5,
+        "y": 97.4,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(J940-PIN2)",
+        "x": 19.5,
+        "y": 95.2,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "unconnected-(K1-NO2-Pad5)",
+        "x": 26.5,
+        "y": 95.2,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "6",
+        "net": "unconnected-(K1-COM2-Pad6)",
+        "x": 26.5,
+        "y": 97.4,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "7",
+        "net": "unconnected-(K1-NC2-Pad7)",
+        "x": 26.5,
+        "y": 99.6,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "8",
+        "net": "Net-(K1-COIL-)",
+        "x": 26.5,
+        "y": 102.8,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C710",
+    "value": "1n /50V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      40.5,
+      115.5
+    ],
+    "origin": [
+      40.5,
+      115.5
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      39.495,
+      113.775,
+      41.505,
+      117.225
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/SPK_P",
+        "x": 40.5,
+        "y": 116.45,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 40.5,
+        "y": 114.55,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U850",
+    "value": "TPS1H200AQDGNRQ1",
+    "footprint": "Package_SO_MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias",
+    "center": [
+      49.0,
+      86.5
+    ],
+    "origin": [
+      49.0,
+      86.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      45.845,
+      84.725,
+      52.155,
+      88.275
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 46.8375,
+        "y": 87.475,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "+12V_ISO",
+        "x": 46.8375,
+        "y": 86.825,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "/PWR_FAULT_N",
+        "x": 46.8375,
+        "y": 86.175,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(U850-CL)",
+        "x": 46.8375,
+        "y": 85.525,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "Net-(U850-DELAY)",
+        "x": 51.1625,
+        "y": 85.525,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "6",
+        "net": "GND",
+        "x": 51.1625,
+        "y": 86.175,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "7",
+        "net": "LIGHT_12V",
+        "x": 51.1625,
+        "y": 86.825,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "8",
+        "net": "+12V_ISO",
+        "x": 51.1625,
+        "y": 87.475,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 48.45,
+        "y": 85.85,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 48.45,
+        "y": 87.15,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.0,
+        "y": 86.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.0,
+        "y": 86.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.55,
+        "y": 85.85,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.55,
+        "y": 87.15,
+        "drill_mm": 0.3
+      }
+    ]
+  },
+  {
+    "ref": "R990",
+    "value": "953R /1% /1W",
+    "footprint": "Resistor_SMD_R_2010_5025Metric",
+    "center": [
+      20.0,
+      57.0
+    ],
+    "origin": [
+      20.0,
+      57.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      16.795,
+      55.395,
+      23.205,
+      58.605
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PD_OUT",
+        "x": 17.6875,
+        "y": 57.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(R990-Pad2)",
+        "x": 22.3125,
+        "y": 57.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D950",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD_D_SOD-123_alias",
+    "center": [
+      27.5,
+      118.0
+    ],
+    "origin": [
+      27.5,
+      118.0
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      25.125,
+      116.825,
+      29.875,
+      119.175
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(K2-COIL-)",
+        "x": 25.85,
+        "y": 118.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "+5V",
+        "x": 29.15,
+        "y": 118.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R415",
+    "value": "10k2 / 1%",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      36.5,
+      43.5
+    ],
+    "origin": [
+      36.5,
+      43.5
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      35.525,
+      41.795,
+      37.475,
+      45.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PHY_RXN",
+        "x": 36.5,
+        "y": 42.5875,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "/PHY_RXN",
+        "x": 36.5,
+        "y": 42.5875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/PHY_TXP",
+        "x": 36.5,
+        "y": 44.4125,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "/PHY_TXP",
+        "x": 36.5,
+        "y": 44.4125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J760",
+    "value": "ALARM2 potentialfreier NO/NC",
+    "footprint": "Connector_Phoenix_MC_PhoenixContact_MC_1_5_2-G-3.81_1x02_P3.81mm_Horizontal",
+    "center": [
+      58.0,
+      56.0
+    ],
+    "origin": [
+      54.9,
+      54.15
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      52.575,
+      50.915,
+      63.425,
+      61.085
+    ],
+    "height_mm": 7.25,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "GND",
+        "x": 54.9,
+        "y": 54.15,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J760-PIN2)",
+        "x": 54.9,
+        "y": 57.96,
+        "drill_mm": 1.2
+      }
+    ]
+  },
+  {
+    "ref": "U10",
+    "value": "ESP32-S3-WROOM-1U-N16R8",
+    "footprint": "NotrufS_RF_Module_ESP32-S3-WROOM-1U",
+    "center": [
+      42.4,
+      58.0
+    ],
+    "origin": [
+      42.4,
+      58.225
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      32.625,
+      47.9,
+      52.175,
+      68.1
+    ],
+    "height_mm": 3.2,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "GND",
+        "x": 33.65,
+        "y": 66.635,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "+3V3",
+        "x": 33.65,
+        "y": 65.365,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "/ESP_EN",
+        "x": 33.65,
+        "y": 64.095,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "/I2S_BCLK",
+        "x": 33.65,
+        "y": 62.825,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "/I2S_WS",
+        "x": 33.65,
+        "y": 61.555,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "6",
+        "net": "/I2S_TX",
+        "x": 33.65,
+        "y": 60.285,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "7",
+        "net": "/LINK_HEALTHY",
+        "x": 33.65,
+        "y": 59.015,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "8",
+        "net": "Net-(U10-IO15)",
+        "x": 33.65,
+        "y": 57.745,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "/BTN_CALL",
+        "x": 33.65,
+        "y": 56.475,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "10",
+        "net": "/LED_CALL",
+        "x": 33.65,
+        "y": 55.205,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "11",
+        "net": "/I2S_RX",
+        "x": 33.65,
+        "y": 53.935,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "12",
+        "net": "/PHY_RST_N",
+        "x": 33.65,
+        "y": 52.665,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "13",
+        "net": "Net-(U10-IO19)",
+        "x": 33.65,
+        "y": 51.395,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "14",
+        "net": "Net-(U10-IO20)",
+        "x": 33.65,
+        "y": 50.125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "15",
+        "net": "unconnected-(U10-IO3-Pad15)",
+        "x": 35.415,
+        "y": 48.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "16",
+        "net": "unconnected-(U10-IO46-Pad16)",
+        "x": 36.685,
+        "y": 48.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "17",
+        "net": "/PHY_IRQ_N",
+        "x": 37.955,
+        "y": 48.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "18",
+        "net": "/PHY_CS_N",
+        "x": 39.225,
+        "y": 48.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "19",
+        "net": "/SPI_MOSI",
+        "x": 40.495,
+        "y": 48.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "20",
+        "net": "/SPI_SCK",
+        "x": 41.765,
+        "y": 48.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "21",
+        "net": "/SPI_MISO",
+        "x": 43.035,
+        "y": 48.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "22",
+        "net": "/ADC12V",
+        "x": 44.305,
+        "y": 48.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "23",
+        "net": "/LED_READY",
+        "x": 45.575,
+        "y": 48.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "24",
+        "net": "/CANCEL_DRY_N",
+        "x": 46.845,
+        "y": 48.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "25",
+        "net": "/CANCEL_V_N",
+        "x": 48.115,
+        "y": 48.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "26",
+        "net": "unconnected-(U10-IO45-Pad26)",
+        "x": 49.385,
+        "y": 48.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "27",
+        "net": "Net-(U10-IO0)",
+        "x": 51.15,
+        "y": 50.125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "28",
+        "net": "unconnected-(U10-IO35-Pad28)",
+        "x": 51.15,
+        "y": 51.395,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "29",
+        "net": "unconnected-(U10-IO36-Pad29)",
+        "x": 51.15,
+        "y": 52.665,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "30",
+        "net": "unconnected-(U10-IO37-Pad30)",
+        "x": 51.15,
+        "y": 53.935,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "31",
+        "net": "/CODEC_RST_N",
+        "x": 51.15,
+        "y": 55.205,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "32",
+        "net": "/AUDIO_MCLK",
+        "x": 51.15,
+        "y": 56.475,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "33",
+        "net": "/ALARM2_N",
+        "x": 51.15,
+        "y": 57.745,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "34",
+        "net": "/RELAY_REMOTE",
+        "x": 51.15,
+        "y": 59.015,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "35",
+        "net": "/ALARM1_V_N",
+        "x": 51.15,
+        "y": 60.285,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "36",
+        "net": "/PWR_FAULT_N",
+        "x": 51.15,
+        "y": 61.555,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "37",
+        "net": "/WDI",
+        "x": 51.15,
+        "y": 62.825,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "38",
+        "net": "/I2C_SCL",
+        "x": 51.15,
+        "y": 64.095,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "39",
+        "net": "/I2C_SDA",
+        "x": 51.15,
+        "y": 65.365,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "40",
+        "net": "GND",
+        "x": 51.15,
+        "y": 66.635,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 39.5,
+        "y": 58.215,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 39.5,
+        "y": 59.615,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 40.2,
+        "y": 57.515,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 40.2,
+        "y": 58.915,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 40.2,
+        "y": 60.315,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 40.9,
+        "y": 58.215,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 40.9,
+        "y": 58.915,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 40.9,
+        "y": 59.615,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 41.6,
+        "y": 57.515,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 41.6,
+        "y": 58.915,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 41.6,
+        "y": 60.315,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 42.3,
+        "y": 58.215,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 42.3,
+        "y": 59.615,
+        "drill_mm": 0.3
+      }
+    ]
+  },
+  {
+    "ref": "C505",
+    "value": "47n / 100V",
+    "footprint": "NotrufS_Capacitor_SMD_C_1206_3216Metric",
+    "center": [
+      6.0,
+      56.0
+    ],
+    "origin": [
+      6.0,
+      56.0
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      4.825,
+      53.675,
+      7.175,
+      58.325
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(C505-Pad1)",
+        "x": 6.0,
+        "y": 57.475,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/PD_SNS2",
+        "x": 6.0,
+        "y": 54.525,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D41",
+    "value": "PMEG10020AELRX",
+    "footprint": "NotrufS_Diode_SMD_Nexperia_CFP3_SOD-123W",
+    "center": [
+      13.0,
+      64.0
+    ],
+    "origin": [
+      13.0,
+      64.0
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      11.875,
+      61.725,
+      14.125,
+      66.275
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q45-D)",
+        "x": 13.0,
+        "y": 65.4,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/PD_SNS1",
+        "x": 13.0,
+        "y": 62.6,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R620",
+    "value": "100k /1%",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      35.0,
+      102.0
+    ],
+    "origin": [
+      35.0,
+      102.0
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      34.025,
+      100.295,
+      35.975,
+      103.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 35.0,
+        "y": 102.9125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U620-FB)",
+        "x": 35.0,
+        "y": 101.0875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R880",
+    "value": "6k65 /1%",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      47.0,
+      105.5
+    ],
+    "origin": [
+      47.0,
+      105.5
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      46.025,
+      103.795,
+      47.975,
+      107.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U880-CL)",
+        "x": 47.0,
+        "y": 106.4125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 47.0,
+        "y": 104.5875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D750",
+    "value": "PESD3V3S1BA",
+    "footprint": "Diode_SMD_D_SOD-323",
+    "center": [
+      50.5,
+      45.0
+    ],
+    "origin": [
+      50.5,
+      45.0
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      48.875,
+      44.025,
+      52.125,
+      45.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J750-PIN2)",
+        "x": 51.55,
+        "y": 45.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 49.45,
+        "y": 45.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "Q940",
+    "value": "DMN2056U-7",
+    "footprint": "Package_TO_SOT_SMD_SOT-23",
+    "center": [
+      30.0,
+      103.0
+    ],
+    "origin": [
+      30.0,
+      103.0
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      28.045,
+      101.275,
+      31.955,
+      104.725
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q940-G)",
+        "x": 30.9375,
+        "y": 102.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 30.9375,
+        "y": 103.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "Net-(K1-COIL-)",
+        "x": 29.0625,
+        "y": 103.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C4",
+    "value": "22u / 6V3",
+    "footprint": "NotrufS_Capacitor_SMD_C_1206_3216Metric_VIP1",
+    "center": [
+      30.5,
+      98.5
+    ],
+    "origin": [
+      30.5,
+      98.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      28.175,
+      97.325,
+      32.825,
+      99.675
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 29.025,
+        "y": 98.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 29.025,
+        "y": 98.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 31.975,
+        "y": 98.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J820",
+    "value": "CANCEL6–30VDC /bipolar",
+    "footprint": "Connector_Phoenix_MC_PhoenixContact_MC_1_5_2-G-3.81_1x02_P3.81mm_Horizontal",
+    "center": [
+      49.0,
+      8.0
+    ],
+    "origin": [
+      47.15,
+      11.1
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      43.915,
+      2.575,
+      54.085,
+      13.425
+    ],
+    "height_mm": 7.25,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J820-PIN1)",
+        "x": 47.15,
+        "y": 11.1,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J820-PIN2)",
+        "x": 50.96,
+        "y": 11.1,
+        "drill_mm": 1.2
+      }
+    ]
+  },
+  {
+    "ref": "C706",
+    "value": "100u /25V",
+    "footprint": "Capacitor_SMD_CP_Elec_6.3x5.8_VIP1",
+    "center": [
+      41.5,
+      108.5
+    ],
+    "origin": [
+      41.5,
+      108.5
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      37.925,
+      103.775,
+      45.075,
+      113.225
+    ],
+    "height_mm": 6.1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 41.5,
+        "y": 111.2,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 41.5,
+        "y": 111.2,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 41.5,
+        "y": 105.8,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C601",
+    "value": "10u /25V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      35.5,
+      98.0
+    ],
+    "origin": [
+      35.5,
+      98.0
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      34.495,
+      96.275,
+      36.505,
+      99.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 35.5,
+        "y": 97.05,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 35.5,
+        "y": 97.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 35.5,
+        "y": 98.95,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C221",
+    "value": "1u",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      46.0,
+      32.5
+    ],
+    "origin": [
+      46.0,
+      32.5
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      44.275,
+      31.495,
+      47.725,
+      33.505
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U20-CEXT3)",
+        "x": 46.95,
+        "y": 32.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(U20-CEXT3)",
+        "x": 46.95,
+        "y": 32.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 45.05,
+        "y": 32.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "Q45",
+    "value": "PSMN075-100MSE / Hot-Swap",
+    "footprint": "NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias",
+    "center": [
+      9.0,
+      51.0
+    ],
+    "origin": [
+      9.0,
+      51.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      6.775,
+      49.075,
+      11.225,
+      52.925
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PD_OUT",
+        "x": 7.465,
+        "y": 51.975,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/PD_OUT",
+        "x": 7.465,
+        "y": 51.325,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "/PD_OUT",
+        "x": 7.465,
+        "y": 50.675,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(Q45-G)",
+        "x": 7.465,
+        "y": 50.025,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "mb",
+        "net": "Net-(Q45-D)",
+        "x": 9.405,
+        "y": 51.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C851",
+    "value": "1u /25V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      51.0,
+      90.5
+    ],
+    "origin": [
+      51.0,
+      90.5
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      49.995,
+      88.775,
+      52.005,
+      92.225
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 51.0,
+        "y": 89.55,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 51.0,
+        "y": 89.55,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 51.0,
+        "y": 91.45,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C871",
+    "value": "1u /25V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      51.0,
+      105.5
+    ],
+    "origin": [
+      51.0,
+      105.5
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      49.995,
+      103.775,
+      52.005,
+      107.225
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 51.0,
+        "y": 104.55,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 51.0,
+        "y": 104.55,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 51.0,
+        "y": 106.45,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R203",
+    "value": "4k7",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      45.5,
+      44.0
+    ],
+    "origin": [
+      45.5,
+      44.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      43.795,
+      43.025,
+      47.205,
+      44.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U20-TX2P4_EN)",
+        "x": 44.5875,
+        "y": 44.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(U20-TX2P4_EN)",
+        "x": 44.5875,
+        "y": 44.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 46.4125,
+        "y": 44.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 46.4125,
+        "y": 44.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "D770",
+    "value": "PESD3V3S1BA",
+    "footprint": "Diode_SMD_D_SOD-323",
+    "center": [
+      50.5,
+      69.5
+    ],
+    "origin": [
+      50.5,
+      69.5
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      48.875,
+      68.525,
+      52.125,
+      70.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J770-PIN2)",
+        "x": 51.55,
+        "y": 69.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 49.45,
+        "y": 69.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U600",
+    "value": "TPS54302DDCR",
+    "footprint": "Package_TO_SOT_SMD_SOT-23-6",
+    "center": [
+      37.0,
+      94.0
+    ],
+    "origin": [
+      37.0,
+      94.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      34.925,
+      92.275,
+      39.075,
+      95.725
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "GND",
+        "x": 35.8625,
+        "y": 94.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U600-SW)",
+        "x": 35.8625,
+        "y": 94.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "+12V_ISO",
+        "x": 35.8625,
+        "y": 93.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(U600-FB)",
+        "x": 38.1375,
+        "y": 93.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "unconnected-(U600-EN-Pad5)",
+        "x": 38.1375,
+        "y": 94.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "6",
+        "net": "Net-(U600-BOOT)",
+        "x": 38.1375,
+        "y": 94.95,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U820",
+    "value": "VOS618A-3T",
+    "footprint": "NotrufV02_Vishay_VOS618A_SSOP4",
+    "center": [
+      49.0,
+      25.0
+    ],
+    "origin": [
+      49.0,
+      25.0
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      47.175,
+      20.975,
+      50.825,
+      29.025
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U820-A)",
+        "x": 48.4,
+        "y": 21.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U820-K)",
+        "x": 49.6,
+        "y": 21.875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "GND",
+        "x": 49.6,
+        "y": 28.125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "/CANCEL_V_N",
+        "x": 48.4,
+        "y": 28.125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C600",
+    "value": "100n /25V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      38.0,
+      98.0
+    ],
+    "origin": [
+      38.0,
+      98.0
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      36.995,
+      96.275,
+      39.005,
+      99.725
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U600-BOOT)",
+        "x": 38.0,
+        "y": 97.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U600-SW)",
+        "x": 38.0,
+        "y": 98.95,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J940",
+    "value": "K1 SELV24V /1A",
+    "footprint": "Connector_Phoenix_MC_PhoenixContact_MC_1_5_3-G-3.81_1x03_P3.81mm_Horizontal",
+    "center": [
+      17.0,
+      123.5
+    ],
+    "origin": [
+      20.755,
+      120.4
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      10.01,
+      118.075,
+      23.99,
+      128.925
+    ],
+    "height_mm": 7.25,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J940-PIN1)",
+        "x": 20.755,
+        "y": 120.4,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J940-PIN2)",
+        "x": 16.945,
+        "y": 120.4,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "3",
+        "net": "Net-(J940-PIN3)",
+        "x": 13.135,
+        "y": 120.4,
+        "drill_mm": 1.2
+      }
+    ]
+  },
+  {
+    "ref": "R950",
+    "value": "4k7",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      25.5,
+      121.5
+    ],
+    "origin": [
+      25.5,
+      121.5
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      24.525,
+      119.795,
+      26.475,
+      123.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/RELAY_REMOTE",
+        "x": 25.5,
+        "y": 122.4125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 25.5,
+        "y": 120.5875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "Q910",
+    "value": "DMN2056U-7",
+    "footprint": "Package_TO_SOT_SMD_SOT-23",
+    "center": [
+      13.5,
+      113.0
+    ],
+    "origin": [
+      13.5,
+      113.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      11.545,
+      111.275,
+      15.455,
+      114.725
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/LED_READY",
+        "x": 12.5625,
+        "y": 113.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 12.5625,
+        "y": 112.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "/GRUEN_K",
+        "x": 14.4375,
+        "y": 113.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R970",
+    "value": "1k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      44.5,
+      94.5
+    ],
+    "origin": [
+      44.5,
+      94.5
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      43.525,
+      92.795,
+      45.475,
+      96.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(C970-Pad2)",
+        "x": 44.5,
+        "y": 95.4125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J970-PIN1)",
+        "x": 44.5,
+        "y": 93.5875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R502",
+    "value": "3R3 / 0.25W",
+    "footprint": "NotrufS_Resistor_SMD_R_1206_3216Metric",
+    "center": [
+      9.0,
+      47.5
+    ],
+    "origin": [
+      9.0,
+      47.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      6.695,
+      46.345,
+      11.305,
+      48.655
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q44-S)",
+        "x": 7.5375,
+        "y": 47.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 10.4625,
+        "y": 47.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R504",
+    "value": "40R / 0.25W",
+    "footprint": "NotrufS_Resistor_SMD_R_1206_3216Metric",
+    "center": [
+      7.0,
+      61.0
+    ],
+    "origin": [
+      7.0,
+      61.0
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      5.845,
+      58.695,
+      8.155,
+      63.305
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q45-D)",
+        "x": 7.0,
+        "y": 59.5375,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(C504-Pad1)",
+        "x": 7.0,
+        "y": 62.4625,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R507",
+    "value": "220k /1% /100V",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      22.5,
+      54.0
+    ],
+    "origin": [
+      22.5,
+      54.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      20.795,
+      53.025,
+      24.205,
+      54.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PD_OUT",
+        "x": 21.5875,
+        "y": 54.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/PD_INV",
+        "x": 23.4125,
+        "y": 54.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C504",
+    "value": "150n / 100V",
+    "footprint": "NotrufS_Capacitor_SMD_C_1206_3216Metric",
+    "center": [
+      17.0,
+      61.5
+    ],
+    "origin": [
+      17.0,
+      61.5
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      15.825,
+      59.175,
+      18.175,
+      63.825
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(C504-Pad1)",
+        "x": 17.0,
+        "y": 62.975,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 17.0,
+        "y": 60.025,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "L401",
+    "value": "MSD1048H-683MED / Class14 DMI",
+    "footprint": "NotrufV02_Coilcraft_MSD1048H",
+    "center": [
+      13.0,
+      35.0
+    ],
+    "origin": [
+      13.0,
+      35.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      7.325,
+      29.325,
+      18.675,
+      40.675
+    ],
+    "height_mm": 5.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PD_SNS1",
+        "x": 14.025,
+        "y": 38.9,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(L400-B_END)",
+        "x": 11.975,
+        "y": 38.9,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "Net-(L400-A_END)",
+        "x": 11.975,
+        "y": 31.1,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "/PD_SNS2",
+        "x": 14.025,
+        "y": 31.1,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C820",
+    "value": "10n /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      50.0,
+      41.5
+    ],
+    "origin": [
+      50.0,
+      41.5
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      48.995,
+      39.775,
+      51.005,
+      43.225
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/CANCEL_V_N",
+        "x": 50.0,
+        "y": 42.45,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 50.0,
+        "y": 40.55,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U100",
+    "value": "USBLC6-2SC6",
+    "footprint": "NotrufS_Package_TO_SOT_SMD_SOT-23-6",
+    "center": [
+      12.0,
+      104.5
+    ],
+    "origin": [
+      12.0,
+      104.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      9.925,
+      102.775,
+      14.075,
+      106.225
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J100-D+-PadA6)",
+        "x": 10.8625,
+        "y": 105.45,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 10.8625,
+        "y": 104.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "Net-(J100-D--PadA7)",
+        "x": 10.8625,
+        "y": 103.55,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(J100-D--PadA7)",
+        "x": 13.1375,
+        "y": 103.55,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "Net-(U100-VBUS)",
+        "x": 13.1375,
+        "y": 104.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "6",
+        "net": "Net-(J100-D+-PadA6)",
+        "x": 13.1375,
+        "y": 105.45,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R822",
+    "value": "47k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      53.5,
+      35.5
+    ],
+    "origin": [
+      53.5,
+      35.5
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      52.525,
+      33.795,
+      54.475,
+      37.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 53.5,
+        "y": 36.4125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/CANCEL_V_N",
+        "x": 53.5,
+        "y": 34.5875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C201",
+    "value": "15p / C0G (CL pruefen)",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric",
+    "center": [
+      37.0,
+      35.0
+    ],
+    "origin": [
+      37.0,
+      35.0
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      35.275,
+      33.995,
+      38.725,
+      36.005
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U20-XTAL_O)",
+        "x": 37.95,
+        "y": 35.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 36.05,
+        "y": 35.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U20",
+    "value": "ADIN1110BCPZ",
+    "footprint": "NotrufS_Package_DFN_QFN_VQFN-40-1EP_6x6mm_P0.5mm_EP3.5x3.5mm_ThermalVias",
+    "center": [
+      43.0,
+      39.0
+    ],
+    "origin": [
+      43.0,
+      39.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      39.345,
+      35.345,
+      46.655,
+      42.655
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/SPI_MOSI",
+        "x": 40.05,
+        "y": 41.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/SPI_MISO",
+        "x": 40.05,
+        "y": 40.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "unconnected-(U20-LED0-Pad3)",
+        "x": 40.05,
+        "y": 40.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "unconnected-(U20-LINK_ST-Pad4)",
+        "x": 40.05,
+        "y": 39.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "/PHY_RST_N",
+        "x": 40.05,
+        "y": 39.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "6",
+        "net": "unconnected-(U20-LED1-Pad6)",
+        "x": 40.05,
+        "y": 38.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "7",
+        "net": "unconnected-(U20-CLK25_REF-Pad7)",
+        "x": 40.05,
+        "y": 38.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "8",
+        "net": "Net-(U20-XTAL_I)",
+        "x": 40.05,
+        "y": 37.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "Net-(U20-XTAL_O)",
+        "x": 40.05,
+        "y": 37.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "10",
+        "net": "unconnected-(U20-DNC-Pad10)",
+        "x": 40.05,
+        "y": 36.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "11",
+        "net": "unconnected-(U20-DNC-Pad11)",
+        "x": 40.75,
+        "y": 36.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "12",
+        "net": "/PHY_TXN",
+        "x": 41.25,
+        "y": 36.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "13",
+        "net": "/PHY_RXN",
+        "x": 41.75,
+        "y": 36.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "14",
+        "net": "/PHY_RXP",
+        "x": 42.25,
+        "y": 36.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "15",
+        "net": "/PHY_TXP",
+        "x": 42.75,
+        "y": 36.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "16",
+        "net": "Net-(C210-Pad1)",
+        "x": 43.25,
+        "y": 36.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "17",
+        "net": "Net-(C210-Pad1)",
+        "x": 43.75,
+        "y": 36.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "18",
+        "net": "unconnected-(U20-DNC-Pad18)",
+        "x": 44.25,
+        "y": 36.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "19",
+        "net": "Net-(U20-CEXT2)",
+        "x": 44.75,
+        "y": 36.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "20",
+        "net": "Net-(U20-CEXT3)",
+        "x": 45.25,
+        "y": 36.05,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "21",
+        "net": "unconnected-(U20-DNC-Pad21)",
+        "x": 45.95,
+        "y": 36.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "22",
+        "net": "Net-(U20-AVDD_L)",
+        "x": 45.95,
+        "y": 37.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "23",
+        "net": "Net-(U20-DLDO_1P1)",
+        "x": 45.95,
+        "y": 37.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "24",
+        "net": "Net-(U20-DLDO_1P1)",
+        "x": 45.95,
+        "y": 38.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "25",
+        "net": "/PHY_IRQ_N",
+        "x": 45.95,
+        "y": 38.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "26",
+        "net": "Net-(U20-TEST1)",
+        "x": 45.95,
+        "y": 39.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "27",
+        "net": "unconnected-(U20-TEST2-Pad27)",
+        "x": 45.95,
+        "y": 39.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "28",
+        "net": "unconnected-(U20-DNC-Pad28)",
+        "x": 45.95,
+        "y": 40.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "29",
+        "net": "/PHY_CS_N",
+        "x": 45.95,
+        "y": 40.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "30",
+        "net": "unconnected-(U20-TS_TIMER{slash}MS-Pad30)",
+        "x": 45.95,
+        "y": 41.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "31",
+        "net": "Net-(U20-TX2P4_EN)",
+        "x": 45.25,
+        "y": 41.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "32",
+        "net": "unconnected-(U20-DNC-Pad32)",
+        "x": 44.75,
+        "y": 41.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "33",
+        "net": "Net-(U20-SWPD_EN)",
+        "x": 44.25,
+        "y": 41.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "34",
+        "net": "unconnected-(U20-DNC-Pad34)",
+        "x": 43.75,
+        "y": 41.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "35",
+        "net": "+3V3",
+        "x": 43.25,
+        "y": 41.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "36",
+        "net": "unconnected-(U20-DNC-Pad36)",
+        "x": 42.75,
+        "y": 41.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "37",
+        "net": "Net-(U20-SPI_CFG1)",
+        "x": 42.25,
+        "y": 41.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "38",
+        "net": "/SPI_SCK",
+        "x": 41.75,
+        "y": 41.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "39",
+        "net": "unconnected-(U20-DNC-Pad39)",
+        "x": 41.25,
+        "y": 41.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "40",
+        "net": "unconnected-(U20-TS_CAPT-Pad40)",
+        "x": 40.75,
+        "y": 41.95,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 41.5,
+        "y": 37.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 41.5,
+        "y": 38.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 41.5,
+        "y": 39.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 41.5,
+        "y": 40.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 42.5,
+        "y": 37.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 42.5,
+        "y": 38.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 42.5,
+        "y": 39.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 42.5,
+        "y": 40.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 43.0,
+        "y": 39.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 43.0,
+        "y": 39.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 43.5,
+        "y": 37.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 43.5,
+        "y": 38.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 43.5,
+        "y": 39.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 43.5,
+        "y": 40.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 44.5,
+        "y": 37.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 44.5,
+        "y": 38.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 44.5,
+        "y": 39.5,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "41",
+        "net": "GND",
+        "x": 44.5,
+        "y": 40.5,
+        "drill_mm": 0.3
+      }
+    ]
+  },
+  {
+    "ref": "R700",
+    "value": "10k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      29.5,
+      111.0
+    ],
+    "origin": [
+      29.5,
+      111.0
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      28.525,
+      109.295,
+      30.475,
+      112.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "GND",
+        "x": 29.5,
+        "y": 110.0875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/CODEC_RST_N",
+        "x": 29.5,
+        "y": 111.9125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C640",
+    "value": "100n /16V",
+    "footprint": "Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      54.5,
+      62.5
+    ],
+    "origin": [
+      54.5,
+      62.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      52.775,
+      61.495,
+      56.225,
+      63.505
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 53.55,
+        "y": 62.5,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 53.55,
+        "y": 62.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 55.45,
+        "y": 62.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R910",
+    "value": "4k7",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      13.5,
+      116.5
+    ],
+    "origin": [
+      13.5,
+      116.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      11.795,
+      115.525,
+      15.205,
+      117.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/LED_READY",
+        "x": 12.5875,
+        "y": 116.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 14.4125,
+        "y": 116.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C2",
+    "value": "1u / 10V",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      39.5,
+      83.0
+    ],
+    "origin": [
+      39.5,
+      83.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      37.775,
+      81.995,
+      41.225,
+      84.005
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 38.55,
+        "y": 83.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 38.55,
+        "y": 83.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 40.45,
+        "y": 83.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R900",
+    "value": "4k7",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      13.5,
+      101.5
+    ],
+    "origin": [
+      13.5,
+      101.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      11.795,
+      100.525,
+      15.205,
+      102.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/LED_CALL",
+        "x": 12.5875,
+        "y": 101.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 14.4125,
+        "y": 101.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "C100",
+    "value": "1u / 10V",
+    "footprint": "NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1",
+    "center": [
+      16.0,
+      104.0
+    ],
+    "origin": [
+      16.0,
+      104.0
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      14.275,
+      102.995,
+      17.725,
+      105.005
+    ],
+    "height_mm": 1.5,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U100-VBUS)",
+        "x": 16.95,
+        "y": 104.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "Net-(U100-VBUS)",
+        "x": 16.95,
+        "y": 104.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 15.05,
+        "y": 104.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R855",
+    "value": "100k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      52.0,
+      82.0
+    ],
+    "origin": [
+      52.0,
+      82.0
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      50.295,
+      81.025,
+      53.705,
+      82.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 52.9125,
+        "y": 82.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U850-DELAY)",
+        "x": 51.0875,
+        "y": 82.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R852",
+    "value": "10k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      47.0,
+      76.5
+    ],
+    "origin": [
+      47.0,
+      76.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      45.295,
+      75.525,
+      48.705,
+      77.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 46.0875,
+        "y": 76.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/PWR_FAULT_N",
+        "x": 47.9125,
+        "y": 76.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R600",
+    "value": "100k /1%",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      40.5,
+      94.0
+    ],
+    "origin": [
+      40.5,
+      94.0
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      39.525,
+      92.295,
+      41.475,
+      95.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 40.5,
+        "y": 94.9125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(U600-FB)",
+        "x": 40.5,
+        "y": 93.0875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "L600",
+    "value": "4u7 / >=3A / Isat>=4A",
+    "footprint": "Inductor_SMD_L_Bourns_SRP5030T",
+    "center": [
+      36.0,
+      88.0
+    ],
+    "origin": [
+      36.0,
+      88.0
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      33.125,
+      84.475,
+      38.875,
+      91.525
+    ],
+    "height_mm": 3,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U600-SW)",
+        "x": 36.0,
+        "y": 90.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "+5V",
+        "x": 36.0,
+        "y": 85.75,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R621",
+    "value": "22k /1%",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      38.5,
+      101.5
+    ],
+    "origin": [
+      38.5,
+      101.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      36.795,
+      100.525,
+      40.205,
+      102.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U620-FB)",
+        "x": 37.5875,
+        "y": 101.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 39.4125,
+        "y": 101.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J10",
+    "value": "JST-GH 4 / OLED Status",
+    "footprint": "NotrufS_Connector_JST_JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal_V03alias",
+    "center": [
+      40.0,
+      74.75
+    ],
+    "origin": [
+      40.0,
+      74.75
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      35.245,
+      71.525,
+      44.755,
+      77.975
+    ],
+    "height_mm": 4.1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 38.125,
+        "y": 76.6,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 39.375,
+        "y": 76.6,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "/I2C_SDA",
+        "x": 40.625,
+        "y": 76.6,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "/I2C_SCL",
+        "x": 41.875,
+        "y": 76.6,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R820",
+    "value": "1k1 /0.5W",
+    "footprint": "Resistor_SMD_R_1210_3225Metric",
+    "center": [
+      47.0,
+      15.5
+    ],
+    "origin": [
+      47.0,
+      15.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      44.695,
+      13.895,
+      49.305,
+      17.105
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(D820-Pad2)",
+        "x": 45.5375,
+        "y": 15.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(R820-Pad2)",
+        "x": 48.4625,
+        "y": 15.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U880",
+    "value": "TPS1H200AQDGNRQ1",
+    "footprint": "Package_SO_MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias",
+    "center": [
+      49.0,
+      109.5
+    ],
+    "origin": [
+      49.0,
+      109.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      45.845,
+      107.725,
+      52.155,
+      111.275
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+12V_ISO",
+        "x": 46.8375,
+        "y": 110.475,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "+3V3",
+        "x": 46.8375,
+        "y": 109.825,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "unconnected-(U880-FAULT_N-Pad3)",
+        "x": 46.8375,
+        "y": 109.175,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(U880-CL)",
+        "x": 46.8375,
+        "y": 108.525,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "Net-(U880-DELAY)",
+        "x": 51.1625,
+        "y": 108.525,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "6",
+        "net": "GND",
+        "x": 51.1625,
+        "y": 109.175,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "7",
+        "net": "AUX_12V",
+        "x": 51.1625,
+        "y": 109.825,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "8",
+        "net": "+12V_ISO",
+        "x": 51.1625,
+        "y": 110.475,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 48.45,
+        "y": 108.85,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 48.45,
+        "y": 110.15,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.0,
+        "y": 109.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.0,
+        "y": 109.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.55,
+        "y": 108.85,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.55,
+        "y": 110.15,
+        "drill_mm": 0.3
+      }
+    ]
+  },
+  {
+    "ref": "FB700",
+    "value": "BLM21PG221SN1 /2A",
+    "footprint": "Inductor_SMD_L_0805_2012Metric",
+    "center": [
+      33.0,
+      115.5
+    ],
+    "origin": [
+      33.0,
+      115.5
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      31.225,
+      114.625,
+      34.775,
+      116.375
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(FB700-Pad1)",
+        "x": 34.0625,
+        "y": 115.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(FB700-Pad2)",
+        "x": 31.9375,
+        "y": 115.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R870",
+    "value": "7k5 /1%",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      44.5,
+      101.5
+    ],
+    "origin": [
+      44.5,
+      101.5
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      43.525,
+      99.795,
+      45.475,
+      103.205
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(U870-CL)",
+        "x": 44.5,
+        "y": 100.5875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 44.5,
+        "y": 102.4125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R412",
+    "value": "5k1 / 1%",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12",
+    "center": [
+      41.5,
+      31.0
+    ],
+    "origin": [
+      41.5,
+      31.0
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      39.795,
+      30.025,
+      43.205,
+      31.975
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PHY_RXP",
+        "x": 42.4125,
+        "y": 31.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "/PHY_RXP",
+        "x": 42.4125,
+        "y": 31.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(T400-P_DOT)",
+        "x": 40.5875,
+        "y": 31.0,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(T400-P_DOT)",
+        "x": 40.5875,
+        "y": 31.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "JP640",
+    "value": "RUN /offen=SERVICE-WD-disable",
+    "footprint": "Connector_PinHeader_2.54mm_PinHeader_1x02_P2.54mm_Vertical",
+    "center": [
+      48.0,
+      81.0
+    ],
+    "origin": [
+      48.0,
+      82.275
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      46.205,
+      77.93,
+      49.795,
+      84.07
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/WDI",
+        "x": 48.0,
+        "y": 82.275,
+        "drill_mm": 1.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(JP640-WD_PIN)",
+        "x": 48.0,
+        "y": 79.735,
+        "drill_mm": 1.0
+      }
+    ]
+  },
+  {
+    "ref": "J1",
+    "value": "2-Draht SPE + SPoE",
+    "footprint": "Connector_Phoenix_MC_PhoenixContact_MC_1_5_3-G-3.81_1x03_P3.81mm_Horizontal",
+    "center": [
+      16.0,
+      8.0
+    ],
+    "origin": [
+      12.245,
+      11.1
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      9.01,
+      2.575,
+      22.99,
+      13.425
+    ],
+    "height_mm": 7.25,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/SPE_A",
+        "x": 12.245,
+        "y": 11.1,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "2",
+        "net": "/SPE_B",
+        "x": 16.055,
+        "y": 11.1,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "3",
+        "net": "CHASSIS",
+        "x": 19.865,
+        "y": 11.1,
+        "drill_mm": 1.2
+      }
+    ]
+  },
+  {
+    "ref": "C603",
+    "value": "22u /10V",
+    "footprint": "Capacitor_SMD_C_1206_3216Metric_VIP1",
+    "center": [
+      33.0,
+      81.5
+    ],
+    "origin": [
+      33.0,
+      81.5
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      31.825,
+      79.175,
+      34.175,
+      83.825
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 33.0,
+        "y": 82.975,
+        "drill_mm": 0.2
+      },
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 33.0,
+        "y": 82.975,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 33.0,
+        "y": 80.025,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R940",
+    "value": "4k7",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      30.0,
+      106.5
+    ],
+    "origin": [
+      30.0,
+      106.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      28.295,
+      105.525,
+      31.705,
+      107.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(Q940-G)",
+        "x": 29.0875,
+        "y": 106.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "GND",
+        "x": 30.9125,
+        "y": 106.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U40",
+    "value": "LTC9111RDE#PBF",
+    "footprint": "NotrufS_Package_DFN_QFN_DFN-12-1EP_3x4mm_P0.5mm_EP1.7x3.3mm",
+    "center": [
+      14.0,
+      54.0
+    ],
+    "origin": [
+      14.0,
+      54.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      11.925,
+      51.675,
+      16.075,
+      56.325
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PD_SNS1",
+        "x": 12.55,
+        "y": 55.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/PD_SNS2",
+        "x": 12.55,
+        "y": 54.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "Net-(Q45-D)",
+        "x": 12.55,
+        "y": 54.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(U40-CLASSV)",
+        "x": 12.55,
+        "y": 53.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "Net-(U40-CLASSV)",
+        "x": 12.55,
+        "y": 53.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "6",
+        "net": "Net-(U40-EN)",
+        "x": 12.55,
+        "y": 52.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "7",
+        "net": "Net-(Q43-G)",
+        "x": 15.45,
+        "y": 52.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "8",
+        "net": "Net-(Q42-G)",
+        "x": 15.45,
+        "y": 53.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "Net-(Q41-G)",
+        "x": 15.45,
+        "y": 53.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "10",
+        "net": "unconnected-(U40-CLASSC-Pad10)",
+        "x": 15.45,
+        "y": 54.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "11",
+        "net": "/PD_OUT",
+        "x": 15.45,
+        "y": 54.75,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "12",
+        "net": "Net-(Q45-G)",
+        "x": 15.45,
+        "y": 55.25,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "13",
+        "net": "PD_GND",
+        "x": 14.0,
+        "y": 54.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "U860",
+    "value": "TPS1H200AQDGNRQ1",
+    "footprint": "Package_SO_MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias",
+    "center": [
+      49.0,
+      94.5
+    ],
+    "origin": [
+      49.0,
+      94.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      45.845,
+      92.725,
+      52.155,
+      96.275
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/LED_CALL",
+        "x": 46.8375,
+        "y": 95.475,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "+3V3",
+        "x": 46.8375,
+        "y": 94.825,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "unconnected-(U860-FAULT_N-Pad3)",
+        "x": 46.8375,
+        "y": 94.175,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(U860-CL)",
+        "x": 46.8375,
+        "y": 93.525,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "5",
+        "net": "Net-(U860-DELAY)",
+        "x": 51.1625,
+        "y": 93.525,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "6",
+        "net": "GND",
+        "x": 51.1625,
+        "y": 94.175,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "7",
+        "net": "PICTO_Y",
+        "x": 51.1625,
+        "y": 94.825,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "8",
+        "net": "+12V_ISO",
+        "x": 51.1625,
+        "y": 95.475,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 48.45,
+        "y": 93.85,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 48.45,
+        "y": 95.15,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.0,
+        "y": 94.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.0,
+        "y": 94.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.55,
+        "y": 93.85,
+        "drill_mm": 0.3
+      },
+      {
+        "pin": "9",
+        "net": "GND",
+        "x": 49.55,
+        "y": 95.15,
+        "drill_mm": 0.3
+      }
+    ]
+  },
+  {
+    "ref": "R508",
+    "value": "22k",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      14.0,
+      45.5
+    ],
+    "origin": [
+      14.0,
+      45.5
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      12.295,
+      44.525,
+      15.705,
+      46.475
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/PD_INV",
+        "x": 13.0875,
+        "y": 45.5,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(Q47-B)",
+        "x": 14.9125,
+        "y": 45.5,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R122",
+    "value": "2k2",
+    "footprint": "NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      33.5,
+      73.0
+    ],
+    "origin": [
+      33.5,
+      73.0
+    ],
+    "angle": -90.0,
+    "side": "B",
+    "courtyard": [
+      32.525,
+      71.295,
+      34.475,
+      74.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 33.5,
+        "y": 72.0875,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/I2C_SDA",
+        "x": 33.5,
+        "y": 73.9125,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "J950",
+    "value": "K2 SELV24V /1A",
+    "footprint": "Connector_Phoenix_MC_PhoenixContact_MC_1_5_3-G-3.81_1x03_P3.81mm_Horizontal",
+    "center": [
+      48.0,
+      123.5
+    ],
+    "origin": [
+      51.755,
+      120.4
+    ],
+    "angle": 180.0,
+    "side": "B",
+    "courtyard": [
+      41.01,
+      118.075,
+      54.99,
+      128.925
+    ],
+    "height_mm": 7.25,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "Net-(J950-PIN1)",
+        "x": 51.755,
+        "y": 120.4,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J950-PIN2)",
+        "x": 47.945,
+        "y": 120.4,
+        "drill_mm": 1.2
+      },
+      {
+        "pin": "3",
+        "net": "Net-(J950-PIN3)",
+        "x": 44.135,
+        "y": 120.4,
+        "drill_mm": 1.2
+      }
+    ]
+  },
+  {
+    "ref": "R400",
+    "value": "10k / 1206",
+    "footprint": "NotrufS_Resistor_SMD_R_1206_3216Metric",
+    "center": [
+      13.5,
+      26.0
+    ],
+    "origin": [
+      13.5,
+      26.0
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      11.195,
+      24.845,
+      15.805,
+      27.155
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "/SPE_A",
+        "x": 12.0375,
+        "y": 26.0,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "Net-(L400-A_END)",
+        "x": 14.9625,
+        "y": 26.0,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "TP1",
+    "value": "Sekundaere Messpunkte",
+    "footprint": "NotrufV02_COP_Rail_Testpads_3",
+    "center": [
+      49.0,
+      73.2
+    ],
+    "origin": [
+      49.0,
+      73.2
+    ],
+    "angle": 0.0,
+    "side": "B",
+    "courtyard": [
+      46.525,
+      71.775,
+      51.475,
+      74.625
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+5V",
+        "x": 47.5,
+        "y": 73.2,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "+3V3",
+        "x": 49.0,
+        "y": 73.2,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "GND",
+        "x": 50.5,
+        "y": 73.2,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "R901",
+    "value": "1k",
+    "footprint": "Resistor_SMD_R_0805_2012Metric",
+    "center": [
+      10.0,
+      99.0
+    ],
+    "origin": [
+      10.0,
+      99.0
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      9.025,
+      97.295,
+      10.975,
+      100.705
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "+3V3",
+        "x": 10.0,
+        "y": 99.9125,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "/GELB_A",
+        "x": 10.0,
+        "y": 98.0875,
+        "drill_mm": 0.0
+      }
+    ]
+  },
+  {
+    "ref": "Q41",
+    "value": "BUK9M120-100E / Gleichrichter",
+    "footprint": "NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias",
+    "center": [
+      9.5,
+      55.5
+    ],
+    "origin": [
+      9.5,
+      55.5
+    ],
+    "angle": 90.0,
+    "side": "B",
+    "courtyard": [
+      7.575,
+      53.275,
+      11.425,
+      57.725
+    ],
+    "height_mm": 1,
+    "pads": [
+      {
+        "pin": "1",
+        "net": "PD_GND",
+        "x": 10.475,
+        "y": 57.035,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "2",
+        "net": "PD_GND",
+        "x": 9.825,
+        "y": 57.035,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "3",
+        "net": "PD_GND",
+        "x": 9.175,
+        "y": 57.035,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "4",
+        "net": "Net-(Q41-G)",
+        "x": 8.525,
+        "y": 57.035,
+        "drill_mm": 0.0
+      },
+      {
+        "pin": "mb",
+        "net": "/PD_SNS1",
+        "x": 9.5,
+        "y": 55.095,
+        "drill_mm": 0.0
+      }
+    ]
+  }
+]

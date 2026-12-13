@@ -1,0 +1,24 @@
+{
+  "variant": "E",
+  "revision": "V02",
+  "native_kicad": "9.0.2",
+  "drc_errors": 0,
+  "drc_warnings": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "parts": 224,
+  "logical_pins_checked": 687,
+  "exact_netlist_partition_mismatches": 0,
+  "rule_relaxations": false,
+  "drc_exclusions": false,
+  "hashes_sha256": {
+    "ELENA_COP_E_V02.kicad_dru": "1b64aaf3ee77cabc37455df538532f7be6f30d4fd2b5d10701e5964956ea4295",
+    "ELENA_COP_E_V02.kicad_pcb": "fe17f718621b92bdb1df98abe6fce3240308434c173fc57b9575e61edac3c2c1",
+    "ELENA_COP_E_V02.kicad_pro": "5e6815b2a0307114322b47b33eef5e7996019b839cbb8ff440ed382719ae465a",
+    "ELENA_COP_E_V02.kicad_sch": "31635e080f6d7fff2dbd7b87480ee1595091ae36a4507406e49ea715490c2b90"
+  },
+  "mechanical": "65x130 PCB;23.6mm nominal assembly;24mm limit; physical prototype and OEM fit not measured",
+  "validation_scope": "Electrical CAD checks and dimensional design, no functional/acoustic/EMC or elevator deployment approval"
+}

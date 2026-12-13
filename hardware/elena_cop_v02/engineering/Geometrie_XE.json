@@ -1,0 +1,210 @@
+[
+  {
+    "board": "S",
+    "format": "2A0",
+    "width_mm": 1682,
+    "height_mm": 1189,
+    "parts": 227,
+    "groups": 14,
+    "routing": {
+      "S_00": {
+        "wire_segments": 17,
+        "junctions": 0,
+        "local_nets": 2,
+        "direct_nets": 0
+      },
+      "S_01": {
+        "wire_segments": 220,
+        "junctions": 18,
+        "local_nets": 36,
+        "direct_nets": 14
+      },
+      "S_02": {
+        "wire_segments": 136,
+        "junctions": 10,
+        "local_nets": 21,
+        "direct_nets": 13
+      },
+      "S_03": {
+        "wire_segments": 110,
+        "junctions": 12,
+        "local_nets": 14,
+        "direct_nets": 12
+      },
+      "S_04": {
+        "wire_segments": 167,
+        "junctions": 20,
+        "local_nets": 19,
+        "direct_nets": 19
+      },
+      "S_05": {
+        "wire_segments": 94,
+        "junctions": 6,
+        "local_nets": 9,
+        "direct_nets": 8
+      },
+      "S_06": {
+        "wire_segments": 148,
+        "junctions": 18,
+        "local_nets": 18,
+        "direct_nets": 10
+      },
+      "S_07": {
+        "wire_segments": 174,
+        "junctions": 16,
+        "local_nets": 20,
+        "direct_nets": 20
+      },
+      "S_08": {
+        "wire_segments": 124,
+        "junctions": 5,
+        "local_nets": 12,
+        "direct_nets": 10
+      },
+      "S_09": {
+        "wire_segments": 32,
+        "junctions": 0,
+        "local_nets": 6,
+        "direct_nets": 6
+      },
+      "S_10": {
+        "wire_segments": 74,
+        "junctions": 5,
+        "local_nets": 12,
+        "direct_nets": 11
+      },
+      "S_11": {
+        "wire_segments": 13,
+        "junctions": 1,
+        "local_nets": 3,
+        "direct_nets": 2
+      },
+      "S_12": {
+        "wire_segments": 11,
+        "junctions": 1,
+        "local_nets": 7,
+        "direct_nets": 0
+      },
+      "S_13": {
+        "wire_segments": 11,
+        "junctions": 0,
+        "local_nets": 4,
+        "direct_nets": 2
+      }
+    },
+    "layout": [
+      {
+        "id": "S_00",
+        "title": "SPE-Eingang und isolierte Versorgung",
+        "x": 628,
+        "y": 896,
+        "w": 189,
+        "h": 114
+      },
+      {
+        "id": "S_01",
+        "title": "ESP32-S3 und USB-C",
+        "x": 12,
+        "y": 733,
+        "w": 268,
+        "h": 389
+      },
+      {
+        "id": "S_02",
+        "title": "ADIN1110 MAC-PHY",
+        "x": 163,
+        "y": 244,
+        "w": 224,
+        "h": 436
+      },
+      {
+        "id": "S_03",
+        "title": "SPE-MDI und ADIN1110-Hybridnetz",
+        "x": 531,
+        "y": 18,
+        "w": 334,
+        "h": 103
+      },
+      {
+        "id": "S_04",
+        "title": "LTC9111, Gleichrichter, Hot-Swap und isolierter DC/DC",
+        "x": 12,
+        "y": 18,
+        "w": 513,
+        "h": 220
+      },
+      {
+        "id": "S_05",
+        "title": "12V /5V /3V3-Versorgung und Supervisor",
+        "x": 286,
+        "y": 686,
+        "w": 156,
+        "h": 355
+      },
+      {
+        "id": "S_06",
+        "title": "Analog-Audio-Codec, Mikrofon und BTL-Lautsprecher",
+        "x": 448,
+        "y": 599,
+        "w": 220,
+        "h": 291
+      },
+      {
+        "id": "S_07",
+        "title": "ALARM1 /ALARM2 /CANCEL \u2013 Kontakte und6\u201330V",
+        "x": 393,
+        "y": 244,
+        "w": 332,
+        "h": 349
+      },
+      {
+        "id": "S_08",
+        "title": "Notbeleuchtung und externe Piktogramme",
+        "x": 12,
+        "y": 244,
+        "w": 145,
+        "h": 483
+      },
+      {
+        "id": "S_09",
+        "title": "Ruf- und Verbindungs-LED / Frontkabelbaum",
+        "x": 505,
+        "y": 896,
+        "w": 117,
+        "h": 190
+      },
+      {
+        "id": "S_10",
+        "title": "Verf\u00fcgbarkeit / Fernschaltkontakt",
+        "x": 674,
+        "y": 599,
+        "w": 167,
+        "h": 277
+      },
+      {
+        "id": "S_11",
+        "title": "Induktionsschleifen-Verst\u00e4rker / Service",
+        "x": 531,
+        "y": 127,
+        "w": 167,
+        "h": 82
+      },
+      {
+        "id": "S_12",
+        "title": "Frontgeraete und Kabelsatz E / XE",
+        "x": 286,
+        "y": 1047,
+        "w": 213,
+        "h": 71
+      },
+      {
+        "id": "S_13",
+        "title": "Autonome MFVS-Mindestlast / PD-Leistung erhalten",
+        "x": 704,
+        "y": 127,
+        "w": 140,
+        "h": 103
+      }
+    ]
+  }
+]

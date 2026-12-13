@@ -1,0 +1,47 @@
+{
+  "scope": "CAD consistency only; no physical deployment approval",
+  "results": [
+    {
+      "variant": "E",
+      "native_hashes": true,
+      "native_viewer_placement_equal": true,
+      "a3_layout_native_hash_equal": true,
+      "pcb_mm": [
+        65.0,
+        130.0,
+        1.2
+      ],
+      "assembly_nominal_mm": [
+        65,
+        130,
+        23.6
+      ],
+      "maximum_target_mm": [
+        65,
+        130,
+        24
+      ]
+    },
+    {
+      "variant": "XE",
+      "native_hashes": true,
+      "native_viewer_placement_equal": true,
+      "a3_layout_native_hash_equal": true,
+      "pcb_mm": [
+        65.0,
+        130.0,
+        1.2
+      ],
+      "assembly_nominal_mm": [
+        65,
+        130,
+        23.6
+      ],
+      "maximum_target_mm": [
+        65,
+        130,
+        24
+      ]
+    }
+  ]
+}

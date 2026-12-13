@@ -1,0 +1,13 @@
+{
+  "variant": "XE",
+  "hole_items": 448,
+  "classifications": {
+    "PCB-Via harzgefuellt kupferueberkappt IPC4761-VII": 280,
+    "Laser-Microvia kupfergefuellt": 6,
+    "PCB-VIP harzgefuellt kupferueberkappt IPC4761-VII": 117,
+    "NPTH nicht fuellen": 6,
+    "Echte Anschlussbohrung NICHT fuellen": 39
+  },
+  "coordinate_system": "native KiCad mm; unmirrored XY; bottom-side orientation from native placement file",
+  "qualification": "CAM/HDI fabricator acceptance and prototype required"
+}

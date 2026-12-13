@@ -1,0 +1,40 @@
+{
+  "part": "COP_Deckel_64_8x129_8_V02",
+  "units": "mm",
+  "notes": "PC0.60±0.10 sheet, assembled z23.0..23.6. Nominal module65x130x23.6; depth stack worst-case23.95 with documented tolerances. Clip bonding thickness included in assembly reserve; qualify process.",
+  "copyright": "© 2026 Jörg Harzmann",
+  "license": "LicenseRef-ELENA-NC-1.0",
+  "layers": [
+    {
+      "z0": 0,
+      "z1": 0.6,
+      "polygons": [
+        {
+          "outline": [
+            [
+              64.9,
+              0.1
+            ],
+            [
+              64.9,
+              129.9
+            ],
+            [
+              0.1,
+              129.9
+            ],
+            [
+              0.1,
+              0.1
+            ],
+            [
+              64.9,
+              0.1
+            ]
+          ],
+          "holes": []
+        }
+      ]
+    }
+  ]
+}

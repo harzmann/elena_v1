@@ -1,0 +1,60 @@
+{
+  "variant": "XE",
+  "board_mm": [
+    65.0,
+    130.0,
+    1.2
+  ],
+  "module_max_mm": [
+    65,
+    130,
+    24
+  ],
+  "cover_nominal_depth_mm": 23.6,
+  "cover_inside_z_mm": 23.0,
+  "pcb_front_z_mm": 13.6,
+  "mounts": [
+    {
+      "ref": "H3",
+      "center": [
+        4.0,
+        126.0
+      ],
+      "drill": 4.5
+    },
+    {
+      "ref": "H4",
+      "center": [
+        61.0,
+        126.0
+      ],
+      "drill": 4.5
+    },
+    {
+      "ref": "H1",
+      "center": [
+        4.0,
+        4.0
+      ],
+      "drill": 4.5
+    },
+    {
+      "ref": "H2",
+      "center": [
+        61.0,
+        4.0
+      ],
+      "drill": 4.5
+    }
+  ],
+  "footprints": 227,
+  "tracks": 1685,
+  "via_types": {
+    "3": 278,
+    "1": 6,
+    "2": 2
+  },
+  "highest_rear_component_z": 22.05,
+  "source": "native positions and native Edge.Cuts centerline dimensions; component heights are documented limits/design values; prototype measurement pending",
+  "rear_cover_clearance_nominal": 0.95
+}

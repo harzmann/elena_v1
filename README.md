@@ -25,33 +25,19 @@ Beide Platinen sind vollständig geroutet und bestehen die native KiCad-DRC eins
 
 Die neue Sprechstelle verwendet BOPLA 78010505.S2 mit physischem Notruftaster und kleinem OLED-Statusdisplay. Haupt- und Mikrofonplatine sind vollständig geroutet und bestehen jeweils ERC sowie DRC mit 0 Fehlern, 0 Warnungen, 0 offenen Verbindungen und 0 Schaltplanabweichungen. Stückliste, Padzuordnung, Gerber-/Bohrdaten, Bearbeitungs-DXF und STL-Halter sind enthalten. Der Stand ist ein Hardware-Prototyp; Muster-, Akustik-, Firmware- und Systemprüfung stehen aus.
 
-## Zusätzliche COP-Sprechstellen E / XE
+## Zusätzliche COP-Sprechstellen E / XE – PCB V02
 
-[**COP-E und COP-XE interaktiv öffnen**](https://harzmann.github.io/elena_v1/cop/) · [KiCad-Quellen, Funktionen und Grenzen](hardware/elena_cop_v01/) · [Prüfstatus mit Dateihashes](hardware/elena_cop_v01/STATUS.json) · [Fertigungsvorgaben](hardware/elena_cop_v01/FERTIGUNG.md)
+[**Interaktive Explosion und Einbau**](https://harzmann.github.io/elena_v1/cop/) · [KiCad und technische Hinweise](hardware/elena_cop_v02/) · [Native Prüfberichte und Dateihashes](hardware/elena_cop_v02/Pruefberichte/) · [A3-PDFs](output/elena_cop_v02/PDF/)
 
-[**COP-E: vollständige A3-Unterlagen**](output/elena_cop_v01/PDF/ELENA_COP_E_Gesamt_A3_V01.pdf) · [**COP-XE: vollständige A3-Unterlagen**](output/elena_cop_v01/PDF/ELENA_COP_XE_Gesamt_A3_V01.pdf) · [Einzel-PDFs / druckbare Explosionen](output/elena_cop_v01/PDF/)
+[COP-E Layout A3](output/elena_cop_v02/PDF/ELENA_COP_E_Layout_A3_V02.pdf) · [COP-XE Layout A3](output/elena_cop_v02/PDF/ELENA_COP_XE_Layout_A3_V02.pdf) · [Offline COP-E](output/elena_cop_v02/ELENA_COP_E_Interaktiv.html) · [Offline COP-XE](output/elena_cop_v02/ELENA_COP_XE_Interaktiv.html)
 
-**Online-Status vom13.12.2026:** Zwei GitHub-Pages-Veröffentlichungen wurden beim Synchronisieren mit einem Timeout beendet. Bis zur erfolgreichen Freischaltung bitte die Offline-Dateien verwenden. [Veröffentlichungsprotokoll](https://github.com/harzmann/elena_v1/actions/runs/49154189856).
+Die getrennten nativen V02-Platinen sind vollständig geroutet und bestehen ERC sowie DRC mit jeweils **0 Fehlern, 0 Warnungen, 0 offenen Verbindungen und 0 Schaltplanabweichungen**. Die Abstandsregeln bleiben erhalten, ohne DRC-Ausschlüsse. Native Padzuordnung, Stücklisten, Gerber/Bohrdaten und HDI-Prozessverzeichnis sind enthalten.
 
-[Offline-Viewer COP-E](output/elena_cop_v01/ELENA_COP_E_Interaktiv.html) · [Offline-Viewer COP-XE](output/elena_cop_v01/ELENA_COP_XE_Interaktiv.html)
+Modul 65 × 130 × 23,6 mm nominal, maximaler Zielbauraum65 × 130 × 24 mm; M4-Raster 57 × 122 mm. COP-E integriert Mikrofon und LEDs direkt auf der PCB, den K50FL über einen zweiteiligen PCB-Korb und kurze feste Lötleitungen. COP-XE behält abgesetzte Audioteile/LEDs. USB-C sitzt rückseitig an der linken Kante. C706 verwendet den flacheren 100 µF/25 V-Panasonic-Kondensator. Vier 13,6-mm-Distanzen und ein Deckel mit Anschlag bestimmen die Bautiefe; die vorgegebene obere Toleranzsumme beträgt 23,95 mm und ist noch am Muster zu bestätigen.
 
-Für die Offline-Nutzung die HTML-Datei über „Download raw file“ herunterladen und lokal im Browser öffnen. Sämtliche Ressourcen sind enthalten; die Offline-Version benötigt GitHub Pages nicht.
+Explosion und Einbau verwenden denselben montierten Aufbau mit nativen Bestückungspositionen. Die Bedienung enthält fünf Montageschritte, transparente Tableauwand, Maße, bestückte LEDs mit optionalen Lichtleitern sowie abgesetzten Notruftaster und Notbeleuchtung bei den Etagen-/Türtastern. [Browser- und Geometrieprüfung](output/elena_cop_v02/Einbau_Viewer_Pruefung.json). Die Offline-HTML über „Download raw file“ herunterladen und lokal öffnen; alle Ressourcen sind eingebettet. Der Online-Stand ist vom erfolgreichen GitHub-Pages-Deployment abhängig.
 
-COP-E ist für den Einbau anstelle einer 2N919640E vorgesehen, COP-XE anstelle einer919640XE. Beide verwenden dasselbe65×130×24-mm-Modul, vierM4 im Raster57×122mm und eine vollständig geroutete gemeinsame Hauptplatine. E integriert Lautsprecher/Mikrofon/LEDs, XE verwendet abgesetzte Audioteile und1-m-Kabel. Zwei Adern übertragen SPE-Daten, Sprache und zentrale Versorgung einschließlich Notlicht, vorläufig12V/max3W. Die analoge Telefonleitung wird ersetzt.
-
-Beide native KiCad-Projekte bestehen ERC sowie DRC mit jeweils **0 Fehlern, 0 Warnungen, 0 offenen Verbindungen und 0 Schaltplanabweichungen**. Enthalten sind Stromlaufpläne, Layouts, Stücklisten/Padzuordnung, Gerber/Bohrdaten, Halter-STLs, DXF/SVG, Produktansichten und Offline-Viewer. Fertigung: sechslagiges1+4+1-HDI mit gefüllten/überkupferten VIP- und Laservias.
-
-**Hardware-Prototyp ohne bestätigte1:1-Austauschfreigabe:** Originalmuster und OEM-Toleranzen, COP-Treiber/Firmware, Akustik, Thermik, EMV und vollständiger Notrufablauf sind noch zu qualifizieren. Die Zentrale benötigt ECO COP-PSE14; ihr bisheriger Class13-Stand ist für den Vollausbau nicht geeignet. Kein unveränderter Anschluss an Telefonnetz oder proprietäres2N-Servicezubehör.
-
-### Neue interaktive Einbauansicht
-
-Der Notruftaster und die separate Notbeleuchtung sind abgesetzt bei Etagen- und Türtastern dargestellt; ihre Kontakt- und Versorgungsleitungen führen zur Sprechstelle. Größen und Positionen des Bedienfelds sind beispielhaft.
-
-In beiden [Offline-Viewern](output/elena_cop_v01/) kann zwischen **Explosion** und **Einbau** umgeschaltet werden. Die Einbauansicht enthält fünf Montageschritte, transparente oder teilweise ausgeblendete Tableauwand, Einbaumaße und bestückte LEDs mit optional verwendeten Lichtleitern. Die Tableaustärke ist verstellbar; der Lichtleiterabstand wird berechnet und auf ungeeignete Werte hingewiesen.
-
-[Bedienung, Maßgrundlage und Umsetzungsstand](hardware/elena_cop_v01/EINBAU_INTERAKTIV.md) · [COP-E-Ansichten](output/elena_cop_v01/Bilder/E/Einbau/) · [COP-XE-Ansichten](output/elena_cop_v01/Bilder/XE/Einbau/) · [Browserprüfung](output/elena_cop_v01/Einbau_Viewer_Pruefung.json).
-
-**Die Einbauansicht ist der Entwurf V02.** Die PCB-Audiointegration bei COP-E sowie die Class-14-ECO der Zentrale sind noch umzusetzen. Explosion und Einbau verwenden denselben Aufbau V02. Der Modulbauraum ist geometrisch auf **65 × 130 × 24 mm** geprüft. Native CAD-Dateien und bestehende PDFs bleiben auf V01. Für COP-E gilt im Einbauentwurf jetzt das Maßbild des vom Kunden bereitgestellten Kurz-Handbuchs; die abgesetzten Akustikpositionen bei COP-XE sind Beispiele.
+**Entwicklungsprototyp ohne bestätigte Austauschfreigabe:** OEM-Musterpassung, Firmware, Akustik, Thermik, EMV und Gesamtsystemprüfung stehen aus. Volle SPE-/Notlichtlast erfordert die separate Class14-ECO der Zentrale; deren vorhandener Class13-Stand wird durch diese Revision nicht geändert. Kabel/Gegenstecker, frontseitige Lichtleiter und externe XE-Akustik brauchen zusätzlichen Einbauraum. [V01-Archiv](hardware/elena_cop_v01/).
 
 ## Zielarchitektur und Baugruppen
 

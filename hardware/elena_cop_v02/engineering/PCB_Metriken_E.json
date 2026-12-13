@@ -1,0 +1,84 @@
+{
+  "variant": "E",
+  "board_mm": [
+    65.0,
+    130.0,
+    1.2
+  ],
+  "module_max_mm": [
+    65,
+    130,
+    24
+  ],
+  "cover_nominal_depth_mm": 23.6,
+  "cover_inside_z_mm": 23.0,
+  "pcb_front_z_mm": 13.6,
+  "mounts": [
+    {
+      "ref": "H2",
+      "center": [
+        61.0,
+        4.0
+      ],
+      "drill": 4.5
+    },
+    {
+      "ref": "H1",
+      "center": [
+        4.0,
+        4.0
+      ],
+      "drill": 4.5
+    },
+    {
+      "ref": "H5",
+      "center": [
+        4.5,
+        28.0
+      ],
+      "drill": 2.2
+    },
+    {
+      "ref": "H4",
+      "center": [
+        61.0,
+        126.0
+      ],
+      "drill": 4.5
+    },
+    {
+      "ref": "H7",
+      "center": [
+        30.0,
+        56.0
+      ],
+      "drill": 2.2
+    },
+    {
+      "ref": "H3",
+      "center": [
+        4.0,
+        126.0
+      ],
+      "drill": 4.5
+    },
+    {
+      "ref": "H6",
+      "center": [
+        60.5,
+        28.0
+      ],
+      "drill": 2.2
+    }
+  ],
+  "footprints": 230,
+  "tracks": 1936,
+  "via_types": {
+    "3": 339,
+    "2": 14,
+    "1": 19
+  },
+  "highest_rear_component_z": 22.05,
+  "source": "native positions and native Edge.Cuts centerline dimensions; component heights are documented limits/design values; prototype measurement pending",
+  "rear_cover_clearance_nominal": 0.95
+}

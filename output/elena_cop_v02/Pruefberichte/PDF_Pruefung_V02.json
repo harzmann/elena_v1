@@ -1,0 +1,56 @@
+[
+  {
+    "file": "ELENA_COP_E_Mechanik_A3_V02.pdf",
+    "pages": 6,
+    "a3": true,
+    "text_inside_page": true,
+    "copyright_all_pages": true,
+    "renderer": "Poppler pdftoppm72dpi",
+    "rendered_pages": 6
+  },
+  {
+    "file": "ELENA_COP_E_Stromlauf_A3_V02.pdf",
+    "pages": 68,
+    "a3": true,
+    "text_inside_page": true,
+    "copyright_all_pages": true,
+    "renderer": "Poppler pdftoppm72dpi",
+    "rendered_pages": 68
+  },
+  {
+    "file": "ELENA_COP_XE_Layout_A3_V02.pdf",
+    "pages": 13,
+    "a3": true,
+    "text_inside_page": true,
+    "copyright_all_pages": true,
+    "renderer": "Poppler pdftoppm72dpi",
+    "rendered_pages": 13
+  },
+  {
+    "file": "ELENA_COP_XE_Mechanik_A3_V02.pdf",
+    "pages": 6,
+    "a3": true,
+    "text_inside_page": true,
+    "copyright_all_pages": true,
+    "renderer": "Poppler pdftoppm72dpi",
+    "rendered_pages": 6
+  },
+  {
+    "file": "ELENA_COP_XE_Stromlauf_A3_V02.pdf",
+    "pages": 68,
+    "a3": true,
+    "text_inside_page": true,
+    "copyright_all_pages": true,
+    "renderer": "Poppler pdftoppm72dpi",
+    "rendered_pages": 68
+  },
+  {
+    "file": "ELENA_COP_E_Layout_A3_V02.pdf",
+    "pages": 13,
+    "a3": true,
+    "text_inside_page": true,
+    "copyright_all_pages": true,
+    "renderer": "Poppler pdftoppm72dpi",
+    "rendered_pages": 13
+  }
+]

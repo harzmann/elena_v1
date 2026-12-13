@@ -1,0 +1,29 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,9.0.2+dfsg-1*%
+%TF.CreationDate,2026-12-13T22:03:44+00:00*%
+%TF.ProjectId,ELENA_COP_XE_V02,454c454e-415f-4434-9f50-5f58455f5630,COP-V02*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Glue,Top*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.2+dfsg-1) date 2026-12-13 22:03:44*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%ADD10C,0.450000*%
+G04 APERTURE END LIST*
+%TO.C,Y20*%
+D10*
+X38225000Y-37500000D02*
+G75*
+G02*
+X37775000Y-37500000I-225000J0D01*
+G01*
+X37775000Y-37500000D02*
+G75*
+G02*
+X38225000Y-37500000I225000J0D01*
+G01*
+%TD*%
+M02*

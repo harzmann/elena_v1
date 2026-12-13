@@ -1,0 +1,89 @@
+[
+  {
+    "variant": "E",
+    "offline": true,
+    "explosion": true,
+    "transparency": true,
+    "camera": true,
+    "keyboard": true,
+    "mobile": true,
+    "js_errors": [],
+    "parts": [
+      {
+        "id": "PCB-V02",
+        "name": "Native Platinenbaugruppe V02 / tatsächliche Bauteilpositionen",
+        "kind": "board"
+      },
+      {
+        "id": "DIST",
+        "name": "Vier isolierende M4-Distanzen / 13,6 mm ab Tableau-Innenfläche",
+        "kind": "board"
+      },
+      {
+        "id": "M4",
+        "name": "Kundenseitige M4-Stehbolzen / nutzbare Länge am Original abstimmen",
+        "kind": "panel"
+      },
+      {
+        "id": "AUDIO",
+        "name": "Auf der Platinenbaugruppe befestigte Akustik / PCB V02",
+        "kind": "board"
+      },
+      {
+        "id": "MIC-PCB",
+        "name": "Direkt bestücktes Mikrofon mit abgedichtetem Schallkanal / PCB V02",
+        "kind": "board"
+      },
+      {
+        "id": "LED-PCB",
+        "name": "Gelbe und grüne LED auf PCB bestückt / Lichtleiter zur Front",
+        "kind": "board"
+      },
+      {
+        "id": "LICHT",
+        "name": "Zwei frontseitig eingepresste Lichtleiter / Bivar PLP5-2-250 Entwurf",
+        "kind": "light"
+      },
+      {
+        "id": "KABEL",
+        "name": "Anschlussbeispiele / Kabelwege und Freiraum am realen Tableau abstimmen",
+        "kind": "wiring"
+      },
+      {
+        "id": "BEDIENFELD",
+        "name": "Vorhandenes Bedienfeld / Positionen und Abmessungen beispielhaft",
+        "kind": "remote-panel"
+      },
+      {
+        "id": "ETAGEN-TUER",
+        "name": "Etagen 6 bis 1 und Tür auf/zu / Anschlüsse an vorhandener Aufzugsteuerung",
+        "kind": "remote-context"
+      },
+      {
+        "id": "NOTRUF",
+        "name": "Abgesetzter Notruftaster / potentialfreier Kontakt an J750: 1 GND, 2 ALARM1; NO/NC im Profil festlegen",
+        "kind": "remote-device"
+      },
+      {
+        "id": "NOTLICHT",
+        "name": "Abgesetzte Notbeleuchtung / J850: 1 LIGHT_12V, 2 GND; vorläufig 12 V / max. 3 W; zentrale Versorgung über SPE",
+        "kind": "remote-device"
+      },
+      {
+        "id": "NOTRUF-KABEL",
+        "name": "Kontaktleitung Notruftaster zu J750 / potentialfrei, zwei Adern",
+        "kind": "remote-wire"
+      },
+      {
+        "id": "NOTLICHT-KABEL",
+        "name": "Versorgungsleitung Notbeleuchtung zu J850/1–2 / 12 V; getrennt vom Notrufkontakt",
+        "kind": "remote-wire"
+      },
+      {
+        "id": "DECKEL",
+        "name": "Rückseitiger Berührungsschutz / hintere Außenfläche z = 23,6 mm",
+        "kind": "cover"
+      }
+    ]
+  }
+]
