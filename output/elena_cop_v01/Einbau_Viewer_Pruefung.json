@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-13",
+  "scope": "Interactive geometric design only; not a PCB release or sample verification",
+  "results": [
+    {
+      "variant": "E",
+      "offline": true,
+      "networkRequests": 0,
+      "jsErrors": [],
+      "modeSwitch": true,
+      "fiveSteps": true,
+      "transparentPanel": true,
+      "section": true,
+      "dimensions": true,
+      "componentSelection": true,
+      "optionalLightPipesWithPopulatedLEDs": true,
+      "liveGapWarning": true,
+      "keyboard": true,
+      "directLink": true,
+      "mobileNoOverflow": true,
+      "explosionRegression": true,
+      "geometry": {
+        "origin": "COP front/cabin, x right y down z rear; panel inside z=0",
+        "mounts": [
+          [
+            4,
+            4
+          ],
+          [
+            61,
+            4
+          ],
+          [
+            4,
+            126
+          ],
+          [
+            61,
+            126
+          ]
+        ],
+        "mountPitch": [
+          57,
+          122
+        ],
+        "speaker": [
+          32.5,
+          28
+        ],
+        "speakerPerforation": 40,
+        "microphone": [
+          32.5,
+          123
+        ],
+        "microphoneHole": 2,
+        "leds": [
+          [
+            22.5,
+            113
+          ],
+          [
+            42.5,
+            113
+          ]
+        ],
+        "audioPositionsIllustrative": false,
+        "pcbFront": 13.6,
+        "pcbThickness": 1.2,
+        "depth": 24,
+        "panelThickness": 2,
+        "lightPipeLength": 6.4,
+        "lightPipeGap": 0.5999999999999996,
+        "hardwareImplemented": false
+      }
+    },
+    {
+      "variant": "XE",
+      "offline": true,
+      "networkRequests": 0,
+      "jsErrors": [],
+      "modeSwitch": true,
+      "fiveSteps": true,
+      "transparentPanel": true,
+      "section": true,
+      "dimensions": true,
+      "componentSelection": true,
+      "optionalLightPipesWithPopulatedLEDs": true,
+      "liveGapWarning": true,
+      "keyboard": true,
+      "directLink": true,
+      "mobileNoOverflow": true,
+      "explosionRegression": true,
+      "geometry": {
+        "origin": "COP front/cabin, x right y down z rear; panel inside z=0",
+        "mounts": [
+          [
+            4,
+            4
+          ],
+          [
+            61,
+            4
+          ],
+          [
+            4,
+            126
+          ],
+          [
+            61,
+            126
+          ]
+        ],
+        "mountPitch": [
+          57,
+          122
+        ],
+        "speaker": [
+          -38,
+          27.5
+        ],
+        "speakerPerforation": 40,
+        "microphone": [
+          112,
+          111
+        ],
+        "microphoneHole": 2,
+        "leds": [
+          [
+            104,
+            75
+          ],
+          [
+            124,
+            75
+          ]
+        ],
+        "audioPositionsIllustrative": true,
+        "pcbFront": 13.6,
+        "pcbThickness": 1.2,
+        "depth": 24,
+        "panelThickness": 2,
+        "lightPipeLength": 6.4,
+        "lightPipeGap": 0.5999999999999996,
+        "hardwareImplemented": false
+      }
+    }
+  ]
+}

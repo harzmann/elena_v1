@@ -6,6 +6,10 @@ Die beiden zusätzlichen Sprechstellen verwenden eine gemeinsame Hauptplatine. C
 
 Die öffentlichen Herstellermaße bilden die Konstruktionsgrundlage. **Eine bestätigte 1:1-Austauschfreigabe liegt nicht vor:** Originalmuster, OEM-Toleranzen und die nicht veröffentlichten Einzellagen der Steckverbinder konnten nicht vermessen werden. ELENA benötigt die bezeichneten Gegenstecker und einen neu aufgelegten Kabelsatz. Die eigenen Zeichnungen und Modelle enthalten keine kopierten 2N-CAD-Daten, Firmware oder Sprachansagen.
 
+## Interaktive Einbauansicht
+
+Die vorhandenen Offline-Viewer enthalten jetzt die Schaltfläche **Einbau** mit fünf Montageschritten, Tableau-Transparenz, Teilansicht, Maßen und LED-Lichtleitern. [Bedienung, Maßgrundlage und aktueller Umsetzungsstand](EINBAU_INTERAKTIV.md). Die neue Einbauansicht zeigt das Ziel V02 mit PCB-Audio; die Explosion, nativen CAD-Dateien und bisherigen PDFs dokumentieren weiterhin V01.
+
 ## Varianten und Mechanik
 
 | Merkmal | COP-E | COP-XE |

@@ -43,6 +43,14 @@ Beide native KiCad-Projekte bestehen ERC sowie DRC mit jeweils **0 Fehlern, 0 Wa
 
 **Hardware-Prototyp ohne bestätigte1:1-Austauschfreigabe:** Originalmuster und OEM-Toleranzen, COP-Treiber/Firmware, Akustik, Thermik, EMV und vollständiger Notrufablauf sind noch zu qualifizieren. Die Zentrale benötigt ECO COP-PSE14; ihr bisheriger Class13-Stand ist für den Vollausbau nicht geeignet. Kein unveränderter Anschluss an Telefonnetz oder proprietäres2N-Servicezubehör.
 
+### Neue interaktive Einbauansicht
+
+In beiden [Offline-Viewern](output/elena_cop_v01/) kann zwischen **Explosion** und **Einbau** umgeschaltet werden. Die Einbauansicht enthält fünf Montageschritte, transparente oder teilweise ausgeblendete Tableauwand, Einbaumaße und bestückte LEDs mit optional verwendeten Lichtleitern. Die Tableaustärke ist verstellbar; der Lichtleiterabstand wird berechnet und auf ungeeignete Werte hingewiesen.
+
+[Bedienung, Maßgrundlage und Umsetzungsstand](hardware/elena_cop_v01/EINBAU_INTERAKTIV.md) · [COP-E-Ansichten](output/elena_cop_v01/Bilder/E/Einbau/) · [COP-XE-Ansichten](output/elena_cop_v01/Bilder/XE/Einbau/) · [Browserprüfung](output/elena_cop_v01/Einbau_Viewer_Pruefung.json).
+
+**Die Einbauansicht ist der Entwurf V02.** Die PCB-Audiointegration bei COP-E sowie die Class-14-ECO der Zentrale sind noch umzusetzen. Explosion, native CAD-Dateien und bestehende PDFs bleiben auf V01. Für COP-E gilt im Einbauentwurf jetzt das Maßbild des vom Kunden bereitgestellten Kurz-Handbuchs; die abgesetzten Akustikpositionen bei COP-XE sind Beispiele.
+
 ## Zielarchitektur und Baugruppen
 
 | Baugruppe | Aufgabe |

@@ -3,7 +3,7 @@
   "date": "2026-12-13",
   "copyright": "© 2026 Jörg Harzmann",
   "hash_basis": "Canonical Git index blob bytes, after text line-ending normalization. This manifest excludes itself.",
-  "file_count_excluding_manifest": 3082,
+  "file_count_excluding_manifest": 3105,
   "files": [
     {
       "path": ".dockerignore",
@@ -73,9 +73,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 10178,
-      "sha256": "3cc8826c7635e39488d4e7b12934a6aa0c9615df000928bf1d71d38c09718680",
-      "git_blob_sha1": "bdf93933beef4ac2adec2937af2cedda11104e70"
+      "bytes": 11271,
+      "sha256": "e044b1c4a321c11d0cb75728b9dc225cd092a8b6b5b10784e2a5f1f3f9520cb0",
+      "git_blob_sha1": "19a4dffe058409105e14df92a655925a9c3c3929"
     },
     {
       "path": "START_HIER.txt",
@@ -370,6 +370,12 @@
       "bytes": 38671,
       "sha256": "71a2267490edb594c2a6ed3d8284736e33c9d5d6339e4996e3f9d02d53bff4c0",
       "git_blob_sha1": "8935ae0de50f7f3a569600e499f3b0eab98c7964"
+    },
+    {
+      "path": "hardware/elena_cop_v01/EINBAU_INTERAKTIV.md",
+      "bytes": 7030,
+      "sha256": "4e7ed82d3d6330a7c8f40bcb7de64fb6c03c5332304c1a3057817ed4fb25c33f",
+      "git_blob_sha1": "2368ea31cc1d9e07773c577e7403dafc8f37c6e2"
     },
     {
       "path": "hardware/elena_cop_v01/FERTIGUNG.md",
@@ -811,9 +817,9 @@
     },
     {
       "path": "hardware/elena_cop_v01/README.md",
-      "bytes": 18837,
-      "sha256": "66d0d2ff9e46a5c84364a029ebaec2dced4d5828e35c4d3f7607ff93e4a2bedf",
-      "git_blob_sha1": "9ab0daea3af050b3a138db1897e84a8df405827d"
+      "bytes": 19256,
+      "sha256": "26f7fd68c002ba43ba15acd7b33a3b7c726644cd313698a188f5c772320f08ee",
+      "git_blob_sha1": "3030df26a379c26908e07826cb90de1320399ba6"
     },
     {
       "path": "hardware/elena_cop_v01/STATUS.json",
@@ -11598,6 +11604,60 @@
       "git_blob_sha1": "d81c9731bf9f3be36066b845030d2d91349b163b"
     },
     {
+      "path": "output/elena_cop_v01/Bilder/E/Einbau/Einbau_Interaktiv.png",
+      "bytes": 209122,
+      "sha256": "77f95b08f47f18fa79798831e9e2c7a018bf49af3e3a89dc7d89be9a41b2b529",
+      "git_blob_sha1": "efd174f96213ba8109176f6900cdbcb9b206c1f7"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Einbau/Einbau_Mobil.png",
+      "bytes": 61143,
+      "sha256": "88a13a6e644c04806413fb393fc78bb218c0de95f807f6042d03be2f4a0cde2d",
+      "git_blob_sha1": "cb364a562695bf20a365374688cc34b62492bed7"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Einbau/Schritt_1.png",
+      "bytes": 160128,
+      "sha256": "b01e046bfbbfae37d88db94ed88731142d34df0238dd2e5a79177bc7a1b9a29a",
+      "git_blob_sha1": "7892ae872383578c778dc0de7894d19ba3d5e7dd"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Einbau/Schritt_2.png",
+      "bytes": 160444,
+      "sha256": "62db86ecd5019ec00b4da87f72cbb85d7f3d38ebe2bda558fecf9fda9c90cb70",
+      "git_blob_sha1": "cc848be3377b12d804bb81472ea876ef690b5e91"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Einbau/Schritt_3.png",
+      "bytes": 209153,
+      "sha256": "1cc541d338fe527996ff7d2077a6fdecc4fe321adbd03883fd86b38e73482de1",
+      "git_blob_sha1": "c34920f76763f5bae5f9b356fbd3e67988b8400c"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Einbau/Schritt_4.png",
+      "bytes": 216528,
+      "sha256": "1ac8e05feab1ec9160cf1e0f3e423d506c5bde728811fd80f27c6db7a3ecaf47",
+      "git_blob_sha1": "b84efc135b8ca4e734b4d731395c41968d227686"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Einbau/Schritt_5.png",
+      "bytes": 217270,
+      "sha256": "36d68b4d467ee6e67f63098f6fa900c49fd4589cfee22619c002e0eb42581dd8",
+      "git_blob_sha1": "5574a6a55b918625102791f3ef037c636d5ee02e"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Einbau/Seitenansicht.png",
+      "bytes": 118206,
+      "sha256": "1d8fc6ec7f4bc1f9f232fca3b5698104aec28a15c6a4c58ed3933131fa93ce45",
+      "git_blob_sha1": "c83c14c0cc4487928aa82630b176af4e9387129b"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Einbau/Tableaufront.png",
+      "bytes": 136122,
+      "sha256": "bb607bbca109a6344c7b26a88ea3f9234de78be2df0cd79c74265f91d30c81d8",
+      "git_blob_sha1": "9dde872336df16af81d8070c711c321485e574ea"
+    },
+    {
       "path": "output/elena_cop_v01/Bilder/E/Explosion.png",
       "bytes": 106065,
       "sha256": "3ce1f9980d617a4b9430394a302f0739f2293874a9d9219a07e7377e07de8ce2",
@@ -11662,6 +11722,60 @@
       "bytes": 54335,
       "sha256": "571d594640937f6ba5d4141c5c7573a9464535451a934ea0bdb439fd5c103cc1",
       "git_blob_sha1": "625d95dc5a710a8a34b6b7d85dab34f072ce70fa"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Einbau/Einbau_Interaktiv.png",
+      "bytes": 197747,
+      "sha256": "b48b5d3e2ea438b90baab574dacb3fa80201189b01c7ce029f9d50831c988a35",
+      "git_blob_sha1": "552c8bfcffde1caf89a22b53e2d24b58c30f4f24"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Einbau/Einbau_Mobil.png",
+      "bytes": 48912,
+      "sha256": "1a2504a40e4cfaf2acc936f141fdb3600b62d01d51735db311306e5ffc24a66b",
+      "git_blob_sha1": "1171adca897959e3c6b77c9cd4506f9df9d53383"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Einbau/Schritt_1.png",
+      "bytes": 150833,
+      "sha256": "62affbe7e05a2781352ab2a8bd8d2c3811b3a9b2050a1b05fa3ea4fecb1c7575",
+      "git_blob_sha1": "0d93b0fbbdbc936bc98a1e067108c6f09d0ecb6e"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Einbau/Schritt_2.png",
+      "bytes": 148843,
+      "sha256": "f148cd478386f7257dfb382e16f826ae361815b9ffcebc7d8669350fa82c46df",
+      "git_blob_sha1": "437fd726c044b4173ab18605b45e1c8fa2722147"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Einbau/Schritt_3.png",
+      "bytes": 197777,
+      "sha256": "d14012466891f2f568ce4737733fa2d445ac14f7a891d6b4923ca7ff79875814",
+      "git_blob_sha1": "65d39aa8a69765333d09c65a43ea20fbc1867888"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Einbau/Schritt_4.png",
+      "bytes": 216485,
+      "sha256": "3b70084c3cbbf4e7e2c44ad710a8ebb3885e6b1b3199fdb53957364a56ac92c7",
+      "git_blob_sha1": "3d184aa49b604bd91e943ccef8d4abaa2500b3da"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Einbau/Schritt_5.png",
+      "bytes": 217029,
+      "sha256": "87aca4dfb3bae2582f766eb1091b3b71a83e11c539eb3f63de1c529508615644",
+      "git_blob_sha1": "00d71375102988bac4a815b6ebd36d0e97c110b5"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Einbau/Seitenansicht.png",
+      "bytes": 115621,
+      "sha256": "06451b008a8dd9d3d76b09dff80ca83fb053b4356c87d7e4acfbdb905700bd66",
+      "git_blob_sha1": "4a00cad9c4d9519c06ac9f9e53f03b785c179395"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Einbau/Tableaufront.png",
+      "bytes": 128004,
+      "sha256": "89092fefd5b843f49d4f25fe13b13dfc68d45f30fbdb7fcc14a90e717524ee8e",
+      "git_blob_sha1": "661206bd72160cb49bfed01e49076053f27c111a"
     },
     {
       "path": "output/elena_cop_v01/Bilder/XE/Explosion.png",
@@ -11947,9 +12061,9 @@
     },
     {
       "path": "output/elena_cop_v01/ELENA_COP_E_Interaktiv.html",
-      "bytes": 1400865,
-      "sha256": "1c683a13bd4ba08e11427093f786e4fa312d26eb5451f2eb3efeb241e45d6be0",
-      "git_blob_sha1": "aa3d4e75869427a362051cf94fe387ed9248b4f1"
+      "bytes": 1425234,
+      "sha256": "4e91ed950611277f436571ad6c1a3b6a82a5bd3e18757389e9ddf1ba6d49b1e5",
+      "git_blob_sha1": "0850c3deaf476dae52ed5462e085c4c342d696eb"
     },
     {
       "path": "output/elena_cop_v01/ELENA_COP_E_Stueckliste.csv",
@@ -11959,15 +12073,21 @@
     },
     {
       "path": "output/elena_cop_v01/ELENA_COP_XE_Interaktiv.html",
-      "bytes": 1400868,
-      "sha256": "6ed20f4bc519f7386d2feb979071508cf8014015f887be95cc4e1f9b84092d3b",
-      "git_blob_sha1": "cc1b466992756647f7c1df101a3e2ea035d4813d"
+      "bytes": 1425237,
+      "sha256": "7ae9e2c19fa661bc6751a778ba1a895d6d5c2e4d5fe27f96ce824a13653b84d0",
+      "git_blob_sha1": "2485114ba0c3ea5ec8d787e2db180b29ce070a1e"
     },
     {
       "path": "output/elena_cop_v01/ELENA_COP_XE_Stueckliste.csv",
       "bytes": 19779,
       "sha256": "97d09ea8ab336bc8955e92149cf70bde6d5d75d84ef4ca422db040e074d7f03a",
       "git_blob_sha1": "f21ed7f1e1cfe8f9c18c6167aca8492e3b31b92c"
+    },
+    {
+      "path": "output/elena_cop_v01/Einbau_Viewer_Pruefung.json",
+      "bytes": 3114,
+      "sha256": "94d14d8b86c4aebfceed9e534f90b76aaea485a86debb30c3a280799f15366d6",
+      "git_blob_sha1": "26b7632b3ce5d573c5f53849bb49b84da323e29e"
     },
     {
       "path": "output/elena_cop_v01/Fertigung/Bestueckungspositionen.csv",
@@ -12193,9 +12313,9 @@
     },
     {
       "path": "output/elena_cop_v01/Paketindex.json",
-      "bytes": 18102,
-      "sha256": "d4294758f5437ef082b9fe14ef62f29ab8cb5af63fd6d4d999d44e3b67de140d",
-      "git_blob_sha1": "59bc78a79460d02b9de742d4a79597f3acd48235"
+      "bytes": 21295,
+      "sha256": "34568f180706181d5d1fe9b33f1e1b68e6203e193095814fbc8d6bc19add0d03",
+      "git_blob_sha1": "69eb36348c630afea5e3b0711e1bc1927fdd6620"
     },
     {
       "path": "output/elena_cop_v01/Viewer_Pruefung.json",
@@ -17533,21 +17653,21 @@
     },
     {
       "path": "site/cop/e/index.html",
-      "bytes": 1400865,
-      "sha256": "1c683a13bd4ba08e11427093f786e4fa312d26eb5451f2eb3efeb241e45d6be0",
-      "git_blob_sha1": "aa3d4e75869427a362051cf94fe387ed9248b4f1"
+      "bytes": 1425234,
+      "sha256": "4e91ed950611277f436571ad6c1a3b6a82a5bd3e18757389e9ddf1ba6d49b1e5",
+      "git_blob_sha1": "0850c3deaf476dae52ed5462e085c4c342d696eb"
     },
     {
       "path": "site/cop/index.html",
-      "bytes": 2155,
-      "sha256": "9332519e65c54ba21d7207d68edb9f2135eebe92833395004eeaffba2cdb132c",
-      "git_blob_sha1": "4c6b56f5baa5417de11472ffebcc6786642312b7"
+      "bytes": 2594,
+      "sha256": "d6de22252d883f5d4e9e40c467b90547177dfb51f39ac9fdb653c99d8aa11504",
+      "git_blob_sha1": "ea382c218b26776af7581100fc845c8f20fc4cad"
     },
     {
       "path": "site/cop/xe/index.html",
-      "bytes": 1400868,
-      "sha256": "6ed20f4bc519f7386d2feb979071508cf8014015f887be95cc4e1f9b84092d3b",
-      "git_blob_sha1": "cc1b466992756647f7c1df101a3e2ea035d4813d"
+      "bytes": 1425237,
+      "sha256": "7ae9e2c19fa661bc6751a778ba1a895d6d5c2e4d5fe27f96ce824a13653b84d0",
+      "git_blob_sha1": "2485114ba0c3ea5ec8d787e2db180b29ce070a1e"
     },
     {
       "path": "site/index.html",
@@ -17677,9 +17797,9 @@
     },
     {
       "path": "tools/build_cop_mechanics_v01.py",
-      "bytes": 5647,
-      "sha256": "2d0d755e7e9d40d353908016c5ad7655befcbe563a29c1387c5228c93536ba48",
-      "git_blob_sha1": "75ededd6f5cd8e30f08c27089733156af24a4122"
+      "bytes": 5846,
+      "sha256": "edc3b92a5d761e6cfad06460611487ce8838f96b94cdd8315e64994b9d5ba22a",
+      "git_blob_sha1": "ba4877e146f05b4f4877d2a3acb0f670201a21ba"
     },
     {
       "path": "tools/build_cop_model_v01.py",
@@ -17862,6 +17982,12 @@
       "git_blob_sha1": "69481b28627c83d1a6ada1102ca0ac804a9973b3"
     },
     {
+      "path": "tools/check_cop_installation_v02.cjs",
+      "bytes": 6636,
+      "sha256": "929b7f1d2c32e127c5a5a8711dd63c52de4f2b97996c27263206fa26140997c2",
+      "git_blob_sha1": "e8b9c0dc84fbb05c756d211ca48298d9e246821c"
+    },
+    {
       "path": "tools/check_cop_pdf_packages_v01.py",
       "bytes": 1606,
       "sha256": "71e3380e9fedcf290d8ee454a609d755fcee07b45fe66b0d17b087f453b0a019",
@@ -17970,6 +18096,12 @@
       "git_blob_sha1": "60ff9955026ebffec89f5342d9d524028dd171cf"
     },
     {
+      "path": "tools/cop_installation_v02.js",
+      "bytes": 24369,
+      "sha256": "93c2f88f4cba5b767f9a0a4bda6da4e05f8895958731e09ca3dc3ec5a3bcbed0",
+      "git_blob_sha1": "72d7b6685842fb5e5424f4199bb19764f6cc4be7"
+    },
+    {
       "path": "tools/cop_planes_v01.py",
       "bytes": 2491,
       "sha256": "c9e50e64cffd291bbc997fb22c53957aeed1a29874d37e86199c92674b7df89a",
@@ -18013,9 +18145,9 @@
     },
     {
       "path": "tools/cop_viewer_v01.html",
-      "bytes": 13649,
-      "sha256": "2fc7905ac2e2ddcdd2e23003831af43458e0b52fb844bee4fe79bc495cf81527",
-      "git_blob_sha1": "59d0de0da5ed3bda781a3d43bc8021ba28286c17"
+      "bytes": 13665,
+      "sha256": "cd32c0217aaea515e815490d28af0e127517ab3de7b0778edf2fd6e9fd76f4f7",
+      "git_blob_sha1": "5cbe671d450c69296ee1781e4fa77e271476bc44"
     },
     {
       "path": "tools/doc_graphics.py",
@@ -18286,6 +18418,12 @@
       "bytes": 1158,
       "sha256": "97d232e71ec7a20ad81bec5476028797ecef5fae26894b7abe99b3eceeaccdfa",
       "git_blob_sha1": "571cb696a697d23e8529e0fd1e86bed6ab3b82af"
+    },
+    {
+      "path": "tools/publish_cop_installation_v02.py",
+      "bytes": 4071,
+      "sha256": "1cc03e8432ae5aa19d34e8043d7277b7eb80d05242f21d77151b85e9e20e085b",
+      "git_blob_sha1": "31d513cb439a9ffbdccc7fac5c323ab86dca3096"
     },
     {
       "path": "tools/qualify_cop_footprints_v01.py",

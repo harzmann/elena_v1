@@ -59,6 +59,51 @@
   "license": "LicenseRef-ELENA-NC-1.0",
   "files": [
     {
+      "file": "Bilder/E/Einbau/Einbau_Interaktiv.png",
+      "bytes": 209122,
+      "sha256": "77f95b08f47f18fa79798831e9e2c7a018bf49af3e3a89dc7d89be9a41b2b529"
+    },
+    {
+      "file": "Bilder/E/Einbau/Einbau_Mobil.png",
+      "bytes": 61143,
+      "sha256": "88a13a6e644c04806413fb393fc78bb218c0de95f807f6042d03be2f4a0cde2d"
+    },
+    {
+      "file": "Bilder/E/Einbau/Schritt_1.png",
+      "bytes": 160128,
+      "sha256": "b01e046bfbbfae37d88db94ed88731142d34df0238dd2e5a79177bc7a1b9a29a"
+    },
+    {
+      "file": "Bilder/E/Einbau/Schritt_2.png",
+      "bytes": 160444,
+      "sha256": "62db86ecd5019ec00b4da87f72cbb85d7f3d38ebe2bda558fecf9fda9c90cb70"
+    },
+    {
+      "file": "Bilder/E/Einbau/Schritt_3.png",
+      "bytes": 209153,
+      "sha256": "1cc541d338fe527996ff7d2077a6fdecc4fe321adbd03883fd86b38e73482de1"
+    },
+    {
+      "file": "Bilder/E/Einbau/Schritt_4.png",
+      "bytes": 216528,
+      "sha256": "1ac8e05feab1ec9160cf1e0f3e423d506c5bde728811fd80f27c6db7a3ecaf47"
+    },
+    {
+      "file": "Bilder/E/Einbau/Schritt_5.png",
+      "bytes": 217270,
+      "sha256": "36d68b4d467ee6e67f63098f6fa900c49fd4589cfee22619c002e0eb42581dd8"
+    },
+    {
+      "file": "Bilder/E/Einbau/Seitenansicht.png",
+      "bytes": 118206,
+      "sha256": "1d8fc6ec7f4bc1f9f232fca3b5698104aec28a15c6a4c58ed3933131fa93ce45"
+    },
+    {
+      "file": "Bilder/E/Einbau/Tableaufront.png",
+      "bytes": 136122,
+      "sha256": "bb607bbca109a6344c7b26a88ea3f9234de78be2df0cd79c74265f91d30c81d8"
+    },
+    {
       "file": "Bilder/E/Explosion.png",
       "bytes": 106065,
       "sha256": "3ce1f9980d617a4b9430394a302f0739f2293874a9d9219a07e7377e07de8ce2"
@@ -112,6 +157,51 @@
       "file": "Bilder/E/Vorn.png",
       "bytes": 54335,
       "sha256": "571d594640937f6ba5d4141c5c7573a9464535451a934ea0bdb439fd5c103cc1"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Einbau_Interaktiv.png",
+      "bytes": 197747,
+      "sha256": "b48b5d3e2ea438b90baab574dacb3fa80201189b01c7ce029f9d50831c988a35"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Einbau_Mobil.png",
+      "bytes": 48912,
+      "sha256": "1a2504a40e4cfaf2acc936f141fdb3600b62d01d51735db311306e5ffc24a66b"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Schritt_1.png",
+      "bytes": 150833,
+      "sha256": "62affbe7e05a2781352ab2a8bd8d2c3811b3a9b2050a1b05fa3ea4fecb1c7575"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Schritt_2.png",
+      "bytes": 148843,
+      "sha256": "f148cd478386f7257dfb382e16f826ae361815b9ffcebc7d8669350fa82c46df"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Schritt_3.png",
+      "bytes": 197777,
+      "sha256": "d14012466891f2f568ce4737733fa2d445ac14f7a891d6b4923ca7ff79875814"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Schritt_4.png",
+      "bytes": 216485,
+      "sha256": "3b70084c3cbbf4e7e2c44ad710a8ebb3885e6b1b3199fdb53957364a56ac92c7"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Schritt_5.png",
+      "bytes": 217029,
+      "sha256": "87aca4dfb3bae2582f766eb1091b3b71a83e11c539eb3f63de1c529508615644"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Seitenansicht.png",
+      "bytes": 115621,
+      "sha256": "06451b008a8dd9d3d76b09dff80ca83fb053b4356c87d7e4acfbdb905700bd66"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Tableaufront.png",
+      "bytes": 128004,
+      "sha256": "89092fefd5b843f49d4f25fe13b13dfc68d45f30fbdb7fcc14a90e717524ee8e"
     },
     {
       "file": "Bilder/XE/Explosion.png",
@@ -349,9 +439,14 @@
       "sha256": "d39898a23b4bf52ed9b7cef31c141e0f6b0f4a26644d458446a7f518169970ce"
     },
     {
+      "file": "Einbau_Viewer_Pruefung.json",
+      "bytes": 3114,
+      "sha256": "94d14d8b86c4aebfceed9e534f90b76aaea485a86debb30c3a280799f15366d6"
+    },
+    {
       "file": "ELENA_COP_E_Interaktiv.html",
-      "bytes": 1401962,
-      "sha256": "1653b3d99d4458326aecea7cfbb29f5cfa9ffe013953938afd894d9ca0cb844a"
+      "bytes": 1426496,
+      "sha256": "cd5593a339bba826035ccbf6b103cccd1675c985ec32e2369f29534d05ce83d0"
     },
     {
       "file": "ELENA_COP_E_Stueckliste.csv",
@@ -360,8 +455,8 @@
     },
     {
       "file": "ELENA_COP_XE_Interaktiv.html",
-      "bytes": 1401965,
-      "sha256": "1de0aabf348b7497e6ce0d3ebe0318e04d8b85125a04a2900bb12d4ce609f56d"
+      "bytes": 1426499,
+      "sha256": "a7fc303d7b11bf68b9cbb1dd434d14b62278aaf4652cdb0a0eaae3f5cdcb458f"
     },
     {
       "file": "ELENA_COP_XE_Stueckliste.csv",

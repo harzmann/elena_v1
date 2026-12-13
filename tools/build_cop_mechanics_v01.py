@@ -25,6 +25,8 @@ for v in ['E','XE']:
  master('COP_'+v+'_Fronttraeger_65x130',65,130,geometry['carrier'][v+'_holes']);master('COP_'+v+'_Rueckdeckel_Druck',65,130,[],label='COP-'+v)
  model={'variant':v,'name':'ELENA COP-'+v,'reference':'Einbauziel: 2N '+('919640E' if v=='E' else '919640XE'),'geometry':geometry}
  template=(R/'tools/cop_viewer_v01.html').read_text(encoding='utf-8-sig');template=template.replace('/*MODEL*/','const MODEL='+json.dumps(model,ensure_ascii=False)+';const PARTS='+json.dumps(parts,ensure_ascii=False)+';const LOGO="data:image/png;base64,'+logo+'";')
+ # Installation is a separately labelled design target; it does not change the V01 CAD.
+ template=template.replace('/*INSTALLATION*/',(R/'tools/cop_installation_v02.js').read_text(encoding='utf-8'))
  for n in ['three.min.js','OrbitControls.js']:template=template.replace('<!--'+n+'-->','<script>'+(R/'output/elena_v02/Interaktiv/assets'/n).read_text(encoding='utf-8')+'</script>')
  lic=R/'LICENSES/ThreeJS_MIT.txt'
  if not lic.exists():lic=Path(r'C:\Users\harzmann.EH-SYSTEMHAUS\Documents\GitHub\elena_v1\LICENSES/ThreeJS_MIT.txt')
