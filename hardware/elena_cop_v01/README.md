@@ -8,7 +8,7 @@ Die öffentlichen Herstellermaße bilden die Konstruktionsgrundlage. **Eine best
 
 ## Interaktive Einbauansicht
 
-Die vorhandenen Offline-Viewer enthalten jetzt die Schaltfläche **Einbau** mit fünf Montageschritten, Tableau-Transparenz, Teilansicht, Maßen und LED-Lichtleitern. [Bedienung, Maßgrundlage und aktueller Umsetzungsstand](EINBAU_INTERAKTIV.md). Die neue Einbauansicht zeigt das Ziel V02 mit PCB-Audio; die Explosion, nativen CAD-Dateien und bisherigen PDFs dokumentieren weiterhin V01.
+Die vorhandenen Offline-Viewer enthalten jetzt die Schaltfläche **Einbau** mit fünf Montageschritten, Tableau-Transparenz, Teilansicht, Maßen und LED-Lichtleitern. [Bedienung, Maßgrundlage und aktueller Umsetzungsstand](EINBAU_INTERAKTIV.md). Explosion und Einbau zeigen denselben Aufbau V02 mit PCB-Audio; der Modulbauraum ist geometrisch auf 65 × 130 × 24 mm geprüft. Notruftaster und Notbeleuchtung sind abgesetzt bei Etagen- und Türtastern dargestellt. Die nativen CAD-Dateien und bisherigen PDFs dokumentieren weiterhin V01.
 
 ## Varianten und Mechanik
 

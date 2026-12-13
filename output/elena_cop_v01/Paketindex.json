@@ -59,49 +59,89 @@
   "license": "LicenseRef-ELENA-NC-1.0",
   "files": [
     {
+      "file": "Bauhoehen_Pruefung_V02.json",
+      "bytes": 1286,
+      "sha256": "c1f77a72ef6c98cbef70d7284585c179266508816fed12063bd2b9d99fe0921d"
+    },
+    {
+      "file": "Bilder/E/Einbau/Bedienfeld_Hinten.png",
+      "bytes": 170056,
+      "sha256": "39d8a6b79dd127d744f26011b5b1c872ac46dc490e9e053fc9394fe1eed48174"
+    },
+    {
+      "file": "Bilder/E/Einbau/Bedienfeld_Notlicht_Aus.png",
+      "bytes": 164619,
+      "sha256": "11f5671ee9407ac065e73c8ac1b5400bdc0d5ee8e7f4992c30da29e656971667"
+    },
+    {
+      "file": "Bilder/E/Einbau/Bedienfeld_Vorn.png",
+      "bytes": 164572,
+      "sha256": "a3733b256d4fb48925aca2c42362ad204524ed9f77766e3426046d61affe2311"
+    },
+    {
       "file": "Bilder/E/Einbau/Einbau_Interaktiv.png",
-      "bytes": 209122,
-      "sha256": "77f95b08f47f18fa79798831e9e2c7a018bf49af3e3a89dc7d89be9a41b2b529"
+      "bytes": 196657,
+      "sha256": "fba82c6b6b2e027f6e03b1486c9737040b4af17d0aa95ceeac00bd21edee1de3"
     },
     {
       "file": "Bilder/E/Einbau/Einbau_Mobil.png",
-      "bytes": 61143,
-      "sha256": "88a13a6e644c04806413fb393fc78bb218c0de95f807f6042d03be2f4a0cde2d"
+      "bytes": 58315,
+      "sha256": "b4b5e7628fa07b2d9cbede37e4988c968f923c7f3af8e1c63b2ea9c842768e65"
+    },
+    {
+      "file": "Bilder/E/Einbau/Explosion_V02.png",
+      "bytes": 139924,
+      "sha256": "824e351b7ab6434d40614762d2034d4a7c41310c5764523e40a278504230f310"
+    },
+    {
+      "file": "Bilder/E/Einbau/Gesamteinbau_Vorn.png",
+      "bytes": 166083,
+      "sha256": "df3b8d31e7164b40c63eb2ecf7ccf2cfd592e6f23e6788085c3d680e0eb34edd"
+    },
+    {
+      "file": "Bilder/E/Einbau/Modul_Bauhoehe_V02.png",
+      "bytes": 79397,
+      "sha256": "4e2caf3c22a77b342675cc8621b2312a4952e1bb63e6b0c69629f0c3aa3b1b46"
+    },
+    {
+      "file": "Bilder/E/Einbau/Modul_Zusammengebaut_V02.png",
+      "bytes": 150570,
+      "sha256": "0f22a91693680de22015d3228f8f536512520f3935354601dbca5e3e64c8df77"
     },
     {
       "file": "Bilder/E/Einbau/Schritt_1.png",
-      "bytes": 160128,
-      "sha256": "b01e046bfbbfae37d88db94ed88731142d34df0238dd2e5a79177bc7a1b9a29a"
+      "bytes": 177070,
+      "sha256": "39efe3d7f22462e6cb4da4c01ca702e6e69f634c63315bdc75ee91bc49156fe9"
     },
     {
       "file": "Bilder/E/Einbau/Schritt_2.png",
-      "bytes": 160444,
-      "sha256": "62db86ecd5019ec00b4da87f72cbb85d7f3d38ebe2bda558fecf9fda9c90cb70"
+      "bytes": 176361,
+      "sha256": "5ee1d0c51cb35e2c3ca2b7efcb100a4894aeb26122df716ae384aa2d2de493b6"
     },
     {
       "file": "Bilder/E/Einbau/Schritt_3.png",
-      "bytes": 209153,
-      "sha256": "1cc541d338fe527996ff7d2077a6fdecc4fe321adbd03883fd86b38e73482de1"
+      "bytes": 193412,
+      "sha256": "88e42e587fdb7a72ced2bcd398820ad607a78b37308c8610d481ab828355f70c"
     },
     {
       "file": "Bilder/E/Einbau/Schritt_4.png",
-      "bytes": 216528,
-      "sha256": "1ac8e05feab1ec9160cf1e0f3e423d506c5bde728811fd80f27c6db7a3ecaf47"
+      "bytes": 220509,
+      "sha256": "c48e0d37ebbc0fd8f0e89aaa5dbf83fbf1e498c10c4196db46eae40a832b7401"
     },
     {
       "file": "Bilder/E/Einbau/Schritt_5.png",
-      "bytes": 217270,
-      "sha256": "36d68b4d467ee6e67f63098f6fa900c49fd4589cfee22619c002e0eb42581dd8"
+      "bytes": 217873,
+      "sha256": "14876c3f59d1cbde7dabc871b722ffdc28f8c908029aa9415cf6d2305c66358c"
     },
     {
       "file": "Bilder/E/Einbau/Seitenansicht.png",
-      "bytes": 118206,
-      "sha256": "1d8fc6ec7f4bc1f9f232fca3b5698104aec28a15c6a4c58ed3933131fa93ce45"
+      "bytes": 129902,
+      "sha256": "4f49ed15674c485dda1e83f070b9ae75d1e30c1be915f2c129dd904b2837726b"
     },
     {
       "file": "Bilder/E/Einbau/Tableaufront.png",
-      "bytes": 136122,
-      "sha256": "bb607bbca109a6344c7b26a88ea3f9234de78be2df0cd79c74265f91d30c81d8"
+      "bytes": 166095,
+      "sha256": "cc414a0700ca6dcb1f5d785a1ddea0b19384cd865fbf667a49b4707c9711c412"
     },
     {
       "file": "Bilder/E/Explosion.png",
@@ -159,49 +199,84 @@
       "sha256": "571d594640937f6ba5d4141c5c7573a9464535451a934ea0bdb439fd5c103cc1"
     },
     {
+      "file": "Bilder/XE/Einbau/Bedienfeld_Hinten.png",
+      "bytes": 176123,
+      "sha256": "e063d2fb159a403d00f2b8d4c79d6090516bf8cf8163bb1b5706427507f1848a"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Bedienfeld_Notlicht_Aus.png",
+      "bytes": 135695,
+      "sha256": "6e64290460feec7494ecb1afa5392a730b79b93b249ccee9f76af6e8f9ad0ee1"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Bedienfeld_Vorn.png",
+      "bytes": 135593,
+      "sha256": "073284eead96686a48532d384e66d602d0e5df1d3554baa2171903b73df0b0c8"
+    },
+    {
       "file": "Bilder/XE/Einbau/Einbau_Interaktiv.png",
-      "bytes": 197747,
-      "sha256": "b48b5d3e2ea438b90baab574dacb3fa80201189b01c7ce029f9d50831c988a35"
+      "bytes": 194755,
+      "sha256": "f829223b4b747179cac82130bdc8fb8965f761dd082db439692e18de105fcbdd"
     },
     {
       "file": "Bilder/XE/Einbau/Einbau_Mobil.png",
-      "bytes": 48912,
-      "sha256": "1a2504a40e4cfaf2acc936f141fdb3600b62d01d51735db311306e5ffc24a66b"
+      "bytes": 49182,
+      "sha256": "0bf1183f18b5d35a0d5e7175b11e350815336c10fe8035be28df044988fb921b"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Explosion_V02.png",
+      "bytes": 133864,
+      "sha256": "678727fbe3eae22d5da415dda90d891d6b5797131130408638e468b8ab233d79"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Gesamteinbau_Vorn.png",
+      "bytes": 154808,
+      "sha256": "16a9fd9f808c488cba467c6ffa618a4a26b6ef045008a8d1b48ca90afe417bd1"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Modul_Bauhoehe_V02.png",
+      "bytes": 76577,
+      "sha256": "5579352603baf7da466b46178b116dccfe34ffbc5db35abdd4b8b17f5ad192fa"
+    },
+    {
+      "file": "Bilder/XE/Einbau/Modul_Zusammengebaut_V02.png",
+      "bytes": 145424,
+      "sha256": "30cf84055e1da977da34f9eae20657c56c06065e55a6eb658c48219b24510f13"
     },
     {
       "file": "Bilder/XE/Einbau/Schritt_1.png",
-      "bytes": 150833,
-      "sha256": "62affbe7e05a2781352ab2a8bd8d2c3811b3a9b2050a1b05fa3ea4fecb1c7575"
+      "bytes": 171975,
+      "sha256": "266ec881cca3fab4b5fd0bd6026c60f2fc86c1090e826547d33367709319cda6"
     },
     {
       "file": "Bilder/XE/Einbau/Schritt_2.png",
-      "bytes": 148843,
-      "sha256": "f148cd478386f7257dfb382e16f826ae361815b9ffcebc7d8669350fa82c46df"
+      "bytes": 171366,
+      "sha256": "2ab6c0b39d4adecd97a4e3ee0a0ad30d581c163af192fc52e081c1a79565101c"
     },
     {
       "file": "Bilder/XE/Einbau/Schritt_3.png",
-      "bytes": 197777,
-      "sha256": "d14012466891f2f568ce4737733fa2d445ac14f7a891d6b4923ca7ff79875814"
+      "bytes": 196543,
+      "sha256": "620a49cf2dddd16231af1d46a9896bc0ae971932c48186040ce9a9dc22a52e91"
     },
     {
       "file": "Bilder/XE/Einbau/Schritt_4.png",
-      "bytes": 216485,
-      "sha256": "3b70084c3cbbf4e7e2c44ad710a8ebb3885e6b1b3199fdb53957364a56ac92c7"
+      "bytes": 238768,
+      "sha256": "aaf7f00df0e07e9bb9b52a5b37deec1bb4d03554685d2a3a4cfc86d8a61a6fbf"
     },
     {
       "file": "Bilder/XE/Einbau/Schritt_5.png",
-      "bytes": 217029,
-      "sha256": "87aca4dfb3bae2582f766eb1091b3b71a83e11c539eb3f63de1c529508615644"
+      "bytes": 235460,
+      "sha256": "21314366b0dffc260a838c7a31b5e475506940187e4e75ade1c940270c86144c"
     },
     {
       "file": "Bilder/XE/Einbau/Seitenansicht.png",
-      "bytes": 115621,
-      "sha256": "06451b008a8dd9d3d76b09dff80ca83fb053b4356c87d7e4acfbdb905700bd66"
+      "bytes": 127708,
+      "sha256": "1c3419135da4913b1c3a5c006ed9cd3353f04d639dd49bdec93b03905465354c"
     },
     {
       "file": "Bilder/XE/Einbau/Tableaufront.png",
-      "bytes": 128004,
-      "sha256": "89092fefd5b843f49d4f25fe13b13dfc68d45f30fbdb7fcc14a90e717524ee8e"
+      "bytes": 154816,
+      "sha256": "4ea7e73a378db263efcbab36d0c4071add9ea39121a2287181090f6f8086c058"
     },
     {
       "file": "Bilder/XE/Explosion.png",
@@ -440,13 +515,13 @@
     },
     {
       "file": "Einbau_Viewer_Pruefung.json",
-      "bytes": 3114,
-      "sha256": "94d14d8b86c4aebfceed9e534f90b76aaea485a86debb30c3a280799f15366d6"
+      "bytes": 5696,
+      "sha256": "0ef32bc8567f4e861720b5aeed73b07f7140ed3305d084dc8c52aabcc98b57ab"
     },
     {
       "file": "ELENA_COP_E_Interaktiv.html",
-      "bytes": 1426496,
-      "sha256": "cd5593a339bba826035ccbf6b103cccd1675c985ec32e2369f29534d05ce83d0"
+      "bytes": 1438058,
+      "sha256": "cdff101faecd9733bb10c6880bcbb6d1c25af18ed858772349630c79a48f3f0c"
     },
     {
       "file": "ELENA_COP_E_Stueckliste.csv",
@@ -455,8 +530,8 @@
     },
     {
       "file": "ELENA_COP_XE_Interaktiv.html",
-      "bytes": 1426499,
-      "sha256": "a7fc303d7b11bf68b9cbb1dd434d14b62278aaf4652cdb0a0eaae3f5cdcb458f"
+      "bytes": 1438061,
+      "sha256": "27ea2df99702b103634b5529044b04f71ec27e57aae9d214c294e8dedca9ac47"
     },
     {
       "file": "ELENA_COP_XE_Stueckliste.csv",

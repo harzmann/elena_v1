@@ -13,6 +13,37 @@
       "section": true,
       "dimensions": true,
       "componentSelection": true,
+      "remoteAlarmAndLight": true,
+      "remoteContactAndSupplyLeads": true,
+      "remoteComponentSelection": true,
+      "focusViews": true,
+      "notlichtSimulation": true,
+      "sharedAssemblyModel": true,
+      "moduleBounds": {
+        "units": "mm",
+        "size": [
+          65,
+          130,
+          24
+        ],
+        "min": [
+          0,
+          0,
+          0
+        ],
+        "max": [
+          65,
+          130,
+          24
+        ],
+        "target": [
+          65,
+          130,
+          24
+        ],
+        "withinEnvelope": true,
+        "source": "Geometric target model; no prototype measurement; external controls, light pipes, cables, print graphics and XE audio excluded"
+      },
       "optionalLightPipesWithPopulatedLEDs": true,
       "liveGapWarning": true,
       "keyboard": true,
@@ -64,6 +95,26 @@
           ]
         ],
         "audioPositionsIllustrative": false,
+        "remoteControls": {
+          "illustrative": true,
+          "panel": {
+            "left": 130,
+            "top": -20,
+            "width": 90,
+            "height": 282
+          },
+          "alarm": [
+            196,
+            229
+          ],
+          "light": [
+            175,
+            0
+          ],
+          "alarmConnection": "J750/1 GND; J750/2 ALARM1 (potentialfrei)",
+          "lightConnection": "J850/1 LIGHT_12V; J850/2 GND (12 V / max. 3 W vorläufig)",
+          "floorDoorController": "vorhandene Aufzugsteuerung"
+        },
         "pcbFront": 13.6,
         "pcbThickness": 1.2,
         "depth": 24,
@@ -84,6 +135,37 @@
       "section": true,
       "dimensions": true,
       "componentSelection": true,
+      "remoteAlarmAndLight": true,
+      "remoteContactAndSupplyLeads": true,
+      "remoteComponentSelection": true,
+      "focusViews": true,
+      "notlichtSimulation": true,
+      "sharedAssemblyModel": true,
+      "moduleBounds": {
+        "units": "mm",
+        "size": [
+          65,
+          130,
+          24
+        ],
+        "min": [
+          0,
+          0,
+          0
+        ],
+        "max": [
+          65,
+          130,
+          24
+        ],
+        "target": [
+          65,
+          130,
+          24
+        ],
+        "withinEnvelope": true,
+        "source": "Geometric target model; no prototype measurement; external controls, light pipes, cables, print graphics and XE audio excluded"
+      },
       "optionalLightPipesWithPopulatedLEDs": true,
       "liveGapWarning": true,
       "keyboard": true,
@@ -135,6 +217,26 @@
           ]
         ],
         "audioPositionsIllustrative": true,
+        "remoteControls": {
+          "illustrative": true,
+          "panel": {
+            "left": 210,
+            "top": -20,
+            "width": 90,
+            "height": 282
+          },
+          "alarm": [
+            276,
+            229
+          ],
+          "light": [
+            255,
+            0
+          ],
+          "alarmConnection": "J750/1 GND; J750/2 ALARM1 (potentialfrei)",
+          "lightConnection": "J850/1 LIGHT_12V; J850/2 GND (12 V / max. 3 W vorläufig)",
+          "floorDoorController": "vorhandene Aufzugsteuerung"
+        },
         "pcbFront": 13.6,
         "pcbThickness": 1.2,
         "depth": 24,
