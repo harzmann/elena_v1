@@ -31,6 +31,8 @@ Die neue Sprechstelle verwendet BOPLA 78010505.S2 mit physischem Notruftaster un
 
 [**COP-E: vollständige A3-Unterlagen**](output/elena_cop_v01/PDF/ELENA_COP_E_Gesamt_A3_V01.pdf) · [**COP-XE: vollständige A3-Unterlagen**](output/elena_cop_v01/PDF/ELENA_COP_XE_Gesamt_A3_V01.pdf) · [Einzel-PDFs / druckbare Explosionen](output/elena_cop_v01/PDF/)
 
+**Online-Status vom13.12.2026:** Zwei GitHub-Pages-Veröffentlichungen wurden beim Synchronisieren mit einem Timeout beendet. Bis zur erfolgreichen Freischaltung bitte die Offline-Dateien verwenden. [Veröffentlichungsprotokoll](https://github.com/harzmann/elena_v1/actions/runs/49154189856).
+
 [Offline-Viewer COP-E](output/elena_cop_v01/ELENA_COP_E_Interaktiv.html) · [Offline-Viewer COP-XE](output/elena_cop_v01/ELENA_COP_XE_Interaktiv.html)
 
 Für die Offline-Nutzung die HTML-Datei über „Download raw file“ herunterladen und lokal im Browser öffnen. Sämtliche Ressourcen sind enthalten; die Offline-Version benötigt GitHub Pages nicht.
