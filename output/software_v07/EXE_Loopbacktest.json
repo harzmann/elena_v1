@@ -1,0 +1,26 @@
+{
+  "status": {
+    "running": false,
+    "phase": "GESTOPPT",
+    "talk": false,
+    "station": 1,
+    "digits": "",
+    "telegrams": 0,
+    "acks": 0,
+    "rtp_lost": 0,
+    "rtp_late": 0,
+    "audio_xruns": 0
+  },
+  "events": [
+    {
+      "time": "2026-12-12T01:14:54.967+00:00",
+      "event": "started",
+      "bind": "127.0.0.1",
+      "sip": 58927,
+      "rtp": 58928,
+      "allowed": "127.0.0.1",
+      "audio": false
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,17 @@
+{
+  "standalone_html": true,
+  "network_requests": [],
+  "component_counts": {
+    "Z": 191,
+    "I": 277,
+    "M": 50
+  },
+  "desktop": "1600x1000",
+  "mobile": "390x900",
+  "explosion": true,
+  "transparency": true,
+  "camera": true,
+  "keyboard": true,
+  "no_horizontal_overflow": true,
+  "js_errors": []
+}

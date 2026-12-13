@@ -1,0 +1,184 @@
+{
+  "version": "0.6",
+  "date": "2026-12-12",
+  "status": "WLAN-Warenkorb geprüft; Simulator undFirmware noch nicht implementiert",
+  "positions": 4,
+  "order_units": 5,
+  "goods_eur": "61.55",
+  "items": [
+    {
+      "asin": "B0HQ6Q983G",
+      "qty": 2,
+      "price": "19.99",
+      "name": "Ulegqin ESP32-S3 N16R8 + 44-Pin-Schraubklemmen-Breakout, Zweierset",
+      "use": "4 Controller und 4 passende Breakouts: 3 im Aufbau, je 1 Reserve",
+      "stock": "Nur noch 3 Packungen; Lieferung 15.12.",
+      "url": "https://www.amazon.de/dp/B0HQ6Q983G"
+    },
+    {
+      "asin": "B0CH2TYXCZ",
+      "qty": 1,
+      "price": "7.59",
+      "name": "ARCELI INMP441, Dreierpack",
+      "use": "2 I2S-Mikrofone + 1 Reserve",
+      "stock": "Auf Lager; Lieferung 14.12.",
+      "url": "https://www.amazon.de/dp/B0CH2TYXCZ"
+    },
+    {
+      "asin": "B0H5BY33B8",
+      "qty": 1,
+      "price": "6.99",
+      "name": "Ulegqin MAX98357A, Zweierpack",
+      "use": "2 I2S-Verstärker für die vorhandenen Lautsprecher",
+      "stock": "Auf Lager; Lieferung 14.12.",
+      "url": "https://www.amazon.de/dp/B0H5BY33B8"
+    },
+    {
+      "asin": "B08YD61LFZ",
+      "qty": 1,
+      "price": "6.99",
+      "name": "MCP23017 16-Kanal-I2C-Breakout",
+      "use": "1 kleines Modul auf vorhandenem Experimentierboard: 8 Taster + 8 LEDs",
+      "stock": "Auf Lager; Lieferung 14.12.",
+      "url": "https://www.amazon.de/dp/B08YD61LFZ"
+    }
+  ],
+  "central_gpio": [
+    [
+      "OLED SCK",
+      12,
+      "OLED Pico-Steckkontakt14 / CLK"
+    ],
+    [
+      "OLED MOSI",
+      11,
+      "OLED Kontakt15 / DIN"
+    ],
+    [
+      "OLED CS",
+      4,
+      "Pico-Kontakt12; 10k Pull-up nach3,3V"
+    ],
+    [
+      "OLED D/C",
+      5,
+      "Pico-Kontakt11"
+    ],
+    [
+      "OLED Reset",
+      6,
+      "Pico-Kontakt16"
+    ],
+    [
+      "SD SCK",
+      14,
+      "SCK / CLK des vorhandenen5-V-SD-Moduls"
+    ],
+    [
+      "SD MOSI",
+      15,
+      "MOSI / DI"
+    ],
+    [
+      "SD MISO",
+      16,
+      "MISO / DO; eigener SPI3 wegen möglicher Modul-Pufferung"
+    ],
+    [
+      "SD CS",
+      17,
+      "CS; 10k Pull-up nach3,3V"
+    ],
+    [
+      "I2C SDA",
+      7,
+      "DS3231 + MCP23017"
+    ],
+    [
+      "I2C SCL",
+      8,
+      "DS3231 + MCP23017"
+    ],
+    [
+      "OLED KEY0, optional",
+      18,
+      "Pico-Kontakt20; Eingang mit Pull-up"
+    ],
+    [
+      "OLED KEY1, optional",
+      21,
+      "Pico-Kontakt22; Eingang mit Pull-up"
+    ]
+  ],
+  "station_gpio": [
+    [
+      "I2S BCLK",
+      4,
+      "INMP441 SCK und MAX98357A BCLK"
+    ],
+    [
+      "I2S WS / LRCLK",
+      5,
+      "INMP441 WS und MAX98357A LRC"
+    ],
+    [
+      "Audio TX",
+      6,
+      "MAX98357A DIN"
+    ],
+    [
+      "Audio RX",
+      18,
+      "INMP441 SD"
+    ],
+    [
+      "Verstärkerfreigabe",
+      15,
+      "1k in Reihe an SD, SD zusätzlich1k nachGND; Pegel prüfen"
+    ],
+    [
+      "Ruftaster",
+      16,
+      "Taster nachGND; 10k Pull-up nach3,3V; optional100nF nachGND"
+    ],
+    [
+      "LED gelb",
+      17,
+      "über1k zur Anode, Kathode nachGND"
+    ],
+    [
+      "LED grün",
+      21,
+      "über1k zur Anode, Kathode nachGND"
+    ]
+  ],
+  "io": {
+    "chip": "MCP23017",
+    "address": "0x20",
+    "inputs": "GPA0..6 + GPB0",
+    "outputs": "GPA7 + GPB1..7",
+    "voltage": 3.3,
+    "iodira": "0x7F",
+    "iodirb": "0x01"
+  },
+  "network": "2.4GHz WLAN; PC im selben IP-Netz; SIP direkt",
+  "p100": "DTMF imRTP-Audiopfad; PC-Simulator geplant",
+  "sources": [
+    [
+      "EspressifSIP-Beispiel undP2P",
+      "https://components.espressif.com/components/espressif/adf_examples/examples/sip_cli"
+    ],
+    [
+      "MicroSIP direktIP-zu-IP",
+      "https://www.microsip.org/faq"
+    ],
+    [
+      "2N P100-Beschreibung",
+      "https://www.2n.com/pl-PL/faqs/Functionality-of-the-P100-Protocol-in-2N-Lift-Products-kA05x000000XjzICAS"
+    ],
+    [
+      "Asterisk: SIP/RTP durchNAT",
+      "https://docs.asterisk.org/Configuration/Channel-Drivers/SIP/Configuring-res_pjsip/Configuring-res_pjsip-to-work-through-NAT/"
+    ]
+  ]
+}

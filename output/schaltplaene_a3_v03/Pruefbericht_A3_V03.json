@@ -1,0 +1,952 @@
+{
+  "version": "V03 A3",
+  "date": "2026-12-13",
+  "copyright": "© 2026 Jörg Harzmann",
+  "electrical_change": false,
+  "source_erc_errors": 0,
+  "source_erc_warnings": 0,
+  "boards": [
+    {
+      "board": "Z",
+      "title": "Zentrale",
+      "pdf": "Zentrale_A3_V03.pdf",
+      "pages": 8,
+      "parts": 192,
+      "pins": 683,
+      "source_sha256": "07d5457ab22fd41510594b0dbe63246293b92236dccadad067ea37da3e45307e",
+      "pdf_sha256": "dff7e8108310ad6cafdf893ad3b3c5e281a59c8c4930d64dc59fc3d3d57ce297",
+      "all_groups_once": true,
+      "page_details": [
+        {
+          "page": 1,
+          "title": "Versorgung und Schutz",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.2181,
+          "groups": [
+            "Z_00",
+            "Z_01",
+            "Z_02"
+          ],
+          "placement_mm": {
+            "Z_00": [
+              0.0,
+              0.0,
+              310.6150220615091,
+              113.20883838599553
+            ],
+            "Z_01": [
+              0.0,
+              117.20883838599553,
+              140.8333398262039,
+              138.78919498156762
+            ],
+            "Z_02": [
+              144.8333398262039,
+              117.20883838599553,
+              173.61043553054338,
+              113.20893018448258
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "title": "ESP32, Ethernet, microSD und RTC",
+          "orientation": "P",
+          "width_mm": 297,
+          "height_mm": 420,
+          "scale": 1.1365,
+          "groups": [
+            "Z_06",
+            "Z_07",
+            "Z_08",
+            "Z_09"
+          ],
+          "placement_mm": {
+            "Z_06": [
+              0.0,
+              0.0,
+              132.41824634220688,
+              378.9988491907717
+            ],
+            "Z_07": [
+              136.41824634220688,
+              0.0,
+              91.85161582604059,
+              146.00906903855508
+            ],
+            "Z_08": [
+              136.41824634220688,
+              150.00906903855508,
+              137.8072383765132,
+              84.23943505510695
+            ],
+            "Z_09": [
+              136.41824634220688,
+              238.24850409366204,
+              102.24646466355777,
+              109.63994575571272
+            ]
+          }
+        },
+        {
+          "page": 3,
+          "title": "Erweiterungen, USB-C und Reset",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.0556,
+          "groups": [
+            "Z_03",
+            "Z_04",
+            "Z_05"
+          ],
+          "placement_mm": {
+            "Z_03": [
+              0.0,
+              0.0,
+              150.01381748020654,
+              78.94954326476903
+            ],
+            "Z_04": [
+              0.0,
+              82.94954326476903,
+              204.80037049055105,
+              141.52612249434
+            ],
+            "Z_05": [
+              208.80037049055105,
+              0.0,
+              191.18825876384977,
+              118.30357887595898
+            ]
+          }
+        },
+        {
+          "page": 4,
+          "title": "SPI-Steuerung und SPE-Anschluesse",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.0915,
+          "groups": [
+            "Z_10",
+            "Z_11",
+            "Z_13"
+          ],
+          "placement_mm": {
+            "Z_10": [
+              0.0,
+              0.0,
+              118.38927668303258,
+              171.77969986777634
+            ],
+            "Z_11": [
+              122.38927668303258,
+              0.0,
+              162.57611969130122,
+              255.99784427526401
+            ],
+            "Z_13": [
+              288.9653963743338,
+              0.0,
+              99.79105902150279,
+              229.93901467620276
+            ]
+          }
+        },
+        {
+          "page": 5,
+          "title": "SPE-Versorgung und PSE-Leistungsteil",
+          "orientation": "P",
+          "width_mm": 297,
+          "height_mm": 420,
+          "scale": 0.9469,
+          "groups": [
+            "Z_12",
+            "Z_14"
+          ],
+          "placement_mm": {
+            "Z_12": [
+              0.0,
+              0.0,
+              121.61957460852457,
+              354.0432682210452
+            ],
+            "Z_14": [
+              125.61957460852457,
+              0.0,
+              151.37029620870953,
+              257.3439510813728
+            ]
+          }
+        },
+        {
+          "page": 6,
+          "title": "SPE-Port 1 und 2: Datenuebertrager",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.3499,
+          "groups": [
+            "Z_15",
+            "Z_17"
+          ],
+          "placement_mm": {
+            "Z_15": [
+              0.0,
+              0.0,
+              233.5404952240642,
+              117.35639919806272
+            ],
+            "Z_17": [
+              0.0,
+              121.35639919806272,
+              233.54052429087466,
+              117.3573874696158
+            ]
+          }
+        },
+        {
+          "page": 7,
+          "title": "SPE-Port 1: Snubber und SCCP",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.1464,
+          "groups": [
+            "Z_16"
+          ],
+          "placement_mm": {
+            "Z_16": [
+              0.0,
+              0.0,
+              399.98797638766933,
+              250.0612632319145
+            ]
+          }
+        },
+        {
+          "page": 8,
+          "title": "SPE-Port 2: Snubber und SCCP",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.1464,
+          "groups": [
+            "Z_18"
+          ],
+          "placement_mm": {
+            "Z_18": [
+              0.0,
+              0.0,
+              399.98798872938374,
+              250.0611398147698
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "board": "S",
+      "title": "Sprechstelle",
+      "pdf": "Sprechstelle_A3_V03.pdf",
+      "pages": 5,
+      "parts": 114,
+      "pins": 386,
+      "source_sha256": "56d0623f08073fd399c3b5a1a5f36058d4e659b87d3912ac6e58ca69830acfa5",
+      "pdf_sha256": "e20f7220841e80b351393ca5d8bd037076ce97dea3e0092145119bf8e84d018b",
+      "all_groups_once": true,
+      "page_details": [
+        {
+          "page": 1,
+          "title": "Gleichrichter, PoDL und isolierte Versorgung",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.0989,
+          "groups": [
+            "S_10"
+          ],
+          "placement_mm": {
+            "S_10": [
+              0.0,
+              0.0,
+              399.98233374342783,
+              213.99060484084293
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "title": "ESP32, USB-C und Reset",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.2133,
+          "groups": [
+            "S_01",
+            "S_02",
+            "S_03"
+          ],
+          "placement_mm": {
+            "S_01": [
+              0.0,
+              0.0,
+              235.39882259707906,
+              161.32641900148244
+            ],
+            "S_02": [
+              0.0,
+              165.32641900148244,
+              125.40458805711944,
+              75.18373364490454
+            ],
+            "S_03": [
+              239.39882259707906,
+              0.0,
+              160.58909498945928,
+              188.01835826566452
+            ]
+          }
+        },
+        {
+          "page": 3,
+          "title": "ADIN1110 und analoge Versorgung",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.1909,
+          "groups": [
+            "S_04",
+            "S_05"
+          ],
+          "placement_mm": {
+            "S_04": [
+              0.0,
+              0.0,
+              172.74079064689582,
+              223.6917142450902
+            ],
+            "S_05": [
+              176.74079064689582,
+              0.0,
+              152.96115775130696,
+              255.99587378359274
+            ]
+          }
+        },
+        {
+          "page": 4,
+          "title": "Mikrofon, Lautsprecher und Notruftaster",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.1932,
+          "groups": [
+            "S_06",
+            "S_07",
+            "S_08"
+          ],
+          "placement_mm": {
+            "S_06": [
+              0.0,
+              0.0,
+              95.68642728071664,
+              112.27325966321861
+            ],
+            "S_08": [
+              0.0,
+              116.27325966321861,
+              183.06673072968607,
+              139.7174703902751
+            ],
+            "S_07": [
+              187.06673072968607,
+              0.0,
+              146.82145157465013,
+              147.1035042896122
+            ]
+          }
+        },
+        {
+          "page": 5,
+          "title": "SPE-Anschluss und MDI-Hybridnetz",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.3084,
+          "groups": [
+            "S_00",
+            "S_09"
+          ],
+          "placement_mm": {
+            "S_00": [
+              0.0,
+              0.0,
+              226.18545424571272,
+              142.35283853719943
+            ],
+            "S_09": [
+              0.0,
+              146.35283853719943,
+              399.99350227907314,
+              88.45226754973878
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "board": "I",
+      "title": "IO Board",
+      "pdf": "IO_Board_A3_V03.pdf",
+      "pages": 10,
+      "parts": 277,
+      "pins": 838,
+      "source_sha256": "dcb7970084bbca85368433d1ca3bae7e8a0fdeceb1b6a4aac123a4d912595c36",
+      "pdf_sha256": "9d37de559387935f305c3b9f62d9af2ce38f10328fe277d41b3fd7b7f53303dc",
+      "all_groups_once": true,
+      "page_details": [
+        {
+          "page": 1,
+          "title": "Feldversorgung, Host und Power-on-Reset",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.0183,
+          "groups": [
+            "I_00",
+            "I_01",
+            "I_02"
+          ],
+          "placement_mm": {
+            "I_00": [
+              0.0,
+              0.0,
+              112.88565973066959,
+              255.99389990988652
+            ],
+            "I_01": [
+              116.88565973066959,
+              0.0,
+              142.3760593876243,
+              160.2715875010938
+            ],
+            "I_02": [
+              116.88565973066959,
+              164.2715875010938,
+              113.46649199999874,
+              91.02560747540092
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "title": "Portexpander, Watchdog und Ausgangsfreigabe",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.1409,
+          "groups": [
+            "I_03",
+            "I_04",
+            "I_05",
+            "I_06",
+            "I_07"
+          ],
+          "placement_mm": {
+            "I_03": [
+              0.0,
+              0.0,
+              104.03664067313079,
+              132.8416549417377
+            ],
+            "I_05": [
+              0.0,
+              136.8416549417377,
+              131.7091849704087,
+              119.15120152920484
+            ],
+            "I_04": [
+              108.03664067313079,
+              0.0,
+              104.49895681422208,
+              102.7807884074003
+            ],
+            "I_06": [
+              216.53559748735287,
+              0.0,
+              87.98410060476516,
+              185.1615943257138
+            ],
+            "I_07": [
+              308.519698092118,
+              0.0,
+              87.98410060476516,
+              185.1615943257138
+            ]
+          }
+        },
+        {
+          "page": 3,
+          "title": "Digitale Eingaenge DI1 und DI2",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.3364,
+          "groups": [
+            "I_08",
+            "I_09"
+          ],
+          "placement_mm": {
+            "I_08": [
+              0.0,
+              0.0,
+              268.1190467748791,
+              125.99943293347962
+            ],
+            "I_09": [
+              0.0,
+              129.99943293347962,
+              268.1190467748791,
+              125.99943293347962
+            ]
+          }
+        },
+        {
+          "page": 4,
+          "title": "Digitale Eingaenge DI3 und DI4",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.3364,
+          "groups": [
+            "I_10",
+            "I_11"
+          ],
+          "placement_mm": {
+            "I_10": [
+              0.0,
+              0.0,
+              268.11901800021536,
+              125.99943293347962
+            ],
+            "I_11": [
+              0.0,
+              129.99943293347962,
+              268.1191330988706,
+              125.99943293347957
+            ]
+          }
+        },
+        {
+          "page": 5,
+          "title": "Digitale Eingaenge DI5 und DI6",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.3364,
+          "groups": [
+            "I_12",
+            "I_13"
+          ],
+          "placement_mm": {
+            "I_12": [
+              0.0,
+              0.0,
+              268.11901800021536,
+              125.99943293347962
+            ],
+            "I_13": [
+              0.0,
+              129.99943293347962,
+              268.11907554954297,
+              125.9994257398136
+            ]
+          }
+        },
+        {
+          "page": 6,
+          "title": "Digitale Eingaenge DI7 und DI8",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.3364,
+          "groups": [
+            "I_14",
+            "I_15"
+          ],
+          "placement_mm": {
+            "I_14": [
+              0.0,
+              0.0,
+              268.11901800021536,
+              125.99941854614764
+            ],
+            "I_15": [
+              0.0,
+              129.99941854614764,
+              268.11896045088776,
+              125.99941854614764
+            ]
+          }
+        },
+        {
+          "page": 7,
+          "title": "Digitale Ausgaenge DO1 und DO2",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.278,
+          "groups": [
+            "I_16",
+            "I_17"
+          ],
+          "placement_mm": {
+            "I_16": [
+              0.0,
+              0.0,
+              291.89867038371153,
+              125.9991569071077
+            ],
+            "I_17": [
+              0.0,
+              129.9991569071077,
+              291.89872885812076,
+              125.99920506250345
+            ]
+          }
+        },
+        {
+          "page": 8,
+          "title": "Digitale Ausgaenge DO3 und DO4",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.278,
+          "groups": [
+            "I_18",
+            "I_19"
+          ],
+          "placement_mm": {
+            "I_18": [
+              0.0,
+              0.0,
+              291.89872885812076,
+              125.99912938973861
+            ],
+            "I_19": [
+              0.0,
+              129.9991293897386,
+              291.89867038371153,
+              125.99915690710773
+            ]
+          }
+        },
+        {
+          "page": 9,
+          "title": "Digitale Ausgaenge DO5 und DO6",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.278,
+          "groups": [
+            "I_20",
+            "I_21"
+          ],
+          "placement_mm": {
+            "I_20": [
+              0.0,
+              0.0,
+              291.89867038371153,
+              125.99910187236969
+            ],
+            "I_21": [
+              0.0,
+              129.9991018723697,
+              291.8987288581207,
+              125.9991569071077
+            ]
+          }
+        },
+        {
+          "page": 10,
+          "title": "Digitale Ausgaenge DO7 und DO8",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.278,
+          "groups": [
+            "I_22",
+            "I_23"
+          ],
+          "placement_mm": {
+            "I_22": [
+              0.0,
+              0.0,
+              291.89867382338275,
+              125.99920506250345
+            ],
+            "I_23": [
+              0.0,
+              129.99920506250345,
+              291.89867382338275,
+              125.99912938973861
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "board": "M",
+      "title": "4G VoLTE Board",
+      "pdf": "4G_VoLTE_Board_A3_V03.pdf",
+      "pages": 3,
+      "parts": 50,
+      "pins": 248,
+      "source_sha256": "3784ea7ac9977d9b9bd99b69fde72093265ac826ee521a3ca5eba63e3f596039",
+      "pdf_sha256": "5ba0875c2a0c4e05644166a75296b09d2b17ae8042448a3bfbd3501cc94aef94",
+      "all_groups_once": true,
+      "page_details": [
+        {
+          "page": 1,
+          "title": "Host-Anschluss und Modemversorgung",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.3263,
+          "groups": [
+            "M_00",
+            "M_01",
+            "M_02"
+          ],
+          "placement_mm": {
+            "M_00": [
+              0.0,
+              0.0,
+              133.0343727077544,
+              178.01576941285288
+            ],
+            "M_01": [
+              137.0343727077544,
+              0.0,
+              159.00612263761465,
+              215.3008731764183
+            ],
+            "M_02": [
+              300.04049534536904,
+              0.0,
+              99.95319251149903,
+              93.09768204974013
+            ]
+          }
+        },
+        {
+          "page": 2,
+          "title": "SIM7600 und SIM-Karte",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.3499,
+          "groups": [
+            "M_08",
+            "M_06"
+          ],
+          "placement_mm": {
+            "M_08": [
+              0.0,
+              0.0,
+              225.47311826911752,
+              211.76272518001494
+            ],
+            "M_06": [
+              229.47311826911752,
+              0.0,
+              157.92359494441183,
+              170.02482014475385
+            ]
+          }
+        },
+        {
+          "page": 3,
+          "title": "UART, PCM-Audio, Status und Service",
+          "orientation": "L",
+          "width_mm": 420,
+          "height_mm": 297,
+          "scale": 1.3499,
+          "groups": [
+            "M_03",
+            "M_04",
+            "M_05",
+            "M_07"
+          ],
+          "placement_mm": {
+            "M_03": [
+              0.0,
+              0.0,
+              165.6088886768557,
+              101.06714429092244
+            ],
+            "M_04": [
+              0.0,
+              105.06714429092244,
+              166.49984454875818,
+              101.06724239140748
+            ],
+            "M_05": [
+              170.49984454875818,
+              0.0,
+              203.0953112577845,
+              138.9761183611118
+            ],
+            "M_07": [
+              170.49984454875818,
+              142.9761183611118,
+              185.59249521698797,
+              74.53947602771228
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "visual_review_complete": true,
+  "pages_rendered_and_inspected": 26,
+  "renderer": "Poppler pdftoppm",
+  "copyright_verified_on_every_page": true,
+  "circuit_area_pixel_comparison": [
+    {
+      "board": "Z",
+      "page": 1,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "Z",
+      "page": 2,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "Z",
+      "page": 3,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "Z",
+      "page": 4,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "Z",
+      "page": 5,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "Z",
+      "page": 6,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "Z",
+      "page": 7,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "Z",
+      "page": 8,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "S",
+      "page": 1,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "S",
+      "page": 2,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "S",
+      "page": 3,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "S",
+      "page": 4,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "S",
+      "page": 5,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "I",
+      "page": 1,
+      "changed_raster_pixels_outside_footer": 2
+    },
+    {
+      "board": "I",
+      "page": 2,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "I",
+      "page": 3,
+      "changed_raster_pixels_outside_footer": 1
+    },
+    {
+      "board": "I",
+      "page": 4,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "I",
+      "page": 5,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "I",
+      "page": 6,
+      "changed_raster_pixels_outside_footer": 1
+    },
+    {
+      "board": "I",
+      "page": 7,
+      "changed_raster_pixels_outside_footer": 1
+    },
+    {
+      "board": "I",
+      "page": 8,
+      "changed_raster_pixels_outside_footer": 1
+    },
+    {
+      "board": "I",
+      "page": 9,
+      "changed_raster_pixels_outside_footer": 2
+    },
+    {
+      "board": "I",
+      "page": 10,
+      "changed_raster_pixels_outside_footer": 1
+    },
+    {
+      "board": "M",
+      "page": 1,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "M",
+      "page": 2,
+      "changed_raster_pixels_outside_footer": 0
+    },
+    {
+      "board": "M",
+      "page": 3,
+      "changed_raster_pixels_outside_footer": 0
+    }
+  ],
+  "circuit_area_comparison_note": "19 Seiten pixelidentisch; auf 7 Seiten jeweils nur 1 oder 2 Rasterpixel durch Kantenglaettung des nativen Neu-Exports. Elektrische Struktur exakt unveraendert."
+}

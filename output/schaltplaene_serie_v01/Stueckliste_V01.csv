@@ -1,0 +1,631 @@
+﻿board;sheet;reference;value;source;status;footprint
+Z;Z01;J1;24V USV Eingang;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;F1;T 3.15A / >=60V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;D1;SS5100 / Verpolschutz;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;D2;SMBJ33A;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;C1;100u / 50V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;C2;1u / 50V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;U1;THN30-2411WI / 5V 6A;TRACO;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;C3;220u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;C4;1u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;U2;TPS54302DDCR / 3.3V;BUCK;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;C5;10u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;C6;22u / 6V3;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;J2;55V geregelt / PSE;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;F2;T 1A / >=80VDC;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;C7;47u / 100V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;R1;0R / definierter Massepunkt;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;J3;LTE Erweiterung 2x9 / 2.54mm;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;J4;I/O Erweiterung 2x6 / 2.54mm;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;J5;Statusanzeige I2C / 3V3;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;A2;DDR-120B-48 / V.ADJ=55.0V;PSU55;"Fertiges DIN-Modul; kein PCB-Bauteil";OFFEN: Footprint zuordnen
+Z;Z01;L3;4u7 / Isat>=5A;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;C8;100n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;C9;22u / 6V3;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;R3;45k3 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z01;R4;10k / 1%;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;U10;ESP32-S3-WROOM-1-N16R8;ESP;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;J100;USB-C USB2 / Konfiguration;USB;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R100;5k1;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R101;5k1;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R102;22R;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R103;22R;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;U100;USBLC6-2SC6;USB;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;C100;1u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R104;100k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R105;150k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R110;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;C110;1u;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;SW110;RESET (NO);;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R111;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;SW111;BOOT (NO);;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;C111;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;C112;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;C113;22u / 6V3;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R120;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R121;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R122;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R123;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R124;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R125;2k2;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R126;2k2;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R127;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R128;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R129;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;R130;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;U11;TPS3828-33DBVR;WD;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;JP11;WD_ENABLE / Service offen;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z02;C114;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;A20;WIZ850io / J1 + J2;WIZ;Hersteller-Modul Rev1.1 / Pinmap verifiziert;OFFEN: Footprint zuordnen
+Z;Z03;C200;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;C201;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;C202;47u / 6V3;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;R200;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;J20;microSD / SPI;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;C203;10u / 6V3;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;C204;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;U20;DS3231SN;RTC;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;C205;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;BT20;CR2032 nicht laden;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;U21;MCP23017-E/SO;MCP;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;C206;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;R201;100k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;R202;100k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;R203;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;R210;0R / Busanbindung;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;R211;0R / Busanbindung;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z03;R212;0R / Busanbindung;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;U30;ADIN2111BCPZ;ADIN2111;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;Y30;25MHz / CL=10pF;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C300;15p / C0G (CL pruefen);;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C301;15p / C0G (CL pruefen);;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;R300;1k5;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;R301;4k7;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;R302;4k7;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;R303;4k7;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;R304;4k7;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;FB30;Ferrit / ADI-BOM;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C310;1u;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C311;100n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C312;10n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;FB31;Ferrit / ADI-BOM;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C313;1u;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C314;100n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C315;10n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;FB32;Ferrit / ADI-BOM;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C316;1u;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C317;100n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C318;10n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;FB33;Ferrit / ADI-BOM;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C319;1u;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C320;100n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C321;10n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C330;100n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C331;1u;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C332;100n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C333;1u;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C334;680n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C335;100n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C336;680n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C337;100n;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C338;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C339;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;U31;SN74LVC1G125DBVR;LVC125;Entwurf;OFFEN: Footprint zuordnen
+Z;Z04;C340;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z05;R350;1k5 / SDO Open Drain;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z05;J30;Fahrkorb / SPE + SPoE;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z05;J31;Maschinenraum / SPE + SPoE;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z05;TP30;Messpunkte / beruehrgeschuetzt;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z05;R352;47k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z05;R353;47k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z05;TP31;SCCP / 3.3V Messpunkte;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z06;U40;LTC4296AUK-1#PBF;PSE;Entwurf;OFFEN: Footprint zuordnen
+Z;Z06;C400;1u / 160V X7R;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z06;C401;1n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z06;C402;470n / 10V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z06;R400;24k3 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z06;D400;SMAJ58A / Klemmpegel pruefen;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z06;R401;0R68 / 1% / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z06;Q41;PSMN075-100MSE / LFPAK33;PSE_MOS;Entwurf;OFFEN: Footprint zuordnen
+Z;Z06;R402;0R68 / 1% / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z06;Q42;PSMN075-100MSE / LFPAK33;PSE_MOS;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;L540;DR334A-474BE / CMC;PSE;"Wicklungsanschluesse funktional; physische Pads vor Layout zuordnen";OFFEN: Footprint zuordnen
+Z;Z07;R540;10k / 1206;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;R541;10k / 1206;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;L541;MSD7342-683MLC / DMI;DMI;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;C540;220n / 100V X7R;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;C541;220n / 100V X7R;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;R542;1M / 1206;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;R543;1M / 1206;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;T540;ICI70CGI-222N / 1:1;PSE;"Wicklungsanschluesse funktional; physische Pads vor Layout zuordnen";OFFEN: Footprint zuordnen
+Z;Z07;C542;100n / 100V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;R544;49R9 / 0.5W;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;C543;2u2 / 100V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;R545;20R / 1W;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;Q540;BSS123LT1G;PSE;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;R546;5R1 / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;R547;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;R548;100k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;C544;2n2 / 100V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;Q541;BSS123LT1G;SCCP;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;R549;5R1 / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;R550;4k99;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;R551;47R;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;C545;2n2 / 100V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;D540;BAT54WS;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;D541;BAT54WS;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;Q542;MMBTA06 / 80V;SCCP;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;R552;49k9;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;R553;47k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;U540;SN74LVC1G17DBVR;LVC17;Entwurf;OFFEN: Footprint zuordnen
+Z;Z07;C546;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;L580;DR334A-474BE / CMC;PSE;"Wicklungsanschluesse funktional; physische Pads vor Layout zuordnen";OFFEN: Footprint zuordnen
+Z;Z08;R580;10k / 1206;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;R581;10k / 1206;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;L581;MSD7342-683MLC / DMI;DMI;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;C580;220n / 100V X7R;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;C581;220n / 100V X7R;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;R582;1M / 1206;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;R583;1M / 1206;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;T580;ICI70CGI-222N / 1:1;PSE;"Wicklungsanschluesse funktional; physische Pads vor Layout zuordnen";OFFEN: Footprint zuordnen
+Z;Z08;C582;100n / 100V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;R584;49R9 / 0.5W;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;C583;2u2 / 100V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;R585;20R / 1W;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;Q580;BSS123LT1G;PSE;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;R586;5R1 / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;R587;10k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;R588;100k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;C584;2n2 / 100V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;Q581;BSS123LT1G;SCCP;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;R589;5R1 / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;R590;4k99;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;R591;47R;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;C585;2n2 / 100V;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;D580;BAT54WS;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;D581;BAT54WS;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;Q582;MMBTA06 / 80V;SCCP;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;R592;49k9;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;R593;47k;;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;U580;SN74LVC1G17DBVR;LVC17;Entwurf;OFFEN: Footprint zuordnen
+Z;Z08;C586;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+S;S01;J1;2-Draht SPE + SPoE;;Entwurf;OFFEN: Footprint zuordnen
+S;S01;C1;220u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+S;S01;C2;1u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+S;S01;U1;LDL1117S33R;LDO;Entwurf;OFFEN: Footprint zuordnen
+S;S01;C3;10u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+S;S01;C4;22u / 6V3;;Entwurf;OFFEN: Footprint zuordnen
+S;S01;TP1;Sekundaere Messpunkte;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;U10;ESP32-S3-WROOM-1-N16R8;ESP;Entwurf;OFFEN: Footprint zuordnen
+S;S02;J100;USB-C USB2 / Konfiguration;USB;Entwurf;OFFEN: Footprint zuordnen
+S;S02;R100;5k1;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;R101;5k1;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;R102;22R;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;R103;22R;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;U100;USBLC6-2SC6;USB;Entwurf;OFFEN: Footprint zuordnen
+S;S02;C100;1u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;R104;100k;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;R105;150k;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;R110;10k;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;C110;1u;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;SW110;RESET (NO);;Entwurf;OFFEN: Footprint zuordnen
+S;S02;R111;10k;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;SW111;BOOT (NO);;Entwurf;OFFEN: Footprint zuordnen
+S;S02;C111;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;C112;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;C113;22u / 6V3;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;R120;10k;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;R121;10k;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;J10;Option kleines Display;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;R122;2k2;;Entwurf;OFFEN: Footprint zuordnen
+S;S02;R123;2k2;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;U20;ADIN1110BCPZ;ADIN1110;Entwurf;OFFEN: Footprint zuordnen
+S;S03;Y20;25MHz / CL=10pF;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;C200;15p / C0G (CL pruefen);;Entwurf;OFFEN: Footprint zuordnen
+S;S03;C201;15p / C0G (CL pruefen);;Entwurf;OFFEN: Footprint zuordnen
+S;S03;R200;1k5;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;R201;4k7;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;R202;4k7;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;R203;4k7;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;R204;4k7;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;FB20;Ferrit / ADI-BOM;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;C210;1u;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;C211;100n;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;C212;10n;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;FB21;Ferrit / ADI-BOM;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;C213;1u;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;C214;100n;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;C215;10n;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;C220;100n;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;C221;1u;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;C222;680n;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;C223;100n;;Entwurf;OFFEN: Footprint zuordnen
+S;S03;C224;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;U30;INMP441ACEZ;MIC;Entwurf;OFFEN: Footprint zuordnen
+S;S04;C300;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;R300;100k;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;U31;MAX98357AETE+ / TQFN16;AMP;Entwurf;OFFEN: Footprint zuordnen
+S;S04;R301;100k;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;R302;0R;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;C301;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;C302;10u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;C303;220u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;J30;Lautsprecher 8 Ohm / >=1W;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;J31;Notruftaster Schliesser;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;R303;1k;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;R304;10k;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;C304;100n;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;D300;ESD 3V3 unidirektional;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;R310;1k;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;D310;LED gruen;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;R311;1k;;Entwurf;OFFEN: Footprint zuordnen
+S;S04;D311;LED gruen;;Entwurf;OFFEN: Footprint zuordnen
+S;S05;L400;DR334A-474BE / CMC;PSE;"Wicklungsanschluesse funktional; physische Pads vor Layout zuordnen";OFFEN: Footprint zuordnen
+S;S05;R400;10k / 1206;;Entwurf;OFFEN: Footprint zuordnen
+S;S05;R401;10k / 1206;;Entwurf;OFFEN: Footprint zuordnen
+S;S05;L401;MSD7342-683MLC / DMI;DMI;Entwurf;OFFEN: Footprint zuordnen
+S;S05;C400;220n / 100V X7R;;Entwurf;OFFEN: Footprint zuordnen
+S;S05;C401;220n / 100V X7R;;Entwurf;OFFEN: Footprint zuordnen
+S;S05;R402;1M / 1206;;Entwurf;OFFEN: Footprint zuordnen
+S;S05;R403;1M / 1206;;Entwurf;OFFEN: Footprint zuordnen
+S;S05;T400;ICI70CGI-222N / 1:1;PSE;"Wicklungsanschluesse funktional; physische Pads vor Layout zuordnen";OFFEN: Footprint zuordnen
+S;S05;R410;49R9 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+S;S05;R411;49R9 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+S;S05;R412;5k1 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+S;S05;R413;5k1 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+S;S05;R414;10k2 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+S;S05;R415;10k2 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;U40;LTC9111IDE#PBF;PD_IC;Entwurf;OFFEN: Footprint zuordnen
+S;S06;D41;PMEG10020AELRX;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;Q41;BUK9M120-100E / Gleichrichter;PD_BRIDGE;Entwurf;OFFEN: Footprint zuordnen
+S;S06;Q43;BSS123LT1G;PD_IC;Entwurf;OFFEN: Footprint zuordnen
+S;S06;R501;3R3 / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;D42;PMEG10020AELRX;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;Q42;BUK9M120-100E / Gleichrichter;PD_BRIDGE;Entwurf;OFFEN: Footprint zuordnen
+S;S06;Q44;BSS123LT1G;PD_IC;Entwurf;OFFEN: Footprint zuordnen
+S;S06;R502;3R3 / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;Q45;PSMN075-100MSE / Hot-Swap;PSE_MOS;Entwurf;OFFEN: Footprint zuordnen
+S;S06;C500;47n / 100V;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;D43;PTVS58VP1UTP;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;C501;47u / 100V;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;R503;10k;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;C502;22n / 100V C0G;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;C503;2u2 / 10V;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;R504;40R / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;C504;150n / 100V;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;R505;100R;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;C505;47n / 100V;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;R506;47k;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;R507;10k;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;Q46;BC847B;TRACO;Entwurf;OFFEN: Footprint zuordnen
+S;S06;R508;22k;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;R509;100k;;Entwurf;OFFEN: Footprint zuordnen
+S;S06;Q47;BC847B;TRACO;Entwurf;OFFEN: Footprint zuordnen
+S;S06;U41;THN30-4811WI / isoliert5V;TRACO;Entwurf;OFFEN: Footprint zuordnen
+M;M01;J1;Zur Zentrale J3 / 2x9;;Entwurf;OFFEN: Footprint zuordnen
+M;M01;R1;0R / Anwesenheit;;Entwurf;OFFEN: Footprint zuordnen
+M;M01;U1;TPS54302DDCR;BUCK;Entwurf;OFFEN: Footprint zuordnen
+M;M01;C1;100n;;Entwurf;OFFEN: Footprint zuordnen
+M;M01;C2;22u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+M;M01;C3;22u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+M;M01;L1;4u7 / Isat >=5A;;Entwurf;OFFEN: Footprint zuordnen
+M;M01;R2;53k6 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+M;M01;R3;10k / 1%;;Entwurf;OFFEN: Footprint zuordnen
+M;M01;C4;22u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+M;M01;C5;22u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+M;M01;C6;470u lowESR / 6V3;;Entwurf;OFFEN: Footprint zuordnen
+M;M01;C7;100n;;Entwurf;OFFEN: Footprint zuordnen
+M;M01;Q1;2N7002;SIM;Entwurf;OFFEN: Footprint zuordnen
+M;M01;R11;100k;;Entwurf;OFFEN: Footprint zuordnen
+M;M01;Q2;2N7002;SIM;Entwurf;OFFEN: Footprint zuordnen
+M;M01;R12;100k;;Entwurf;OFFEN: Footprint zuordnen
+M;M01;TP1;Modem Messpunkte;;Entwurf;OFFEN: Footprint zuordnen
+M;M02;U10;SN74AXC4T774PW / UART;AXC;Entwurf;OFFEN: Footprint zuordnen
+M;M02;U11;SN74AXC4T774PW / PCM;AXC;Entwurf;OFFEN: Footprint zuordnen
+M;M02;R20;10k;;Entwurf;OFFEN: Footprint zuordnen
+M;M02;Q10;BC847B / OE Freigabe;AXC;Entwurf;OFFEN: Footprint zuordnen
+M;M02;Q11;BC847B;SIM;Entwurf;OFFEN: Footprint zuordnen
+M;M02;R21;22k;;Entwurf;OFFEN: Footprint zuordnen
+M;M02;R22;100k;;Entwurf;OFFEN: Footprint zuordnen
+M;M02;R23;10k;;Entwurf;OFFEN: Footprint zuordnen
+M;M02;C20;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+M;M02;C21;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+M;M02;C22;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+M;M02;C23;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+M;M02;R24;22k;;Entwurf;OFFEN: Footprint zuordnen
+M;M02;R25;100k;;Entwurf;OFFEN: Footprint zuordnen
+M;M03;U20;SIM7600E-H / LCC87;SIM;Entwurf;OFFEN: Footprint zuordnen
+M;M03;J20;Nano-SIM / ISO7816;SIM;Entwurf;OFFEN: Footprint zuordnen
+M;M03;R30;22R;;Entwurf;OFFEN: Footprint zuordnen
+M;M03;R31;22R;;Entwurf;OFFEN: Footprint zuordnen
+M;M03;R32;22R;;Entwurf;OFFEN: Footprint zuordnen
+M;M03;C30;100n;;Entwurf;OFFEN: Footprint zuordnen
+M;M03;D30;ESD <10pF / >=5V;;Entwurf;OFFEN: Footprint zuordnen
+M;M03;D31;ESD <10pF / >=5V;;Entwurf;OFFEN: Footprint zuordnen
+M;M03;D32;ESD <10pF / >=5V;;Entwurf;OFFEN: Footprint zuordnen
+M;M03;J21;U.FL MAIN;SIM;Entwurf;OFFEN: Footprint zuordnen
+M;M03;J22;U.FL AUX;SIM;Entwurf;OFFEN: Footprint zuordnen
+M;M03;J23;Modem USB-Service 4pol / Adapter;;Entwurf;OFFEN: Footprint zuordnen
+M;M03;C31;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+M;M03;C32;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+M;M03;C33;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+M;M03;C34;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+M;M03;C35;100u / 6V3;;Entwurf;OFFEN: Footprint zuordnen
+M;M03;C36;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;J1;Zur Zentrale J4 / 2x6;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;J2;Externe Feldversorgungen / je >=4A;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;F1;T 6.3A / >=60VDC;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;C1;10u / 50V MLCC / ungepolt;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;F2;T 6.3A / >=60VDC;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;C2;10u / 50V MLCC / ungepolt;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;F3;T 6.3A / >=60VDC;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;C3;10u / 50V MLCC / ungepolt;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;U1;LDL1117S33R;LDO;Entwurf;OFFEN: Footprint zuordnen
+I;I01;C4;10u / 10V;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;C5;22u / 6V3;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;R1;0R / Anwesenheit;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;U2;ISO7762F / Default LOW;ISO;Entwurf;OFFEN: Footprint zuordnen
+I;I01;U3;SN74LVC1G125DBVR;LVC125;Entwurf;OFFEN: Footprint zuordnen
+I;I01;C10;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;C11;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;C12;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;R2;10k;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;R3;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;R4;100k;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;C14;100n;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;U4;SN74LVC1G17DBVR;LVC17;Entwurf;OFFEN: Footprint zuordnen
+I;I01;C15;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+I;I01;D4;SS14 / Feldlogik-Verpolschutz;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;U10;MCP23S17-E/SO;MCP;Entwurf;OFFEN: Footprint zuordnen
+I;I02;U11;MCP23S17-E/SO;MCP;Entwurf;OFFEN: Footprint zuordnen
+I;I02;C100;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;C101;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;R100;10k;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;U12;74HC123 / retriggerbares Monoflop;LOGIC;RC-Zeit und Power-on-Verhalten qualifizieren;OFFEN: Footprint zuordnen
+I;I02;R101;330k / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;C102;1u / 10%;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;C103;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;U13;SN74LVC08APW;LVC08;Entwurf;OFFEN: Footprint zuordnen
+I;I02;C104;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;U14;SN74LVC08APW;LVC08;Entwurf;OFFEN: Footprint zuordnen
+I;I02;C105;100n / 16V;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;R111;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;R112;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;R113;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;R114;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;R115;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;R116;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;R117;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I02;R118;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;J21;DI1 / 5...30V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R220;100R / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D220;BAV21 / 200V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D221;BZT52C33;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;U220;LM334M/NOPB;LM;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R221;18R / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;U221;H11L1M;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D222;1N4148;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R222;4k7;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;C220;100n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R223;22k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R224;100k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;Q220;BC857B;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D223;LED gruen;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R225;1k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;J22;DI2 / 5...30V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R240;100R / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D240;BAV21 / 200V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D241;BZT52C33;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;U240;LM334M/NOPB;LM;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R241;18R / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;U241;H11L1M;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D242;1N4148;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R242;4k7;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;C240;100n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R243;22k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R244;100k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;Q240;BC857B;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D243;LED gruen;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R245;1k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;J23;DI3 / 5...30V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R260;100R / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D260;BAV21 / 200V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D261;BZT52C33;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;U260;LM334M/NOPB;LM;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R261;18R / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;U261;H11L1M;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D262;1N4148;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R262;4k7;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;C260;100n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R263;22k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R264;100k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;Q260;BC857B;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D263;LED gruen;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R265;1k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;J24;DI4 / 5...30V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R280;100R / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D280;BAV21 / 200V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D281;BZT52C33;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;U280;LM334M/NOPB;LM;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R281;18R / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;U281;H11L1M;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D282;1N4148;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R282;4k7;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;C280;100n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R283;22k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R284;100k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;Q280;BC857B;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;D283;LED gruen;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI1;R285;1k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;J25;DI5 / 5...30V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R300;100R / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D300;BAV21 / 200V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D301;BZT52C33;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;U300;LM334M/NOPB;LM;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R301;18R / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;U301;H11L1M;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D302;1N4148;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R302;4k7;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;C300;100n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R303;22k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R304;100k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;Q300;BC857B;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D303;LED gruen;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R305;1k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;J26;DI6 / 5...30V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R320;100R / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D320;BAV21 / 200V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D321;BZT52C33;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;U320;LM334M/NOPB;LM;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R321;18R / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;U321;H11L1M;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D322;1N4148;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R322;4k7;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;C320;100n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R323;22k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R324;100k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;Q320;BC857B;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D323;LED gruen;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R325;1k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;J27;DI7 / 5...30V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R340;100R / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D340;BAV21 / 200V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D341;BZT52C33;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;U340;LM334M/NOPB;LM;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R341;18R / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;U341;H11L1M;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D342;1N4148;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R342;4k7;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;C340;100n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R343;22k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R344;100k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;Q340;BC857B;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D343;LED gruen;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R345;1k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;J28;DI8 / 5...30V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R360;100R / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D360;BAV21 / 200V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D361;BZT52C33;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;U360;LM334M/NOPB;LM;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R361;18R / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;U361;H11L1M;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D362;1N4148;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R362;4k7;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;C360;100n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R363;22k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R364;100k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;Q360;BC857B;OPTO;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;D363;LED gruen;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DI5;R365;1k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;SW1;SP3T / 5V-12V-24V / BBM;;Schaltertyp/Footprint noch festzulegen;OFFEN: Footprint zuordnen
+I;I_DO1;F11;T 1A / >=60VDC;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;D520;SS34 / Rueckspeisesperre;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;C520;1u / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;C521;100n / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;U520;TPS1H200AQDGNRQ1;HS;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R520;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R521;3k32 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;C522;47n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R522;10k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;D521;SS34 / Freilauf;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R523;4k7 / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;D522;LED gelb / Ausgang liegt an;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;J41;DO1 / Lastanschluss;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;SW2;SP3T / 5V-12V-24V / BBM;;Schaltertyp/Footprint noch festzulegen;OFFEN: Footprint zuordnen
+I;I_DO1;F12;T 1A / >=60VDC;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;D540;SS34 / Rueckspeisesperre;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;C540;1u / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;C541;100n / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;U540;TPS1H200AQDGNRQ1;HS;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R540;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R541;3k32 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;C542;47n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R542;10k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;D541;SS34 / Freilauf;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R543;4k7 / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;D542;LED gelb / Ausgang liegt an;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;J42;DO2 / Lastanschluss;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;SW3;SP3T / 5V-12V-24V / BBM;;Schaltertyp/Footprint noch festzulegen;OFFEN: Footprint zuordnen
+I;I_DO1;F13;T 1A / >=60VDC;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;D560;SS34 / Rueckspeisesperre;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;C560;1u / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;C561;100n / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;U560;TPS1H200AQDGNRQ1;HS;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R560;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R561;3k32 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;C562;47n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R562;10k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;D561;SS34 / Freilauf;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R563;4k7 / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;D562;LED gelb / Ausgang liegt an;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;J43;DO3 / Lastanschluss;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;SW4;SP3T / 5V-12V-24V / BBM;;Schaltertyp/Footprint noch festzulegen;OFFEN: Footprint zuordnen
+I;I_DO1;F14;T 1A / >=60VDC;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;D580;SS34 / Rueckspeisesperre;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;C580;1u / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;C581;100n / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;U580;TPS1H200AQDGNRQ1;HS;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R580;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R581;3k32 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;C582;47n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R582;10k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;D581;SS34 / Freilauf;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;R583;4k7 / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;D582;LED gelb / Ausgang liegt an;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO1;J44;DO4 / Lastanschluss;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;SW5;SP3T / 5V-12V-24V / BBM;;Schaltertyp/Footprint noch festzulegen;OFFEN: Footprint zuordnen
+I;I_DO5;F15;T 1A / >=60VDC;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;D600;SS34 / Rueckspeisesperre;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;C600;1u / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;C601;100n / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;U600;TPS1H200AQDGNRQ1;HS;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R600;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R601;3k32 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;C602;47n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R602;10k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;D601;SS34 / Freilauf;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R603;4k7 / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;D602;LED gelb / Ausgang liegt an;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;J45;DO5 / Lastanschluss;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;SW6;SP3T / 5V-12V-24V / BBM;;Schaltertyp/Footprint noch festzulegen;OFFEN: Footprint zuordnen
+I;I_DO5;F16;T 1A / >=60VDC;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;D620;SS34 / Rueckspeisesperre;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;C620;1u / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;C621;100n / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;U620;TPS1H200AQDGNRQ1;HS;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R620;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R621;3k32 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;C622;47n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R622;10k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;D621;SS34 / Freilauf;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R623;4k7 / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;D622;LED gelb / Ausgang liegt an;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;J46;DO6 / Lastanschluss;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;SW7;SP3T / 5V-12V-24V / BBM;;Schaltertyp/Footprint noch festzulegen;OFFEN: Footprint zuordnen
+I;I_DO5;F17;T 1A / >=60VDC;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;D640;SS34 / Rueckspeisesperre;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;C640;1u / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;C641;100n / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;U640;TPS1H200AQDGNRQ1;HS;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R640;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R641;3k32 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;C642;47n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R642;10k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;D641;SS34 / Freilauf;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R643;4k7 / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;D642;LED gelb / Ausgang liegt an;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;J47;DO7 / Lastanschluss;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;SW8;SP3T / 5V-12V-24V / BBM;;Schaltertyp/Footprint noch festzulegen;OFFEN: Footprint zuordnen
+I;I_DO5;F18;T 1A / >=60VDC;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;D660;SS34 / Rueckspeisesperre;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;C660;1u / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;C661;100n / 50V;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;U660;TPS1H200AQDGNRQ1;HS;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R660;47k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R661;3k32 / 1%;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;C662;47n;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R662;10k;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;D661;SS34 / Freilauf;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;R663;4k7 / 0.25W;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;D662;LED gelb / Ausgang liegt an;;Entwurf;OFFEN: Footprint zuordnen
+I;I_DO5;J48;DO8 / Lastanschluss;;Entwurf;OFFEN: Footprint zuordnen

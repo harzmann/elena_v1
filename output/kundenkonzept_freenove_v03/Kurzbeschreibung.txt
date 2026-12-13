@@ -1,0 +1,11 @@
+Kundenkonzept V0.3, 11.12.2026
+
+Die Zentrale im Maschinenraum verbindet zwei aktive Sprechstellen mit einer Notrufzentrale über 4G-Mobilfunk. Drei Freenove ESP32-S3 auf je einem FNK0091 übernehmen die Steuerung: einer in der Zentrale, je einer im Fahrkorb und im Maschinenraum. Jede Sprechstelle benötigt ein eigenes verdrilltes Aderpaar. Sprache, Daten und Stromversorgung laufen gemeinsam über diese zwei Adern.
+
+Die Zentrale besitzt eine USB-Schnittstelle für Einstellungen und Logexport. OLED, SD-Modul und Echtzeituhr aus Tiny DLTNG werden weiterverwendet. Aufgezeichnet werden technische Ereignisse und Schaltzustände. Eine I/O-Karte mit 10 Steckkontakten (2x5) wird direkt auf die Trägerbaugruppe gesteckt.
+
+Im Versuch wird die I/O-Karte auf Lochraster aufgebaut. Acht Schalter erzeugen Eingangszustände; acht gelbe LEDs zeigen diese an. Acht rote LEDs bilden die Ausgangstestlasten. Die Ausgänge schalten gegen 0 V und sind im Versuch auf 50 mA einschließlich LED begrenzt. Externe Relais sind für den ersten Test nicht nötig.
+
+Ein geschlossenes externes Netzteil liefert 24 V. Lokale Wandler erzeugen 5 V und 3,3 V. Die Zweidrahtempfänger liefern isolierte 5 V in den Sprechstellen. Ein Akku mit Notstromüberwachung ist eine spätere Erweiterung. P100, VoLTE-Netzverträglichkeit, Sprachqualität und Fehlerverhalten müssen am Versuchsaufbau noch nachgewiesen werden.
+
+Seiten: Systemübersicht; Leitungsverbindungen; Detail Zentrale; Detail Sprechstelle; Detail I/O mit LEDs; Detail Versorgung.

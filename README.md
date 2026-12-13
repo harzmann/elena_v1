@@ -1,0 +1,60 @@
+# ELENA – Elevator Network Assistent
+
+**Entwicklungsprojekt für Aufzug-Notruf, Sprechstellen, Vernetzung und Diagnose.**
+
+Copyright © 2026 Jörg Harzmann.
+**Jegliche kommerzielle Nutzung ist ohne vorherige ausdrückliche schriftliche Zustimmung von Jörg Harzmann untersagt.** Es gelten die [Nutzungsbedingungen](LICENSE). Fremdbestandteile behalten ihre eigenen Lizenzen; siehe [Drittanbieterhinweise](THIRD_PARTY_NOTICES.md).
+
+## Interaktive Explosionszeichnung
+
+[**ELENA-Explosionszeichnung im Browser öffnen**](https://harzmann.github.io/elena_v1/)
+
+[Offline-Version herunterladen](output/elena_v02/ELENA_Explosionszeichnung_Interaktiv.html) · [Produktbilder und Ansichten als A3-PDF](output/elena_v02/PDF/ELENA_Produktbilder_Ansichten_A3.pdf) · [Druckbare Explosionszeichnungen](output/elena_v02/PDF/ELENA_Explosionszeichnungen_A3.pdf) · [Gehäusebeschriftung](output/elena_v02/PDF/ELENA_Gehaeusebeschriftung_A3.pdf)
+
+Die Ansicht lässt Baugruppen getrennt auswählen, zerlegen, drehen und transparent darstellen. Eine Detailansicht zeigt die USB-C- und RJ45-Anschlüsse. Das Logo ist einfarbig und transparent; Größe und Abstand zur linken/oberen Deckelkante sind für alle Module gleich. Rechts daneben steht nur „Zentrale“, „8/8 DI/DO“ bzw. „4G/LTE“.
+
+## Zielarchitektur und Baugruppen
+
+| Baugruppe | Aufgabe |
+|---|---|
+| Zentrale | ESP32-basierte Steuerung, RJ45-Ethernet und vorgesehener SIP-Client; zwei 10BASE-T1L-SPE-Verbindungen einschließlich Versorgung der Sprechstellen |
+| Sprechstelle | Audio, Notruftaster und Signalisierung im Fahrkorb bzw. Maschinenraum; Anschluss an die Zentrale über 2-Draht-SPE/PoDL |
+| I/O-Modul | Acht Eingänge für 5–30 V sowie acht geschützte Ausgänge; 5/12/24 V je Ausgang einzeln wählbar; LED-Signalisierung |
+| 4G/LTE-Modul | Optionale SIM7600-Erweiterung mit UART/PCM-Anbindung für Mobilfunk und VoLTE |
+| Pico-Fahrstuhlsimulator | Separater RP2040-/Pico- bzw. Pico-2-W-Testaufbau für Aufzugzustände, Anzeigen und Schnittstellentests |
+
+Die Zentrale und Erweiterungen sind als getrennte Hutschienenmodule für BOPLA CombiNorm Control vorgesehen. USB-C und der native RJ45-Anschluss der Zentrale sitzen an der unteren Platinenkante links neben den Schraubklemmen. Die Gehäusedarstellungen sind aus Herstellerzeichnungen nachgebildet; lokale Aussparungen werden im Entwurf gezeigt. Es handelt sich nicht um freigegebene Hersteller-STEP-Daten oder eine fertige Bearbeitungsschablone.
+
+## Unterlagen und Quellen
+
+| Verzeichnis | Inhalt |
+|---|---|
+| [hardware/elena_v02](hardware/elena_v02/) | Aktuelle native KiCad-Quellen, Footprints, Padzuordnung, Schaltungsmodell, Platzierungsdaten und Prüfberichte |
+| [output/elena_v02/PDF](output/elena_v02/PDF/) | Aktuelle ELENA-A3-Stromlaufpläne, Gehäusebeschriftung, Produktansichten und Explosionszeichnungen |
+| [output/elena_v02/Logo](output/elena_v02/Logo/) | Transparentes Logo, einfarbige SVG-Druckfassung und geometrische Prüfung der Druckpositionen |
+| [output/elena_v02/Unterlagen](output/elena_v02/Unterlagen/) | Mit ELENA gekennzeichnete Fassungen der Konzepte, Labor-, Software- und bisherigen Schaltungsunterlagen; technischer Quellstand jeweils im Dokument angegeben |
+| [firmware](firmware/) | ESP32-Versuchsfirmware und Konfiguration |
+| [pc](pc/) | PC-Anwendung und Notruf-/Laborwerkzeuge |
+| [simulator_rp2040](simulator_rp2040/) | Pico-Fahrstuhlsimulator einschließlich Build-Anleitung, Varianten und Tests |
+| [docs](docs/) | Aufbau, Bedienung, Softwarestände und technische Hinweise |
+| [tests](tests/) | Vorhandene Softwaretests |
+| [tools](tools/) | Generatoren, Exporte, Prüf- und Paketierungswerkzeuge |
+| [output](output/) | Weitere technische Entwicklungsstände mit ihren jeweiligen Versionsbezeichnungen |
+
+## Entwicklungsstand und Nutzung
+
+Die Versionsnummern der einzelnen Labor-, Firmware-, Hardware- und Dokumentenstände unterscheiden sich. Die Projektbezeichnung `elena_v1` ist keine Serienfreigabe. Die im Repository enthaltenen Entwicklungs- und Zwischenstände sind ausdrücklich anhand der jeweiligen Prüfberichte zu beurteilen; ältere PDFs bleiben als technische Historie gekennzeichnet.
+
+Die bisherige Laborsoftware und der Pico-Simulator sind vom Serien-Hardwarekonzept zu unterscheiden. Vorgesehene SIP-/VoLTE-Funktionen des Serienkonzepts sind nicht allein durch einen Schaltplan oder eine Visualisierung als implementiert und geprüft nachgewiesen. Den aktuellen Hardwarestatus beschreibt [hardware/elena_v02/STATUS.md](hardware/elena_v02/STATUS.md).
+
+Für die Firmware zunächst [docs](docs/) und die `platformio.ini` lesen. Der Pico-Simulator besitzt eine eigene [Build- und Bedienungsanleitung](simulator_rp2040/README.md). KiCad-Dateien sind für KiCad 9 vorbereitet; die lokale Footprint-Bibliothek ist mitgeliefert. Die interaktive HTML-Datei läuft offline ohne Installation und ohne CDN-Abhängigkeit.
+
+Temporäre Caches, Debug-ELF-Dateien, PyInstaller-Laufzeitkopien und redundant gepackte ZIP-Bundles sind nicht Teil des Quellenstands. Die zugehörigen eigenen Quellen und Dokumente sind in den oben genannten Verzeichnissen enthalten. Zugangsdaten sind vor eigenen Tests lokal einzutragen und dürfen nicht eingecheckt werden.
+
+## Rechte und kommerzielle Nutzung
+
+Dieses Projekt wird mit **projektspezifischen nichtkommerziellen Nutzungsbedingungen** veröffentlicht. Es wird nicht als OSI-Open-Source-Lizenz angeboten.
+
+**Vor jeder kommerziellen Nutzung ist die ausdrückliche schriftliche Zustimmung von Jörg Harzmann einzuholen.** Dies betrifft insbesondere gewerbliche Fertigung, Verkauf, Vertrieb, kommerzielle Dienstleistungen und die Integration in kommerzielle Systeme. Die vollständigen Bedingungen stehen in [LICENSE](LICENSE). Vorhandene Rechte an Drittbestandteilen werden dadurch nicht eingeschränkt.
+
+Lizenz- und Zustimmungsanfragen: [GitHub-Profil harzmann](https://github.com/harzmann).

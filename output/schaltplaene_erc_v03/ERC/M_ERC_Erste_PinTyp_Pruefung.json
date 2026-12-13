@@ -1,0 +1,225 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T16:51:00+0000",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e17cff88-cb61-5971-a305-2984c773fb27",
+            "violations": [
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0400 mm",
+                            "pos": {
+                                "x": 0.37,
+                                "y": 0.78
+                            },
+                            "uuid": "37491042-61fa-5e15-9644-9e9ae1c5c6f2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0102 Pin 1 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 0.54,
+                                "y": 0.91
+                            },
+                            "uuid": "a3feb17e-f156-548d-a0b0-e4b33133cb5e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0101 Pin 1 [+5V, Power input, Line]",
+                            "pos": {
+                                "x": 0.45,
+                                "y": 1.09
+                            },
+                            "uuid": "3464a00c-8f3c-5aa7-9b8d-f31dc272a9d5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0105 Pin 1 [VBAT, Power input, Line]",
+                            "pos": {
+                                "x": 0.45,
+                                "y": 1.41
+                            },
+                            "uuid": "773f33c2-8383-5e8b-bdda-8d0b90e13a57"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0100 mm",
+                            "pos": {
+                                "x": 1.85,
+                                "y": 0.81
+                            },
+                            "uuid": "f834c01f-504a-5107-8119-8cbfe218513f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0200 mm",
+                            "pos": {
+                                "x": 1.85,
+                                "y": 0.83
+                            },
+                            "uuid": "1dfbbad7-9beb-5e08-867c-05f1787682ff"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0100 mm",
+                            "pos": {
+                                "x": 1.85,
+                                "y": 0.87
+                            },
+                            "uuid": "d21714a5-0792-5957-b85d-d6fcab745786"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0200 mm",
+                            "pos": {
+                                "x": 1.85,
+                                "y": 0.89
+                            },
+                            "uuid": "b989aba2-182c-5600-9e2b-9d259aa989ef"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0100 mm",
+                            "pos": {
+                                "x": 1.85,
+                                "y": 0.93
+                            },
+                            "uuid": "355a2659-5684-5f6b-a6fe-951df4091f60"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0200 mm",
+                            "pos": {
+                                "x": 1.85,
+                                "y": 0.95
+                            },
+                            "uuid": "2bb589d1-8cfc-57b5-a73b-d92b01e8ed69"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0400 mm",
+                            "pos": {
+                                "x": 1.85,
+                                "y": 1.05
+                            },
+                            "uuid": "212b2e9b-23e3-5d9c-ae47-d28755227f6c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0118 Pin 1 [+3V3, Power input, Line]",
+                            "pos": {
+                                "x": 3.05,
+                                "y": 0.73
+                            },
+                            "uuid": "95960d69-4bd8-52bb-a42c-0e832dc9ed2e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.0400 mm",
+                            "pos": {
+                                "x": 2.31,
+                                "y": 2.82
+                            },
+                            "uuid": "99de4bc6-2f18-52a5-b7cd-64a031b74216"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 0.0300 mm",
+                            "pos": {
+                                "x": 4.73,
+                                "y": 0.71
+                            },
+                            "uuid": "a4d09361-b6f0-51ef-ab17-6f8f5b08d2c7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                }
+            ]
+        }
+    ],
+    "source": "M_Stromlauf_V03.kicad_sch"
+}

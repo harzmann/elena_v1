@@ -1,0 +1,247 @@
+{
+  "version": "0.5",
+  "date": "2026-12-12",
+  "status": "Hardwareplan; Warenkorb mit5 Positionen und8 Bestelleinheiten abgeglichen; keine Bestellung",
+  "ethernet_eur": "81.02",
+  "wifi_eur": "61.55",
+  "items": [
+    {
+      "asin": "B0HQ6Q983G",
+      "qty": 2,
+      "price": "19.99",
+      "name": "Ulegqin ESP32-S3 N16R8 + 44-Pin-Schraubklemmen-Breakout, Zweierset",
+      "use": "4 Controller und 4 passende Breakouts: 3 im Aufbau, je 1 Reserve",
+      "stock": "Nur noch 3 Packungen; Lieferung 15.12.",
+      "url": "https://www.amazon.de/dp/B0HQ6Q983G"
+    },
+    {
+      "asin": "B07JLFN3T1",
+      "qty": 3,
+      "price": "6.49",
+      "name": "ARCELI W5500 Ethernetmodul",
+      "use": "Je 1 für Zentrale und beide Sprechstellen; entfällt beim reinen WLAN-Vortest",
+      "stock": "Auf Lager; Lieferung 14.12.",
+      "url": "https://www.amazon.de/dp/B07JLFN3T1"
+    },
+    {
+      "asin": "B0CH2TYXCZ",
+      "qty": 1,
+      "price": "7.59",
+      "name": "ARCELI INMP441, Dreierpack",
+      "use": "2 I2S-Mikrofone + 1 Reserve",
+      "stock": "Auf Lager; Lieferung 14.12.",
+      "url": "https://www.amazon.de/dp/B0CH2TYXCZ"
+    },
+    {
+      "asin": "B0H5BY33B8",
+      "qty": 1,
+      "price": "6.99",
+      "name": "Ulegqin MAX98357A, Zweierpack",
+      "use": "2 I2S-Verstärker für die vorhandenen Lautsprecher",
+      "stock": "Auf Lager; Lieferung 14.12.",
+      "url": "https://www.amazon.de/dp/B0H5BY33B8"
+    },
+    {
+      "asin": "B08YD61LFZ",
+      "qty": 1,
+      "price": "6.99",
+      "name": "MCP23017 16-Kanal-I2C-Breakout",
+      "use": "1 kleines Modul auf vorhandenem Experimentierboard: 8 Taster + 8 LEDs",
+      "stock": "Auf Lager; Lieferung 14.12.",
+      "url": "https://www.amazon.de/dp/B08YD61LFZ"
+    }
+  ],
+  "central_gpio": [
+    [
+      "W5500 / OLED SCK",
+      12,
+      "W5500 SCK; OLED Pico-Kontakt14 / CLK"
+    ],
+    [
+      "W5500 / OLED MOSI",
+      11,
+      "W5500 MOSI; OLED Kontakt15 / DIN"
+    ],
+    [
+      "W5500 MISO",
+      13,
+      "W5500 MISO; nur dieses Modul auf dieser Leitung"
+    ],
+    [
+      "W5500 CS",
+      10,
+      "CS; 10k Pull-up nach3,3V"
+    ],
+    [
+      "W5500 Reset",
+      9,
+      "RST; 10k Pull-up nach3,3V"
+    ],
+    [
+      "OLED CS",
+      4,
+      "Pico-Kontakt12; 10k Pull-up nach3,3V"
+    ],
+    [
+      "OLED D/C",
+      5,
+      "Pico-Kontakt11"
+    ],
+    [
+      "OLED Reset",
+      6,
+      "Pico-Kontakt16"
+    ],
+    [
+      "SD SCK",
+      14,
+      "SCK / CLK des vorhandenen5-V-SD-Moduls"
+    ],
+    [
+      "SD MOSI",
+      15,
+      "MOSI / DI"
+    ],
+    [
+      "SD MISO",
+      16,
+      "MISO / DO; eigener SPI3 wegen möglicher Modul-Pufferung"
+    ],
+    [
+      "SD CS",
+      17,
+      "CS; 10k Pull-up nach3,3V"
+    ],
+    [
+      "I2C SDA",
+      7,
+      "DS3231 + MCP23017"
+    ],
+    [
+      "I2C SCL",
+      8,
+      "DS3231 + MCP23017"
+    ],
+    [
+      "OLED KEY0, optional",
+      18,
+      "Pico-Kontakt20; Eingang mit Pull-up"
+    ],
+    [
+      "OLED KEY1, optional",
+      21,
+      "Pico-Kontakt22; Eingang mit Pull-up"
+    ]
+  ],
+  "station_gpio": [
+    [
+      "W5500 SCK",
+      12,
+      "SCK"
+    ],
+    [
+      "W5500 MOSI",
+      11,
+      "MOSI / MO"
+    ],
+    [
+      "W5500 MISO",
+      13,
+      "MISO / MI"
+    ],
+    [
+      "W5500 CS",
+      10,
+      "CS, 10k Pull-up nach3,3V"
+    ],
+    [
+      "W5500 Reset",
+      9,
+      "RST, 10k Pull-up nach3,3V"
+    ],
+    [
+      "I2S BCLK",
+      4,
+      "INMP441 SCK und MAX98357A BCLK"
+    ],
+    [
+      "I2S WS / LRCLK",
+      5,
+      "INMP441 WS und MAX98357A LRC"
+    ],
+    [
+      "Audio TX",
+      6,
+      "MAX98357A DIN"
+    ],
+    [
+      "Audio RX",
+      18,
+      "INMP441 SD"
+    ],
+    [
+      "Verstärkerfreigabe",
+      15,
+      "1k in Reihe an SD, SD zusätzlich1k nachGND; Pegel prüfen"
+    ],
+    [
+      "Ruftaster",
+      16,
+      "Taster nachGND; 10k Pull-up nach3,3V; optional100nF nachGND"
+    ],
+    [
+      "LED gelb",
+      17,
+      "über1k zur Anode, Kathode nachGND"
+    ],
+    [
+      "LED grün",
+      21,
+      "über1k zur Anode, Kathode nachGND"
+    ]
+  ],
+  "io": {
+    "chip": "MCP23017",
+    "address": "0x20",
+    "inputs": "GPA0..6 + GPB0",
+    "outputs": "GPA7 + GPB1..7",
+    "voltage": 3.3,
+    "iodira": "0x7F",
+    "iodirb": "0x01"
+  },
+  "fritz_model": "alte ADSL-FRITZ!Box; genaue Modellnummer unbekannt",
+  "sources": [
+    [
+      "EspressifSIP/Audio",
+      "https://docs.espressif.com/projects/esp-adf/en/latest/solution-center/voice-call.html"
+    ],
+    [
+      "SIP-Beispiel/Boardanpassung",
+      "https://components.espressif.com/components/espressif/adf_examples/examples/sip_cli"
+    ],
+    [
+      "W5500-Treiber",
+      "https://components.espressif.com/components/espressif/w5500"
+    ],
+    [
+      "FRITZ!Box IP-Telefon",
+      "https://fritz.com/apps/knowledge-base/fritz-box-7590-ax/42_ip-telefon-an-fritz-box-anmelden-und-einrichten"
+    ],
+    [
+      "MicroSIPFAQ",
+      "https://www.microsip.org/faq"
+    ],
+    [
+      "TelitGT864Handbuch",
+      "https://www.telic.de/Load/Telemetry/M2M_Terminals/GT864_QUAD/EN_UserManual_GT864-QUAD-PY.pdf"
+    ],
+    [
+      "2G-Abschaltung",
+      "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/2GAbschaltung/artikel.html"
+    ],
+    [
+      "MCP23017-DatenblattRev.D",
+      "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf"
+    ]
+  ]
+}

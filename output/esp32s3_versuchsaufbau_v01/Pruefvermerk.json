@@ -1,0 +1,23 @@
+{
+  "Kundenkonzept_ESP32S3_V02.pdf": {
+    "pages": 6,
+    "bytes": 98415
+  },
+  "Verdrahtungsplaene_ESP32S3_A3.pdf": {
+    "pages": 5,
+    "bytes": 92291
+  },
+  "Aufbauanleitung_ESP32S3_Zweidraht.pdf": {
+    "pages": 15,
+    "bytes": 118196
+  },
+  "IO_LED_check": {
+    "input_LED_count": 8,
+    "output_LED_count": 8,
+    "local_switch_count": 8,
+    "DI18V_min_current_mA": 5.91,
+    "DI30V_max_current_mA": 17.63,
+    "resistor_rating_W": 1,
+    "note": "Calculation check only, no physical measurements"
+  }
+}

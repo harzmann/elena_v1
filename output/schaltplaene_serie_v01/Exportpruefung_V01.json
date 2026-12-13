@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "components": 630,
+  "pins": 2146,
+  "child_sheets": 27,
+  "checks": [
+    "Alle Hierarchie-Unterblaetter vorhanden; keine veralteten SCH-Dateien im Projektverzeichnis.",
+    "Alle Bauteile genau einmal instanziert und alle Symbol-Pins gegen das Schaltungsmodell abgeglichen.",
+    "Jeder verbundene Pin besitzt einen echten Draht zum erwarteten globalen Netzlabel.",
+    "Jeder unbenutzte Pin besitzt eine explizite NoConn-Markierung."
+  ],
+  "limit": "Strukturpruefung des Dateiformats und der Netze. Kein KiCad-Import, ERC, Datenblatt-/Footprintnachweis oder elektrischer Funktionstest."
+}

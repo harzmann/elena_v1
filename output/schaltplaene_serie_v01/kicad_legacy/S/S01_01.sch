@@ -1,0 +1,162 @@
+EESchema Schematic File Version 4
+LIBS:Notruf
+EELAYER 29 0
+EELAYER END
+$Descr A3 16535 11693
+Sheet 2 7
+Title "SPE-Eingang und isolierte Versorgung"
+Date "2026-12-12"
+Rev "V01 - ENTWURF"
+Comp "Sprechstelle / 2x identisch, Rolle per USB"
+Comment1 "Keine Fertigungsfreigabe. Referenzbaugruppen separat ausarbeiten."
+$EndDescr
+$Comp
+L Notruf:NF_S_J1 J1
+U 1 1 000003E9
+P 2900 1500
+F 0 "J1" H 2900 1250 40 0000 C CNN
+F 1 "2-Draht SPE + SPoE" H 2900 1350 40 0000 C CNN
+F 2 "" H 2900 1500 40 0001 C CNN
+F 3 "" H 2900 1500 40 0001 C CNN
+	1 2900 1500
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1600 1650 1500 1650
+Text GLabel 1500 1650 2 35 BiDi ~ 0
+SPE_A
+Wire Wire Line
+	1600 1800 1500 1800
+Text GLabel 1500 1800 2 35 BiDi ~ 0
+SPE_B
+Wire Wire Line
+	4200 1650 4300 1650
+Text GLabel 4300 1650 0 35 BiDi ~ 0
+CHASSIS
+$Comp
+L Notruf:NF_S_C1 C1
+U 1 1 000003EA
+P 2900 2450
+F 0 "C1" H 2900 2200 40 0000 C CNN
+F 1 "220u / 10V" H 2900 2300 40 0000 C CNN
+F 2 "" H 2900 2450 40 0001 C CNN
+F 3 "" H 2900 2450 40 0001 C CNN
+	1 2900 2450
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1800 2450 1700 2450
+Text GLabel 1700 2450 2 35 BiDi ~ 0
++5V
+Wire Wire Line
+	3850 2450 3950 2450
+Text GLabel 3950 2450 0 35 BiDi ~ 0
+GND
+$Comp
+L Notruf:NF_S_C2 C2
+U 1 1 000003EB
+P 2900 3000
+F 0 "C2" H 2900 2750 40 0000 C CNN
+F 1 "1u / 10V" H 2900 2850 40 0000 C CNN
+F 2 "" H 2900 3000 40 0001 C CNN
+F 3 "" H 2900 3000 40 0001 C CNN
+	1 2900 3000
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1800 3000 1700 3000
+Text GLabel 1700 3000 2 35 BiDi ~ 0
++5V
+Wire Wire Line
+	3850 3000 3950 3000
+Text GLabel 3950 3000 0 35 BiDi ~ 0
+GND
+$Comp
+L Notruf:NF_S_U1 U1
+U 1 1 000003EC
+P 2900 3600
+F 0 "U1" H 2900 3350 40 0000 C CNN
+F 1 "LDL1117S33R" H 2900 3450 40 0000 C CNN
+F 2 "" H 2900 3600 40 0001 C CNN
+F 3 "https://www.st.com/resource/en/datasheet/ldl1117.pdf" H 2900 3600 40 0001 C CNN
+	1 2900 3600
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1600 3750 1500 3750
+Text GLabel 1500 3750 2 35 BiDi ~ 0
+GND
+Wire Wire Line
+	1600 3900 1500 3900
+Text GLabel 1500 3900 2 35 BiDi ~ 0
++3V3
+Wire Wire Line
+	4200 3750 4300 3750
+Text GLabel 4300 3750 0 35 BiDi ~ 0
++5V
+$Comp
+L Notruf:NF_S_C3 C3
+U 1 1 000003ED
+P 2900 4550
+F 0 "C3" H 2900 4300 40 0000 C CNN
+F 1 "10u / 10V" H 2900 4400 40 0000 C CNN
+F 2 "" H 2900 4550 40 0001 C CNN
+F 3 "" H 2900 4550 40 0001 C CNN
+	1 2900 4550
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1800 4550 1700 4550
+Text GLabel 1700 4550 2 35 BiDi ~ 0
++5V
+Wire Wire Line
+	3850 4550 3950 4550
+Text GLabel 3950 4550 0 35 BiDi ~ 0
+GND
+$Comp
+L Notruf:NF_S_C4 C4
+U 1 1 000003EE
+P 2900 5100
+F 0 "C4" H 2900 4850 40 0000 C CNN
+F 1 "22u / 6V3" H 2900 4950 40 0000 C CNN
+F 2 "" H 2900 5100 40 0001 C CNN
+F 3 "" H 2900 5100 40 0001 C CNN
+	1 2900 5100
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1800 5100 1700 5100
+Text GLabel 1700 5100 2 35 BiDi ~ 0
++3V3
+Wire Wire Line
+	3850 5100 3950 5100
+Text GLabel 3950 5100 0 35 BiDi ~ 0
+GND
+$Comp
+L Notruf:NF_S_TP1 TP1
+U 1 1 000003EF
+P 2900 5700
+F 0 "TP1" H 2900 5450 40 0000 C CNN
+F 1 "Sekundaere Messpunkte" H 2900 5550 40 0000 C CNN
+F 2 "" H 2900 5700 40 0001 C CNN
+F 3 "" H 2900 5700 40 0001 C CNN
+	1 2900 5700
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1600 5850 1500 5850
+Text GLabel 1500 5850 2 35 BiDi ~ 0
++5V
+Wire Wire Line
+	1600 6000 1500 6000
+Text GLabel 1500 6000 2 35 BiDi ~ 0
++3V3
+Wire Wire Line
+	4200 5850 4300 5850
+Text GLabel 4300 5850 0 35 BiDi ~ 0
+GND
+Text Notes 400 10900 0 45 ~ 0
+SPE-Datenpfad auf S05, LTC9111 und isolierter 5V-DC/DC auf S06. Primärmasse PD_GND bleibt von GND getrennt. 5V-Last in Firmware auf ca.5W begrenzen; PD-Eingang <=7.7W
+Text Notes 400 11020 0 45 ~ 0
+einschliesslich aller Verluste.
+$EndSCHEMATC

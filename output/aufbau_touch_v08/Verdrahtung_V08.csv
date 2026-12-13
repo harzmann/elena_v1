@@ -1,0 +1,13 @@
+﻿Verbindung;Von;Nach;Hinweis
+P1;12-V-Netzteil +;Zentrale VIN;Polarität messen
+P2;12-V-Netzteil -;Zentrale GND;Gemeinsame Masse
+T1;DI0;Taster 1 -> GND;DI COM offen
+T2;DI1;Taster 2 -> GND;DI COM offen
+L1;+12 V;4,7 kOhm -> LED 1 A -> K -> DO0;0,25 W Widerstand
+L2;+12 V;4,7 kOhm -> LED 2 A -> K -> DO1;0,25 W Widerstand
+S1;Station Fahrkorb SPK +/-;Lautsprecher 1;"MX1.25; keine Ader an GND"
+S2;Station Maschinenraum SPK +/-;Lautsprecher 2;"MX1.25; keine Ader an GND"
+U1;5-V-USB-C-Netzteil;Fahrkorb USB-C;Lokale Versorgung
+U2;5-V-USB-C-Netzteil;Maschinenraum USB-C;Lokale Versorgung
+USB;PC Daten-USB;jeweils ein Board;Externe Versorgung vorher trennen
+NET;alle drei Boards;Accesspoint / PC;"WLAN; Zeit von Zentrale"

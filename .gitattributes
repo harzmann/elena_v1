@@ -1,0 +1,10 @@
+* text=auto
+*.kicad_sch text eol=lf
+*.kicad_pcb text eol=lf
+*.kicad_mod text eol=lf
+*.pdf binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.uf2 binary
+*.bin binary

@@ -1,0 +1,31 @@
+# Lokale Konfiguration / Zugangsdaten
+.env
+.env.*
+!.env.example
+*secrets*.json
+*secrets*.ini
+# Generierte und lokale Daten
+__pycache__/
+*.py[cod]
+.pio/
+node_modules/
+tmp/
+_internal/
+build/
+*.elf
+*.map
+*.o
+*.a
+*.exe
+*.dll
+*.pyd
+*.zip
+*.kicad_prl
+*.lck
+~*
+
+# Flash-Abbilder und lokale Schlüssel
+*.bin
+*.dump
+*.core
+*.key

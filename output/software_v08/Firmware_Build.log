@@ -1,0 +1,114 @@
+Processing zentrale_43b (platform: espressif32@6.12.0; board: notruf_s3_n16r8; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/notruf_s3_n16r8.html
+PLATFORM: Espressif 32 (6.12.0) > Notruf ESP32-S3 N16R8 (16MB QIO Flash / 8MB OPI PSRAM)
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 16MB Flash
+DEBUG: Current (esp-builtin) On-board (esp-builtin) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b 
+ - tool-esptoolpy @ 2.40900.250804 (4.9.0) 
+ - toolchain-riscv32-esp @ 8.4.0+2021r2-patch5 
+ - toolchain-xtensa-esp32s3 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 35 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- ArduinoJson @ 6.21.5
+|-- GFX Library for Arduino @ 1.5.0
+|-- WiFi @ 2.0.0
+|-- Preferences @ 2.0.0
+|-- SD @ 2.0.0
+|-- SPI @ 2.0.0
+|-- Wire @ 2.0.0
+|-- SD_MMC @ 2.0.0
+Building in release mode
+Compiling .pio\build\zentrale_43b\src\main.cpp.o
+Linking .pio\build\zentrale_43b\firmware.elf
+Retrieving maximum program size .pio\build\zentrale_43b\firmware.elf
+Checking size .pio\build\zentrale_43b\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  17.1% (used 56016 bytes from 327680 bytes)
+Flash: [===       ]  26.1% (used 1092965 bytes from 4194304 bytes)
+Building .pio\build\zentrale_43b\firmware.bin
+esptool.py v4.9.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+========================= [SUCCESS] Took 22.25 seconds =========================
+
+Processing fahrkorb_132 (board: notruf_s3_n8r8; platform: espressif32@6.12.0; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/notruf_s3_n8r8.html
+PLATFORM: Espressif 32 (6.12.0) > Waveshare ESP32-S3-Touch-AMOLED-1.32 N8R8
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 8MB Flash
+DEBUG: Current (esp-builtin) On-board (esp-builtin) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b 
+ - tool-esptoolpy @ 2.40900.250804 (4.9.0) 
+ - toolchain-riscv32-esp @ 8.4.0+2021r2-patch5 
+ - toolchain-xtensa-esp32s3 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 35 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- ArduinoJson @ 6.21.5
+|-- GFX Library for Arduino @ 1.5.0
+|-- WiFi @ 2.0.0
+|-- Preferences @ 2.0.0
+|-- SD @ 2.0.0
+|-- SPI @ 2.0.0
+|-- Wire @ 2.0.0
+|-- SD_MMC @ 2.0.0
+Building in release mode
+Compiling .pio\build\fahrkorb_132\src\main.cpp.o
+Retrieving maximum program size .pio\build\fahrkorb_132\firmware.elf
+Checking size .pio\build\fahrkorb_132\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]  14.4% (used 47176 bytes from 327680 bytes)
+Flash: [==        ]  19.3% (used 807625 bytes from 4194304 bytes)
+========================= [SUCCESS] Took 10.85 seconds =========================
+
+Processing maschinenraum_132 (board: notruf_s3_n8r8; platform: espressif32@6.12.0; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/notruf_s3_n8r8.html
+PLATFORM: Espressif 32 (6.12.0) > Waveshare ESP32-S3-Touch-AMOLED-1.32 N8R8
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 8MB Flash
+DEBUG: Current (esp-builtin) On-board (esp-builtin) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b 
+ - tool-esptoolpy @ 2.40900.250804 (4.9.0) 
+ - toolchain-riscv32-esp @ 8.4.0+2021r2-patch5 
+ - toolchain-xtensa-esp32s3 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 35 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- ArduinoJson @ 6.21.5
+|-- GFX Library for Arduino @ 1.5.0
+|-- WiFi @ 2.0.0
+|-- Preferences @ 2.0.0
+|-- SD @ 2.0.0
+|-- SPI @ 2.0.0
+|-- Wire @ 2.0.0
+|-- SD_MMC @ 2.0.0
+Building in release mode
+Compiling .pio\build\maschinenraum_132\src\main.cpp.o
+Retrieving maximum program size .pio\build\maschinenraum_132\firmware.elf
+Checking size .pio\build\maschinenraum_132\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]  14.4% (used 47176 bytes from 327680 bytes)
+Flash: [==        ]  19.3% (used 808025 bytes from 4194304 bytes)
+========================= [SUCCESS] Took 10.83 seconds =========================
+
+Environment        Status    Duration
+-----------------  --------  ------------
+zentrale_43b       SUCCESS   00:00:22.247
+fahrkorb_132       SUCCESS   00:00:10.854
+maschinenraum_132  SUCCESS   00:00:10.827
+========================= 3 succeeded in 00:00:43.928 =========================

@@ -1,0 +1,54 @@
+{
+  "kicad_version": "9.0.2",
+  "pdf_pages": 4,
+  "parts": 630,
+  "pins_checked": 2146,
+  "boards": [
+    {
+      "board": "Z",
+      "title": "Zentrale",
+      "format": "A1",
+      "width_mm": 841,
+      "height_mm": 594,
+      "parts": 190,
+      "panels": 8,
+      "pdf_pages": 1,
+      "nets": "identical to source"
+    },
+    {
+      "board": "S",
+      "title": "Sprechstelle",
+      "format": "A1",
+      "width_mm": 841,
+      "height_mm": 594,
+      "parts": 113,
+      "panels": 6,
+      "pdf_pages": 1,
+      "nets": "identical to source"
+    },
+    {
+      "board": "I",
+      "title": "8 DI / 8 DO Erweiterung",
+      "format": "A0",
+      "width_mm": 1189,
+      "height_mm": 841,
+      "parts": 277,
+      "panels": 6,
+      "pdf_pages": 1,
+      "nets": "identical to source"
+    },
+    {
+      "board": "M",
+      "title": "LTE / VoLTE Erweiterung",
+      "format": "A2",
+      "width_mm": 594,
+      "height_mm": 420,
+      "parts": 50,
+      "panels": 1,
+      "pdf_pages": 1,
+      "nets": "identical to source"
+    }
+  ],
+  "representation": "Standalone modern KiCad sheet per board; passive pin leads shortened graphically, functional panels packed on one sheet; values and every electrical connection preserved.",
+  "limits": "Entwurfsstand unveraendert. Kein elektrischer Funktionstest oder Serienfreigabe. A4-Skalierung ist beim Drucken kleinteilig."
+}

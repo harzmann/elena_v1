@@ -1,0 +1,357 @@
+Processing zentrale (platform: espressif32@6.12.0; board: notruf_s3_n16r8; framework: arduino)
+--------------------------------------------------------------------------------
+Library Manager: Installing bblanchon/ArduinoJson @ 6.21.5
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: ArduinoJson@6.21.5 has been installed!
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/notruf_s3_n16r8.html
+PLATFORM: Espressif 32 (6.12.0) > Notruf ESP32-S3 N16R8 (16MB QIO Flash / 8MB OPI PSRAM)
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 16MB Flash
+DEBUG: Current (esp-builtin) On-board (esp-builtin) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b 
+ - tool-esptoolpy @ 2.40900.250804 (4.9.0) 
+ - toolchain-riscv32-esp @ 8.4.0+2021r2-patch5 
+ - toolchain-xtensa-esp32s3 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 34 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- ArduinoJson @ 6.21.5
+|-- WiFi @ 2.0.0
+|-- Preferences @ 2.0.0
+|-- SD @ 2.0.0
+|-- SPI @ 2.0.0
+|-- Wire @ 2.0.0
+Building in release mode
+Compiling .pio\build\zentrale\src\main.cpp.o
+Building .pio\build\zentrale\bootloader.bin
+Generating partitions .pio\build\zentrale\partitions.bin
+Compiling .pio\build\zentrale\libe2f\WiFi\WiFi.cpp.o
+Compiling .pio\build\zentrale\libe2f\WiFi\WiFiAP.cpp.o
+esptool.py v4.9.0
+Creating esp32s3 image...
+Merged 1 ELF section
+Successfully created esp32s3 image.
+Compiling .pio\build\zentrale\libe2f\WiFi\WiFiClient.cpp.o
+Compiling .pio\build\zentrale\libe2f\WiFi\WiFiGeneric.cpp.o
+Compiling .pio\build\zentrale\libe2f\WiFi\WiFiMulti.cpp.o
+Compiling .pio\build\zentrale\libe2f\WiFi\WiFiSTA.cpp.o
+Compiling .pio\build\zentrale\libe2f\WiFi\WiFiScan.cpp.o
+Compiling .pio\build\zentrale\libe2f\WiFi\WiFiServer.cpp.o
+Compiling .pio\build\zentrale\libe2f\WiFi\WiFiUdp.cpp.o
+Compiling .pio\build\zentrale\libdd0\Preferences\Preferences.cpp.o
+Compiling .pio\build\zentrale\libb85\FS\FS.cpp.o
+Compiling .pio\build\zentrale\libb85\FS\vfs_api.cpp.o
+Compiling .pio\build\zentrale\lib7de\SPI\SPI.cpp.o
+Compiling .pio\build\zentrale\lib6d7\SD\SD.cpp.o
+Compiling .pio\build\zentrale\lib6d7\SD\sd_diskio.cpp.o
+Compiling .pio\build\zentrale\lib6d7\SD\sd_diskio_crc.c.o
+Compiling .pio\build\zentrale\liba2b\Wire\Wire.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\Esp.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\FirmwareMSC.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\FunctionalInterrupt.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\HWCDC.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\HardwareSerial.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\IPAddress.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\IPv6Address.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\MD5Builder.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\Print.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\Stream.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\StreamString.cpp.o
+Archiving .pio\build\zentrale\libdd0\libPreferences.a
+Archiving .pio\build\zentrale\libe2f\libWiFi.a
+Compiling .pio\build\zentrale\FrameworkArduino\Tone.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\USB.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\USBCDC.cpp.o
+Archiving .pio\build\zentrale\libb85\libFS.a
+Archiving .pio\build\zentrale\lib7de\libSPI.a
+Compiling .pio\build\zentrale\FrameworkArduino\USBMSC.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\WMath.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\WString.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\base64.cpp.o
+Archiving .pio\build\zentrale\lib6d7\libSD.a
+Compiling .pio\build\zentrale\FrameworkArduino\cbuf.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-adc.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-bt.c.o
+Archiving .pio\build\zentrale\liba2b\libWire.a
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-cpu.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-dac.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-gpio.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-i2c-slave.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-i2c.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-ledc.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-matrix.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-misc.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-psram.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-rgb-led.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-rmt.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-sigmadelta.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-spi.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-time.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-timer.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-tinyusb.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-touch.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\esp32-hal-uart.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\firmware_msc_fat.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\libb64\cdecode.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\libb64\cencode.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\main.cpp.o
+Compiling .pio\build\zentrale\FrameworkArduino\stdlib_noniso.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\wiring_pulse.c.o
+Compiling .pio\build\zentrale\FrameworkArduino\wiring_shift.c.o
+Archiving .pio\build\zentrale\libFrameworkArduino.a
+Linking .pio\build\zentrale\firmware.elf
+Retrieving maximum program size .pio\build\zentrale\firmware.elf
+Checking size .pio\build\zentrale\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  16.8% (used 55200 bytes from 327680 bytes)
+Flash: [==        ]  24.8% (used 1039765 bytes from 4194304 bytes)
+Building .pio\build\zentrale\firmware.bin
+esptool.py v4.9.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+========================= [SUCCESS] Took 26.48 seconds =========================
+
+Processing fahrkorb (platform: espressif32@6.12.0; board: notruf_s3_n16r8; framework: arduino)
+--------------------------------------------------------------------------------
+Library Manager: Installing bblanchon/ArduinoJson @ 6.21.5
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: ArduinoJson@6.21.5 has been installed!
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/notruf_s3_n16r8.html
+PLATFORM: Espressif 32 (6.12.0) > Notruf ESP32-S3 N16R8 (16MB QIO Flash / 8MB OPI PSRAM)
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 16MB Flash
+DEBUG: Current (esp-builtin) On-board (esp-builtin) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b 
+ - tool-esptoolpy @ 2.40900.250804 (4.9.0) 
+ - toolchain-riscv32-esp @ 8.4.0+2021r2-patch5 
+ - toolchain-xtensa-esp32s3 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 34 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- ArduinoJson @ 6.21.5
+|-- WiFi @ 2.0.0
+|-- Preferences @ 2.0.0
+|-- SD @ 2.0.0
+|-- SPI @ 2.0.0
+|-- Wire @ 2.0.0
+Building in release mode
+Compiling .pio\build\fahrkorb\src\main.cpp.o
+Building .pio\build\fahrkorb\bootloader.bin
+Generating partitions .pio\build\fahrkorb\partitions.bin
+Compiling .pio\build\fahrkorb\libe2f\WiFi\WiFi.cpp.o
+Compiling .pio\build\fahrkorb\libe2f\WiFi\WiFiAP.cpp.o
+Compiling .pio\build\fahrkorb\libe2f\WiFi\WiFiClient.cpp.o
+Compiling .pio\build\fahrkorb\libe2f\WiFi\WiFiGeneric.cpp.o
+Compiling .pio\build\fahrkorb\libe2f\WiFi\WiFiMulti.cpp.o
+Compiling .pio\build\fahrkorb\libe2f\WiFi\WiFiSTA.cpp.o
+esptool.py v4.9.0
+Creating esp32s3 image...
+Merged 1 ELF section
+Successfully created esp32s3 image.
+Compiling .pio\build\fahrkorb\libe2f\WiFi\WiFiScan.cpp.o
+Compiling .pio\build\fahrkorb\libe2f\WiFi\WiFiServer.cpp.o
+Compiling .pio\build\fahrkorb\libe2f\WiFi\WiFiUdp.cpp.o
+Compiling .pio\build\fahrkorb\libdd0\Preferences\Preferences.cpp.o
+Compiling .pio\build\fahrkorb\libb85\FS\FS.cpp.o
+Compiling .pio\build\fahrkorb\libb85\FS\vfs_api.cpp.o
+Compiling .pio\build\fahrkorb\lib7de\SPI\SPI.cpp.o
+Compiling .pio\build\fahrkorb\lib6d7\SD\SD.cpp.o
+Compiling .pio\build\fahrkorb\lib6d7\SD\sd_diskio.cpp.o
+Compiling .pio\build\fahrkorb\lib6d7\SD\sd_diskio_crc.c.o
+Compiling .pio\build\fahrkorb\liba2b\Wire\Wire.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\Esp.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\FirmwareMSC.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\FunctionalInterrupt.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\HWCDC.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\HardwareSerial.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\IPAddress.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\IPv6Address.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\MD5Builder.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\Print.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\Stream.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\StreamString.cpp.o
+Archiving .pio\build\fahrkorb\libdd0\libPreferences.a
+Archiving .pio\build\fahrkorb\libe2f\libWiFi.a
+Compiling .pio\build\fahrkorb\FrameworkArduino\Tone.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\USB.cpp.o
+Archiving .pio\build\fahrkorb\lib7de\libSPI.a
+Archiving .pio\build\fahrkorb\libb85\libFS.a
+Compiling .pio\build\fahrkorb\FrameworkArduino\USBCDC.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\USBMSC.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\WMath.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\WString.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\base64.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\cbuf.cpp.o
+Archiving .pio\build\fahrkorb\lib6d7\libSD.a
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-adc.c.o
+Archiving .pio\build\fahrkorb\liba2b\libWire.a
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-bt.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-cpu.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-dac.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-gpio.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-i2c-slave.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-i2c.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-ledc.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-matrix.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-misc.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-psram.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-rgb-led.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-rmt.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-sigmadelta.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-spi.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-time.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-timer.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-tinyusb.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-touch.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\esp32-hal-uart.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\firmware_msc_fat.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\libb64\cdecode.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\libb64\cencode.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\main.cpp.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\stdlib_noniso.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\wiring_pulse.c.o
+Compiling .pio\build\fahrkorb\FrameworkArduino\wiring_shift.c.o
+Archiving .pio\build\fahrkorb\libFrameworkArduino.a
+Linking .pio\build\fahrkorb\firmware.elf
+Retrieving maximum program size .pio\build\fahrkorb\firmware.elf
+Checking size .pio\build\fahrkorb\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]  14.1% (used 46088 bytes from 327680 bytes)
+Flash: [==        ]  17.4% (used 727865 bytes from 4194304 bytes)
+Building .pio\build\fahrkorb\firmware.bin
+esptool.py v4.9.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+========================= [SUCCESS] Took 22.31 seconds =========================
+
+Processing maschinenraum (platform: espressif32@6.12.0; board: notruf_s3_n16r8; framework: arduino)
+--------------------------------------------------------------------------------
+Library Manager: Installing bblanchon/ArduinoJson @ 6.21.5
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Library Manager: ArduinoJson@6.21.5 has been installed!
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/notruf_s3_n16r8.html
+PLATFORM: Espressif 32 (6.12.0) > Notruf ESP32-S3 N16R8 (16MB QIO Flash / 8MB OPI PSRAM)
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 16MB Flash
+DEBUG: Current (esp-builtin) On-board (esp-builtin) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b 
+ - tool-esptoolpy @ 2.40900.250804 (4.9.0) 
+ - toolchain-riscv32-esp @ 8.4.0+2021r2-patch5 
+ - toolchain-xtensa-esp32s3 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 34 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- ArduinoJson @ 6.21.5
+|-- WiFi @ 2.0.0
+|-- Preferences @ 2.0.0
+|-- SD @ 2.0.0
+|-- SPI @ 2.0.0
+|-- Wire @ 2.0.0
+Building in release mode
+Compiling .pio\build\maschinenraum\src\main.cpp.o
+Building .pio\build\maschinenraum\bootloader.bin
+Generating partitions .pio\build\maschinenraum\partitions.bin
+Compiling .pio\build\maschinenraum\libe2f\WiFi\WiFi.cpp.o
+Compiling .pio\build\maschinenraum\libe2f\WiFi\WiFiAP.cpp.o
+Compiling .pio\build\maschinenraum\libe2f\WiFi\WiFiClient.cpp.o
+Compiling .pio\build\maschinenraum\libe2f\WiFi\WiFiGeneric.cpp.o
+Compiling .pio\build\maschinenraum\libe2f\WiFi\WiFiMulti.cpp.o
+Compiling .pio\build\maschinenraum\libe2f\WiFi\WiFiSTA.cpp.o
+Compiling .pio\build\maschinenraum\libe2f\WiFi\WiFiScan.cpp.o
+esptool.py v4.9.0
+Creating esp32s3 image...
+Merged 1 ELF section
+Successfully created esp32s3 image.
+Compiling .pio\build\maschinenraum\libe2f\WiFi\WiFiServer.cpp.o
+Compiling .pio\build\maschinenraum\libe2f\WiFi\WiFiUdp.cpp.o
+Compiling .pio\build\maschinenraum\libdd0\Preferences\Preferences.cpp.o
+Compiling .pio\build\maschinenraum\libb85\FS\FS.cpp.o
+Compiling .pio\build\maschinenraum\libb85\FS\vfs_api.cpp.o
+Compiling .pio\build\maschinenraum\lib7de\SPI\SPI.cpp.o
+Compiling .pio\build\maschinenraum\lib6d7\SD\SD.cpp.o
+Compiling .pio\build\maschinenraum\lib6d7\SD\sd_diskio.cpp.o
+Compiling .pio\build\maschinenraum\lib6d7\SD\sd_diskio_crc.c.o
+Compiling .pio\build\maschinenraum\liba2b\Wire\Wire.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\Esp.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\FirmwareMSC.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\FunctionalInterrupt.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\HWCDC.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\HardwareSerial.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\IPAddress.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\IPv6Address.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\MD5Builder.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\Print.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\Stream.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\StreamString.cpp.o
+Archiving .pio\build\maschinenraum\libdd0\libPreferences.a
+Archiving .pio\build\maschinenraum\libe2f\libWiFi.a
+Compiling .pio\build\maschinenraum\FrameworkArduino\Tone.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\USB.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\USBCDC.cpp.o
+Archiving .pio\build\maschinenraum\libb85\libFS.a
+Archiving .pio\build\maschinenraum\lib7de\libSPI.a
+Compiling .pio\build\maschinenraum\FrameworkArduino\USBMSC.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\WMath.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\WString.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\base64.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\cbuf.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-adc.c.o
+Archiving .pio\build\maschinenraum\lib6d7\libSD.a
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-bt.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-cpu.c.o
+Archiving .pio\build\maschinenraum\liba2b\libWire.a
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-dac.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-gpio.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-i2c-slave.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-i2c.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-ledc.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-matrix.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-misc.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-psram.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-rgb-led.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-rmt.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-sigmadelta.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-spi.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-time.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-timer.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-tinyusb.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-touch.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\esp32-hal-uart.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\firmware_msc_fat.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\libb64\cdecode.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\libb64\cencode.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\main.cpp.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\stdlib_noniso.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\wiring_pulse.c.o
+Compiling .pio\build\maschinenraum\FrameworkArduino\wiring_shift.c.o
+Archiving .pio\build\maschinenraum\libFrameworkArduino.a
+Linking .pio\build\maschinenraum\firmware.elf
+Retrieving maximum program size .pio\build\maschinenraum\firmware.elf
+Checking size .pio\build\maschinenraum\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]  14.1% (used 46088 bytes from 327680 bytes)
+Flash: [==        ]  17.4% (used 727865 bytes from 4194304 bytes)
+Building .pio\build\maschinenraum\firmware.bin
+esptool.py v4.9.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+========================= [SUCCESS] Took 22.30 seconds =========================
+
+Environment    Status    Duration
+-------------  --------  ------------
+zentrale       SUCCESS   00:00:26.483
+fahrkorb       SUCCESS   00:00:22.312
+maschinenraum  SUCCESS   00:00:22.298
+========================= 3 succeeded in 00:01:11.093 =========================

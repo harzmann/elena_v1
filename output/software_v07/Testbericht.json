@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-12",
+  "tests": 21,
+  "failures": [],
+  "errors": [],
+  "seconds": 38.45,
+  "success": true,
+  "scope": "Host C++ firmware core + Windows Python simulator over loopback. No ESP32 hardware or acoustic validation."
+}

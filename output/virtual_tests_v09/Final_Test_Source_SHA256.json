@@ -1,0 +1,23 @@
+{
+  "scope": "Sources used by host/native tests. Full firmware driver sources are covered by build manifest, not by CPU/peripheral emulation.",
+  "files": {
+    "pc/launch.py": "9ff8e99dcefbae2918c52c72bacba49527dfa3b1b8feddc748de272353708ed3",
+    "pc/notruf_simulator/dsp.py": "588f5afe6ef14f148f64108c414e5ebc085daf1703a89d3db096921d37695e8a",
+    "pc/notruf_simulator/flash.py": "54fa6625ff8a2d4cbb7b44864846e1ccc1e88f4dbda5b0e5c4a5c688e1bf057b",
+    "pc/notruf_simulator/p100.py": "0f44a4b049eed17a90d2f074317b94ae98a1798e0c92d8a5f38cf304743183bb",
+    "pc/notruf_simulator/server.py": "10fb4b240593b623519795119a52e020df581ba0fa24abcc45d5ea1b97a2553d",
+    "pc/notruf_simulator/sip.py": "acb57f5b011ba3fcd03091bb34a4cdfcb78d41f4c3d4d5925c7fe4339fef0798",
+    "pc/notruf_simulator/ui.py": "9641dd2f914641655b637cb9ac83527b89ba596beaec515db01ab248c59c17f3",
+    "pc/notruf_simulator/usb_config.py": "691a1198c791d01c88ce1bc30982d33d77b4026285a4f01444098235145d0b8d",
+    "pc/notruf_simulator/__init__.py": "43f45e7f5024ca6b3d06c6e876af5e5d37dd26a844938bf594fc242e38823b32",
+    "pc/notruf_simulator/__main__.py": "db975eb0ec1e2a65048a954257a22142f0b62746129e35ba620abc72793baff4",
+    "tests/native_core.cpp": "f23111b4e1746c3a62dc9011479e09f1179cff905e91d5a3554dc81d0f5d4d11",
+    "firmware/include/lab_core.h": "2ecdd8fe91c421e070d0f56428805f615f8dc65707eb7d330ebc4b40aa4871c1",
+    "firmware/include/sip_lite.h": "70ec0bc7bf70e1cc7981a2d0250432eaccc0de5b0462cbb065d9c47cab8f854b",
+    "firmware/include/touch_core.h": "dc6c4b58cf289fb1b86fc947227576ba5fef3f2d853ad3e9cde3272c4474456e",
+    "firmware/include/service_intercom.h": "43adf8afe70b3c18f37d41bdf03c5b183896668c27696b83e28549a57f4e138d",
+    "firmware/include/duplex_core.h": "20c5a257eae985e38d4dd65efefffd571d905ececa016f504f0d4b196feccf96",
+    "firmware/include/station_protocol.h": "1844d091aab493bcb064be6326f81edbc3398bf8c52b0a16d666dcf701bbe0b5",
+    "firmware/include/aec_reference09.h": "d1d754090250a21fa5c5cf21c1ec3e65743a9088c8ae3702be906669126cdae5"
+  }
+}

@@ -1,0 +1,589 @@
+{
+  "version": "0.1",
+  "date": "2026-12-11",
+  "bom": [
+    {
+      "ref": "U1-U3",
+      "qty": 3,
+      "name": "Waveshare ESP32-S3-Nano-M, SKU 26752",
+      "shop": "Berrybase",
+      "url": "https://www.berrybase.de/waveshare-esp32-s3-nano-entwicklungsboard-wifi-bluetooth-8mb-psram-16mb-flash-mit-header",
+      "price": 11.9,
+      "currency": "EUR",
+      "stock": "100+; sofort verfügbar",
+      "note": "16 MB Flash / 8 MB PSRAM; mit Stiftleisten"
+    },
+    {
+      "ref": "NET1",
+      "qty": 1,
+      "name": "W5500 SPI Ethernet, MO-W5500",
+      "shop": "Berrybase",
+      "url": "https://www.berrybase.de/w5500-spi-ethernet-modul",
+      "price": 9.9,
+      "currency": "EUR",
+      "stock": "100+; sofort verfügbar",
+      "note": "3,3 V; nur Zentrale"
+    },
+    {
+      "ref": "SW1",
+      "qty": 1,
+      "name": "Waveshare Gigabit-Switch-5P, SKU 22496",
+      "shop": "Raspberrypi.dk",
+      "url": "https://raspberrypi.dk/en/product/waveshare-industrial-5p-gigabit-ethernet-switch/",
+      "price": 33.31,
+      "currency": "EUR",
+      "stock": "10 Stück",
+      "note": "Shopbrutto DK (25%); Versorgung hier 24 V"
+    },
+    {
+      "ref": "PSE1/2",
+      "qty": 2,
+      "name": "ADI DEMO-ADIN1100D2Z",
+      "shop": "DigiKey",
+      "url": "https://www.digikey.de/en/products/detail/analog-devices-inc/DEMO-ADIN1100D2Z/24614748",
+      "price": 342.83,
+      "currency": "EUR",
+      "stock": "Angebot: 50 Stück",
+      "note": "Netto 288,09 EUR; inkl. 19% gerechnet; autonome SPoE-Speisung"
+    },
+    {
+      "ref": "PD1/2",
+      "qty": 2,
+      "name": "ADI EVAL-CN0575-RPIZ",
+      "shop": "DigiKey",
+      "url": "https://www.digikey.de/en/products/detail/analog-devices-inc/EVAL-CN0575-RPIZ/19203380",
+      "price": 124.69,
+      "currency": "EUR",
+      "stock": "Angebot: 2 Stück",
+      "note": "Netto 104,78 EUR; inkl. 19% gerechnet; knapper Bestand"
+    },
+    {
+      "ref": "MIC1/2",
+      "qty": 2,
+      "name": "INMP441 I2S-Mikrofon, GY-INMP441",
+      "shop": "Berrybase",
+      "url": "https://www.berrybase.de/inmp441-mems-omnidirektionales-mikrofonmodul-i2s-interface",
+      "price": 3.1,
+      "currency": "EUR",
+      "stock": "100+; sofort verfügbar",
+      "note": "3,3 V, linker I2S-Kanal"
+    },
+    {
+      "ref": "AMP1/2",
+      "qty": 2,
+      "name": "MAX98357A I2S-Verstärkermodul, Comfort",
+      "shop": "ChipGlobe",
+      "url": "https://chipglobe.shop/produkte/max98357a-i2s-verstaerker-modul-3w-class-d/",
+      "price": 3.9,
+      "currency": "EUR",
+      "stock": "Bestellbar, Menge bis 50 wählbar",
+      "note": "Kein numerischer Lagerbestand ausgewiesen"
+    },
+    {
+      "ref": "LS1/2",
+      "qty": 2,
+      "name": "Visaton FRS 5-8, 8 Ohm / 5 W, MPN 2231",
+      "shop": "Reichelt",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/breitbandlautsprecher_fr_s5_5_w_8_ohm-38467",
+      "price": 10.7,
+      "currency": "EUR",
+      "stock": "Ab Lager, 1-2 Werktage",
+      "note": "Lautstärke im Versuch auf ca. 1 W begrenzen"
+    },
+    {
+      "ref": "CODEC1",
+      "qty": 1,
+      "name": "Teensy 4 Audio Shield Rev D, DEV-15845",
+      "shop": "SparkFun",
+      "url": "https://www.sparkfun.com/teensy-4-audio-shield-rev-d.html",
+      "price": 9.8,
+      "currency": "USD",
+      "stock": "In stock",
+      "note": "Nur SGTL5000-Platine, kein Teensy; US-Preis ohne EU-Abgaben"
+    },
+    {
+      "ref": "MODEM1",
+      "qty": 1,
+      "name": "Waveshare SIM7600E-H 4G HAT, SKU 14952",
+      "shop": "Welectron",
+      "url": "https://www.welectron.com/Waveshare-14952-SIM7600E-H-4G-HAT",
+      "price": 99.0,
+      "currency": "EUR",
+      "stock": "Ab Lager, knapper Bestand",
+      "note": "EU-Ausführung; Antennen/Lieferumfang beim Artikel prüfen"
+    },
+    {
+      "ref": "TF1/2",
+      "qty": 2,
+      "name": "Bourns LM-NP-1001-B1L, 600:600 Ohm",
+      "shop": "RS",
+      "url": "https://de.rs-online.com/web/p/audio-transformatoren/1740620",
+      "price": 2.63,
+      "currency": "EUR",
+      "stock": "119 versandfertig von anderem Standort",
+      "note": "Audioübertrager; 300 Hz bis 3,4 kHz Sprachpfad"
+    },
+    {
+      "ref": "PS1",
+      "qty": 1,
+      "name": "Mean Well GST120A24-P1M, 24 V / 5 A",
+      "shop": "TME",
+      "url": "https://www.tme.eu/de/details/gst120a24-p1m/desktop-netzteile/mean-well/",
+      "price": 44.33,
+      "currency": "EUR",
+      "stock": "Angebot: 1132 Stück",
+      "note": "Externes Tischnetzteil, 5,5/2,5-mm-Stecker; Netzkabel extra"
+    },
+    {
+      "ref": "DC1",
+      "qty": 1,
+      "name": "Mean Well DDR-30G-5, 5 V / 6 A",
+      "shop": "TME",
+      "url": "https://www.tme.eu/de/details/ddr-30g-5/dc-dc-wandler/mean-well/",
+      "price": 28.84,
+      "currency": "EUR",
+      "stock": "Angebot: 196 Stück",
+      "note": "24 V auf 5 V, isolierter DIN-Wandler"
+    },
+    {
+      "ref": "DC2",
+      "qty": 1,
+      "name": "Traco TSR 1-2433, 3,3 V / 1 A",
+      "shop": "Reichelt",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/dc_dc-wandler_tsr-1_1_w_3_3_v_1000_ma_sil_to-220-116849",
+      "price": 6.85,
+      "currency": "EUR",
+      "stock": "Ab Lager",
+      "note": "Versorgt zentrale Peripherie aus geschalteten 5 V"
+    },
+    {
+      "ref": "IC1/2",
+      "qty": 2,
+      "name": "Microchip MCP23017-E/SP, DIP-28",
+      "shop": "Reichelt",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/i_o-erweiterung_16bit_1_8_-_5v_seriell_i2c_dip-28-140074",
+      "price": 2.15,
+      "currency": "EUR",
+      "stock": "Ab Lager, 1-2 Werktage",
+      "note": "IC1 Zentrale 0x20; IC2 I/O-Karte 0x21"
+    },
+    {
+      "ref": "OP1/2",
+      "qty": 2,
+      "name": "Lite-On LTV-847, Vierfach-Optokoppler DIP-16",
+      "shop": "Reichelt",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/4-fach_optokoppler_5kv_35v_50ma_50-600_dip-16-76176",
+      "price": 0.46,
+      "currency": "EUR",
+      "stock": "Ab Lager, 1-2 Werktage",
+      "note": "Acht 24-V-Eingänge; benannter Hersteller statt unbestimmtem Ersatz"
+    },
+    {
+      "ref": "IC3",
+      "qty": 1,
+      "name": "ST ULN2803A, DIP-18",
+      "shop": "Reichelt",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/eight-darlington-trans-arrays_npn_50_v_0_5_a_dip-18-217365",
+      "price": 1.72,
+      "currency": "EUR",
+      "stock": "Ab Lager, 1-2 Werktage",
+      "note": "Acht Low-Side-Ausgänge; Versuchsgrenze 50 mA/Kanal inklusive Test-LED"
+    }
+  ],
+  "reuse": [
+    [
+      "1",
+      "Waveshare Pico-OLED-1.3 / SH1107",
+      "SPI-Werkseinstellung beibehalten; direkt an der OLED-Pico-Leiste abgreifen."
+    ],
+    [
+      "1",
+      "Vorhandenes 5-V-SPI-microSD-Modul + SDHC",
+      "Eigener SPI-Bus; 3,3-V-Signale. Bestätigte 5-V-Modulvariante aus Tiny verwenden."
+    ],
+    [
+      "1",
+      "DS3231-RTC mit Pufferbatterie",
+      "3,3-V-Versorgung und Pull-ups; vorhandene Ladebeschaltung bei CR2032 deaktivieren."
+    ],
+    [
+      "nach Bestand",
+      "Jumper, USB-Netzteil, Testmittel",
+      "Nur passende Kabel weiterverwenden; Nano benötigt USB-C-Datenkabel."
+    ],
+    [
+      "nicht bestücken",
+      "Pico H, Pico-To-HAT, MAX3232",
+      "Für andere Tests aufbewahren. Nicht parallel an OLED/SD anschließen; keine RS-232 am Modem-UART."
+    ]
+  ],
+  "central_pins": [
+    [
+      "SPI2 SCK",
+      "48 / D13",
+      "W5500 SCK + OLED CLK (Pico-Steckkontakt 14)"
+    ],
+    [
+      "SPI2 MOSI",
+      "38 / D11",
+      "W5500 MOSI + OLED DIN (Kontakt 15)"
+    ],
+    [
+      "SPI2 MISO",
+      "47 / D12",
+      "W5500 MISO; OLED hat keinen Rückkanal"
+    ],
+    [
+      "W5500 CS / IRQ",
+      "21 / D10; 18 / D9",
+      "CS / INT; RST über IC1 GPA3"
+    ],
+    [
+      "SD SPI3",
+      "11 / A4; 12 / A5",
+      "SCK / MOSI des vorhandenen SD-Moduls"
+    ],
+    [
+      "SD SPI3",
+      "13 / A6; 14 / A7",
+      "MISO / CS; VCC = 5V_LOGIC, GND gemeinsam"
+    ],
+    [
+      "I2C",
+      "7 / D4; 8 / D5",
+      "SDA / SCL: RTC 0x68, Codec 0x0A, IC1 0x20, IC2 0x21"
+    ],
+    [
+      "I2S0 Takte",
+      "5 / D2; 6 / D3",
+      "BCLK -> Codec Pad 21; LRCLK -> Pad 20"
+    ],
+    [
+      "I2S0 Daten",
+      "9 / D6; 10 / D7",
+      "TX -> Codec DIN Pad 7; RX <- Codec DOUT Pad 8"
+    ],
+    [
+      "I2S0 MCLK",
+      "4 / A3",
+      "-> Codec MCLK Pad 23; 12,288 MHz bei 48 kHz"
+    ],
+    [
+      "Modem UART",
+      "43 / D1; 44 / D0",
+      "TX -> HAT Pin8 (Modem RXD); RX <- HAT Pin10 (Modem TXD); 3,3-V-TTL"
+    ],
+    [
+      "Reserviert",
+      "1 / A0; 2 / A1; 17 / D8",
+      "Keine Verdrahtung; später Diagnose / Watchdog"
+    ],
+    [
+      "Nicht verwenden",
+      "3 / A2; AREF",
+      "GPIO3 / GPIO46 sind Boot-Konfigurationspins"
+    ]
+  ],
+  "station_pins": [
+    [
+      "48 / D13",
+      "CN0575 Pin 23",
+      "SCLK"
+    ],
+    [
+      "38 / D11",
+      "CN0575 Pin 19",
+      "MOSI"
+    ],
+    [
+      "47 / D12",
+      "CN0575 Pin 21",
+      "MISO"
+    ],
+    [
+      "21 / D10",
+      "CN0575 Pin 24",
+      "CS0"
+    ],
+    [
+      "18 / D9",
+      "CN0575 Pin 22",
+      "IRQ / BCM25"
+    ],
+    [
+      "17 / D8",
+      "CN0575 Pin 13",
+      "RESET / BCM27; JP9 verbinden"
+    ],
+    [
+      "3V3 OUT",
+      "CN0575 Pin 1 + Mikrofon VDD",
+      "3,3 V kommt vom Nano, nicht vom CN0575"
+    ],
+    [
+      "VUSB über J_RUN",
+      "CN0575 Pin 2",
+      "Isolierter 5-V-Ausgang des PD; auch Verstärker versorgen"
+    ],
+    [
+      "GND",
+      "CN0575 Pin 6; MIC/AMP GND",
+      "Nur lokale Stationsmasse"
+    ],
+    [
+      "5 / D2",
+      "INMP441 SCK + MAX98357A BCLK",
+      "Gemeinsamer I2S-Bittakt"
+    ],
+    [
+      "6 / D3",
+      "INMP441 WS + MAX98357A LRC",
+      "Gemeinsamer I2S-Frame-Takt"
+    ],
+    [
+      "10 / D7",
+      "INMP441 SD",
+      "Mikrofondaten zum ESP; L/R des Mikrofons -> GND"
+    ],
+    [
+      "9 / D6",
+      "MAX98357A DIN",
+      "Wiedergabe vom ESP; L/R-Slots identisch"
+    ],
+    [
+      "11 / A4",
+      "MAX98357A SD über 1 kOhm",
+      "100 kOhm SD -> GND: beim Start stumm; GAIN offen"
+    ],
+    [
+      "4 / A3",
+      "Taster -> GND",
+      "10 kOhm nach 3V3 + 100 nF nach GND"
+    ],
+    [
+      "1 / A0; 2 / A1",
+      "Gelbe LED / grüne LED",
+      "Je GPIO -> 1 kOhm -> LED-Anode; Kathode -> GND"
+    ],
+    [
+      "AMP OUT+ / OUT-",
+      "Lautsprecher + / -",
+      "Brückenausgang: keine der Lautsprecheradern an GND"
+    ]
+  ],
+  "mcp_connections": [
+    [
+      "Versorgung",
+      "Pin 9 = 3V3_PER; Pin 10 = GND; 100 nF direkt am IC"
+    ],
+    [
+      "Bus",
+      "Pin 13 SDA -> GPIO7; Pin 12 SCL -> GPIO8"
+    ],
+    [
+      "Adresse IC1",
+      "A0 Pin15, A1 Pin16, A2 Pin17 -> GND: 0x20"
+    ],
+    [
+      "Adresse IC2",
+      "A0 Pin15 -> 3V3_PER; A1 Pin16, A2 Pin17 -> GND: 0x21"
+    ],
+    [
+      "Reset beide",
+      "Pin18 /RESET mit 10 kOhm nach 3V3_PER; Pins11/14 NC, INT19/20 frei"
+    ],
+    [
+      "IC1 GPA0 / Pin21",
+      "OLED CS -> Pico-OLED-Kontakt12"
+    ],
+    [
+      "IC1 GPA1 / Pin22",
+      "OLED D/C -> Kontakt11"
+    ],
+    [
+      "IC1 GPA2 / Pin23",
+      "OLED RESET -> Kontakt16"
+    ],
+    [
+      "IC1 GPA3 / Pin24",
+      "W5500 RST"
+    ],
+    [
+      "IC1 GPB0 / Pin1",
+      "OLED KEY0 -> Kontakt20; Eingang mit Pull-up"
+    ],
+    [
+      "IC1 GPB1 / Pin2",
+      "OLED KEY1 -> Kontakt22; Eingang mit Pull-up"
+    ],
+    [
+      "OLED Versorgung",
+      "OLED Kontakt36 -> 3V3_PER; Kontakt38 -> GND"
+    ],
+    [
+      "Pull-ups",
+      "10 kOhm: OLED CS, W5500 CS/RST, SD CS nach passender 3V3-Schiene"
+    ]
+  ],
+  "accessories": [
+    [
+      "2",
+      "Taster Schließer, 2 gelbe und 2 grüne LEDs",
+      "Sprechstellen; je LED 1 kOhm Vorwiderstand"
+    ],
+    [
+      "4",
+      "Lochrasterplatinen, IC-Sockel, Abstandshalter",
+      "Zentrale, 2 Sprechstellen, aufsteckbare I/O-Karte"
+    ],
+    [
+      "1 Satz",
+      "2x5-polige Stapelleiste + passende Buchse",
+      "2,54 mm, mechanisch codieren; I/O-Stecker J_IO"
+    ],
+    [
+      "8 / 8",
+      "1,2 kOhm 1 W / 1N4148",
+      "Eingangsstrombegrenzung / antiparalleler Verpolschutz"
+    ],
+    [
+      "8 / 8",
+      "BZX55C6V8 / gelbe LED, ca. 2 V",
+      "Eingangsschwelle / Anzeige direkt im Eingangsstrompfad"
+    ],
+    [
+      "8 / 8",
+      "Rote LED / 4,7 kOhm 0,5 W",
+      "Ausgangsanzeige aus 24 V, je Ausgang ca. 4,5 mA"
+    ],
+    [
+      "8",
+      "Kippschalter EIN/AUS oder Schließertaster",
+      "Lokaler Test: +24V_IO -> Schalter -> DIx"
+    ],
+    [
+      "8 / 8",
+      "10 kOhm / 100 kOhm für I/O",
+      "Eingangs-Pull-ups / Ausgangs-Pull-downs"
+    ],
+    [
+      "1 / 1",
+      "Trimmer 1 kOhm / 10 kOhm linear",
+      "Audiopegel TF1 / TF2"
+    ],
+    [
+      "1 je",
+      "22 kOhm; 4,7 uF und 1 uF Folie",
+      "Modem-Audioanpassung, ungepolte Kondensatoren"
+    ],
+    [
+      "ca. 20",
+      "100 nF Keramik",
+      "Entkopplung, Eingangsentprellung; plus 3x100 uF, 1x1000 uF / >=10 V"
+    ],
+    [
+      "1 Satz",
+      "1-kOhm-, 10-kOhm- und 4,7-kOhm-Widerstände",
+      "Audio, LEDs, Reset, CS; I2C-Pull-ups nur nach Messung ergänzen"
+    ],
+    [
+      "1 je",
+      "3,5-mm-TRS- und TRRS-Stecker mit Löt-/Schraubanschlüssen",
+      "Codec Kopfhörer und Modem Headset; Kontakte ausmessen"
+    ],
+    [
+      "2 x 5 m",
+      "100% Kupfer CAT5e U/UTP, AWG24",
+      "Je Kabel ein verdrilltes Aderpaar für SPE; kein CCA"
+    ],
+    [
+      "1",
+      "RJ45-Patchkabel zusätzlich",
+      "Zwei Patchkabel sind im PSE-Kit enthalten: insgesamt 3 benötigt"
+    ],
+    [
+      "2",
+      "USB-C-Datenkabel",
+      "Flashen / Konfiguration; Nano VUSB-Einspeisung beachten"
+    ],
+    [
+      "1 Satz",
+      "DC-Klemmen, 0,75-mm²-Leitung, DC-Schalter, Sicherungshalter",
+      "Kein Modemstrom über Breadboard/Dupont; 5,5/2,5-mm-Buchse >=5 A"
+    ],
+    [
+      "1 Satz",
+      "DC-Sicherungen",
+      "Haupt 5 A; PSE je1 A; DDR2 A; Switch0,5 A; I/O1 A; 5-V-Modem3 A; Logik1 A"
+    ],
+    [
+      "1",
+      "C13-Netzkabel",
+      "Zum externen GST-Netzteil; kein offener 230-V-Aufbau"
+    ],
+    [
+      "3",
+      "2-polige Jumper + Stiftleiste J_RUN",
+      "Umschalten externe 5 V / USB; niemals unter Spannung stecken"
+    ]
+  ],
+  "technical_sources": [
+    [
+      "Waveshare ESP32-S3-Nano: Pinbelegung und Schaltplan",
+      "https://docs.waveshare.com/ESP32-S3-Nano"
+    ],
+    [
+      "Nano-Schaltplan: GPIO-Zuordnung und USB-Versorgung",
+      "https://files.waveshare.com/wiki/ESP32-S3-Nano/ESP32-S3-Nano-Schematic.pdf"
+    ],
+    [
+      "ADI CN0575: Aufbau, Versorgung und Jumper",
+      "https://analogdevicesinc.github.io/system-level/solutions/reference-designs/eval-cn0575-rpiz/"
+    ],
+    [
+      "CN0575 Datenblatt",
+      "https://www.farnell.com/datasheets/3961693.pdf"
+    ],
+    [
+      "CN0575 IRQ/Reset: ADI Raspberry-Pi-Overlay",
+      "https://github.com/analogdevicesinc/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/rpi-cn0575-overlay.dts"
+    ],
+    [
+      "DEMO-ADIN1100D2Z: UG-2230, PSE-Einstellungen",
+      "https://www.mouser.com/pdfDocs/demo-adin1100d2z.pdf"
+    ],
+    [
+      "SGTL5000 Audio Shield: Anschlüsse, Warnung zu HP_VGND",
+      "https://www.pjrc.com/store/teensy3_audio.html"
+    ],
+    [
+      "Waveshare SIM7600E-H Handbuch",
+      "https://files.waveshare.com/upload/6/6d/SIM7600E-H-4G-HAT-Manual-EN.pdf"
+    ],
+    [
+      "SIM7600 HAT-Familie: Schaltplan Rev02; Revision am E-H prüfen",
+      "https://files.waveshare.com/upload/6/63/SIM7600G-H-4G-HAT-schematic.pdf"
+    ],
+    [
+      "Bourns LM-NP/LP Audioübertrager: Wicklungen und Pinzählung",
+      "https://www.bourns.com/docs/product-datasheets/lmnplp.pdf"
+    ],
+    [
+      "ESP-SR: Audio Front End / AEC",
+      "https://docs.espressif.com/projects/esp-sr/en/latest/esp32s3/audio_front_end/README.html"
+    ],
+    [
+      "Microchip MCP23017: DIP-28-Pinbelegung",
+      "https://ww1.microchip.com/downloads/en/DeviceDoc/21952a.pdf"
+    ],
+    [
+      "ST ULN2803A: Kennwerte und Pinbelegung",
+      "https://www.st.com/resource/en/datasheet/uln2803a.pdf"
+    ],
+    [
+      "Lite-On LTV-847: Datenblatt",
+      "https://cdn-reichelt.de/documents/datenblatt/A200/LTV827-LTV847_LIT.pdf"
+    ]
+  ],
+  "eur_priced_subtotal": 1240.57
+}

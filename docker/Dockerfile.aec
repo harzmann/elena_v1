@@ -1,0 +1,2 @@
+FROM pico-notruf-sil:0.9.0
+RUN apt-get update && apt-get install -y --no-install-recommends libpixman-1-0 libgcrypt20 libsdl2-2.0-0 libslirp0 && rm -rf /var/lib/apt/lists/*

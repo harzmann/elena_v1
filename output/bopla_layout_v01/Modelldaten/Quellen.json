@@ -1,0 +1,36 @@
+[
+  {
+    "title": "CNC 210.0 Herstellerzeichnung",
+    "url": "https://www.bopla.de/fileadmin/product_data/Alle_CN-Control/65610210_CNC-210.0.pdf",
+    "drawing": "1K 5465.023.02",
+    "sha256": "cae733da1801595dd3430946e748971aebdaa1b3f8d597b97d051cc8679cf2f5"
+  },
+  {
+    "title": "CNC 175.0 Herstellerzeichnung",
+    "url": "https://www.bopla.de/fileadmin/product_data/Alle_CN-Control/65610175_CNC-175.0.pdf",
+    "drawing": "1K 5465.004.02",
+    "sha256": "f100f8ba136a2b1123b45db72d43186afa9f557a31d6d809bf4d48ed1fd58d1d"
+  },
+  {
+    "title": "CNC 105.0 Herstellerzeichnung",
+    "url": "https://www.bopla.de/fileadmin/product_data/Alle_CN-Control/65610105_CNC-105.0.pdf",
+    "drawing": "1K 5465.002.02",
+    "sha256": "b26106c9aaa48b3afd4907ff0bf9d22012748d2ff70d4eda95f8f696e73fbd88"
+  },
+  {
+    "title": "WIZ850io Produkt",
+    "url": "https://wiznet.io/products/ethernet-modules/wiz850io"
+  },
+  {
+    "title": "THN 30WI Datenblatt",
+    "url": "https://www.tracopower.com/products/thn30wi.pdf"
+  },
+  {
+    "title": "ESP32-S3-WROOM-1",
+    "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+  },
+  {
+    "title": "SIM7600 Hardware Design",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/4998/SIM7600_Series_Hardware_Design.pdf"
+  }
+]

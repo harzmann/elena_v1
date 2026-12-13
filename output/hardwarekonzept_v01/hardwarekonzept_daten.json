@@ -1,0 +1,1528 @@
+{
+  "date": "11.12.2026",
+  "revision": "V0.1",
+  "bom": [
+    {
+      "id": "Z01",
+      "group": "Zentrale",
+      "mpn": "Raspberry Pi Pico (RP2040)",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "MCU, USB, 264 KiB SRAM",
+      "status": "Festgelegt",
+      "source": "S01",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-pico/",
+      "kind": "Modul"
+    },
+    {
+      "id": "Z02",
+      "group": "Zentrale",
+      "mpn": "ADIN2111BCPZ-R7",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Zwei getrennte 10BASE-T1L-Datenports",
+      "status": "Festgelegt",
+      "source": "S02",
+      "url": "https://www.analog.com/en/products/adin2111.html",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z03",
+      "group": "Zentrale",
+      "mpn": "LTC4296AUK-1#PBF",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "SPoE-PSE; zwei von fünf Ports genutzt",
+      "status": "Festgelegt",
+      "source": "S04",
+      "url": "https://www.analog.com/en/products/ltc4296-1.html",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z04",
+      "group": "Zentrale",
+      "mpn": "ISO7762FDBQR",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "SPI-Trennung zur PSE-Feldseite, 4 vor / 2 zurück",
+      "status": "Pin-/Timingprüfung",
+      "source": "S19",
+      "url": "https://www.ti.com/product/ISO7762",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z05",
+      "group": "Zentrale",
+      "mpn": "EG915U-EU (VoLTE/Analog-Audio)",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "4G-Sprachverbindung, AT über UART",
+      "status": "Firmware/Bestellcode freigeben",
+      "source": "S07",
+      "url": "https://www.quectel.com/product/lte-cat-1-bis-eg915u-series/",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z06",
+      "group": "Zentrale",
+      "mpn": "TLV320AIC3104-Q1",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Analoges Modem-Audio auf I2S",
+      "status": "Pegelnetzwerk auslegen",
+      "source": "S09",
+      "url": "https://www.ti.com/product/TLV320AIC3104-Q1",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z07",
+      "group": "Zentrale",
+      "mpn": "THN 15-2411WI",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "24 V auf isolierte 5 V / 3 A",
+      "status": "Thermik prüfen",
+      "source": "S20",
+      "url": "https://www.tracopower.com/de/model/thn-15-2411wi",
+      "kind": "Modul"
+    },
+    {
+      "id": "Z08",
+      "group": "Zentrale",
+      "mpn": "TPS62130RGTR",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "5 V auf 3,8 V / 3 A für Modem",
+      "status": "Referenz-L/C dimensionieren",
+      "source": "S21",
+      "url": "https://www.ti.com/product/TPS62130",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z09",
+      "group": "Zentrale",
+      "mpn": "LM5164DDAR",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "24 V auf 3,3 V für PSE-Logikseite",
+      "status": "Referenz-L/C dimensionieren",
+      "source": "S33",
+      "url": "https://www.ti.com/product/LM5164",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z10",
+      "group": "Zentrale",
+      "mpn": "SN74AXC4T774PWR",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "UART 3,3 V / 1,8 V, feste Richtungen",
+      "status": "Pin-/OE-Prüfung",
+      "source": "S08",
+      "url": "https://quectel.com/content/uploads/2024/02/Quectel_EG915U_Series_Hardware_Design_V1.1.pdf",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z11",
+      "group": "Zentrale",
+      "mpn": "TPS7A2018PDBVR",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Saubere 1,8 V für Codec/Level-Shifter",
+      "status": "Strombilanz prüfen",
+      "source": "S34",
+      "url": "https://www.ti.com/product/TPS7A20",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z12",
+      "group": "Zentrale",
+      "mpn": "MCP7940N-I/SN",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "RTC wie Tiny DLTNG",
+      "status": "Tiny-Referenz",
+      "source": "S36",
+      "url": "https://www.microchip.com/en-us/product/MCP7940N",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z13",
+      "group": "Zentrale",
+      "mpn": "ABS07-32.768KHZ-7-T",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "RTC-Quarz 7 pF",
+      "status": "Lastkapazität abgleichen",
+      "source": "S01",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-pico/",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z14",
+      "group": "Zentrale",
+      "mpn": "CR1220 + BS-12-B3AA008",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Nicht aufladbare RTC-Pufferung",
+      "status": "Tiny-Referenz",
+      "source": "S01",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-pico/",
+      "kind": "Baugruppe"
+    },
+    {
+      "id": "Z15",
+      "group": "Zentrale",
+      "mpn": "DM3AT-SF-PEJM5",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "microSD-Sockel mit Card Detect",
+      "status": "Festgelegt",
+      "source": "S23",
+      "url": "https://www.swissbit.com/en/products/flash-storage/industrial-microsd-card",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z16",
+      "group": "Zentrale",
+      "mpn": "Swissbit S-56u, 8 GB, Industrial",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "FAT32-Loggerkarte",
+      "status": "Exakten SKU/Bestand bestätigen",
+      "source": "S23",
+      "url": "https://www.swissbit.com/en/products/flash-storage/industrial-microsd-card",
+      "kind": "Modul"
+    },
+    {
+      "id": "Z17",
+      "group": "Zentrale",
+      "mpn": "Waveshare 1.3inch OLED (B)",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "128 x 64, SH1106, I2C konfigurieren",
+      "status": "Nur Prototyp / Temperatur offen",
+      "source": "S22",
+      "url": "https://www.waveshare.com/product/displays/oled/1.3inch-oled-b.htm",
+      "kind": "Modul"
+    },
+    {
+      "id": "Z18",
+      "group": "Zentrale",
+      "mpn": "ASE-12.288MHZ-LC-T",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Codec-MCLK; Codec erzeugt 16-kHz-I2S-Takte",
+      "status": "Clock-Register prüfen",
+      "source": "S09",
+      "url": "https://www.ti.com/product/TLV320AIC3104-Q1",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z19",
+      "group": "Zentrale",
+      "mpn": "25-MHz-Quarz + Lastnetzwerk",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "ADIN2111-Referenztakt",
+      "status": "Referenzdesign-Stückwerte",
+      "source": "S02",
+      "url": "https://www.analog.com/en/products/adin2111.html",
+      "kind": "Netzwerk"
+    },
+    {
+      "id": "Z20",
+      "group": "Zentrale",
+      "mpn": "SPE-Koppelnetzwerk Klasse 12",
+      "per_module": 2,
+      "modules": 1,
+      "total": 2,
+      "role": "Datenübertrager, Bias-T, Schutz je Port",
+      "status": "G01: MPNs/EMV offen",
+      "source": "S06",
+      "url": "https://developer.analog.com/docs/system-level/solutions/reference-designs/ad-rpi-t1lpse-sl/",
+      "kind": "Netzwerk"
+    },
+    {
+      "id": "Z21",
+      "group": "Zentrale",
+      "mpn": "PSE-Portnetzwerk Klasse 12",
+      "per_module": 2,
+      "modules": 1,
+      "total": 2,
+      "role": "MOSFETs, Shunts, Snubber je Port",
+      "status": "G01: Referenz-BOM übernehmen",
+      "source": "S06",
+      "url": "https://developer.analog.com/docs/system-level/solutions/reference-designs/ad-rpi-t1lpse-sl/",
+      "kind": "Netzwerk"
+    },
+    {
+      "id": "Z22",
+      "group": "Zentrale",
+      "mpn": "Nano-SIM-Sockel + SIM-ESD",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "1,8/3-V-SIM-Anschluss",
+      "status": "Layout-/SKU-Freigabe",
+      "source": "S08",
+      "url": "https://quectel.com/content/uploads/2024/02/Quectel_EG915U_Series_Hardware_Design_V1.1.pdf",
+      "kind": "Netzwerk"
+    },
+    {
+      "id": "Z23",
+      "group": "Zentrale",
+      "mpn": "LTE-Antenne B1/3/7/8/20/28, SMA",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Externe 50-Ohm-Antenne",
+      "status": "Einbauort/Typ offen",
+      "source": "S07",
+      "url": "https://www.quectel.com/product/lte-cat-1-bis-eg915u-series/",
+      "kind": "Baugruppe"
+    },
+    {
+      "id": "Z24",
+      "group": "Zentrale",
+      "mpn": "U.FL-Buchse + SMA-Pigtail",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "HF-Übergang zum Gehäuse",
+      "status": "Kabel/Stecker abstimmen",
+      "source": "S08",
+      "url": "https://quectel.com/content/uploads/2024/02/Quectel_EG915U_Series_Hardware_Design_V1.1.pdf",
+      "kind": "Baugruppe"
+    },
+    {
+      "id": "Z25",
+      "group": "Zentrale",
+      "mpn": "TYPE-C-31-M-12 + USBLC6-2SC6",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "USB-C an Pico TP2/TP3, VBUS an Pin40; Pico-D1 entfernen",
+      "status": "Pico-Rework / USB-Messung",
+      "source": "S01",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-pico/",
+      "kind": "Baugruppe"
+    },
+    {
+      "id": "Z26",
+      "group": "Zentrale",
+      "mpn": "TFM-110-02-S-D-A",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "20-poliger I/O-Aufsteckverbinder",
+      "status": "Paarung/Stapelhöhe prüfen",
+      "source": "S26",
+      "url": "https://www.samtec.com/products/sfm",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z27",
+      "group": "Zentrale",
+      "mpn": "Träger-PCB Zentrale, 4 Lagen",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Ziel 120 x 90 mm, Testpunkte/SWD",
+      "status": "Schaltplan/Layout ausstehend",
+      "source": "",
+      "url": "",
+      "kind": "PCB"
+    },
+    {
+      "id": "Z28",
+      "group": "Zentrale",
+      "mpn": "Stütz-/Filter-/Pegel-/Schutznetzwerke",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Modem-Elkos, AFE, Buck-L/C, Reset, ESD, Portschutz",
+      "status": "G02: nach Schaltplan auflösen",
+      "source": "",
+      "url": "",
+      "kind": "Netzwerk"
+    },
+    {
+      "id": "Z29",
+      "group": "Zentrale",
+      "mpn": "TPS62130RGTR",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Eigene 3,3 V für ADIN/Codec/OLED; Pico-3V3 nicht parallel schalten",
+      "status": "Referenz-L/C dimensionieren",
+      "source": "S21",
+      "url": "https://www.ti.com/product/TPS62130",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "Z30",
+      "group": "Zentrale",
+      "mpn": "TCA9534APWR",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "USV-Statuskontakte und lokale Reset-/Serviceleitungen",
+      "status": "I2C1-Adresse 0x38 vorsehen",
+      "source": "S35",
+      "url": "https://www.ti.com/product/TCA9534A",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "S01",
+      "group": "Sprechstelle",
+      "mpn": "Raspberry Pi Pico (RP2040)",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "Lokaler Controller, Paketierung und Taster",
+      "status": "Festgelegt",
+      "source": "S01",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-pico/",
+      "kind": "Modul"
+    },
+    {
+      "id": "S02",
+      "group": "Sprechstelle",
+      "mpn": "ADIN1110BCPZ-R7",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "Ein 10BASE-T1L-Port über SPI",
+      "status": "Festgelegt",
+      "source": "S03",
+      "url": "https://www.analog.com/en/products/adin1110.html",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "S03",
+      "group": "Sprechstelle",
+      "mpn": "LTC9111RDE#PBF",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "SPoE-PD, Klasse 12",
+      "status": "Festgelegt",
+      "source": "S05",
+      "url": "https://www.analog.com/en/products/ltc9111.html",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "S04",
+      "group": "Sprechstelle",
+      "mpn": "THN 15-2411WI",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "PD-Spannung auf isolierte 5 V; Last begrenzen",
+      "status": "Überdimensioniert für gleiche Teile",
+      "source": "S20",
+      "url": "https://www.tracopower.com/de/model/thn-15-2411wi",
+      "kind": "Modul"
+    },
+    {
+      "id": "S05",
+      "group": "Sprechstelle",
+      "mpn": "XVF3800-QF60B-C",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "AEC, AGC und Geräuschminderung",
+      "status": "G03: INT-Host-Firmware/Temperatur",
+      "source": "S10",
+      "url": "https://www.xmos.com/xvf3800/",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "S06",
+      "group": "Sprechstelle",
+      "mpn": "IM69D130V01XTSA1",
+      "per_module": 4,
+      "modules": 2,
+      "total": 8,
+      "role": "Vier PDM-Mikrofone je Raum",
+      "status": "Akustik/Array-Layout prüfen",
+      "source": "S13",
+      "url": "https://www.infineon.com/part/IM69D130",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "S07",
+      "group": "Sprechstelle",
+      "mpn": "W25Q32JVSSIQ",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "32-Mbit-XMOS-Bootflash",
+      "status": "XMOS-Referenz/Quad-Modus prüfen",
+      "source": "S10",
+      "url": "https://www.xmos.com/xvf3800/",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "S08",
+      "group": "Sprechstelle",
+      "mpn": "MAX98357AETE+",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "I2S-Endstufe, 5 V, auf 1 W begrenzt",
+      "status": "TQFN statt WLP",
+      "source": "S12",
+      "url": "https://www.analog.com/en/products/max98357a.html",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "S09",
+      "group": "Sprechstelle",
+      "mpn": "FRS 5 - 8 Ohm / Visaton 2231",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "Lautsprecher, mechanisch entkoppeln",
+      "status": "Akustische Abnahme",
+      "source": "S14",
+      "url": "https://visaton.de/de/produkte/chassis/breitband-systeme/frs-5-8-ohm",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "S10",
+      "group": "Sprechstelle",
+      "mpn": "24-MHz-Quarz + XMOS-Lastnetzwerk",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "XVF-Systemtakt; Audio-PLL in Firmware",
+      "status": "Referenzdesign-Stückwerte",
+      "source": "S11",
+      "url": "https://www.xmos.com/documentation/XM-014888-PC/pdf/xvf3800_datasheet_v3.2.1.pdf",
+      "kind": "Netzwerk"
+    },
+    {
+      "id": "S11",
+      "group": "Sprechstelle",
+      "mpn": "25-MHz-Quarz + Lastnetzwerk",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "ADIN1110-Referenztakt",
+      "status": "Referenzdesign-Stückwerte",
+      "source": "S03",
+      "url": "https://www.analog.com/en/products/adin1110.html",
+      "kind": "Netzwerk"
+    },
+    {
+      "id": "S12",
+      "group": "Sprechstelle",
+      "mpn": "TPS62130RGTR",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "5 V auf 1,0 V XVF-Core",
+      "status": "Sequenz/Strom nach XMOS",
+      "source": "S21",
+      "url": "https://www.ti.com/product/TPS62130",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "S13",
+      "group": "Sprechstelle",
+      "mpn": "TPS7A2018PDBVR",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "1,8 V für XVF-Clock/Versorgungsdomain",
+      "status": "XMOS-Referenz abgleichen",
+      "source": "S34",
+      "url": "https://www.ti.com/product/TPS7A20",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "S14",
+      "group": "Sprechstelle",
+      "mpn": "SPE-PD-Koppel-/Schutznetzwerk",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "Übertrager, Bias-T, PD-FETs, Schutz",
+      "status": "G01: Referenz-BOM übernehmen",
+      "source": "S05",
+      "url": "https://www.analog.com/en/products/ltc9111.html",
+      "kind": "Netzwerk"
+    },
+    {
+      "id": "S15",
+      "group": "Sprechstelle",
+      "mpn": "Potentialfreier NO-Notruftaster",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "Mit Widerstands-Endbeschaltung am Taster",
+      "status": "Typ/Mechanik nach Einbauort",
+      "source": "",
+      "url": "",
+      "kind": "Baugruppe"
+    },
+    {
+      "id": "S16",
+      "group": "Sprechstelle",
+      "mpn": "10 kOhm 1% / 10 kOhm 1% / 1 kOhm 1%",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "Pull-up, Endwiderstand, Tasterzweig",
+      "status": "ADC-Schwellen prüfen",
+      "source": "",
+      "url": "",
+      "kind": "Netzwerk"
+    },
+    {
+      "id": "S17",
+      "group": "Sprechstelle",
+      "mpn": "Gelbe + grüne LED mit Vorwiderständen",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "Anforderung angenommen / Sprache bestätigt",
+      "status": "Strom/Optik auslegen",
+      "source": "",
+      "url": "",
+      "kind": "Netzwerk"
+    },
+    {
+      "id": "S18",
+      "group": "Sprechstelle",
+      "mpn": "Sprechstellen-PCB, 4 Lagen",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "Ziel 85 x 85 mm; vier Mikrofonöffnungen",
+      "status": "Schaltplan/Layout ausstehend",
+      "source": "",
+      "url": "",
+      "kind": "PCB"
+    },
+    {
+      "id": "S19",
+      "group": "Sprechstelle",
+      "mpn": "Lokale Versorgungs-/ESD-/Resetnetzwerke",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "Pico und Peripherie getrennt mit 3,3 V versorgen; Testpads",
+      "status": "G02: nach Schaltplan auflösen",
+      "source": "",
+      "url": "",
+      "kind": "Netzwerk"
+    },
+    {
+      "id": "S20",
+      "group": "Sprechstelle",
+      "mpn": "TPS62130RGTR",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "Eigene 3,3 V für ADIN/XVF-I/O/Mikrofone; Pico-3V3 bleibt getrennt",
+      "status": "Referenz-L/C dimensionieren",
+      "source": "S21",
+      "url": "https://www.ti.com/product/TPS62130",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "I01",
+      "group": "IO 8/8",
+      "mpn": "TCA6424ARGJR",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "24-Bit-I2C-Portexpander",
+      "status": "Festgelegt",
+      "source": "S17",
+      "url": "https://www.ti.com/product/TCA6424A",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "I02",
+      "group": "IO 8/8",
+      "mpn": "ISO1212DBQR",
+      "per_module": 4,
+      "modules": 1,
+      "total": 4,
+      "role": "8 isolierte digitale 24-V-Eingänge",
+      "status": "Typ-3-Beschaltung auslegen",
+      "source": "S15",
+      "url": "https://www.ti.com/product/ISO1212",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "I03",
+      "group": "IO 8/8",
+      "mpn": "ISO8200BQ",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "8 isolierte High-Side-Ausgänge",
+      "status": "0,5 A/Kanal; 2 A gesamt als Ziel",
+      "source": "S16",
+      "url": "https://www.st.com/resource/en/datasheet/iso8200bq.pdf",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "I04",
+      "group": "IO 8/8",
+      "mpn": "TPS3431SDRBR",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Hardware-Timeout für Ausgangsfreigabe",
+      "status": "100 ms Ziel / Toleranz auslegen",
+      "source": "S18",
+      "url": "https://www.ti.com/product/TPS3431",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "I05",
+      "group": "IO 8/8",
+      "mpn": "SN74LVC1G08DBVR",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "UND aus ARM und Watchdog-OK",
+      "status": "Pull-downs und Reset prüfen",
+      "source": "S18",
+      "url": "https://www.ti.com/product/TPS3431",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "I06",
+      "group": "IO 8/8",
+      "mpn": "SFM-110-02-S-D-A",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Passender 20-poliger Steckverbinder",
+      "status": "Paarung/Stapelhöhe prüfen",
+      "source": "S26",
+      "url": "https://www.samtec.com/products/sfm",
+      "kind": "Bauteil"
+    },
+    {
+      "id": "I07",
+      "group": "IO 8/8",
+      "mpn": "8 x DI-Schutz-/Filter-/LED-Netzwerk",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "RSET/RSENSE, RC, TVS je Kanal",
+      "status": "G02: Werte nach S29 berechnen",
+      "source": "S29",
+      "url": "https://www.ti.com/lit/ds/symlink/iso1212.pdf",
+      "kind": "Netzwerk"
+    },
+    {
+      "id": "I08",
+      "group": "IO 8/8",
+      "mpn": "8 x DO-Schutz-/LED-Netzwerk",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Klemmschutz; induktive Energie prüfen",
+      "status": "G02: Lastprofile erforderlich",
+      "source": "S16",
+      "url": "https://www.st.com/resource/en/datasheet/iso8200bq.pdf",
+      "kind": "Netzwerk"
+    },
+    {
+      "id": "I09",
+      "group": "IO 8/8",
+      "mpn": "24-V-IO-Verpolschutz + Sicherung + TVS",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Eigene Lastklemmen; keine Last am B2B-Stecker",
+      "status": "G02: Fehlerenergie auslegen",
+      "source": "",
+      "url": "",
+      "kind": "Netzwerk"
+    },
+    {
+      "id": "I10",
+      "group": "IO 8/8",
+      "mpn": "Steckbare Industrieklemmen 3,81 mm",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "DI1..8, DO1..8, 24V_IO, COM-DI, 0V_IO",
+      "status": "Polzahl/MPNs im Schaltplan",
+      "source": "",
+      "url": "",
+      "kind": "Baugruppe"
+    },
+    {
+      "id": "I11",
+      "group": "IO 8/8",
+      "mpn": "I/O-PCB 4 Lagen + 4 Abstandshalter",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Ziel 100 x 70 mm; Isolation bleibt frei",
+      "status": "Schaltplan/Layout ausstehend",
+      "source": "",
+      "url": "",
+      "kind": "PCB"
+    },
+    {
+      "id": "P01",
+      "group": "Versorgung",
+      "mpn": "TRIO-PS-2G/1AC/24DC/5 / 2903148",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "120-W-Netzteil für Notruf und Akkuladung",
+      "status": "DIN-Schienenbaugruppe",
+      "source": "S24",
+      "url": "https://www.phoenixcontact.com/en-gb/products/power-supply-trio-ps-2g1ac24dc5-2903148",
+      "kind": "Modul"
+    },
+    {
+      "id": "P02",
+      "group": "Versorgung",
+      "mpn": "QUINT4-UPS/24DC/24DC/5/USB / 2906991",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Externe 24-V-USV, Batteriezustand",
+      "status": "Statuskontakte vorsehen",
+      "source": "S25",
+      "url": "https://www.phoenixcontact.com/en-be/products/uninterruptible-power-supply-quint4-ups-24dc-24dc-5-usb-2906991",
+      "kind": "Modul"
+    },
+    {
+      "id": "P03",
+      "group": "Versorgung",
+      "mpn": "UPS-BAT/VRLA/24DC/7.2AH / 2320319",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "172,8 Wh nominell; Lasttest erforderlich",
+      "status": "Externe USV-Baugruppe, Lieferstatus prüfen",
+      "source": "S37",
+      "url": "https://www.phoenixcontact.com/en-gb/products/battery-unit-ups-batvrla24dc72ah-2320319",
+      "kind": "Modul"
+    },
+    {
+      "id": "P04",
+      "group": "Versorgung",
+      "mpn": "Separates 24-V-IO-Netzteil >= 2,5 A",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Nur für externe Ausgangslasten",
+      "status": "Optional vorhandene Feldversorgung",
+      "source": "",
+      "url": "",
+      "kind": "Modul"
+    },
+    {
+      "id": "P05",
+      "group": "Installation",
+      "mpn": "Geeignetes Aderpaar 2 x >= 0,5 mm2",
+      "per_module": 1,
+      "modules": 2,
+      "total": 2,
+      "role": "Je Sprechstelle; Kabine im Lift-Hängekabel",
+      "status": "Typ/Länge nach Bestandsaufnahme",
+      "source": "S06",
+      "url": "https://developer.analog.com/docs/system-level/solutions/reference-designs/ad-rpi-t1lpse-sl/",
+      "kind": "Leitung"
+    },
+    {
+      "id": "P06",
+      "group": "Installation",
+      "mpn": "Gehäuse + SPE-Klemmen + Zugentlastung",
+      "per_module": 1,
+      "modules": 3,
+      "total": 3,
+      "role": "1 Zentrale, 2 Sprechstellen; Schirm an Chassis",
+      "status": "Mechanik/Einbauort bestimmen",
+      "source": "",
+      "url": "",
+      "kind": "Baugruppe"
+    },
+    {
+      "id": "P07",
+      "group": "Installation",
+      "mpn": "VoLTE-fähige SIM mit Leitstellenfreigabe",
+      "per_module": 1,
+      "modules": 1,
+      "total": 1,
+      "role": "Sprachtarif, Rückruf, keine reine Daten-SIM",
+      "status": "Providerfreigabe",
+      "source": "S07",
+      "url": "https://www.quectel.com/product/lte-cat-1-bis-eg915u-series/",
+      "kind": "Dienst"
+    }
+  ],
+  "pins_c": [
+    [
+      0,
+      "UART0 TX",
+      "Modem RX",
+      "1,8 V über Z10"
+    ],
+    [
+      1,
+      "UART0 RX",
+      "Modem TX",
+      "1,8 V über Z10"
+    ],
+    [
+      2,
+      "UART0 CTS",
+      "Modem Flusskontrolle",
+      "Über Z10"
+    ],
+    [
+      3,
+      "UART0 RTS",
+      "Modem Flusskontrolle",
+      "Über Z10"
+    ],
+    [
+      4,
+      "I2C0 SDA",
+      "Nur I/O-Steckkarte",
+      "3,3 V, separater Bus"
+    ],
+    [
+      5,
+      "I2C0 SCL",
+      "Nur I/O-Steckkarte",
+      "100/400 kHz, Timeouts"
+    ],
+    [
+      6,
+      "I2C1 SDA",
+      "RTC, OLED, Codec",
+      "Getrennt vom I/O-Bus"
+    ],
+    [
+      7,
+      "I2C1 SCL",
+      "RTC, OLED, Codec",
+      "Tiny-RTC-Pins beibehalten"
+    ],
+    [
+      8,
+      "SPI1 RX",
+      "SD MISO",
+      "Nur SD-Bus"
+    ],
+    [
+      9,
+      "GPIO / CS",
+      "SD CS",
+      "Pull-up"
+    ],
+    [
+      10,
+      "SPI1 SCK",
+      "SD CLK",
+      "Nur SD-Bus"
+    ],
+    [
+      11,
+      "SPI1 TX",
+      "SD MOSI",
+      "Nur SD-Bus"
+    ],
+    [
+      12,
+      "PIO I2S CLK IN",
+      "Codec BCLK",
+      "Codec ist Clock-Master"
+    ],
+    [
+      13,
+      "PIO I2S WS IN",
+      "Codec LRCLK",
+      "16 kHz, 32-Bit-Slots"
+    ],
+    [
+      14,
+      "PIO I2S DATA OUT",
+      "Codec DAC",
+      "Modem TX / P100"
+    ],
+    [
+      15,
+      "PIO I2S DATA IN",
+      "Codec ADC",
+      "Modem RX / P100"
+    ],
+    [
+      16,
+      "SPI0 RX",
+      "ADIN2111 MISO / PSE MISO",
+      "PSE über ISO7762"
+    ],
+    [
+      17,
+      "GPIO / CS",
+      "ADIN2111 CS",
+      "Pull-up"
+    ],
+    [
+      18,
+      "SPI0 SCK",
+      "ADIN2111 / PSE SCK",
+      "Busmodus je Gerät umschalten"
+    ],
+    [
+      19,
+      "SPI0 TX",
+      "ADIN2111 / PSE MOSI",
+      "20 MHz Ziel für ADIN"
+    ],
+    [
+      20,
+      "GPIO / CS",
+      "PSE CS",
+      "Über ISO7762, Pull-up"
+    ],
+    [
+      21,
+      "IRQ",
+      "ADIN2111 INT",
+      "PSE wird gepollt"
+    ],
+    [
+      22,
+      "GPIO Heartbeat",
+      "I/O-Watchdog",
+      "Nur nach erfolgreichem I/O-Zyklus"
+    ],
+    [
+      26,
+      "GPIO OUT",
+      "Modem PWRKEY",
+      "Open-Drain-FET"
+    ],
+    [
+      27,
+      "GPIO OUT",
+      "Modem RESET_N",
+      "Open-Drain-FET"
+    ],
+    [
+      28,
+      "ADC2 Reserve",
+      "Testpunkt",
+      "24-V-Messung über isolierte PSE-Telemetrie"
+    ]
+  ],
+  "pins_s": [
+    [
+      0,
+      "GPIO",
+      "Service-Taste",
+      "Lokaler Test, kein Alarmersatz"
+    ],
+    [
+      1,
+      "GPIO",
+      "Reserve",
+      "Testpunkt"
+    ],
+    [
+      2,
+      "GPIO OUT",
+      "Gelbe LED",
+      "Vorwiderstand"
+    ],
+    [
+      3,
+      "GPIO OUT",
+      "Grüne LED",
+      "Vorwiderstand"
+    ],
+    [
+      4,
+      "I2C0 SDA",
+      "Reserve",
+      "Testpunkt"
+    ],
+    [
+      5,
+      "I2C0 SCL",
+      "Reserve",
+      "Testpunkt"
+    ],
+    [
+      6,
+      "I2C1 SDA",
+      "XVF3800-Steuerung",
+      "Adresse nach Firmware"
+    ],
+    [
+      7,
+      "I2C1 SCL",
+      "XVF3800-Steuerung",
+      "3,3-V-Domain prüfen"
+    ],
+    [
+      8,
+      "GPIO",
+      "Reserve",
+      "Kein SD-Speicher an Sprechstelle"
+    ],
+    [
+      9,
+      "GPIO",
+      "Reserve",
+      "Testpunkt"
+    ],
+    [
+      10,
+      "GPIO",
+      "Reserve",
+      "Testpunkt"
+    ],
+    [
+      11,
+      "GPIO",
+      "Reserve",
+      "Testpunkt"
+    ],
+    [
+      12,
+      "SPI1 RX",
+      "ADIN1110 MISO",
+      "3,3 V"
+    ],
+    [
+      13,
+      "GPIO / CS",
+      "ADIN1110 CS",
+      "Pull-up"
+    ],
+    [
+      14,
+      "SPI1 SCK",
+      "ADIN1110 SCK",
+      "20 MHz Ziel"
+    ],
+    [
+      15,
+      "SPI1 TX",
+      "ADIN1110 MOSI",
+      "3,3 V"
+    ],
+    [
+      16,
+      "GPIO OUT",
+      "ADIN1110 Reset",
+      "Mit POR verknüpfen"
+    ],
+    [
+      17,
+      "IRQ",
+      "ADIN1110 INT",
+      "Link-/RX-Ereignisse"
+    ],
+    [
+      18,
+      "PIO I2S CLK IN",
+      "XVF3800 BCLK",
+      "48 kHz / 3,072 MHz BCLK"
+    ],
+    [
+      19,
+      "PIO I2S WS IN",
+      "XVF3800 LRCLK",
+      "INT-Host-Firmware, 32-Bit-Slots"
+    ],
+    [
+      20,
+      "PIO I2S DATA OUT",
+      "XVF3800 DATA0",
+      "Fernsignal links = AEC-Referenz"
+    ],
+    [
+      21,
+      "PIO I2S DATA IN",
+      "XVF3800 DATA1",
+      "Aufbereitetes Mikrofonsignal"
+    ],
+    [
+      22,
+      "GPIO OUT",
+      "Audio-Mute",
+      "Endstufe aus bei Boot/Linkverlust"
+    ],
+    [
+      26,
+      "ADC0",
+      "Überwachter Alarmkontakt",
+      "Endwiderstände direkt am Taster"
+    ],
+    [
+      27,
+      "GPIO OUT",
+      "XVF3800 Reset",
+      "Reset nach Versorgungsequenz"
+    ],
+    [
+      28,
+      "ADC2 Reserve",
+      "Testpunkt",
+      "Keine direkte PD-Messung über die Isolation"
+    ]
+  ],
+  "connector": [
+    [
+      1,
+      "3V3_LOGIC",
+      "Zentrale -> IO",
+      "Bis 150 mA Ziel"
+    ],
+    [
+      2,
+      "GND_LOGIC",
+      "Bezug",
+      "Kein COM-DI / 0V_IO"
+    ],
+    [
+      3,
+      "I2C0_SDA",
+      "Bidirektional",
+      "RP2040 GP4"
+    ],
+    [
+      4,
+      "GND_LOGIC",
+      "Bezug",
+      "Zwischen Signalen"
+    ],
+    [
+      5,
+      "I2C0_SCL",
+      "Zentrale -> IO",
+      "RP2040 GP5"
+    ],
+    [
+      6,
+      "GND_LOGIC",
+      "Bezug",
+      "Zwischen Signalen"
+    ],
+    [
+      7,
+      "IO_HEARTBEAT",
+      "Zentrale -> IO",
+      "GP22, 10-ms-Zyklus als Ziel"
+    ],
+    [
+      8,
+      "GND_LOGIC",
+      "Bezug",
+      "Keine Lastströme"
+    ],
+    [
+      9,
+      "SYS_RESET_N",
+      "Zentrale -> IO",
+      "Mit RUN/POR, 3,3-V-Logik"
+    ],
+    [
+      10,
+      "IO_PRESENT_N",
+      "IO -> Zentrale",
+      "Optional auslesbar, kein GP fest vergeben"
+    ],
+    [
+      11,
+      "IO_INT_N",
+      "IO -> Zentrale",
+      "Reserve; V0.1 pollt I/O"
+    ],
+    [
+      12,
+      "IO_FAULT_N",
+      "IO -> Zentrale",
+      "Reserve; über Expander lesbar"
+    ],
+    [
+      13,
+      "RESERVED",
+      "Nicht verbinden",
+      "Test/Erweiterung"
+    ],
+    [
+      14,
+      "GND_LOGIC",
+      "Bezug",
+      "Kein Feldbezug"
+    ],
+    [
+      15,
+      "RESERVED",
+      "Nicht verbinden",
+      "Keine 24 V"
+    ],
+    [
+      16,
+      "GND_LOGIC",
+      "Bezug",
+      "Kein Feldbezug"
+    ],
+    [
+      17,
+      "RESERVED",
+      "Nicht verbinden",
+      "Keine 24 V"
+    ],
+    [
+      18,
+      "GND_LOGIC",
+      "Bezug",
+      "Kein Feldbezug"
+    ],
+    [
+      19,
+      "RESERVED",
+      "Nicht verbinden",
+      "Keine 24 V"
+    ],
+    [
+      20,
+      "GND_LOGIC",
+      "Bezug",
+      "Kein Feldbezug"
+    ]
+  ],
+  "gates": [
+    [
+      "G01",
+      "SPE-Kopplung und PSE/PD-Leistung",
+      "Referenz-BOM für Klasse 12 portieren: gekoppelte Induktivitäten, Übertrager, FETs, Shunts, Snubber, TVS. Nicht durch beliebige Ethernet-Magnetik ersetzen.",
+      "Laborlink, Kurzschluss, Rückspeisung, EMV und Einschaltstrom testen."
+    ],
+    [
+      "G02",
+      "Schaltplan und Fertigungs-BOM",
+      "Netzwerkpositionen in Einzel-MPNs auflösen; LDO-Lasten, Widerstände, Toleranzen und Klemmen festlegen.",
+      "ERC/DRC, Strom-/Thermikrechnung und unabhängige Schaltplanprüfung."
+    ],
+    [
+      "G03",
+      "XVF3800 Firmware und Temperatur",
+      "INT-Host-Clock-Master 48 kHz mit bidirektionalem I2S beschaffen/builden. DATA2 zum DAC, AEC-Referenz links. C-Variante ist keine pauschale -40/+85-Grad-Freigabe.",
+      "Am XK-VOICE-SQ66 Takte, Kanalrouting, Doppeltalk, Versorgung und Lizenz prüfen."
+    ],
+    [
+      "G04",
+      "Modem und P100",
+      "EG915U-EU Bestellcode, VoLTE-Firmware, Betreiberprofil, SIM und analoge Audioanbindung mit Anbieter festschreiben.",
+      "Alle 16 DTMF-Zeichen bidirektional, Wiederholung, Timeout, Rückruf mit Ziel-Leitstelle."
+    ],
+    [
+      "G05",
+      "Hängekabel",
+      "Tatsächliche Länge, Schleifenwiderstand warm, Paaraufbau, Isolation, Schirm und Bewegungsfreigabe fehlen.",
+      "Schlechtester Kabinenstand, laufender Antrieb, Spannungsabfall und Linkreserve."
+    ],
+    [
+      "G06",
+      "Notstrom und Akkualterung",
+      "USV-Statuskontakte integrieren; Abschaltung der SPE-Versorgung vor Unterschreiten der freigegebenen PSE-Spannung.",
+      "1-h-Lastprofil plus Reserve mit gealtertem/kaltem Akku nachweisen."
+    ],
+    [
+      "G07",
+      "8/8-I/O",
+      "Eingangsschwellen/Entprellung und reale Lasten einschließlich induktiver Energie festlegen.",
+      "8 x 0,5 A einzeln und 2 A gesamt, Kurzschluss, Erwärmung, Start/Reset/Busfehler."
+    ],
+    [
+      "G08",
+      "Aufzugnotruf-Gesamtsystem",
+      "Anforderungsmatrix EN 81-28, zutreffende Bedien-/Zugänglichkeits- und EMV-Anforderungen.",
+      "Prüfplan mit Fachstelle, Leitstelle und Anlagenverantwortlichem abarbeiten."
+    ]
+  ],
+  "sources": {
+    "S01": {
+      "title": "Raspberry Pi Pico / RP2040",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-pico/"
+    },
+    "S02": {
+      "title": "ADI ADIN2111, 2-Port-MAC/PHY",
+      "url": "https://www.analog.com/en/products/adin2111.html"
+    },
+    "S03": {
+      "title": "ADI ADIN1110, MAC/PHY",
+      "url": "https://www.analog.com/en/products/adin1110.html"
+    },
+    "S04": {
+      "title": "ADI LTC4296-1, PSE",
+      "url": "https://www.analog.com/en/products/ltc4296-1.html"
+    },
+    "S05": {
+      "title": "ADI LTC9111, PD",
+      "url": "https://www.analog.com/en/products/ltc9111.html"
+    },
+    "S06": {
+      "title": "ADI SPoE-Referenz und Klassen",
+      "url": "https://developer.analog.com/docs/system-level/solutions/reference-designs/ad-rpi-t1lpse-sl/"
+    },
+    "S07": {
+      "title": "Quectel EG915U",
+      "url": "https://www.quectel.com/product/lte-cat-1-bis-eg915u-series/"
+    },
+    "S08": {
+      "title": "Quectel Hardwaredesign",
+      "url": "https://quectel.com/content/uploads/2024/02/Quectel_EG915U_Series_Hardware_Design_V1.1.pdf"
+    },
+    "S09": {
+      "title": "TI TLV320AIC3104-Q1",
+      "url": "https://www.ti.com/product/TLV320AIC3104-Q1"
+    },
+    "S10": {
+      "title": "XMOS XVF3800",
+      "url": "https://www.xmos.com/xvf3800/"
+    },
+    "S11": {
+      "title": "XMOS I2S und Firmware",
+      "url": "https://www.xmos.com/documentation/XM-014888-PC/pdf/xvf3800_datasheet_v3.2.1.pdf"
+    },
+    "S12": {
+      "title": "ADI MAX98357A",
+      "url": "https://www.analog.com/en/products/max98357a.html"
+    },
+    "S13": {
+      "title": "Infineon IM69D130",
+      "url": "https://www.infineon.com/part/IM69D130"
+    },
+    "S14": {
+      "title": "Visaton FRS 5 - 8 Ohm",
+      "url": "https://visaton.de/de/produkte/chassis/breitband-systeme/frs-5-8-ohm"
+    },
+    "S15": {
+      "title": "TI ISO1212",
+      "url": "https://www.ti.com/product/ISO1212"
+    },
+    "S16": {
+      "title": "ST ISO8200BQ",
+      "url": "https://www.st.com/resource/en/datasheet/iso8200bq.pdf"
+    },
+    "S17": {
+      "title": "TI TCA6424A",
+      "url": "https://www.ti.com/product/TCA6424A"
+    },
+    "S18": {
+      "title": "TI TPS3431",
+      "url": "https://www.ti.com/product/TPS3431"
+    },
+    "S19": {
+      "title": "TI ISO7762",
+      "url": "https://www.ti.com/product/ISO7762"
+    },
+    "S20": {
+      "title": "Traco THN 15-2411WI",
+      "url": "https://www.tracopower.com/de/model/thn-15-2411wi"
+    },
+    "S21": {
+      "title": "TI TPS62130",
+      "url": "https://www.ti.com/product/TPS62130"
+    },
+    "S22": {
+      "title": "Waveshare OLED B",
+      "url": "https://www.waveshare.com/product/displays/oled/1.3inch-oled-b.htm"
+    },
+    "S23": {
+      "title": "Swissbit Industrial microSD",
+      "url": "https://www.swissbit.com/en/products/flash-storage/industrial-microsd-card"
+    },
+    "S24": {
+      "title": "Phoenix Netzteil 2903148",
+      "url": "https://www.phoenixcontact.com/en-gb/products/power-supply-trio-ps-2g1ac24dc5-2903148"
+    },
+    "S25": {
+      "title": "Phoenix USV 2906991",
+      "url": "https://www.phoenixcontact.com/en-be/products/uninterruptible-power-supply-quint4-ups-24dc-24dc-5-usb-2906991"
+    },
+    "S26": {
+      "title": "Samtec SFM / TFM",
+      "url": "https://www.samtec.com/products/sfm"
+    },
+    "S27": {
+      "title": "2N P100-Profil",
+      "url": "https://www.2n.com/pl-PL/faqs/Functionality-of-the-P100-Protocol-in-2N-Lift-Products-kA05x000000XjzICAS"
+    },
+    "S28": {
+      "title": "DIN EN 81-28",
+      "url": "https://www.dinmedia.de/de/norm/din-en-81-28/342982620"
+    },
+    "S29": {
+      "title": "ISO1212 Referenzschaltung",
+      "url": "https://www.ti.com/lit/ds/symlink/iso1212.pdf"
+    },
+    "S30": {
+      "title": "SPE-Magnetik Referenz",
+      "url": "https://wiki.analog.com/_media/resources/eval/user-guides/02-073637-01-c.pdf"
+    },
+    "S31": {
+      "title": "Vertrieb ADIN2111",
+      "url": "https://www.digikey.com/en/products/detail/analog-devices-inc/ADIN2111BCPZ-R7/15906312"
+    },
+    "S32": {
+      "title": "Vertrieb XVF3800",
+      "url": "https://www.mouser.com/en/ProductDetail/XMOS/XVF3800-QF60B-C?qs=ST9lo4GX8V1LV%2FkzWqKdog%3D%3D"
+    },
+    "S33": {
+      "title": "TI LM5164",
+      "url": "https://www.ti.com/product/LM5164"
+    },
+    "S34": {
+      "title": "TI TPS7A20",
+      "url": "https://www.ti.com/product/TPS7A20"
+    },
+    "S35": {
+      "title": "TI TCA9534A",
+      "url": "https://www.ti.com/product/TCA9534A"
+    },
+    "S36": {
+      "title": "Microchip MCP7940N",
+      "url": "https://www.microchip.com/en-us/product/MCP7940N"
+    },
+    "S37": {
+      "title": "Phoenix Akku 2320319",
+      "url": "https://www.phoenixcontact.com/en-gb/products/battery-unit-ups-batvrla24dc72ah-2320319"
+    }
+  }
+}

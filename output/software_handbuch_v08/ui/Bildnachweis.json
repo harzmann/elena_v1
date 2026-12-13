@@ -1,0 +1,28 @@
+{
+  "kind": "Firmware UI previews, injected example states; not physical display screenshots",
+  "source": "firmware/include/touch_display.h",
+  "source_sha256": "2e70481fc62b81dcc37603b95b720ad09d2b418514727d83f09a49c3606b850c",
+  "font": "Arduino_GFX 1.5.0 classic 5x7",
+  "files": [
+    "zentrale_central_overview.png",
+    "zentrale_central_io.png",
+    "zentrale_central_diagnose.png",
+    "zentrale_central_unknown.png",
+    "zentrale_central_service.png",
+    "fahrkorb_ready.png",
+    "fahrkorb_hold.png",
+    "fahrkorb_waiting.png",
+    "fahrkorb_voice.png",
+    "fahrkorb_pc_talk.png",
+    "fahrkorb_unknown.png",
+    "fahrkorb_holdover.png",
+    "fahrkorb_error.png",
+    "fahrkorb_service_listen.png",
+    "fahrkorb_service_talk.png",
+    "maschinenraum_ready.png",
+    "maschinenraum_service_listen.png",
+    "maschinenraum_service_talk.png",
+    "maschinenraum_service_busy.png"
+  ],
+  "pc_screenshots": "Real Windows/Tk screenshots, documentation fixture, no device connected / no simulator started"
+}

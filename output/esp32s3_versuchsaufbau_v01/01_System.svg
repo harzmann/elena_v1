@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="47" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start">Drei ESP32-S3, zwei echte Zweidraht-Sprechstellen</text>
+<text x="35" y="79" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Jede Sprechstelle erhält Daten und Energie über genau ein eigenes verdrilltes Aderpaar.</text>
+<polyline points="35,100 1565,100" fill="none" stroke="#B8CBD5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="1110" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">Versuchsaufbau V0.1 | 11.12.2026 | Planung, noch kein erprobtes Notrufgerät</text>
+<text x="1565" y="1110" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="end">Blatt 1/5</text>
+<rect x="35" y="140" width="270" height="440" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="55" y="168" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">VERSORGUNG</text>
+<rect x="55" y="215" width="230" height="75" rx="8" fill="#F6F9FB" stroke="#C78029" stroke-width="1.3"/>
+<text x="170.0" y="239" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">GST120A24-P1M</text>
+<text x="170.0" y="262" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Extern: 230 V -&gt; 24 V / 5 A</text>
+<rect x="55" y="345" width="230" height="75" rx="8" fill="#F6F9FB" stroke="#C78029" stroke-width="1.3"/>
+<text x="170.0" y="369" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">DDR-30G-5</text>
+<text x="170.0" y="392" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">24 V -&gt; 5 V / 6 A</text>
+<text x="55" y="472" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">24 V: beide PSE + Switch</text>
+<text x="55" y="500" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">5 V: Modem + Zentrale</text>
+<text x="55" y="528" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">I/O-Lasten: eigener Abgang</text>
+<polyline points="172.5,290.0 172.5,345.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="167.5,290.0 167.5,345.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="345" y="140" width="880" height="440" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="365" y="168" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">ZENTRALE IM MASCHINENRAUM</text>
+<text x="365" y="191" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">1x ESP32-S3-Nano-M; keine Linux-Platine</text>
+<rect x="365" y="225" width="230" height="90" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="480.0" y="249" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">ESP32-S3 + W5500</text>
+<text x="480.0" y="272" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">USB-Konfiguration</text>
+<text x="480.0" y="290" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">OLED / SD / RTC aus Tiny</text>
+<rect x="655" y="215" width="240" height="70" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="775.0" y="239" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">5-Port-Switch</text>
+<text x="775.0" y="262" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Port1: W5500; Port2/3: PSE</text>
+<rect x="655" y="345" width="240" height="90" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="775.0" y="369" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">2x ADIN1100D2Z</text>
+<text x="775.0" y="392" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">RJ45 -&gt; 10BASE-T1L</text>
+<text x="775.0" y="410" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">SPoE-Speisung (PSE)</text>
+<rect x="965" y="225" width="240" height="80" rx="8" fill="#F6F9FB" stroke="#78629C" stroke-width="1.3"/>
+<text x="1085.0" y="249" fill="#78629C" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">4G SIM7600E-H</text>
+<text x="1085.0" y="272" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">VoLTE + Sprach-SIM</text>
+<rect x="965" y="360" width="240" height="70" rx="8" fill="#F6F9FB" stroke="#228565" stroke-width="1.3"/>
+<text x="1085.0" y="384" fill="#228565" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">SGTL5000 + 2 TF</text>
+<text x="1085.0" y="407" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">I2S &lt;-&gt; Modem-Audio</text>
+<polyline points="595,255 655,255" fill="none" stroke="#19789B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="775,285 775,345" fill="none" stroke="#19789B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="595,295 615,295 615,465 945,465 945,395 965,395" fill="none" stroke="#228565" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1085,360 1085,305" fill="none" stroke="#228565" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="595,240 620,240 620,190 1085,190 1085,225" fill="none" stroke="#19789B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1260" y="140" width="305" height="440" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="1280" y="168" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">I/O-AUFSTECKKARTE</text>
+<text x="1280" y="222" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">MCP23017, 0x21</text>
+<text x="1280" y="259" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">2x LTV-847: 8 Eingänge</text>
+<text x="1280" y="296" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">ULN2803A: 8 Ausgänge</text>
+<text x="1280" y="333" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">24-V-Schaltzustände</text>
+<text x="1280" y="370" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">Ausgänge: gegen 0 V</text>
+<text x="1280" y="407" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">50 mA je Kanal im Versuch</text>
+<rect x="1280" y="480" width="265" height="60" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="1412.5" y="504" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">J_IO: 2x5 Kontakte</text>
+<text x="1412.5" y="527" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">I2C + Versorgung</text>
+<polyline points="1225,510 1280,510" fill="none" stroke="#19789B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="35" y="740" width="710" height="305" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="55" y="768" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">FAHRKORB</text>
+<text x="55" y="791" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Jeweils 1x ESP32-S3-Nano-M; identischer Aufbau</text>
+<rect x="55" y="815" width="205" height="85" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="157.5" y="839" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">CN0575 / PD</text>
+<text x="157.5" y="862" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Zweidraht -&gt; SPI</text>
+<text x="157.5" y="880" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">isolierter 5-V-Ausgang</text>
+<rect x="300" y="815" width="180" height="85" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="390.0" y="839" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">ESP32-S3</text>
+<text x="390.0" y="862" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Audio + Taster + LEDs</text>
+<rect x="520" y="815" width="205" height="85" rx="8" fill="#F6F9FB" stroke="#228565" stroke-width="1.3"/>
+<text x="622.5" y="839" fill="#228565" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">INMP441 + MAX98357A</text>
+<text x="622.5" y="862" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Mikrofon + Verstärker</text>
+<rect x="300" y="950" width="425" height="65" rx="8" fill="#F6F9FB" stroke="#228565" stroke-width="1.3"/>
+<text x="512.5" y="988.5" fill="#228565" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">8-Ohm-Lautsprecher + Taster + 2 LEDs</text>
+<polyline points="260,855 300,855" fill="none" stroke="#19789B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="480,855 520,855" fill="none" stroke="#228565" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="620,900 620,950" fill="none" stroke="#228565" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="157.5,900.0 157.5,922.5 387.5,922.5 387.5,900.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="152.5,900.0 152.5,927.5 392.5,927.5 392.5,900.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390.0,922.5 617.5,922.5 617.5,900.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390.0,927.5 622.5,927.5 622.5,900.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="855" y="740" width="710" height="305" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="875" y="768" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">MASCHINENRAUM</text>
+<text x="875" y="791" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Jeweils 1x ESP32-S3-Nano-M; identischer Aufbau</text>
+<rect x="875" y="815" width="205" height="85" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="977.5" y="839" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">CN0575 / PD</text>
+<text x="977.5" y="862" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Zweidraht -&gt; SPI</text>
+<text x="977.5" y="880" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">isolierter 5-V-Ausgang</text>
+<rect x="1120" y="815" width="180" height="85" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="1210.0" y="839" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">ESP32-S3</text>
+<text x="1210.0" y="862" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Audio + Taster + LEDs</text>
+<rect x="1340" y="815" width="205" height="85" rx="8" fill="#F6F9FB" stroke="#228565" stroke-width="1.3"/>
+<text x="1442.5" y="839" fill="#228565" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">INMP441 + MAX98357A</text>
+<text x="1442.5" y="862" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Mikrofon + Verstärker</text>
+<rect x="1120" y="950" width="425" height="65" rx="8" fill="#F6F9FB" stroke="#228565" stroke-width="1.3"/>
+<text x="1332.5" y="988.5" fill="#228565" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">8-Ohm-Lautsprecher + Taster + 2 LEDs</text>
+<polyline points="1080,855 1120,855" fill="none" stroke="#19789B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1300,855 1340,855" fill="none" stroke="#228565" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1440,900 1440,950" fill="none" stroke="#228565" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="977.5,900.0 977.5,922.5 1207.5,922.5 1207.5,900.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="972.5,900.0 972.5,927.5 1212.5,927.5 1212.5,900.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1210.0,922.5 1437.5,922.5 1437.5,900.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1210.0,927.5 1442.5,927.5 1442.5,900.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="717.5,435.0 717.5,642.5 22.5,642.5 22.5,852.5 55.0,852.5" fill="none" stroke="#19789B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="712.5,435.0 712.5,637.5 17.5,637.5 17.5,857.5 55.0,857.5" fill="none" stroke="#19789B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="837.5,435.0 837.5,667.5 842.5,667.5 842.5,852.5 875.0,852.5" fill="none" stroke="#19789B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="832.5,435.0 832.5,672.5 837.5,672.5 837.5,857.5 875.0,857.5" fill="none" stroke="#19789B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="170" y="621" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start">Kabel K1: 2 Adern, Daten + Strom</text>
+<text x="995" y="651" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start">Kabel K2: 2 Adern, Daten + Strom</text>
+<text x="55" y="711" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">Keine zusätzliche 0-V- oder Versorgungsader zu den Sprechstellen.</text>
+</svg>

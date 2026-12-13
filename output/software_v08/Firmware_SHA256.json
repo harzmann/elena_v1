@@ -1,0 +1,14 @@
+{
+  "firmware/fahrkorb/bootloader.bin": "1776e4dd896a69d0a5c2e79957b0e2a88aa4129b1381d6478683515a1f6af343",
+  "firmware/fahrkorb/firmware.bin": "d10d831eb0df8cc90499a6f80323e24ea72289b9dca2d1f143c9fcafc40b3b29",
+  "firmware/fahrkorb/firmware.elf": "34b1a094e2fc5d0846cf5e677e4a36b44185c6ce18b47f6677b34c8891d5f749",
+  "firmware/fahrkorb/partitions.bin": "fd8026bff850ca0dee41c41305160317fffe604dda30a9bd5a701ac82d96fa17",
+  "firmware/maschinenraum/bootloader.bin": "1776e4dd896a69d0a5c2e79957b0e2a88aa4129b1381d6478683515a1f6af343",
+  "firmware/maschinenraum/firmware.bin": "46eb1928839a72317613bb96c80e67939d87a24d7e3594403cb6ef8b352d7d4f",
+  "firmware/maschinenraum/firmware.elf": "ea6d29c4b59a0abf6601a4469cd0d89a3bcedc8186ba1cb8c350805f3d6c683b",
+  "firmware/maschinenraum/partitions.bin": "fd8026bff850ca0dee41c41305160317fffe604dda30a9bd5a701ac82d96fa17",
+  "firmware/zentrale/bootloader.bin": "2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363",
+  "firmware/zentrale/firmware.bin": "af7469e745084135ca7811a62f994e6d64b0b94ab609a6511d5ec4d9b3a72387",
+  "firmware/zentrale/firmware.elf": "9f80fbd03e6fabd6f30423462acd0be39a864d0f40c0712fc7b7bc2f525af683",
+  "firmware/zentrale/partitions.bin": "fd8026bff850ca0dee41c41305160317fffe604dda30a9bd5a701ac82d96fa17"
+}

@@ -1,0 +1,26 @@
+test_flash_offsets_preserve_nvs (test_software.ConfigurationTests.test_flash_offsets_preserve_nvs) ... ok
+test_gui_preserves_wifi_spaces (test_software.ConfigurationTests.test_gui_preserves_wifi_spaces) ... ok
+test_gui_rejects_wrong_role_operations (test_software.ConfigurationTests.test_gui_rejects_wrong_role_operations) ... ok
+test_usb_fragmented_responses_and_request_ids (test_software.ConfigurationTests.test_usb_fragmented_responses_and_request_ids) ... ok
+test_usb_log_export_snapshot (test_software.ConfigurationTests.test_usb_log_export_snapshot) ... ok
+test_actual_cpp_sender_to_python_rtp_receiver (test_software.NetworkTests.test_actual_cpp_sender_to_python_rtp_receiver) ... ok
+test_busy_rejection (test_software.NetworkTests.test_busy_rejection) ... ok
+test_call_dropped_after_telegram (test_software.NetworkTests.test_call_dropped_after_telegram) ... ok
+test_maschinenraum_selection (test_software.NetworkTests.test_maschinenraum_selection) ... ok
+test_missing_ack_does_not_enter_voice (test_software.NetworkTests.test_missing_ack_does_not_enter_voice) ... ok
+test_receiver_requests_one_repetition (test_software.NetworkTests.test_receiver_requests_one_repetition) ... ok
+test_retransmission_after_bad_checksum (test_software.NetworkTests.test_retransmission_after_bad_checksum) ... ok
+test_sender_start_profile (test_software.NetworkTests.test_sender_start_profile) ... ok
+test_all_alaw_values_independent_reference (test_software.ProtocolTests.test_all_alaw_values_independent_reference) ... ok
+test_dtmf_all_symbols_cross_implementations (test_software.ProtocolTests.test_dtmf_all_symbols_cross_implementations) ... ok
+test_dtmf_rejects_noise_and_single_tone (test_software.ProtocolTests.test_dtmf_rejects_noise_and_single_tone) ... ok
+test_p100_known_vectors (test_software.ProtocolTests.test_p100_known_vectors) ... ok
+test_parser_nibbles_not_control (test_software.ProtocolTests.test_parser_nibbles_not_control) ... ok
+test_resampler_antialias (test_software.ProtocolTests.test_resampler_antialias) ... ok
+test_rtp_extensions_padding_and_wrap (test_software.ProtocolTests.test_rtp_extensions_padding_and_wrap) ... ok
+test_sip_bounds_content_lengths (test_software.ProtocolTests.test_sip_bounds_content_lengths) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 38.440s
+
+OK

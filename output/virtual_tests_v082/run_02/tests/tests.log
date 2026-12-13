@@ -1,0 +1,45 @@
+test_emergency_preempts_service_and_blocks_subsequent_audio (test_service_intercom.ServiceTests.test_emergency_preempts_service_and_blocks_subsequent_audio) ... ok
+test_end_duration_and_millis_wrap (test_service_intercom.ServiceTests.test_end_duration_and_millis_wrap) ... ok
+test_fahrkorb_notruf_stays_available_during_service (test_service_intercom.ServiceTests.test_fahrkorb_notruf_stays_available_during_service) ... ok
+test_half_duplex_routes_real_pcm_both_directions_without_sip (test_service_intercom.ServiceTests.test_half_duplex_routes_real_pcm_both_directions_without_sip) ... ok
+test_invalid_source_size_and_idle_never_forward_audio (test_service_intercom.ServiceTests.test_invalid_source_size_and_idle_never_forward_audio) ... ok
+test_local_service_needs_both_stations_and_no_busy_notruf (test_service_intercom.ServiceTests.test_local_service_needs_both_stations_and_no_busy_notruf) ... ok
+test_lost_station_or_control_mutes_route_and_allows_restart (test_service_intercom.ServiceTests.test_lost_station_or_control_mutes_route_and_allows_restart) ... ok
+test_flash_offsets_preserve_nvs (test_software.ConfigurationTests.test_flash_offsets_preserve_nvs) ... ok
+test_gui_preserves_wifi_spaces (test_software.ConfigurationTests.test_gui_preserves_wifi_spaces) ... ok
+test_gui_rejects_wrong_role_operations (test_software.ConfigurationTests.test_gui_rejects_wrong_role_operations) ... ok
+test_usb_fragmented_responses_and_request_ids (test_software.ConfigurationTests.test_usb_fragmented_responses_and_request_ids) ... ok
+test_usb_log_export_snapshot (test_software.ConfigurationTests.test_usb_log_export_snapshot) ... ok
+test_actual_cpp_sender_to_python_rtp_receiver (test_software.NetworkTests.test_actual_cpp_sender_to_python_rtp_receiver) ... ok
+test_busy_rejection (test_software.NetworkTests.test_busy_rejection) ... ok
+test_call_dropped_after_telegram (test_software.NetworkTests.test_call_dropped_after_telegram) ... ok
+test_maschinenraum_selection (test_software.NetworkTests.test_maschinenraum_selection) ... ok
+test_missing_ack_does_not_enter_voice (test_software.NetworkTests.test_missing_ack_does_not_enter_voice) ... ok
+test_receiver_requests_one_repetition (test_software.NetworkTests.test_receiver_requests_one_repetition) ... ok
+test_retransmission_after_bad_checksum (test_software.NetworkTests.test_retransmission_after_bad_checksum) ... ok
+test_sender_start_profile (test_software.NetworkTests.test_sender_start_profile) ... ok
+test_all_alaw_values_independent_reference (test_software.ProtocolTests.test_all_alaw_values_independent_reference) ... ok
+test_dtmf_all_symbols_cross_implementations (test_software.ProtocolTests.test_dtmf_all_symbols_cross_implementations) ... ok
+test_dtmf_rejects_noise_and_single_tone (test_software.ProtocolTests.test_dtmf_rejects_noise_and_single_tone) ... ok
+test_p100_known_vectors (test_software.ProtocolTests.test_p100_known_vectors) ... ok
+test_parser_nibbles_not_control (test_software.ProtocolTests.test_parser_nibbles_not_control) ... ok
+test_resampler_antialias (test_software.ProtocolTests.test_resampler_antialias) ... ok
+test_rtp_extensions_padding_and_wrap (test_software.ProtocolTests.test_rtp_extensions_padding_and_wrap) ... ok
+test_sip_bounds_content_lengths (test_software.ProtocolTests.test_sip_bounds_content_lengths) ... ok
+test_both_stations_receive_same_utc_and_periodic_corrections (test_time_sync.TimeSyncTests.test_both_stations_receive_same_utc_and_periodic_corrections) ... ok
+test_calendar_roundtrip_leap_days_and_post_2038 (test_time_sync.TimeSyncTests.test_calendar_roundtrip_leap_days_and_post_2038) ... ok
+test_holdover_across_multiple_millis_wraps_never_becomes_fresh (test_time_sync.TimeSyncTests.test_holdover_across_multiple_millis_wraps_never_becomes_fresh) ... ok
+test_legacy_and_malformed_controls_do_not_claim_synchronization (test_time_sync.TimeSyncTests.test_legacy_and_malformed_controls_do_not_claim_synchronization) ... ok
+test_outage_restart_reconnection_and_invalid_central_clock (test_time_sync.TimeSyncTests.test_outage_restart_reconnection_and_invalid_central_clock) ... ok
+test_central_european_summer_time_boundaries (test_touch_v08.TouchTests.test_central_european_summer_time_boundaries) ... ok
+test_clock_startup_invalid_holdover_and_wrap (test_touch_v08.TouchTests.test_clock_startup_invalid_holdover_and_wrap) ... ok
+test_early_release_and_slide_cancel_hold (test_touch_v08.TouchTests.test_early_release_and_slide_cancel_hold) ... ok
+test_flash_sizes_match_actual_boards (test_touch_v08.TouchTests.test_flash_sizes_match_actual_boards) ... ok
+test_hold_exactly_two_seconds_once_per_press (test_touch_v08.TouchTests.test_hold_exactly_two_seconds_once_per_press) ... ok
+test_real_io_channels_and_active_low_outputs (test_touch_v08.TouchTests.test_real_io_channels_and_active_low_outputs) ... ok
+test_unavailable_station_and_timer_wrap (test_touch_v08.TouchTests.test_unavailable_station_and_timer_wrap) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 37.585s
+
+OK

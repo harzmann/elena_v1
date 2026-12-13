@@ -1,0 +1,9 @@
+Aktueller Stand V0.5: guenstiger ESP32-S3-/VoIP-Testaufbau
+
+output/budget_voip_v05/Aufbauanleitung.html
+output/budget_voip_v05/Testaufbau_ESP32S3_VoIP_V05.pdf
+output/budget_voip_v05/Einkaufsliste_Amazon_V05.html
+
+3 aktive ESP32-S3 N16R8 mit guenstigen44-Pin-Breakouts, Ethernet/W5500 oder WLAN-Vortest, FRITZ!Box-SIP und PC-Gegenstelle. 8 Taster +8 LEDs an einem MCP23017-Breakout auf vorhandenem Experimentierboard, ausschliesslich3,3V. Keine24-V-I/O-Karte und keinMobilfunkmodem imaktuellenAufbau.
+
+81,02EUR neueEthernet-Hardware,61,55EUR beimWLAN-Vortest, jeweilszzgl.Versand. Amazon-Warenkorb:5 Positionen,8 Bestelleinheiten,81,02EUR. KeineBestellung abgesendet. V0.1-V0.4 sind historischePlanungen; derenPin- undVersorgungszuordnungen nichtmitV0.5 mischen. Firmware,P100,AEC undUSB-Software bleibenEntwicklungsarbeit.

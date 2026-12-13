@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-13",
+  "file_count_before_manifest": 2686,
+  "bytes": 534573418,
+  "max_file_bytes": 20536492,
+  "credential_candidates": [
+    {
+      "path": "tests/test_software.py",
+      "findings": [
+        {
+          "kind": "assignment-candidate",
+          "line": 181,
+          "value_length": 11
+        }
+      ]
+    }
+  ],
+  "temporary_builds_and_duplicate_bundles_excluded": true,
+  "reviewed_synthetic_fixtures": [
+    {
+      "path": "tests/test_software.py",
+      "line": 181,
+      "function": "test_gui_preserves_wifi_spaces",
+      "disposition": "Synthetic fixture with Fake transport; not operational credentials"
+    }
+  ],
+  "unresolved_credential_candidates": [],
+  "flash_images_excluded": true,
+  "staged_files_before_manifest": 2673,
+  "staged_bytes": 520064703,
+  "current_a3_pdf_pages": 63,
+  "branded_previous_document_pages": 660,
+  "current_pdf_visual_review": "All 63 pages rendered with Poppler; inspected. Label enlargement overlap and selector value text corrected; changed final views re-rendered.",
+  "legacy_pdf_visual_review": "660 pages rendered; all added ELENA/copyright headers reviewed in contact sheets.",
+  "offline_viewer": "Desktop/mobile/explosion/transparency/ports/keyboard; no external requests or JS errors; see Viewer_Abschlusspruefung.json"
+}

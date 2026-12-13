@@ -1,0 +1,31 @@
+{
+  "one_breadboard": true,
+  "rows": 63,
+  "module": "B08YD61LFZ",
+  "io_inputs": [
+    "PA0",
+    "PA1",
+    "PA2",
+    "PA3",
+    "PA4",
+    "PA5",
+    "PA6",
+    "PB0"
+  ],
+  "io_outputs": [
+    "PA7",
+    "PB1",
+    "PB2",
+    "PB3",
+    "PB4",
+    "PB5",
+    "PB6",
+    "PB7"
+  ],
+  "jumpers": 50,
+  "components": 34,
+  "no_power_short": true,
+  "no_double_occupied_holes": true,
+  "all_channels_match_firmware": true,
+  "physical_test": "ausstehend"
+}

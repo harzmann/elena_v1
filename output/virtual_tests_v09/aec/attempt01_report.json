@@ -1,0 +1,23 @@
+{
+  "command": [
+    "docker",
+    "exec",
+    "pico-notruf-v09-aec",
+    "/tmp/qemu/qemu/bin/qemu-system-xtensa",
+    "-M",
+    "esp32s3",
+    "-m",
+    "8M",
+    "-drive",
+    "file=/tmp/flash.bin,if=mtd,format=raw",
+    "-nographic",
+    "-no-reboot"
+  ],
+  "seconds": 3.73,
+  "cpu": "Espressif QEMU esp32s3 Xtensa",
+  "qemu_release": "esp-develop-9.2.2-20261109",
+  "sdk": "Arduino 3.3.11 / IDF 5.5.5",
+  "scope": "Real S3 binary: synthetic linear echo + near-end tone, direct Espressif FD_LOW_COST backend and RFC4231 HMAC. No I2S, WiFi, DMA timing or room acoustics emulated.",
+  "result": null,
+  "success": false
+}

@@ -1,0 +1,9 @@
+{
+  "browser": "Chromium/Chrome headless",
+  "offline": true,
+  "explosion": true,
+  "transparency": true,
+  "camera": true,
+  "keyboard_slider": true,
+  "js_errors": []
+}

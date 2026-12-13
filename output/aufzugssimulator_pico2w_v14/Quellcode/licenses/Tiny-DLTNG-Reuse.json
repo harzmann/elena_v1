@@ -1,0 +1,28 @@
+{
+  "project": "Tiny DLTNG",
+  "source_root": "Z:\\Entwicklung\\dtco_download\\dtco_download_pico",
+  "authorization": "Reuse explicitly requested by the user for this simulator on 2026-12-12. No additional upstream license grant is asserted.",
+  "original_project_modified": false,
+  "files": [
+    {
+      "path": "tools/windows_time/Program.cs",
+      "sha256": "3b20d90216f5d9a14c13776819293c74632788ab866bd5be21aa0d6aa25bd789",
+      "reuse": "Device discovery, bounded serial replies, version/nonce protocol and self-tests adapted into tools/windows_rtcsync/Program.cs."
+    },
+    {
+      "path": "firmware/app/usb_time.py",
+      "sha256": "d3b78a43f3482cf488c05f70f93847e5f111b3c5ce67f2b3b6068b643d7a61b9",
+      "reuse": "UTC handshake and RTC acknowledgement concept reimplemented in src/time_protocol.h."
+    },
+    {
+      "path": "firmware/app/pc_time_install.py",
+      "sha256": "33291055a4c29ed7e6763d66b013e983a71fe72b58e1080eaa69436a91aacd93",
+      "reuse": "Flash-to-SD EXE installation and .new/.bak recovery concept reimplemented in src/storage_service.cpp."
+    },
+    {
+      "path": "firmware/native/dtco_native.c",
+      "sha256": "d1b5f7d96fbf67395d9f90b8b77ec16fc091d4a58bbb4fabd38425c92c0ad913",
+      "reuse": "Exclusive firmware/host SD ownership and MSC callback concept adapted in src/storage_service.cpp and src/usb_msc.cpp."
+    }
+  ]
+}

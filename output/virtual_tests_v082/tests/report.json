@@ -1,0 +1,9 @@
+{
+  "kind": "native C++ software-in-the-loop; not ESP32 CPU/peripheral emulation",
+  "tests": 40,
+  "failures": [],
+  "errors": [],
+  "success": false,
+  "seconds": 37.65,
+  "integration_error": "AssertionError((1, 3, 502))"
+}

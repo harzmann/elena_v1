@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="47" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" text-anchor="start">Anschlussplan: Welche Adern werden benötigt?</text>
+<text x="35" y="79" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">Jede Sprechstelle erhält ein eigenes Aderpaar. Mikrofone, Lautsprecher und Taster sind lokal angeschlossen.</text>
+<polyline points="35,99 1565,99" fill="none" stroke="#B8CBD5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1565" y="1113" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end">Kundenkonzept V0.1 | 11.12.2026 | Blatt 2/2</text>
+<text x="35" y="1113" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">Vereinfachte Prinzipzeichnung. Bauteilauswahl und Erprobung erfolgen im Hardwareprojekt.</text>
+<rect x="40" y="150" width="440" height="470" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="60" y="178" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">ZENTRALE</text>
+<text x="60" y="201" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Zwei getrennte Zweidrahtanschlüsse</text>
+<rect x="65" y="218" width="270" height="99" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="200.0" y="242" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Zweidrahtanschluss 1</text>
+<text x="200.0" y="265" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Fahrkorb</text>
+<text x="200.0" y="283" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Daten + Versorgung</text>
+<rect x="65" y="396" width="270" height="99" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="200.0" y="420" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Zweidrahtanschluss 2</text>
+<text x="200.0" y="443" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Maschinenraum</text>
+<text x="200.0" y="461" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Daten + Versorgung</text>
+<circle cx="450" cy="260" r="6" fill="white" stroke="#19789B" stroke-width="2"/>
+<circle cx="450" cy="290" r="6" fill="white" stroke="#19789B" stroke-width="2"/>
+<circle cx="450" cy="438" r="6" fill="white" stroke="#19789B" stroke-width="2"/>
+<circle cx="450" cy="468" r="6" fill="white" stroke="#19789B" stroke-width="2"/>
+<text x="350" y="265" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">1 / SPE+</text>
+<polyline points="335,260 344,260" fill="none" stroke="#19789B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="295" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">2 / SPE-</text>
+<polyline points="335,290 344,290" fill="none" stroke="#19789B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="443" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">1 / SPE+</text>
+<polyline points="335,438 344,438" fill="none" stroke="#19789B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="473" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">2 / SPE-</text>
+<polyline points="335,468 344,468" fill="none" stroke="#19789B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="456,260 1110,260" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="456,290 1110,290" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="456,438 1110,438" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="456,468 1110,468" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1110" cy="260" r="6" fill="white" stroke="#19789B" stroke-width="2"/>
+<circle cx="1110" cy="290" r="6" fill="white" stroke="#19789B" stroke-width="2"/>
+<circle cx="1110" cy="438" r="6" fill="white" stroke="#19789B" stroke-width="2"/>
+<circle cx="1110" cy="468" r="6" fill="white" stroke="#19789B" stroke-width="2"/>
+<rect x="1080" y="150" width="480" height="184" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="1100" y="178" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">FAHRKORB-SPRECHSTELLE</text>
+<rect x="1140" y="218" width="395" height="95" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="1337.5" y="242" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Zweidraht-Empfänger</text>
+<text x="1337.5" y="263" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">und interne Stromversorgung</text>
+<text x="1337.5" y="286" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">versorgt die komplette Sprechstelle</text>
+<rect x="1080" y="365" width="480" height="145" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="1100" y="393" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">MASCHINENRAUM-SPRECHSTELLE</text>
+<rect x="1140" y="417" width="395" height="72" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="1337.5" y="448.5" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Zweidraht-Empfänger</text>
+<text x="1337.5" y="469.5" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">und interne Stromversorgung</text>
+<polyline points="456,260 1110,260" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1110" cy="260" r="6" fill="white" stroke="#19789B" stroke-width="2"/>
+<polyline points="1116,260 1140,260" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="456,290 1110,290" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1110" cy="290" r="6" fill="white" stroke="#19789B" stroke-width="2"/>
+<polyline points="1116,290 1140,290" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="456,438 1110,438" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1110" cy="438" r="6" fill="white" stroke="#19789B" stroke-width="2"/>
+<polyline points="1116,438 1140,438" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="456,468 1110,468" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1110" cy="468" r="6" fill="white" stroke="#19789B" stroke-width="2"/>
+<polyline points="1116,468 1140,468" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="760" y="204" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Kabel 1: genau 2 Betriebsadern</text>
+<text x="760" y="318" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Beide Adern gehören zu derselben Daten- und Stromverbindung.</text>
+<text x="760" y="382" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Kabel 2: genau 2 Betriebsadern</text>
+<text x="760" y="497" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Keine zusätzlichen Mikrofon-, Lautsprecher- oder Tasteradern im Hängekabel.</text>
+<rect x="550" y="541" width="470" height="69" rx="8" fill="#FFFAF1" stroke="#C78029" stroke-width="1.3"/>
+<text x="785.0" y="565" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Netzteil + USV + Akku</text>
+<text x="785.0" y="588" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">24 V versorgen Zentrale und beide Sprechstellen</text>
+<polyline points="550.0,579.5 480.0,579.5" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="550.0,574.5 480.0,574.5" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="348" y="565" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">+24 V / 0 V</text>
+<text x="349" y="600" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">2 Adern</text>
+<rect x="1080" y="541" width="480" height="69" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="1320.0" y="565" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">PC-Verbindung über USB</text>
+<text x="1320.0" y="588" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Ein USB-Kabel nur für Konfiguration und Logexport</text>
+<text x="65" y="555" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">USB-Anschluss</text>
+<polyline points="198,550 225,529 480,529 1045,529 1045,575 1080,575" fill="none" stroke="#19789B" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="400,620 400,659 810,659 810,694" fill="none" stroke="#19789B" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="500" y="637" width="545" height="24" rx="0" fill="white" stroke="white" stroke-width="0"/>
+<text x="772" y="655" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Direkt aufgesteckt: 20-poliger Platinenverbinder</text>
+<rect x="650" y="694" width="320" height="320" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="670" y="722" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">8/8-I/O-KARTE</text>
+<text x="670" y="745" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">20-poliger Stecker oben</text>
+<rect x="45" y="727" width="235" height="236" rx="8" fill="#F6F9FB" stroke="#B8CBD5" stroke-width="1.2"/>
+<text x="62" y="751" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">24-V-Signale</text>
+<text x="62" y="775" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">der Aufzugssteuerung</text>
+<rect x="1230" y="727" width="330" height="236" rx="8" fill="#F6F9FB" stroke="#B8CBD5" stroke-width="1.2"/>
+<text x="1250" y="751" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">Geschaltete Verbraucher</text>
+<text x="1250" y="775" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">z. B. Anzeigen oder Relais</text>
+<polyline points="280,800 650,800" fill="none" stroke="#19789B" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="650" cy="800" r="2.7" fill="white" stroke="#19789B" stroke-width="1.2"/>
+<text x="637" y="797" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end">E1</text>
+<text x="288" y="797" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start">1</text>
+<polyline points="970,800 1230,800" fill="none" stroke="#C78029" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970" cy="800" r="2.7" fill="white" stroke="#C78029" stroke-width="1.2"/>
+<text x="983" y="797" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">A1</text>
+<text x="1217" y="797" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="end">1</text>
+<polyline points="280,818 650,818" fill="none" stroke="#19789B" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="650" cy="818" r="2.7" fill="white" stroke="#19789B" stroke-width="1.2"/>
+<text x="637" y="815" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end">E2</text>
+<text x="288" y="815" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start">2</text>
+<polyline points="970,818 1230,818" fill="none" stroke="#C78029" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970" cy="818" r="2.7" fill="white" stroke="#C78029" stroke-width="1.2"/>
+<text x="983" y="815" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">A2</text>
+<text x="1217" y="815" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="end">2</text>
+<polyline points="280,836 650,836" fill="none" stroke="#19789B" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="650" cy="836" r="2.7" fill="white" stroke="#19789B" stroke-width="1.2"/>
+<text x="637" y="833" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end">E3</text>
+<text x="288" y="833" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start">3</text>
+<polyline points="970,836 1230,836" fill="none" stroke="#C78029" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970" cy="836" r="2.7" fill="white" stroke="#C78029" stroke-width="1.2"/>
+<text x="983" y="833" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">A3</text>
+<text x="1217" y="833" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="end">3</text>
+<polyline points="280,854 650,854" fill="none" stroke="#19789B" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="650" cy="854" r="2.7" fill="white" stroke="#19789B" stroke-width="1.2"/>
+<text x="637" y="851" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end">E4</text>
+<text x="288" y="851" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start">4</text>
+<polyline points="970,854 1230,854" fill="none" stroke="#C78029" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970" cy="854" r="2.7" fill="white" stroke="#C78029" stroke-width="1.2"/>
+<text x="983" y="851" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">A4</text>
+<text x="1217" y="851" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="end">4</text>
+<polyline points="280,872 650,872" fill="none" stroke="#19789B" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="650" cy="872" r="2.7" fill="white" stroke="#19789B" stroke-width="1.2"/>
+<text x="637" y="869" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end">E5</text>
+<text x="288" y="869" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start">5</text>
+<polyline points="970,872 1230,872" fill="none" stroke="#C78029" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970" cy="872" r="2.7" fill="white" stroke="#C78029" stroke-width="1.2"/>
+<text x="983" y="869" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">A5</text>
+<text x="1217" y="869" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="end">5</text>
+<polyline points="280,890 650,890" fill="none" stroke="#19789B" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="650" cy="890" r="2.7" fill="white" stroke="#19789B" stroke-width="1.2"/>
+<text x="637" y="887" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end">E6</text>
+<text x="288" y="887" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start">6</text>
+<polyline points="970,890 1230,890" fill="none" stroke="#C78029" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970" cy="890" r="2.7" fill="white" stroke="#C78029" stroke-width="1.2"/>
+<text x="983" y="887" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">A6</text>
+<text x="1217" y="887" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="end">6</text>
+<polyline points="280,908 650,908" fill="none" stroke="#19789B" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="650" cy="908" r="2.7" fill="white" stroke="#19789B" stroke-width="1.2"/>
+<text x="637" y="905" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end">E7</text>
+<text x="288" y="905" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start">7</text>
+<polyline points="970,908 1230,908" fill="none" stroke="#C78029" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970" cy="908" r="2.7" fill="white" stroke="#C78029" stroke-width="1.2"/>
+<text x="983" y="905" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">A7</text>
+<text x="1217" y="905" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="end">7</text>
+<polyline points="280,926 650,926" fill="none" stroke="#19789B" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="650" cy="926" r="2.7" fill="white" stroke="#19789B" stroke-width="1.2"/>
+<text x="637" y="923" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="end">E8</text>
+<text x="288" y="923" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="start">8</text>
+<polyline points="970,926 1230,926" fill="none" stroke="#C78029" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970" cy="926" r="2.7" fill="white" stroke="#C78029" stroke-width="1.2"/>
+<text x="983" y="923" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">A8</text>
+<text x="1217" y="923" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="end">8</text>
+<text x="465" y="783" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">8 einzelne Signaladern</text>
+<text x="1100" y="783" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">8 einzelne Ausgangsadern</text>
+<polyline points="280,949 650,949" fill="none" stroke="#586E7A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="970,949 1230,949" fill="none" stroke="#586E7A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="650" cy="949" r="2.7" fill="white" stroke="#586E7A" stroke-width="1.2"/>
+<circle cx="970" cy="949" r="2.7" fill="white" stroke="#586E7A" stroke-width="1.2"/>
+<text x="465" y="977" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">+ 1 gemeinsamer Bezug</text>
+<text x="1100" y="977" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">+ 1 gemeinsamer 0-V-Rückleiter</text>
+<text x="810" y="806" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">8 Eingänge</text>
+<text x="810" y="829" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">bis 24 V</text>
+<text x="810" y="876" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">8 Ausgänge</text>
+<text x="810" y="899" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">geschaltete +24 V</text>
+<text x="810" y="995" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Eigene 24-V-Lastversorgung</text>
+<rect x="1230" y="990" width="330" height="54" rx="8" fill="#FFFAF1" stroke="#C78029" stroke-width="1.3"/>
+<text x="1395.0" y="1014" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">24-V-Lastnetzteil</text>
+<text x="1395.0" y="1037" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">2 Adern: +24 V und 0 V</text>
+<polyline points="1230.0,1019.5 967.5,1019.5 967.5,994.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1230.0,1014.5 972.5,1014.5 972.5,994.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="35" y="1054" width="1530" height="42" rx="8" fill="#EDF4F7" stroke="#EDF4F7" stroke-width="0"/>
+<text x="50" y="1072" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">I/O-Beispiel mit gemeinsamem Bezug: je 9 Adern. Bei Einzelverdrahtung sind je 2 Adern pro Eingang bzw. Verbraucher nötig.</text>
+<text x="50" y="1090" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">Getrennte Eingangsgruppen benötigen zusätzliche Bezugsadern. Schirm/Schutzleiter kommen bei Bedarf separat hinzu. Kabeltyp und Länge werden geprüft.</text>
+</svg>

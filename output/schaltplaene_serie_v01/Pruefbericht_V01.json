@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-12",
+  "checks": [
+    "Steckerkontrakte Z.J3/M.J1 und Z.J4/I.J1 stimmen in allen Pins ueberein.",
+    "ESP32-Modulpins: USB19/20, Boot und gesperrte PSRAM-Pins abgeglichen.",
+    "SPE-SDO-Konfigurationsstrap vom globalen MISO-Pull-up durch CS-gesteuerten Puffer getrennt.",
+    "SCCP je Port mit direktem ESP32-TX/RX-GPIO vorgesehen; langsame Steuerung/USB-VBUS-Detektion auf I2C-Expander verlegt.",
+    "Alle acht DI-/DO-Kanaele einzeln vorhanden, Schutz-/Spannungswahlnetze kanaelspezifisch.",
+    "Keine direkte passive GND/F_GND-Bruecke auf der I/O-Karte.",
+    "PSE und PD als Einzelbauteilschaltungen ausgearbeitet; isoliertes Stationsnetzteil mit PD_EN-Freigabe enthalten.",
+    "Eindeutige Referenzen und Pinnummern, explizite Netze bzw. NC pro Pin."
+  ],
+  "parts": 630,
+  "pins": 2146,
+  "schematic_pages": 27,
+  "full_pdf_pages": 34,
+  "limitations": [
+    "Kein KiCad installiert: kein Import-/ERC- oder Footprintnachweis.",
+    "Keine elektrische Simulation oder reale Hardwarepruefung.",
+    "Magnetics-Wicklungsklemmen noch auf physische Pads abbilden; PSE-RevA und Surge-/SOA-Koordination gegenpruefen.",
+    "0.5A pro DO vorlaeufige Annahme."
+  ]
+}

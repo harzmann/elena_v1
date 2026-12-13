@@ -1,0 +1,37 @@
+{
+  "product": "ELENA",
+  "date": "2026-12-13",
+  "model_check": {
+    "Z": {
+      "name": "Zentrale",
+      "logo_width_mm": 9.385049365303244,
+      "logo_height_mm": 12,
+      "left_mm": 5,
+      "top_mm": 2,
+      "min_obstacle_clearance_mm": null,
+      "no_print_overlap": true,
+      "obstacles": "LTE Ø7 cutouts; I/O actual KiCad LED courtyards projected onto lid; lid edges"
+    },
+    "I": {
+      "name": "8/8 DI/DO",
+      "logo_width_mm": 9.385049365303244,
+      "logo_height_mm": 12,
+      "left_mm": 5,
+      "top_mm": 2,
+      "min_obstacle_clearance_mm": 2.05,
+      "no_print_overlap": true,
+      "obstacles": "LTE Ø7 cutouts; I/O actual KiCad LED courtyards projected onto lid; lid edges"
+    },
+    "M": {
+      "name": "4G/LTE",
+      "logo_width_mm": 9.385049365303244,
+      "logo_height_mm": 12,
+      "left_mm": 5,
+      "top_mm": 2,
+      "min_obstacle_clearance_mm": 5.6,
+      "no_print_overlap": true,
+      "obstacles": "LTE Ø7 cutouts; I/O actual KiCad LED courtyards projected onto lid; lid edges"
+    }
+  },
+  "limit": "Geometrischer Entwicklungsstand; Deckel-/LED-Toleranzen und Musterabgleich nicht freigegeben"
+}

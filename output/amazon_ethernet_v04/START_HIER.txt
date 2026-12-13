@@ -1,0 +1,10 @@
+Aktueller Stand V0.4: Amazon / Standard-Ethernet
+
+Aufbauanleitung.html: bebilderte Anleitung mit Inhaltsverzeichnis
+Einkaufsliste_Nur_Amazon.html: 35 Warenkorbpositionen, 41 Bestelleinheiten, 614,10 EUR zzgl. Versand
+Aufbauanleitung_ESP32S3_Ethernet_V04.pdf: 23 Seiten
+io_detail/: acht A3-Zeichnungen, 159 Loetverbindungen und Netzliste
+
+Entfernte Netzteile, Kabel, Draht, Isolierung und Fassungsleisten sind laut Kunde vorhanden. Keine Bestellung abgesendet. Hardwareplan noch nicht physisch erprobt; Firmware, USB-Software, P100 und AEC noch zu entwickeln.
+
+Fruehere V0.1-V0.3-Dateien beschreiben andere Module, Versorgungen oder Zweidraht-Evaluierungsboards. Fuer den aktuellen Aufbau nur die zusammengehoerigen V0.4-Dateien verwenden.

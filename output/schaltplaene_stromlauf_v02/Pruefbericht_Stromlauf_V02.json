@@ -1,0 +1,63 @@
+{
+  "version": "V02",
+  "kicad": "9.0.2",
+  "parts": 630,
+  "pins_checked": 2146,
+  "pdf_pages": 4,
+  "boards": [
+    {
+      "board": "Z",
+      "title": "Zentrale",
+      "format": "A0",
+      "pages": 1,
+      "parts": 190,
+      "pins_checked": 676,
+      "wire_segments": 1185,
+      "direct_local_nets": 97,
+      "legacy_source": "identical components, values and pin nets",
+      "native_kicad": "exact same sets of component pins on every net; purely internal nets may use native automatic names",
+      "pdf_sha256": "a5cf4df0027b868af3fb2ca878975555d2fb88fcde2c497e6c4f3e03f74418e4"
+    },
+    {
+      "board": "S",
+      "title": "Sprechstelle",
+      "format": "A1",
+      "pages": 1,
+      "parts": 113,
+      "pins_checked": 384,
+      "wire_segments": 653,
+      "direct_local_nets": 63,
+      "legacy_source": "identical components, values and pin nets",
+      "native_kicad": "exact same sets of component pins on every net; purely internal nets may use native automatic names",
+      "pdf_sha256": "b313a64b5a0f4d15e6f9cd4a1e70222f71879021f3df1dac9bc9087602744c4b"
+    },
+    {
+      "board": "I",
+      "title": "8 DI / 8 DO",
+      "format": "A0",
+      "pages": 1,
+      "parts": 277,
+      "pins_checked": 838,
+      "wire_segments": 1625,
+      "direct_local_nets": 178,
+      "legacy_source": "identical components, values and pin nets",
+      "native_kicad": "exact same sets of component pins on every net; purely internal nets may use native automatic names",
+      "pdf_sha256": "12b71e734022fbfe09c18e8c22efa380585e461c205465abce41a09fc616b2a9"
+    },
+    {
+      "board": "M",
+      "title": "LTE / VoLTE",
+      "format": "A1",
+      "pages": 1,
+      "parts": 50,
+      "pins_checked": 248,
+      "wire_segments": 307,
+      "direct_local_nets": 14,
+      "legacy_source": "identical components, values and pin nets",
+      "native_kicad": "exact same sets of component pins on every net; purely internal nets may use native automatic names",
+      "pdf_sha256": "b902d3acd230db848445e4a87061901024e9cf613bdd2f4033e884d4242e2760"
+    }
+  ],
+  "scope": "Zeichnerische Ueberarbeitung; elektrischer Entwurfsstand V01 erhalten",
+  "limits": "Keine Fertigungsfreigabe. Eigene Symbole mit passiven IC-Pintypen: ERC-Elektriktypen noch zu qualifizieren. Footprints, Magnetics-Padzuordnung, Auslegung und Hardwaretests weiterhin offen."
+}

@@ -1,0 +1,69 @@
+﻿Pos;Baugruppe;MPN/Typ;pro Modul;Module;Gesamt;Funktion;Freigabe;Quelle;Art
+Z01;Zentrale;Raspberry Pi Pico (RP2040);1;1;1;MCU, USB, 264 KiB SRAM;Festgelegt;https://www.raspberrypi.com/products/raspberry-pi-pico/;Modul
+Z02;Zentrale;ADIN2111BCPZ-R7;1;1;1;Zwei getrennte 10BASE-T1L-Datenports;Festgelegt;https://www.analog.com/en/products/adin2111.html;Bauteil
+Z03;Zentrale;LTC4296AUK-1#PBF;1;1;1;"SPoE-PSE; zwei von fünf Ports genutzt";Festgelegt;https://www.analog.com/en/products/ltc4296-1.html;Bauteil
+Z04;Zentrale;ISO7762FDBQR;1;1;1;SPI-Trennung zur PSE-Feldseite, 4 vor / 2 zurück;Pin-/Timingprüfung;https://www.ti.com/product/ISO7762;Bauteil
+Z05;Zentrale;EG915U-EU (VoLTE/Analog-Audio);1;1;1;4G-Sprachverbindung, AT über UART;Firmware/Bestellcode freigeben;https://www.quectel.com/product/lte-cat-1-bis-eg915u-series/;Bauteil
+Z06;Zentrale;TLV320AIC3104-Q1;1;1;1;Analoges Modem-Audio auf I2S;Pegelnetzwerk auslegen;https://www.ti.com/product/TLV320AIC3104-Q1;Bauteil
+Z07;Zentrale;THN 15-2411WI;1;1;1;24 V auf isolierte 5 V / 3 A;Thermik prüfen;https://www.tracopower.com/de/model/thn-15-2411wi;Modul
+Z08;Zentrale;TPS62130RGTR;1;1;1;5 V auf 3,8 V / 3 A für Modem;Referenz-L/C dimensionieren;https://www.ti.com/product/TPS62130;Bauteil
+Z09;Zentrale;LM5164DDAR;1;1;1;24 V auf 3,3 V für PSE-Logikseite;Referenz-L/C dimensionieren;https://www.ti.com/product/LM5164;Bauteil
+Z10;Zentrale;SN74AXC4T774PWR;1;1;1;UART 3,3 V / 1,8 V, feste Richtungen;Pin-/OE-Prüfung;https://quectel.com/content/uploads/2024/02/Quectel_EG915U_Series_Hardware_Design_V1.1.pdf;Bauteil
+Z11;Zentrale;TPS7A2018PDBVR;1;1;1;Saubere 1,8 V für Codec/Level-Shifter;Strombilanz prüfen;https://www.ti.com/product/TPS7A20;Bauteil
+Z12;Zentrale;MCP7940N-I/SN;1;1;1;RTC wie Tiny DLTNG;Tiny-Referenz;https://www.microchip.com/en-us/product/MCP7940N;Bauteil
+Z13;Zentrale;ABS07-32.768KHZ-7-T;1;1;1;RTC-Quarz 7 pF;Lastkapazität abgleichen;https://www.raspberrypi.com/products/raspberry-pi-pico/;Bauteil
+Z14;Zentrale;CR1220 + BS-12-B3AA008;1;1;1;Nicht aufladbare RTC-Pufferung;Tiny-Referenz;https://www.raspberrypi.com/products/raspberry-pi-pico/;Baugruppe
+Z15;Zentrale;DM3AT-SF-PEJM5;1;1;1;microSD-Sockel mit Card Detect;Festgelegt;https://www.swissbit.com/en/products/flash-storage/industrial-microsd-card;Bauteil
+Z16;Zentrale;Swissbit S-56u, 8 GB, Industrial;1;1;1;FAT32-Loggerkarte;Exakten SKU/Bestand bestätigen;https://www.swissbit.com/en/products/flash-storage/industrial-microsd-card;Modul
+Z17;Zentrale;Waveshare 1.3inch OLED (B);1;1;1;128 x 64, SH1106, I2C konfigurieren;Nur Prototyp / Temperatur offen;https://www.waveshare.com/product/displays/oled/1.3inch-oled-b.htm;Modul
+Z18;Zentrale;ASE-12.288MHZ-LC-T;1;1;1;"Codec-MCLK; Codec erzeugt 16-kHz-I2S-Takte";Clock-Register prüfen;https://www.ti.com/product/TLV320AIC3104-Q1;Bauteil
+Z19;Zentrale;25-MHz-Quarz + Lastnetzwerk;1;1;1;ADIN2111-Referenztakt;Referenzdesign-Stückwerte;https://www.analog.com/en/products/adin2111.html;Netzwerk
+Z20;Zentrale;SPE-Koppelnetzwerk Klasse 12;2;1;2;Datenübertrager, Bias-T, Schutz je Port;G01: MPNs/EMV offen;https://developer.analog.com/docs/system-level/solutions/reference-designs/ad-rpi-t1lpse-sl/;Netzwerk
+Z21;Zentrale;PSE-Portnetzwerk Klasse 12;2;1;2;MOSFETs, Shunts, Snubber je Port;G01: Referenz-BOM übernehmen;https://developer.analog.com/docs/system-level/solutions/reference-designs/ad-rpi-t1lpse-sl/;Netzwerk
+Z22;Zentrale;Nano-SIM-Sockel + SIM-ESD;1;1;1;1,8/3-V-SIM-Anschluss;Layout-/SKU-Freigabe;https://quectel.com/content/uploads/2024/02/Quectel_EG915U_Series_Hardware_Design_V1.1.pdf;Netzwerk
+Z23;Zentrale;LTE-Antenne B1/3/7/8/20/28, SMA;1;1;1;Externe 50-Ohm-Antenne;Einbauort/Typ offen;https://www.quectel.com/product/lte-cat-1-bis-eg915u-series/;Baugruppe
+Z24;Zentrale;U.FL-Buchse + SMA-Pigtail;1;1;1;HF-Übergang zum Gehäuse;Kabel/Stecker abstimmen;https://quectel.com/content/uploads/2024/02/Quectel_EG915U_Series_Hardware_Design_V1.1.pdf;Baugruppe
+Z25;Zentrale;TYPE-C-31-M-12 + USBLC6-2SC6;1;1;1;"USB-C an Pico TP2/TP3, VBUS an Pin40; Pico-D1 entfernen";Pico-Rework / USB-Messung;https://www.raspberrypi.com/products/raspberry-pi-pico/;Baugruppe
+Z26;Zentrale;TFM-110-02-S-D-A;1;1;1;20-poliger I/O-Aufsteckverbinder;Paarung/Stapelhöhe prüfen;https://www.samtec.com/products/sfm;Bauteil
+Z27;Zentrale;Träger-PCB Zentrale, 4 Lagen;1;1;1;Ziel 120 x 90 mm, Testpunkte/SWD;Schaltplan/Layout ausstehend;;PCB
+Z28;Zentrale;Stütz-/Filter-/Pegel-/Schutznetzwerke;1;1;1;Modem-Elkos, AFE, Buck-L/C, Reset, ESD, Portschutz;G02: nach Schaltplan auflösen;;Netzwerk
+Z29;Zentrale;TPS62130RGTR;1;1;1;"Eigene 3,3 V für ADIN/Codec/OLED; Pico-3V3 nicht parallel schalten";Referenz-L/C dimensionieren;https://www.ti.com/product/TPS62130;Bauteil
+Z30;Zentrale;TCA9534APWR;1;1;1;USV-Statuskontakte und lokale Reset-/Serviceleitungen;I2C1-Adresse 0x38 vorsehen;https://www.ti.com/product/TCA9534A;Bauteil
+S01;Sprechstelle;Raspberry Pi Pico (RP2040);1;2;2;Lokaler Controller, Paketierung und Taster;Festgelegt;https://www.raspberrypi.com/products/raspberry-pi-pico/;Modul
+S02;Sprechstelle;ADIN1110BCPZ-R7;1;2;2;Ein 10BASE-T1L-Port über SPI;Festgelegt;https://www.analog.com/en/products/adin1110.html;Bauteil
+S03;Sprechstelle;LTC9111RDE#PBF;1;2;2;SPoE-PD, Klasse 12;Festgelegt;https://www.analog.com/en/products/ltc9111.html;Bauteil
+S04;Sprechstelle;THN 15-2411WI;1;2;2;"PD-Spannung auf isolierte 5 V; Last begrenzen";Überdimensioniert für gleiche Teile;https://www.tracopower.com/de/model/thn-15-2411wi;Modul
+S05;Sprechstelle;XVF3800-QF60B-C;1;2;2;AEC, AGC und Geräuschminderung;G03: INT-Host-Firmware/Temperatur;https://www.xmos.com/xvf3800/;Bauteil
+S06;Sprechstelle;IM69D130V01XTSA1;4;2;8;Vier PDM-Mikrofone je Raum;Akustik/Array-Layout prüfen;https://www.infineon.com/part/IM69D130;Bauteil
+S07;Sprechstelle;W25Q32JVSSIQ;1;2;2;32-Mbit-XMOS-Bootflash;XMOS-Referenz/Quad-Modus prüfen;https://www.xmos.com/xvf3800/;Bauteil
+S08;Sprechstelle;MAX98357AETE+;1;2;2;I2S-Endstufe, 5 V, auf 1 W begrenzt;TQFN statt WLP;https://www.analog.com/en/products/max98357a.html;Bauteil
+S09;Sprechstelle;FRS 5 - 8 Ohm / Visaton 2231;1;2;2;Lautsprecher, mechanisch entkoppeln;Akustische Abnahme;https://visaton.de/de/produkte/chassis/breitband-systeme/frs-5-8-ohm;Bauteil
+S10;Sprechstelle;24-MHz-Quarz + XMOS-Lastnetzwerk;1;2;2;"XVF-Systemtakt; Audio-PLL in Firmware";Referenzdesign-Stückwerte;https://www.xmos.com/documentation/XM-014888-PC/pdf/xvf3800_datasheet_v3.2.1.pdf;Netzwerk
+S11;Sprechstelle;25-MHz-Quarz + Lastnetzwerk;1;2;2;ADIN1110-Referenztakt;Referenzdesign-Stückwerte;https://www.analog.com/en/products/adin1110.html;Netzwerk
+S12;Sprechstelle;TPS62130RGTR;1;2;2;5 V auf 1,0 V XVF-Core;Sequenz/Strom nach XMOS;https://www.ti.com/product/TPS62130;Bauteil
+S13;Sprechstelle;TPS7A2018PDBVR;1;2;2;1,8 V für XVF-Clock/Versorgungsdomain;XMOS-Referenz abgleichen;https://www.ti.com/product/TPS7A20;Bauteil
+S14;Sprechstelle;SPE-PD-Koppel-/Schutznetzwerk;1;2;2;Übertrager, Bias-T, PD-FETs, Schutz;G01: Referenz-BOM übernehmen;https://www.analog.com/en/products/ltc9111.html;Netzwerk
+S15;Sprechstelle;Potentialfreier NO-Notruftaster;1;2;2;Mit Widerstands-Endbeschaltung am Taster;Typ/Mechanik nach Einbauort;;Baugruppe
+S16;Sprechstelle;10 kOhm 1% / 10 kOhm 1% / 1 kOhm 1%;1;2;2;Pull-up, Endwiderstand, Tasterzweig;ADC-Schwellen prüfen;;Netzwerk
+S17;Sprechstelle;Gelbe + grüne LED mit Vorwiderständen;1;2;2;Anforderung angenommen / Sprache bestätigt;Strom/Optik auslegen;;Netzwerk
+S18;Sprechstelle;Sprechstellen-PCB, 4 Lagen;1;2;2;"Ziel 85 x 85 mm; vier Mikrofonöffnungen";Schaltplan/Layout ausstehend;;PCB
+S19;Sprechstelle;Lokale Versorgungs-/ESD-/Resetnetzwerke;1;2;2;"Pico und Peripherie getrennt mit 3,3 V versorgen; Testpads";G02: nach Schaltplan auflösen;;Netzwerk
+S20;Sprechstelle;TPS62130RGTR;1;2;2;"Eigene 3,3 V für ADIN/XVF-I/O/Mikrofone; Pico-3V3 bleibt getrennt";Referenz-L/C dimensionieren;https://www.ti.com/product/TPS62130;Bauteil
+I01;IO 8/8;TCA6424ARGJR;1;1;1;24-Bit-I2C-Portexpander;Festgelegt;https://www.ti.com/product/TCA6424A;Bauteil
+I02;IO 8/8;ISO1212DBQR;4;1;4;8 isolierte digitale 24-V-Eingänge;Typ-3-Beschaltung auslegen;https://www.ti.com/product/ISO1212;Bauteil
+I03;IO 8/8;ISO8200BQ;1;1;1;8 isolierte High-Side-Ausgänge;"0,5 A/Kanal; 2 A gesamt als Ziel";https://www.st.com/resource/en/datasheet/iso8200bq.pdf;Bauteil
+I04;IO 8/8;TPS3431SDRBR;1;1;1;Hardware-Timeout für Ausgangsfreigabe;100 ms Ziel / Toleranz auslegen;https://www.ti.com/product/TPS3431;Bauteil
+I05;IO 8/8;SN74LVC1G08DBVR;1;1;1;UND aus ARM und Watchdog-OK;Pull-downs und Reset prüfen;https://www.ti.com/product/TPS3431;Bauteil
+I06;IO 8/8;SFM-110-02-S-D-A;1;1;1;Passender 20-poliger Steckverbinder;Paarung/Stapelhöhe prüfen;https://www.samtec.com/products/sfm;Bauteil
+I07;IO 8/8;8 x DI-Schutz-/Filter-/LED-Netzwerk;1;1;1;RSET/RSENSE, RC, TVS je Kanal;G02: Werte nach S29 berechnen;https://www.ti.com/lit/ds/symlink/iso1212.pdf;Netzwerk
+I08;IO 8/8;8 x DO-Schutz-/LED-Netzwerk;1;1;1;"Klemmschutz; induktive Energie prüfen";G02: Lastprofile erforderlich;https://www.st.com/resource/en/datasheet/iso8200bq.pdf;Netzwerk
+I09;IO 8/8;24-V-IO-Verpolschutz + Sicherung + TVS;1;1;1;"Eigene Lastklemmen; keine Last am B2B-Stecker";G02: Fehlerenergie auslegen;;Netzwerk
+I10;IO 8/8;Steckbare Industrieklemmen 3,81 mm;1;1;1;DI1..8, DO1..8, 24V_IO, COM-DI, 0V_IO;Polzahl/MPNs im Schaltplan;;Baugruppe
+I11;IO 8/8;I/O-PCB 4 Lagen + 4 Abstandshalter;1;1;1;"Ziel 100 x 70 mm; Isolation bleibt frei";Schaltplan/Layout ausstehend;;PCB
+P01;Versorgung;TRIO-PS-2G/1AC/24DC/5 / 2903148;1;1;1;120-W-Netzteil für Notruf und Akkuladung;DIN-Schienenbaugruppe;https://www.phoenixcontact.com/en-gb/products/power-supply-trio-ps-2g1ac24dc5-2903148;Modul
+P02;Versorgung;QUINT4-UPS/24DC/24DC/5/USB / 2906991;1;1;1;Externe 24-V-USV, Batteriezustand;Statuskontakte vorsehen;https://www.phoenixcontact.com/en-be/products/uninterruptible-power-supply-quint4-ups-24dc-24dc-5-usb-2906991;Modul
+P03;Versorgung;UPS-BAT/VRLA/24DC/7.2AH / 2320319;1;1;1;"172,8 Wh nominell; Lasttest erforderlich";Externe USV-Baugruppe, Lieferstatus prüfen;https://www.phoenixcontact.com/en-gb/products/battery-unit-ups-batvrla24dc72ah-2320319;Modul
+P04;Versorgung;Separates 24-V-IO-Netzteil >= 2,5 A;1;1;1;Nur für externe Ausgangslasten;Optional vorhandene Feldversorgung;;Modul
+P05;Installation;Geeignetes Aderpaar 2 x >= 0,5 mm2;1;2;2;"Je Sprechstelle; Kabine im Lift-Hängekabel";Typ/Länge nach Bestandsaufnahme;https://developer.analog.com/docs/system-level/solutions/reference-designs/ad-rpi-t1lpse-sl/;Leitung
+P06;Installation;Gehäuse + SPE-Klemmen + Zugentlastung;1;3;3;"1 Zentrale, 2 Sprechstellen; Schirm an Chassis";Mechanik/Einbauort bestimmen;;Baugruppe
+P07;Installation;VoLTE-fähige SIM mit Leitstellenfreigabe;1;1;1;Sprachtarif, Rückruf, keine reine Daten-SIM;Providerfreigabe;https://www.quectel.com/product/lte-cat-1-bis-eg915u-series/;Dienst

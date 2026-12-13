@@ -1,0 +1,22 @@
+[
+  {
+    "board": "Z",
+    "unloaded_wire_leaves_removed": 27,
+    "unused_reserved_connector_pins_marked_NC": 0
+  },
+  {
+    "board": "S",
+    "unloaded_wire_leaves_removed": 13,
+    "unused_reserved_connector_pins_marked_NC": 0
+  },
+  {
+    "board": "I",
+    "unloaded_wire_leaves_removed": 106,
+    "unused_reserved_connector_pins_marked_NC": 0
+  },
+  {
+    "board": "M",
+    "unloaded_wire_leaves_removed": 10,
+    "unused_reserved_connector_pins_marked_NC": 0
+  }
+]

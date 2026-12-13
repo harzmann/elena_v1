@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-12",
+  "version": "0.8.2",
+  "host_tests": 40,
+  "firmware_builds": 3,
+  "original_v02_unchanged": true,
+  "pdfs": {
+    "aufbau_touch_v08/Aufbauanleitung_Touch_NotrufLabor_V08.pdf": {
+      "pages": 9,
+      "sha256": "0b0259a09b58b190922e33c15488884fe480a6363c2642bb68d61dd39a6804bc"
+    },
+    "software_handbuch_v08/Benutzerhandbuch_NotrufLabor_Touch_V08.pdf": {
+      "pages": 17,
+      "sha256": "64fe7eae0402106a31eaf01ed1f77fc5511a262a63ed840a714e323a376c62ff"
+    },
+    "kundenkonzept_touch_v08/Kundenkonzept_Touch_NotrufLabor_V08.pdf": {
+      "pages": 5,
+      "sha256": "53ce392abe98bc32500e67ee319152c9e2d41be73e47f1b766be7d99c94dc847"
+    }
+  },
+  "ui_assets": 22,
+  "scope": "Host tests/builds/UI previews verified. Physical board commissioning still required.",
+  "packages": {
+    "Notruf_Labor_V08_Quellcode.zip": {
+      "bytes": 1901327,
+      "sha256": "e26af6fc45cd2cbe96ba04ffc109740f58c7a1cecdc8407cc9b547fc8ad68b69"
+    },
+    "Notruf_Labor_V08_komplett.zip": {
+      "bytes": 82270797,
+      "sha256": "29bdad68522549c859cfb2d7bc2516d0e37fe012e1db89515ee8fc8cb226a063"
+    }
+  }
+}

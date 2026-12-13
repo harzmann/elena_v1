@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="47" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start">Welche Leitungen werden angeschlossen?</text>
+<text x="35" y="79" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">Zwei getrennte Kabel zu den Sprechstellen; alle Mikrofon- und Lautsprecherleitungen bleiben innerhalb der Sprechstelle.</text>
+<polyline points="35,101 1565,101" fill="none" stroke="#B8CBD5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="1110" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">Kundenkonzept V0.3 | 11.12.2026 | Versuchsaufbau: Funktion und Zuverlässigkeit werden noch erprobt.</text>
+<text x="1565" y="1110" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="end">Blatt 2/6</text>
+<rect x="35" y="145" width="445" height="490" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="55" y="173" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">ZENTRALE</text>
+<rect x="55" y="225" width="310" height="110" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="210.0" y="249" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Anschluss Fahrkorb</text>
+<text x="210.0" y="272" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">PSE1: Zweidraht-Speisung</text>
+<rect x="55" y="425" width="310" height="110" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="210.0" y="449" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Anschluss Maschinenraum</text>
+<text x="210.0" y="472" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">PSE2: Zweidraht-Speisung</text>
+<circle cx="455" cy="265" r="5" fill="white" stroke="#19789B" stroke-width="2"/>
+<circle cx="455" cy="300" r="5" fill="white" stroke="#19789B" stroke-width="2"/>
+<circle cx="455" cy="465" r="5" fill="white" stroke="#19789B" stroke-width="2"/>
+<circle cx="455" cy="500" r="5" fill="white" stroke="#19789B" stroke-width="2"/>
+<rect x="1080" y="145" width="485" height="210" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="1100" y="173" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">FAHRKORB</text>
+<rect x="1140" y="225" width="405" height="100" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="1342.5" y="249" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">CN0575 + komplette Sprechstelle</text>
+<text x="1342.5" y="272" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Ader A -&gt; P1.1; Ader B -&gt; P1.2</text>
+<rect x="1080" y="395" width="485" height="210" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="1100" y="423" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">MASCHINENRAUM</text>
+<rect x="1140" y="455" width="405" height="100" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="1342.5" y="479" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">CN0575 + komplette Sprechstelle</text>
+<text x="1342.5" y="502" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Ader A -&gt; P1.1; Ader B -&gt; P1.2</text>
+<polyline points="460,265 1140,265" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1110" cy="265" r="5" fill="white" stroke="#19789B" stroke-width="2"/>
+<polyline points="460,300 1140,300" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1110" cy="300" r="5" fill="white" stroke="#19789B" stroke-width="2"/>
+<polyline points="460,465 1140,465" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1110" cy="465" r="5" fill="white" stroke="#19789B" stroke-width="2"/>
+<polyline points="460,500 1140,500" fill="none" stroke="#19789B" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1110" cy="500" r="5" fill="white" stroke="#19789B" stroke-width="2"/>
+<text x="775" y="226" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">K1: 2 Adern</text>
+<text x="775" y="424" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle">K2: 2 Adern</text>
+<text x="775" y="340" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Daten und Strom gemeinsam</text>
+<text x="775" y="544" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Keine zusätzliche Masseader</text>
+<rect x="35" y="680" width="715" height="260" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="55" y="708" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">IM ZENTRALENGEHÄUSE</text>
+<rect x="55" y="760" width="270" height="125" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="190.0" y="784" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">ESP32-S3 / Trägerplatine</text>
+<text x="190.0" y="807" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">USB zum Service-PC</text>
+<text x="190.0" y="825" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">5 V / 3,3 V / I2C</text>
+<rect x="415" y="760" width="315" height="125" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="572.5" y="784" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">I/O-Lochrasterkarte</text>
+<text x="572.5" y="807" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">10 Steckkontakte (2x5)</text>
+<text x="572.5" y="825" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">8 Schalter + 16 Test-LEDs</text>
+<polyline points="325,815 415,815" fill="none" stroke="#19789B" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="370" y="908" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Aufgesteckt, keine Leitung durch den Aufzugsschacht</text>
+<rect x="805" y="680" width="760" height="260" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="825" y="708" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">VERSORGUNG UND SERVICE</text>
+<text x="825" y="755" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">Netzteil -&gt; Zentrale: 2 Adern (+24 V, 0 V).</text>
+<text x="825" y="790" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">Zentrale -&gt; Service-PC: 1 USB-C-Datenkabel.</text>
+<text x="825" y="825" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">I/O-Versuch: alle Testschalter und LEDs direkt auf der Karte.</text>
+<text x="825" y="860" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">Spätere externe Melder / Lasten: zusätzliche lokale Feldleitungen.</text>
+<text x="825" y="895" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">USB und externe 5-V-Einspeisung über J_RUN umschalten.</text>
+<rect x="35" y="1000" width="1530" height="86" rx="9" fill="#EDF4F7" stroke="#EDF4F7" stroke-width="0"/>
+<text x="55" y="1028" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Für den ersten Tischversuch: je 5 m Kupferkabel, ein verdrilltes Aderpaar verwenden.</text>
+<text x="55" y="1056" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Längere Strecken und bewegtes Hängekabel werden separat ausgelegt und geprüft; kein Parallelanschluss beider Sprechstellen.</text>
+</svg>

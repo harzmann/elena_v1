@@ -1,0 +1,16 @@
+services:
+  simulator:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: pico-notruf-sil:0.9.0
+    command: ["python", "/lab/docker/run_simulator.py"]
+    networks: [lab]
+  tests:
+    image: pico-notruf-sil:0.9.0
+    depends_on: [simulator]
+    command: ["python", "/lab/docker/run_tests.py"]
+    networks: [lab]
+networks:
+  lab:
+    internal: true

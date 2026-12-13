@@ -1,0 +1,30 @@
+[
+  {
+    "board": "I",
+    "number": "1",
+    "label": "DIN-Boden und Rastclip",
+    "x": 0.3950605981569105,
+    "y": 0.838853600371557
+  },
+  {
+    "board": "I",
+    "number": "2",
+    "label": "Gehaeusekoerper",
+    "x": 0.4289785061798183,
+    "y": 0.6861267765115926
+  },
+  {
+    "board": "I",
+    "number": "3",
+    "label": "Bestueckte Leiterplatte",
+    "x": 0.43090028331125185,
+    "y": 0.7057516383067355
+  },
+  {
+    "board": "I",
+    "number": "4",
+    "label": "Frontplatte / Adapter",
+    "x": 0.6569019221220216,
+    "y": 0.3690472223752074
+  }
+]

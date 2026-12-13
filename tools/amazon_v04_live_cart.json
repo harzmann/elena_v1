@@ -1,0 +1,27 @@
+{
+  "goods_total_eur": "255.18",
+  "positions": 19,
+  "order_units": 22,
+  "removed_status": "Noch nicht bestätigt: bereits bestellt oder vorhanden",
+  "items": {
+    "B01EV70C78": 1,
+    "B07SWJTHJK": 1,
+    "B009P2ERVW": 1,
+    "B0854CQ28C": 1,
+    "B0BLC2PYXT": 1,
+    "B0C6M6H5J8": 1,
+    "B0C6M87NSB": 1,
+    "B0B77764X1": 1,
+    "B09W8VCN2Q": 1,
+    "B07H3PQGRZ": 1,
+    "B00LQSA8NE": 1,
+    "B00TJ0D5ZO": 1,
+    "B01M61WXC0": 2,
+    "B07Z6NW913": 1,
+    "B01K5GCFA6": 2,
+    "B0CH2TYXCZ": 1,
+    "B00A128S24": 1,
+    "B0B775X737": 2,
+    "B0FRRH9NCP": 1
+  }
+}

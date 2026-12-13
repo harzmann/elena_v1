@@ -1,0 +1,386 @@
+[
+  {
+    "file": "Battery_BatteryHolder_MYOUNG_BS-07-A1BJ001_CR2032.kicad_mod",
+    "source": "Battery:BatteryHolder_MYOUNG_BS-07-A1BJ001_CR2032",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Bourns_DR334A.kicad_mod",
+    "source": "NotrufV02:Bourns_DR334A",
+    "license": "LicenseRef-ELENA-NC-1.0",
+    "copyright": "2026 Jörg Harzmann"
+  },
+  {
+    "file": "Button_Switch_SMD_SW_SPST_TL3342.kicad_mod",
+    "source": "Button_Switch_SMD:SW_SPST_TL3342",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Capacitor_SMD_CP_Elec_10x10.5.kicad_mod",
+    "source": "Capacitor_SMD:CP_Elec_10x10.5",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Capacitor_SMD_CP_Elec_6.3x7.7.kicad_mod",
+    "source": "Capacitor_SMD:CP_Elec_6.3x7.7",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Capacitor_SMD_CP_Elec_8x10.5.kicad_mod",
+    "source": "Capacitor_SMD:CP_Elec_8x10.5",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Capacitor_SMD_C_0805_2012Metric.kicad_mod",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Capacitor_SMD_C_1206_3216Metric.kicad_mod",
+    "source": "Capacitor_SMD:C_1206_3216Metric",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Capacitor_SMD_C_1210_3225Metric.kicad_mod",
+    "source": "Capacitor_SMD:C_1210_3225Metric",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Capacitor_SMD_C_2220_5750Metric.kicad_mod",
+    "source": "Capacitor_SMD:C_2220_5750Metric",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Coilcraft_MSD7342.kicad_mod",
+    "source": "NotrufV02:Coilcraft_MSD7342",
+    "license": "LicenseRef-ELENA-NC-1.0",
+    "copyright": "2026 Jörg Harzmann"
+  },
+  {
+    "file": "Connector_Card_microSD_HC_Wuerth_693072010801_V03alias.kicad_mod",
+    "source": "Connector_Card:microSD_HC_Wuerth_693072010801",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Connector_Card_nanoSIM_GCT_SIM8060-6-0-14-00_V03alias.kicad_mod",
+    "source": "Connector_Card:nanoSIM_GCT_SIM8060-6-0-14-00",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Connector_Coaxial_U.FL_Hirose_U.FL-R-SMT-1_Vertical.kicad_mod",
+    "source": "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Connector_Coaxial_U.FL_Hirose_U.FL-R-SMT-1_Vertical_V03alias.kicad_mod",
+    "source": "KiCad standard library",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Connector_IDC_IDC-Header_2x06_P2.54mm_Vertical.kicad_mod",
+    "source": "Connector_IDC:IDC-Header_2x06_P2.54mm_Vertical",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Connector_IDC_IDC-Header_2x09_P2.54mm_Vertical.kicad_mod",
+    "source": "Connector_IDC:IDC-Header_2x09_P2.54mm_Vertical",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Connector_PinHeader_2.54mm_PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+    "source": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Connector_PinHeader_2.54mm_PinHeader_1x04_P2.54mm_Vertical.kicad_mod",
+    "source": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Connector_PinHeader_2.54mm_PinHeader_1x05_P2.54mm_Vertical.kicad_mod",
+    "source": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Connector_PinHeader_2.54mm_PinHeader_1x06_P2.54mm_Vertical.kicad_mod",
+    "source": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Connector_PinHeader_2.54mm_PinHeader_2x03_P2.54mm_Vertical_V03alias.kicad_mod",
+    "source": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Connector_USB_USB_C_Receptacle_HRO_TYPE-C-31-M-12.kicad_mod",
+    "source": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Converter_DCDC_Converter_DCDC_TRACO_THN30-xxxx_THT.kicad_mod",
+    "source": "Converter_DCDC:Converter_DCDC_TRACO_THN30-xxxx_THT",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Crystal_Crystal_SMD_5032-2Pin_5.0x3.2mm.kicad_mod",
+    "source": "Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Diode_SMD_D_SMA.kicad_mod",
+    "source": "Diode_SMD:D_SMA",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Diode_SMD_D_SMB.kicad_mod",
+    "source": "Diode_SMD:D_SMB",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Diode_SMD_D_SMC.kicad_mod",
+    "source": "Diode_SMD:D_SMC",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Diode_SMD_D_SOD-123.kicad_mod",
+    "source": "Diode_SMD:D_SOD-123",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Diode_SMD_D_SOD-323.kicad_mod",
+    "source": "Diode_SMD:D_SOD-323",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Fuse_Fuse_Littelfuse-NANO2-451_453.kicad_mod",
+    "source": "Fuse:Fuse_Littelfuse-NANO2-451_453",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Inductor_SMD_L_0805_2012Metric.kicad_mod",
+    "source": "Inductor_SMD:L_0805_2012Metric",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Inductor_SMD_L_Bourns_SRP6060FA.kicad_mod",
+    "source": "Inductor_SMD:L_Bourns_SRP6060FA",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "LED_SMD_LED_0805_2012Metric.kicad_mod",
+    "source": "LED_SMD:LED_0805_2012Metric",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "NotrufV02_Bourns_DR334A_V03alias.kicad_mod",
+    "source": "NotrufV02:Bourns_DR334A",
+    "license": "LicenseRef-ELENA-NC-1.0",
+    "copyright": "2026 Jörg Harzmann"
+  },
+  {
+    "file": "NotrufV02_Coilcraft_MSD7342.kicad_mod",
+    "source": "NotrufV02:Coilcraft_MSD7342",
+    "license": "LicenseRef-ELENA-NC-1.0",
+    "copyright": "2026 Jörg Harzmann"
+  },
+  {
+    "file": "NotrufV02_SIMCom_SIM7600E-H_LCC87.kicad_mod",
+    "source": "NotrufV02:SIMCom_SIM7600E-H_LCC87",
+    "license": "LicenseRef-ELENA-NC-1.0",
+    "copyright": "2026 Jörg Harzmann"
+  },
+  {
+    "file": "NotrufV02_TDK_ICI70CGI_V03alias.kicad_mod",
+    "source": "NotrufV02:TDK_ICI70CGI",
+    "license": "LicenseRef-ELENA-NC-1.0",
+    "copyright": "2026 Jörg Harzmann"
+  },
+  {
+    "file": "NotrufV02_WIZnet_WIZ850io_DirectTHT.kicad_mod",
+    "source": "NotrufV02:WIZnet_WIZ850io_DirectTHT",
+    "license": "LicenseRef-ELENA-NC-1.0",
+    "copyright": "2026 Jörg Harzmann"
+  },
+  {
+    "file": "Package_DFN_QFN_QFN-48-1EP_7x7mm_P0.5mm_EP5.3x5.3mm_ThermalVias.kicad_mod",
+    "source": "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.3x5.3mm_ThermalVias",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Package_DFN_QFN_QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm_ThermalVias.kicad_mod",
+    "source": "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm_ThermalVias",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Package_DIP_DIP-6_W7.62mm.kicad_mod",
+    "source": "Package_DIP:DIP-6_W7.62mm",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Package_SO_MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias.kicad_mod",
+    "source": "Package_SO:MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Package_SO_SOIC-16W_7.5x10.3mm_P1.27mm.kicad_mod",
+    "source": "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Package_SO_SOIC-28W_7.5x17.9mm_P1.27mm.kicad_mod",
+    "source": "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Package_SO_SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod",
+    "source": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Package_SO_TSSOP-14_4.4x5mm_P0.65mm.kicad_mod",
+    "source": "Package_SO:TSSOP-14_4.4x5mm_P0.65mm",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Package_SO_TSSOP-16_4.4x5mm_P0.65mm.kicad_mod",
+    "source": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Package_TO_SOT_SMD_LFPAK33_V03alias.kicad_mod",
+    "source": "Package_TO_SOT_SMD:LFPAK33",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Package_TO_SOT_SMD_SOT-223-3_TabPin2.kicad_mod",
+    "source": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Package_TO_SOT_SMD_SOT-23-5.kicad_mod",
+    "source": "Package_TO_SOT_SMD:SOT-23-5",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Package_TO_SOT_SMD_SOT-23-6.kicad_mod",
+    "source": "Package_TO_SOT_SMD:SOT-23-6",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Package_TO_SOT_SMD_SOT-23.kicad_mod",
+    "source": "Package_TO_SOT_SMD:SOT-23",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Resistor_SMD_R_0805_2012Metric.kicad_mod",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Resistor_SMD_R_1206_3216Metric.kicad_mod",
+    "source": "Resistor_SMD:R_1206_3216Metric",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Resistor_SMD_R_1210_3225Metric.kicad_mod",
+    "source": "Resistor_SMD:R_1210_3225Metric",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "Resistor_SMD_R_2512_6332Metric.kicad_mod",
+    "source": "Resistor_SMD:R_2512_6332Metric",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "RF_Module_ESP32-S3-WROOM-1.kicad_mod",
+    "source": "RF_Module:ESP32-S3-WROOM-1",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "SIMCom_SIM7600E-H_LCC87.kicad_mod",
+    "source": "NotrufV02:SIMCom_SIM7600E-H_LCC87",
+    "license": "LicenseRef-ELENA-NC-1.0",
+    "copyright": "2026 Jörg Harzmann"
+  },
+  {
+    "file": "TDK_ICI70CGI.kicad_mod",
+    "source": "NotrufV02:TDK_ICI70CGI",
+    "license": "LicenseRef-ELENA-NC-1.0",
+    "copyright": "2026 Jörg Harzmann"
+  },
+  {
+    "file": "TerminalBlock_Phoenix_TerminalBlock_Phoenix_MKDS-1_5-2-5.08_1x02_P5.08mm_Horizontal.kicad_mod",
+    "source": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "TerminalBlock_Phoenix_TerminalBlock_Phoenix_MKDS-1_5-3-5.08_1x03_P5.08mm_Horizontal.kicad_mod",
+    "source": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "TerminalBlock_Phoenix_TerminalBlock_Phoenix_MKDS-1_5-5-5.08_1x05_P5.08mm_Horizontal.kicad_mod",
+    "source": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-5-5.08_1x05_P5.08mm_Horizontal",
+    "license": "CC-BY-SA-4.0 with KiCad exception",
+    "copyright": "KiCad Community; local modifications 2026 Jörg Harzmann"
+  },
+  {
+    "file": "WIZnet_WIZ850io_DirectTHT.kicad_mod",
+    "source": "NotrufV02:WIZnet_WIZ850io_DirectTHT",
+    "license": "LicenseRef-ELENA-NC-1.0",
+    "copyright": "2026 Jörg Harzmann"
+  }
+]

@@ -1,0 +1,141 @@
+{
+  "workbook": "\\\\qnap\\Entwicklung\\Entwicklung\\pico_notruf_datenlogger\\output\\hardwarekonzept_v01\\Stueckliste_RP2040_Zweidraht_V01.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 7,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 7,
+    "cells": 1119
+  },
+  "titleRanges": {
+    "Uebersicht!B2:F2": {
+      "expectedColumns": 5,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Stueckliste!B2:K2": {
+      "expectedColumns": 10,
+      "missing": [],
+      "extendsTo": []
+    },
+    "GPIO_Zentrale!B2:E2": {
+      "expectedColumns": 4,
+      "missing": [],
+      "extendsTo": []
+    },
+    "GPIO_Sprechstelle!B2:E2": {
+      "expectedColumns": 4,
+      "missing": [],
+      "extendsTo": []
+    },
+    "IO_Stecker!B2:E2": {
+      "expectedColumns": 4,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Leistungsbudget!B2:E2": {
+      "expectedColumns": 4,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Freigaben!B2:E2": {
+      "expectedColumns": 4,
+      "missing": [],
+      "extendsTo": []
+    }
+  },
+  "gutters": {
+    "Uebersicht": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Stueckliste": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "GPIO_Zentrale": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "GPIO_Sprechstelle": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "IO_Stecker": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Leistungsbudget": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "Freigaben": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    }
+  },
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {
+    "Uebersicht": {
+      "bodySizePt": 10,
+      "checkedCells": 4
+    },
+    "GPIO_Zentrale": {
+      "bodySizePt": 10,
+      "checkedCells": 26
+    },
+    "GPIO_Sprechstelle": {
+      "bodySizePt": 10,
+      "checkedCells": 26
+    },
+    "IO_Stecker": {
+      "bodySizePt": 10,
+      "checkedCells": 20
+    },
+    "Leistungsbudget": {
+      "bodySizePt": 10,
+      "checkedCells": 60
+    },
+    "Freigaben": {
+      "bodySizePt": 10,
+      "checkedCells": 0
+    }
+  },
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}

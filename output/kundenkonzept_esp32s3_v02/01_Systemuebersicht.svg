@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="47" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start">Modulares Aufzugnotrufsystem mit ESP32-S3</text>
+<text x="35" y="79" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">Drei kleine Steuerungen verbinden zwei Sprechstellen, Mobilfunk und die technische Ereignisaufzeichnung.</text>
+<polyline points="35,101 1565,101" fill="none" stroke="#B8CBD5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="1110" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">Kundenkonzept V0.2 | 11.12.2026 | Versuchsaufbau: Funktion und Zuverlässigkeit werden noch erprobt.</text>
+<text x="1565" y="1110" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="end">Blatt 1/6</text>
+<rect x="35" y="145" width="250" height="375" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="55" y="173" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">VERSORGUNG</text>
+<rect x="55" y="225" width="210" height="90" rx="8" fill="#F6F9FB" stroke="#C78029" stroke-width="1.3"/>
+<text x="160.0" y="249" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Externes Netzteil</text>
+<text x="160.0" y="272" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">230 V -&gt; 24 V</text>
+<rect x="55" y="365" width="210" height="100" rx="8" fill="#F6F9FB" stroke="#C78029" stroke-width="1.3"/>
+<text x="160.0" y="389" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Spannungswandler</text>
+<text x="160.0" y="412" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">24 V -&gt; 5 V</text>
+<text x="160.0" y="430" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">5 V -&gt; 3,3 V</text>
+<polyline points="162.5,315.0 162.5,365.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="157.5,315.0 157.5,365.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330" y="145" width="860" height="375" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="350" y="173" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">ZENTRALE IM MASCHINENRAUM</text>
+<text x="350" y="196" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">ESP32-S3 Nr.1 steuert Verbindung, Status und Aufzeichnung.</text>
+<rect x="350" y="225" width="235" height="105" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="467.5" y="249" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Bedienung + Datenspeicher</text>
+<text x="467.5" y="272" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">OLED / SD-Karte / Echtzeituhr</text>
+<text x="467.5" y="290" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Vorhanden aus Tiny DLTNG</text>
+<rect x="630" y="225" width="220" height="105" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="740.0" y="249" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Steuerung</text>
+<text x="740.0" y="272" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">ESP32-S3 Nr.1</text>
+<text x="740.0" y="290" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">USB-Konfiguration</text>
+<rect x="900" y="225" width="270" height="105" rx="8" fill="#F6F9FB" stroke="#78629C" stroke-width="1.3"/>
+<text x="1035.0" y="249" fill="#78629C" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">4G-Sprachverbindung</text>
+<text x="1035.0" y="272" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">SIM7600E-H / VoLTE</text>
+<text x="1035.0" y="290" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Audioanpassung</text>
+<rect x="350" y="390" width="500" height="90" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="600.0" y="414" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Zwei Zweidrahtanschlüsse</text>
+<text x="600.0" y="437" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Switch + 2 Speisemodule: Daten und Energie</text>
+<rect x="900" y="390" width="270" height="90" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="1035.0" y="414" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">8/8-I/O-Aufsteckkarte</text>
+<text x="1035.0" y="437" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">8 Eingänge / 8 Ausgänge</text>
+<text x="1035.0" y="455" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">16 LEDs zum Testen</text>
+<polyline points="585,275 630,275" fill="none" stroke="#19789B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="850,275 900,275" fill="none" stroke="#78629C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="740,330 740,390" fill="none" stroke="#19789B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="850,435 900,435" fill="none" stroke="#19789B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="265.0,267.5 307.5,267.5 307.5,357.5 330.0,357.5" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="265.0,272.5 302.5,272.5 302.5,362.5 330.0,362.5" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1235" y="145" width="330" height="225" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="1255" y="173" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">NOTRUFZENTRALE</text>
+<text x="1255" y="222" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Spricht mit den Personen.</text>
+<text x="1255" y="252" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Anlagenkennung und Meldungen</text>
+<text x="1255" y="282" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">über das P100-Protokoll.</text>
+<text x="1255" y="312" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Leitstellentest ist ein Prüfschritt.</text>
+<polyline points="1170,275 1235,275" fill="none" stroke="#78629C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<rect x="1235" y="410" width="330" height="110" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="1255" y="438" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">SERVICE-PC</text>
+<text x="1255" y="473" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Einstellungen und Logexport via USB</text>
+<polyline points="1190,460 1235,460" fill="none" stroke="#19789B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="35" y="710" width="710" height="270" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="55" y="738" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">SPRECHSTELLE FAHRKORB</text>
+<text x="55" y="761" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">ESP32-S3 Nr.2; die beiden Sprechstellen sind gleich aufgebaut.</text>
+<rect x="55" y="790" width="190" height="115" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="150.0" y="814" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Zweidraht-Empfänger</text>
+<text x="150.0" y="837" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Daten + Strom</text>
+<text x="150.0" y="855" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">isolierte 5-V-Versorgung</text>
+<rect x="285" y="790" width="180" height="115" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="375.0" y="814" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Steuerung</text>
+<text x="375.0" y="837" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">ESP32-S3</text>
+<text x="375.0" y="855" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Echoauslöschung</text>
+<rect x="505" y="790" width="220" height="115" rx="8" fill="#F6F9FB" stroke="#228565" stroke-width="1.3"/>
+<text x="615.0" y="814" fill="#228565" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Sprechen + Bedienen</text>
+<text x="615.0" y="837" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Mikrofon / Lautsprecher</text>
+<text x="615.0" y="855" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Taster / 2 Status-LEDs</text>
+<polyline points="245,845 285,845" fill="none" stroke="#19789B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="465,845 505,845" fill="none" stroke="#228565" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="855" y="710" width="710" height="270" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="875" y="738" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">SPRECHSTELLE MASCHINENRAUM</text>
+<text x="875" y="761" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">ESP32-S3 Nr.3; die beiden Sprechstellen sind gleich aufgebaut.</text>
+<rect x="875" y="790" width="190" height="115" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="970.0" y="814" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Zweidraht-Empfänger</text>
+<text x="970.0" y="837" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Daten + Strom</text>
+<text x="970.0" y="855" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">isolierte 5-V-Versorgung</text>
+<rect x="1105" y="790" width="180" height="115" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="1195.0" y="814" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Steuerung</text>
+<text x="1195.0" y="837" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">ESP32-S3</text>
+<text x="1195.0" y="855" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Echoauslöschung</text>
+<rect x="1325" y="790" width="220" height="115" rx="8" fill="#F6F9FB" stroke="#228565" stroke-width="1.3"/>
+<text x="1435.0" y="814" fill="#228565" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Sprechen + Bedienen</text>
+<text x="1435.0" y="837" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Mikrofon / Lautsprecher</text>
+<text x="1435.0" y="855" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Taster / 2 Status-LEDs</text>
+<polyline points="1065,845 1105,845" fill="none" stroke="#19789B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1285,845 1325,845" fill="none" stroke="#228565" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="467.5,480.0 467.5,612.5 22.5,612.5 22.5,842.5 55.0,842.5" fill="none" stroke="#19789B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="462.5,480.0 462.5,607.5 17.5,607.5 17.5,847.5 55.0,847.5" fill="none" stroke="#19789B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="762.5,480.0 762.5,642.5 842.5,642.5 842.5,842.5 875.0,842.5" fill="none" stroke="#19789B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="757.5,480.0 757.5,647.5 837.5,647.5 837.5,847.5 875.0,847.5" fill="none" stroke="#19789B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="575" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">FAHRKORB: genau 2 Betriebsadern</text>
+<text x="870" y="620" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">MASCHINENRAUM: genau 2 Betriebsadern</text>
+<rect x="35" y="1000" width="1530" height="86" rx="9" fill="#EDF4F7" stroke="#EDF4F7" stroke-width="0"/>
+<text x="55" y="1028" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Je Sprechstelle laufen Sprache, Steuerdaten und Energie über dasselbe Aderpaar.</text>
+<text x="55" y="1056" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">USB, Speicher und I/O befinden sich an der Zentrale. Notstrom mit Akku ist als spätere Erweiterung vorgesehen.</text>
+</svg>

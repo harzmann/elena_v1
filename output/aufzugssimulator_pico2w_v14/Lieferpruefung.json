@@ -1,0 +1,49 @@
+{
+  "release": "1.4.0",
+  "board": "pico2_w",
+  "pin_groups": {
+    "lcd": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "buttons": [
+      15,
+      17,
+      19,
+      21,
+      2,
+      18,
+      16,
+      20,
+      3
+    ],
+    "sd": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "rtc": [
+      0,
+      1
+    ],
+    "link": [
+      26,
+      27
+    ]
+  },
+  "no_pin_collisions": true,
+  "black_lcd_border_checked": true,
+  "official_uf2_verified": true,
+  "host_tests_pass": true,
+  "storage_msc_ram_tests_pass": true,
+  "compiled_usb_cdc_msc_descriptors_verified": true,
+  "helper_exact_bytes_in_firmware_verified": true,
+  "rtcsync_self_test_pass": true,
+  "physical_hardware_tested": false,
+  "manual_pages": 8
+}

@@ -1,0 +1,60 @@
+ELENA – Elevator Network Assistent
+
+Produktunterlagen und Gehäusebeschriftung: output/elena_v02/START_ELENA.html
+© 2026 Jörg Harzmann
+
+Aktueller Stand 12.12.2026 - Notruf-Labor V0.7
+
+AKTUELL TOUCH V0.8.2: output/START_SOFTWARE_V08.html
+Windows: output/software_v08/NotrufLabor/NotrufLabor.exe
+Ganzes Paket inklusive _internal verwenden.
+Zentrale 4.3B / 16 MB; zwei AMOLED-1.32-Sprechstellen / 8 MB.
+Zwei Taster und zwei LEDs direkt an der Zentrale.
+Maschinenraum = lokaler Servicekanal zum Fahrkorb; Fahrkorb = P100-Notruf.
+Vollduplex-Konferenz ist noch nicht implementiert.
+Aufbau: output/aufbau_touch_v08/Aufbauanleitung_Touch_NotrufLabor_V08.pdf
+Handbuch: output/software_handbuch_v08/Benutzerhandbuch_NotrufLabor_Touch_V08.pdf
+Zeit: RTC nur an Zentrale per USB setzen, Stationen synchronisieren ueber WLAN.
+40 Hosttests bestanden; physische Inbetriebnahme bleibt erforderlich.
+
+HISTORISCHER EINZELMODULAUFBAU - NICHT FUER TOUCHBOARDS:
+START: output/START_SOFTWARE_V07.html
+Windows: output/software_v07/NotrufLabor/NotrufLabor.exe
+Den gesamten Ordner NotrufLabor mit _internal beibehalten.
+
+1. Firmware, P100-Simulator und USB-Konfiguration fuer alle drei ESP32-S3
+   output/software_v07/firmware/{zentrale,fahrkorb,maschinenraum}
+   output/software_v07/Technische_Dokumentation.md
+   21 Hosttests bestanden; drei Firmware-Builds und Windows-Starttests erfolgreich.
+   Physische Flash-/USB-/Audio-/LCD-/RTC-/SD-Tests stehen noch aus.
+   Eigenes dokumentiertes P100-Laborprofil; echte Leitstelle separat pruefen.
+
+2. Bebildertes Software-Benutzerhandbuch (15 Seiten A4 quer)
+   output/software_handbuch_v07/Benutzerhandbuch_NotrufLabor_Software_V07.pdf
+   P100-Funktionen, Fehlerfaelle, Headset, USB, Konfiguration, LCD und Datenlogger.
+
+3. I/O-Simulation auf GENAU EINEM Steckbrett (6 Seiten A3 quer)
+   output/breadboard_io_v07/Breadboard_MCP23017_8Taster_8LED_V07.pdf
+   output/breadboard_io_v07/Breadboard_Gesamtansicht.svg
+   output/breadboard_io_v07/Drahtliste_Breadboard_V07.csv
+   output/breadboard_io_v07/Bauteilpositionen_V07.csv
+   MCP23017 B08YD61LFZ, acht Taster, acht LEDs, 3,3 V.
+
+4. Hardware-Aufbau V0.7 (14 Seiten A4 quer)
+   output/aufbau_firmenwlan_v07/Aufbauanleitung_ESP32S3_FirmenWLAN_V07.pdf
+   Firmen-WLAN WPA2-Personal, PC-Gegenstelle, drei ESP32-S3,
+   LCD1602 ueber I2C-Pegelwandler, SD/RTC. Die fruehere Aussage zum noch
+   fehlenden Software-Lieferumfang wird durch diese Softwarelieferung ergaenzt.
+   Historische Verdrahtungsplaene gelten nicht zusaetzlich zur V0.7.
+
+5. Eigenstaendiges Serienkonzept V0.3 (10 Seiten A3 quer)
+   output/kundenkonzept_serie_v03/Kundenkonzept_ESP32S3_Serie_V03.pdf
+   Zweidraht mit Versorgung, USV, 12/24-V-8/8-Feldkarte, 4G/VoLTE.
+   Entwicklungsziel; keine Serienfreigabe oder Konformitaetszusage.
+
+Original V0.2 unveraendert:
+   output/kundenkonzept_esp32s3_v02/Kundenkonzept_ESP32S3_V02.pdf
+   SHA256: ab9b9f992ea5823a7cedf81b7783c4e44c53918cd68ddc032d983223fe284859
+
+Weitergabe: output/Notruf_Labor_V07_komplett.zip
+Quellcode: output/Notruf_Labor_V07_Quellcode.zip

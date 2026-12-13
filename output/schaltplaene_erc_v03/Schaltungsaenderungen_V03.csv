@@ -1,0 +1,16 @@
+﻿Board;Referenz;Aenderung;Vorher;Nachher
+Z;U20;Pin 5;NC;GND
+Z;U20;Pin 6;NC;GND
+Z;U20;Pin 7;NC;GND
+Z;U20;Pin 8;NC;GND
+Z;U20;Pin 9;NC;GND
+Z;U20;Pin 10;NC;GND
+Z;U20;Pin 11;NC;GND
+Z;U20;Pin 12;NC;GND
+Z;R350;Pin 2;SPI_MISO;PSE_MISO_RAW
+Z;U40;Pin 10;SPI_MISO;PSE_MISO_RAW
+Z;U41;Neues Bauteil;;SN74LVC1G125DBVR
+Z;C450;Neues Bauteil;;100n / 16V
+S;U20;Pin 26;NC;PHY_TEST1
+S;R205;Neues Bauteil;;1k5 / TEST1 Pflicht-Pull-up
+I;J1;Pin 11;IO_RST_H_N;NC

@@ -1,0 +1,616 @@
+{
+  "date": "2026-12-11",
+  "io_bom": [
+    {
+      "qty": 1,
+      "part": "FR4-Lochraster 160x100, mindestens61x37 Einzelpads",
+      "code": "UP 832EP",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/lochrasterplatine_epoxyd_160x100mm-23950",
+      "status": "Shop: ab Lager",
+      "note": "Raster vor Bestückung zählen; keine Leiterstreifen",
+      "price_eur": 7.9
+    },
+    {
+      "qty": 1,
+      "part": "MCP23017-E/SP DIP28",
+      "code": "MCP 23017-E/SP",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/i_o-erweiterung_16bit_1_8_-_5v_seriell_i2c_dip-28-140074",
+      "status": "Shop: ab Lager",
+      "note": "U1, Adresse0x21",
+      "price_eur": 2.15
+    },
+    {
+      "qty": 2,
+      "part": "Lite-On LTV-847 DIP16",
+      "code": "LTV 847",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/4-fach_optokoppler_5kv_35v_50ma_50-600_dip-16-76176",
+      "status": "Shop: ab Lager",
+      "note": "U2/U3",
+      "price_eur": 0.46
+    },
+    {
+      "qty": 1,
+      "part": "ST ULN2803A DIP18",
+      "code": "ULN 2803A STM",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/eight-darlington-trans-arrays_npn_50_v_0_5_a_dip-18-217365",
+      "status": "Shop: ab Lager",
+      "note": "U4",
+      "price_eur": 1.72
+    },
+    {
+      "qty": 1,
+      "part": "8-fach-DIP-Schalter,2,54x7,62mm",
+      "code": "NT 08",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/dip-schalter_liegend_8-polig-13534",
+      "status": "Shop: ab Lager",
+      "note": "SW1: acht einzelne Schalter in einem Gehäuse",
+      "price_eur": 0.31
+    },
+    {
+      "qty": 8,
+      "part": "1,2kOhm1W1%, axial, Körper<=12mm",
+      "code": "VI MBE04140C1201",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=VI%20MBE04140C1201",
+      "status": "Sortiment bestätigt; deutscher Preis prüfen",
+      "note": "R1..8, Raster17,78mm. Hersteller MBE04140C1201FC100",
+      "price_eur": null
+    },
+    {
+      "qty": 8,
+      "part": "4,7kOhm>=0,5W, axial",
+      "code": "METALL 4,70K",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=METALL%204%2C70K",
+      "status": "Standardposition; Einzelbestand offen",
+      "note": "R9..16,0,6W geeignet, Körper muss zu RM12,70 passen",
+      "price_eur": null
+    },
+    {
+      "qty": 8,
+      "part": "Zener6,8V0,5W DO35",
+      "code": "ZF 6,8",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/zenerdiode_6_8_v_0_5_w_do-35-23142",
+      "status": "Shop: ab Lager",
+      "note": "Z1..8; BZX79C6V8 im Angebot, BZX55C6V8 elektrisch geeignete Alternative",
+      "price_eur": 0.03
+    },
+    {
+      "qty": 8,
+      "part": "1N4148 DO35",
+      "code": "1N 4148 DIO",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/schalt-diode_100_v_150_ma_do-35-219454",
+      "status": "Katalog: ab Lager",
+      "note": "D1..8; antiparallel zur gelbenLED plus OptoLED",
+      "price_eur": null
+    },
+    {
+      "qty": 8,
+      "part": "LED3mm gelb, ca.2V, ohne Vorwiderstand",
+      "code": "SLK 3MM GE",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/led_3_mm_bedrahtet_gelb_20_mcd_50_-18148",
+      "status": "Katalog: ab Lager",
+      "note": "LY1..8; keine12/24V-LEDs mit integriertem Widerstand",
+      "price_eur": null
+    },
+    {
+      "qty": 8,
+      "part": "LED3mm rot, ohne Vorwiderstand",
+      "code": "LED 3MM RT",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=LED%203MM%20RT",
+      "status": "Standardposition; Einzelbestand offen",
+      "note": "LR1..8",
+      "price_eur": null
+    },
+    {
+      "qty": 1,
+      "part": "Widerstandsnetzwerk8x10k, Stern,9Pins",
+      "code": "SIL 9-8 10K",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/widerstandsnetzwerk_10_kohm_sternschaltung_8wid_9pins-18019",
+      "status": "Shop: ab Lager",
+      "note": "RN1, gemeinsamer Pin1",
+      "price_eur": 0.12
+    },
+    {
+      "qty": 1,
+      "part": "Widerstandsnetzwerk8x100k, Stern,9Pins",
+      "code": "SIL 9-8 100K",
+      "url": "https://www.reichelt.de/de/de/shop/produkt/widerstandsnetzwerk_100_kohm_sternschaltung_8wid_9pins-18018",
+      "status": "Shopanzeige: ab Lager; ältere Seitenfassung",
+      "note": "RN2, gemeinsamer Pin1",
+      "price_eur": 0.16
+    },
+    {
+      "qty": 1,
+      "part": "10kOhm axial>=0,25W",
+      "code": "METALL 10,0K",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=METALL%2010%2C0K",
+      "status": "Standardposition; Einzelbestand offen",
+      "note": "R17",
+      "price_eur": null
+    },
+    {
+      "qty": 2,
+      "part": "4,7kOhm axial>=0,25W",
+      "code": "METALL 4,70K",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=METALL%204%2C70K",
+      "status": "Standardposition; Einzelbestand offen",
+      "note": "R18/19 für I2C-Pull-ups; Bestand mit R9..16 zusammenfassen",
+      "price_eur": null
+    },
+    {
+      "qty": 1,
+      "part": "100nF50V Keramik RM2,5",
+      "code": "Z5U-2,5 100N",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=100%20nF%2050%20V%20RM2%2C5",
+      "status": "Standardposition; Einzelbestand offen",
+      "note": "C1, ungepolt",
+      "price_eur": null
+    },
+    {
+      "qty": 1,
+      "part": "10uF>=16V Elko RM2,5",
+      "code": "RAD 10/35",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=RAD%2010/35",
+      "status": "Standardposition; Einzelbestand offen",
+      "note": "C2, Plus an C51R30",
+      "price_eur": null
+    },
+    {
+      "qty": 1,
+      "part": "100nF50V Keramik RM5,08",
+      "code": "X7R-5 100N",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=X7R-5%20100N",
+      "status": "Standardposition; Einzelbestand offen",
+      "note": "C3, ungepolt",
+      "price_eur": null
+    },
+    {
+      "qty": 1,
+      "part": "Stiftleiste2x5 gerade, RM2,54",
+      "code": "MPE 087-2-010",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=MPE%20087-2-010",
+      "status": "Katalog: ab Lager",
+      "note": "J_IO",
+      "price_eur": 0.29
+    },
+    {
+      "qty": 1,
+      "part": "Passende Buchse2x5 / Kabeladapter",
+      "code": "BL 2X05G 2,54",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=Buchsenleiste%202x5%202%2C54",
+      "status": "Standardposition; Einzelbestand offen",
+      "note": "Gegenstecker, Pin1 markieren; mechanisch codieren",
+      "price_eur": null
+    },
+    {
+      "qty": 1,
+      "part": "DIP28-Sockel schmal7,62mm",
+      "code": "GS 28-S",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=GS%2028-S",
+      "status": "Standardposition; Einzelbestand offen",
+      "note": "U1",
+      "price_eur": null
+    },
+    {
+      "qty": 2,
+      "part": "DIP16-Sockel7,62mm",
+      "code": "GS 16",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=GS%2016",
+      "status": "Standardposition; Einzelbestand offen",
+      "note": "U2/U3",
+      "price_eur": null
+    },
+    {
+      "qty": 1,
+      "part": "DIP18-Sockel7,62mm",
+      "code": "GS 18",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=GS%2018",
+      "status": "Standardposition; Einzelbestand offen",
+      "note": "U4",
+      "price_eur": null
+    },
+    {
+      "qty": "1Satz",
+      "part": "Isolierter Draht0,14/0,25mm² + Blankdraht0,6mm",
+      "code": "Schaltdraht / Silberdraht",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=Schaltdraht%20isoliert",
+      "status": "Standardmaterial; Lagerprüfung offen",
+      "note": "159 Verbindungen, davon3 Busschienen; etwa8m Signaldraht als Arbeitsvorrat",
+      "price_eur": null
+    },
+    {
+      "qty": "1Satz",
+      "part": "0,5-A-DC-Sicherung/Halter, Platinenhalter, Jumper",
+      "code": "Aufbauzubehör",
+      "url": "https://www.reichelt.de/de/de/?ACTION=446&SEARCH=Feinsicherung%200%2C5A%20Sicherungshalter",
+      "status": "Standardmaterial; Lagerprüfung offen",
+      "note": "24-V-LED-Testzweig; J_RUN separat in jedem Gerät",
+      "price_eur": null
+    }
+  ],
+  "system_audit": [
+    {
+      "qty": 2,
+      "part": "FNK0091 Breakout zusätzlich (gesamt3)",
+      "amazon": "ASIN durch Hersteller bestätigt; Live-Angebot nicht abrufbar",
+      "amazon_url": "https://www.amazon.de/dp/B0CD2512JV",
+      "reichelt": "Kein passendes FNK0091-Angebot nachgewiesen",
+      "fallback": "Hersteller FNK0091; Freenove-Pinbelegung beibehalten"
+    },
+    {
+      "qty": 3,
+      "part": "Freenove S3-WROOM-Lite FNK0099H N16R8",
+      "amazon": "ASIN B0FRRH9NCP durch Hersteller-Kauflink bestätigt; Live-Bestand offen",
+      "amazon_url": "https://www.amazon.de/dp/B0FRRH9NCP",
+      "reichelt": "Kein passendes Freenove-Lite-Angebot nachgewiesen",
+      "fallback": "Hersteller: https://freenove.com/buy/FNK0099H . Wahlweise1xZweierpack FNK0099K (B0FRRJCDHF) +1xEinzelboard FNK0099H =3 Controller"
+    },
+    {
+      "qty": 1,
+      "part": "W5500 SPI Ethernet, MO-W5500",
+      "amazon": "W5500-Module im Amazon-Katalog; konkrete Variante/Bestand offen",
+      "amazon_url": "https://www.amazon.de/s?k=W5500%20SPI%20Ethernet%2C%20MO-W5500",
+      "reichelt": "W5500-Arduino-Shields vorhanden, kein direkter Ersatz des Mini-Moduls",
+      "fallback": "Berrybase: https://www.berrybase.de/w5500-spi-ethernet-modul"
+    },
+    {
+      "qty": 1,
+      "part": "Waveshare Gigabit-Switch-5P, SKU 22496",
+      "amazon": "Exaktes Waveshare-Modell nicht bestätigt",
+      "amazon_url": "https://www.amazon.de/s?k=Waveshare%20Gigabit-Switch-5P%2C%20SKU%2022496",
+      "reichelt": "Industrieswitch mit24-V-Eingang als Alternative möglich; Modell/10BASE-T-Kompatibilität prüfen",
+      "fallback": "Raspberrypi.dk: https://raspberrypi.dk/en/product/waveshare-industrial-5p-gigabit-ethernet-switch/"
+    },
+    {
+      "qty": 2,
+      "part": "ADI DEMO-ADIN1100D2Z",
+      "amazon": "Kein belastbares Angebot gefunden",
+      "amazon_url": "https://www.amazon.de/s?k=ADI%20DEMO-ADIN1100D2Z",
+      "reichelt": "Kein belastbares Angebot gefunden",
+      "fallback": "Spezialposition: DigiKey / Farnell / Mouser; Standard-PoE oder RS485 ist kein Ersatz"
+    },
+    {
+      "qty": 2,
+      "part": "ADI EVAL-CN0575-RPIZ",
+      "amazon": "Kein belastbares Angebot gefunden",
+      "amazon_url": "https://www.amazon.de/s?k=ADI%20EVAL-CN0575-RPIZ",
+      "reichelt": "Kein belastbares Angebot gefunden",
+      "fallback": "Spezialposition: DigiKey / Farnell / Mouser; Standard-PoE oder RS485 ist kein Ersatz"
+    },
+    {
+      "qty": 2,
+      "part": "INMP441 I2S-Mikrofon, GY-INMP441",
+      "amazon": "INMP441-Module im Amazon-Katalog; konkrete Revision/Bestand offen",
+      "amazon_url": "https://www.amazon.de/s?k=INMP441%20I2S-Mikrofon%2C%20GY-INMP441",
+      "reichelt": "Kein identisches konkretes Angebot bestätigt",
+      "fallback": "Berrybase: https://www.berrybase.de/inmp441-mems-omnidirektionales-mikrofonmodul-i2s-interface"
+    },
+    {
+      "qty": 2,
+      "part": "MAX98357A I2S-Verstärkermodul, Comfort",
+      "amazon": "AZDelivery ASIN B09PL7DSK5 identifiziert; Packungsgröße und Bestand offen",
+      "amazon_url": "https://www.amazon.de/dp/B09PL7DSK5",
+      "reichelt": "Kein identisches konkretes Angebot bestätigt",
+      "fallback": "ChipGlobe: https://chipglobe.shop/produkte/max98357a-i2s-verstaerker-modul-3w-class-d/"
+    },
+    {
+      "qty": 2,
+      "part": "Visaton FRS 5-8, 8 Ohm / 5 W, MPN 2231",
+      "amazon": "Kein technisch gleiches konkretes Angebot bestätigt",
+      "amazon_url": "https://www.amazon.de/s?k=Visaton%20FRS%205-8%2C%208%20Ohm%20/%205%20W%2C%20MPN%202231",
+      "reichelt": "Visaton FRS5-8: ab Lager laut bisheriger Produktprüfung",
+      "fallback": "Reichelt Produkt38467"
+    },
+    {
+      "qty": 1,
+      "part": "Teensy 4 Audio Shield Rev D, DEV-15845",
+      "amazon": "Kein technisch gleiches konkretes Angebot bestätigt",
+      "amazon_url": "https://www.amazon.de/s?k=Teensy%20Audio%20Shield%20Rev%20D%20SGTL5000",
+      "reichelt": "TEENSYSHD AUDIO4: aktuell NICHT LIEFERBAR,17,30EUR",
+      "fallback": "SparkFun DEV15845 wie bisher"
+    },
+    {
+      "qty": 1,
+      "part": "Waveshare SIM7600E-H 4G HAT, SKU 14952",
+      "amazon": "SIM7600-HATs als Suchkandidat; exaktes E-H14952/analoge Audioanschlüsse prüfen",
+      "amazon_url": "https://www.amazon.de/s?k=Waveshare%20SIM7600E-H%204G%20HAT%2C%20SKU%2014952",
+      "reichelt": "Kein identisches konkretes Angebot bestätigt",
+      "fallback": "Welectron14952 wie bisher; VoLTE+Sprach-SIM erforderlich"
+    },
+    {
+      "qty": 2,
+      "part": "Bourns LM-NP-1001-B1L, 600:600 Ohm",
+      "amazon": "Kein technisch gleiches konkretes Angebot bestätigt",
+      "amazon_url": "https://www.amazon.de/s?k=Bourns%20LM-NP-1001-B1L%2C%20600%3A600%20Ohm",
+      "reichelt": "Kein identisches konkretes Angebot bestätigt",
+      "fallback": "RS: https://de.rs-online.com/web/p/audio-transformatoren/1740620"
+    },
+    {
+      "qty": 1,
+      "part": "Mean Well GST120A24-P1M, 24 V / 5 A",
+      "amazon": "Kein technisch gleiches konkretes Angebot bestätigt",
+      "amazon_url": "https://www.amazon.de/s?k=Mean%20Well%20GST120A24-P1M%2C%2024%20V%20/%205%20A",
+      "reichelt": "P1M-Variante nicht bestätigt; R7B nicht ohne passenden Adapter austauschen",
+      "fallback": "TME: https://www.tme.eu/de/details/gst120a24-p1m/desktop-netzteile/mean-well/"
+    },
+    {
+      "qty": 1,
+      "part": "Mean Well DDR-30G-5, 5 V / 6 A",
+      "amazon": "Kein technisch gleiches konkretes Angebot bestätigt",
+      "amazon_url": "https://www.amazon.de/s?k=Mean%20Well%20DDR-30G-5%2C%205%20V%20/%206%20A",
+      "reichelt": "DDR-30G-5: ab Lager,27,30EUR",
+      "fallback": "Reichelt Produkt256734"
+    },
+    {
+      "qty": 1,
+      "part": "Traco TSR 1-2433, 3,3 V / 1 A",
+      "amazon": "Kein technisch gleiches konkretes Angebot bestätigt",
+      "amazon_url": "https://www.amazon.de/s?k=Traco%20TSR%201-2433%2C%203%2C3%20V%20/%201%20A",
+      "reichelt": "TSR1-2433: ab Lager,6,85EUR",
+      "fallback": "Reichelt Produkt116849"
+    },
+    {
+      "qty": 1,
+      "part": "MCP23017 für OLED-Steuerung in der Zentrale",
+      "amazon": "Nicht nötig: Reichelt vorziehen",
+      "amazon_url": "https://www.amazon.de/s?k=MCP23017%20DIP28",
+      "reichelt": "MCP23017-E/SP ab Lager; zusätzlich zum U1 auf I/O-Karte",
+      "fallback": "Reichelt Produkt140074"
+    },
+    {
+      "qty": "nachBestand",
+      "part": "Tiny OLED / SD-Modul / DS3231 / SD-Karte",
+      "amazon": "Vorhanden, nicht neu kaufen",
+      "amazon_url": "https://www.amazon.de/",
+      "reichelt": "Vorhanden, nicht neu kaufen",
+      "fallback": "Tiny-Bestandsunterlagen"
+    },
+    {
+      "qty": "1Satz",
+      "part": "Übriges Systemzubehör: Audio-Passive, TRS/TRRS, Antennen, USB, SPE-/RJ45-Kabel, DC-Verteiler, Sicherungen",
+      "amazon": "Standardzubehör; keine vollständige Einzel-Lagerbestätigung",
+      "amazon_url": "https://www.amazon.de/s?k=Elektronik%20Kabel%20TRRS%203.5mm%20Breakout",
+      "reichelt": "Standardzubehör; genaue Mengen im bisherigen Systemplan, I/O-Zubehör hier separat",
+      "fallback": "SPE-Kits: Gegenstecker und2 RJ45-Patchkabel enthalten; Bedarf vor Zukauf abgleichen"
+    }
+  ],
+  "central_gpio": [
+    [
+      "SPI2 SCK",
+      12,
+      "W5500 SCK + Tiny OLED CLK/Kontakt14"
+    ],
+    [
+      "SPI2 MOSI",
+      11,
+      "W5500 MOSI + OLED DIN/Kontakt15"
+    ],
+    [
+      "SPI2 MISO",
+      13,
+      "W5500 MISO"
+    ],
+    [
+      "Ethernet CS",
+      10,
+      "W5500 CS"
+    ],
+    [
+      "Ethernet IRQ",
+      9,
+      "W5500 INT"
+    ],
+    [
+      "SD SCK",
+      14,
+      "Tiny SD SCK"
+    ],
+    [
+      "SD MOSI",
+      15,
+      "Tiny SD MOSI"
+    ],
+    [
+      "SD MISO",
+      16,
+      "Tiny SD MISO"
+    ],
+    [
+      "SD CS",
+      17,
+      "Tiny SD CS"
+    ],
+    [
+      "I2C SDA",
+      7,
+      "RTC / Codec / MCP0x20 / I/O0x21"
+    ],
+    [
+      "I2C SCL",
+      8,
+      "RTC / Codec / MCP0x20 / I/O0x21"
+    ],
+    [
+      "I2S BCLK",
+      4,
+      "SGTL5000 Pad21"
+    ],
+    [
+      "I2S LRCLK",
+      5,
+      "SGTL5000 Pad20"
+    ],
+    [
+      "I2S TX",
+      6,
+      "SGTL5000 DIN Pad7"
+    ],
+    [
+      "I2S RX",
+      18,
+      "SGTL5000 DOUT Pad8"
+    ],
+    [
+      "I2S MCLK",
+      21,
+      "SGTL5000 MCLK Pad23"
+    ],
+    [
+      "Modem TX",
+      1,
+      "SIM7600 HAT Pin8 / Modem RXD"
+    ],
+    [
+      "Modem RX",
+      42,
+      "SIM7600 HAT Pin10 / Modem TXD"
+    ]
+  ],
+  "station_gpio": [
+    [
+      "SPE SPI SCK",
+      12,
+      "CN0575 physisch23"
+    ],
+    [
+      "SPE SPI MOSI",
+      11,
+      "CN0575 physisch19"
+    ],
+    [
+      "SPE SPI MISO",
+      13,
+      "CN0575 physisch21"
+    ],
+    [
+      "SPE SPI CS",
+      10,
+      "CN0575 physisch24"
+    ],
+    [
+      "SPE IRQ",
+      9,
+      "CN0575 physisch22"
+    ],
+    [
+      "SPE RESET",
+      14,
+      "CN0575 physisch13 / JP9"
+    ],
+    [
+      "Audio BCLK",
+      4,
+      "INMP441 SCK + MAX98357A BCLK"
+    ],
+    [
+      "Audio LRCLK",
+      5,
+      "INMP441 WS + MAX98357A LRC"
+    ],
+    [
+      "Audio TX",
+      6,
+      "MAX98357A DIN"
+    ],
+    [
+      "Audio RX",
+      18,
+      "INMP441 SD"
+    ],
+    [
+      "AMP MUTE",
+      15,
+      "MAX98357A SD, über1k; 100k nach GND"
+    ],
+    [
+      "Ruftaster",
+      16,
+      "Taster nach GND;10k nach3V3 +100nF"
+    ],
+    [
+      "LED gelb",
+      17,
+      "1k -> LED-Anode, Kathode GND"
+    ],
+    [
+      "LED grün",
+      21,
+      "1k -> LED-Anode, Kathode GND"
+    ]
+  ],
+  "board_positions": {
+    "4": "L03",
+    "5": "L04",
+    "6": "L05",
+    "7": "L06",
+    "15": "L07",
+    "16": "L08",
+    "17": "L09",
+    "18": "L10",
+    "8": "L11",
+    "3": "L12",
+    "46": "L13",
+    "9": "L14",
+    "10": "L15",
+    "11": "L16",
+    "12": "L17",
+    "13": "L18",
+    "14": "L19",
+    "43": "R01",
+    "44": "R02",
+    "1": "R03",
+    "2": "R04",
+    "42": "R05",
+    "41": "R06",
+    "40": "R07",
+    "39": "R08",
+    "38": "R09",
+    "37": "R10",
+    "36": "R11",
+    "35": "R12",
+    "0": "R13",
+    "45": "R14",
+    "48": "R15",
+    "47": "R16",
+    "21": "R17",
+    "20": "R18",
+    "19": "R19"
+  },
+  "sources": [
+    [
+      "Freenove Hersteller-Kauflink: FNK0099H / N16R8 / B0FRRH9NCP",
+      "https://freenove.com/buy/FNK0099H"
+    ],
+    [
+      "Freenove Hersteller-Kauflink: FNK0099K / Zweierpack / B0FRRJCDHF",
+      "https://freenove.com/buy/FNK0099K"
+    ],
+    [
+      "FNK0091: Hersteller-Kompatibilität",
+      "https://store.freenove.com/products/fnk0091"
+    ],
+    [
+      "FNK0091: Schaltplan und Ressourcen",
+      "https://github.com/Freenove/Freenove_Breakout_Board_for_ESP32"
+    ],
+    [
+      "S3-Lite: Hersteller-Pinout und Tutorials",
+      "https://github.com/Freenove/Freenove_ESP32_S3_WROOM_Board_Lite"
+    ],
+    [
+      "AZDelivery-WROOM-ASIN-Zuordnung: technisches Datenblatt",
+      "https://m.media-amazon.com/images/I/817fyF%2BHDDL.pdf"
+    ],
+    [
+      "Waveshare7-Zoll: GPIO-Belegung",
+      "https://docs.waveshare.com/ESP32-S3-Touch-LCD-7"
+    ],
+    [
+      "MAX98357A-ASIN-Zuordnung",
+      "https://m.media-amazon.com/images/I/81hdP7scgEL.pdf"
+    ],
+    [
+      "Codec bei Reichelt: Nichtverfügbarkeit",
+      "https://www.reichelt.de/de/de/shop/produkt/teensy_shield_-_microsd_audio_f_teensy_4_0-275591"
+    ]
+  ]
+}

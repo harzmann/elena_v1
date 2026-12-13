@@ -1,0 +1,46 @@
+﻿board;title;source;a4_file;page
+Z;Versorgung, Sicherungen und Anschluesse;Z01_01.sch;Z01_01_1.kicad_sch;2
+Z;Versorgung, Sicherungen und Anschluesse;Z01_01.sch;Z01_01_2.kicad_sch;3
+Z;ESP32-S3, USB-C und Reset;Z02_02.sch;Z02_02_1.kicad_sch;4
+Z;ESP32-S3, USB-C und Reset;Z02_02.sch;Z02_02_2.kicad_sch;5
+Z;RJ45-Ethernet, SD und RTC;Z03_03.sch;Z03_03_1.kicad_sch;6
+Z;RJ45-Ethernet, SD und RTC;Z03_03.sch;Z03_03_2.kicad_sch;7
+Z;ADIN2111: zwei 10BASE-T1L-Ports;Z04_04.sch;Z04_04_1.kicad_sch;8
+Z;ADIN2111: zwei 10BASE-T1L-Ports;Z04_04.sch;Z04_04_2.kicad_sch;9
+Z;SPE-Anschluesse und SCCP-Messpunkte;Z05_05.sch;Z05_05_1.kicad_sch;10
+Z;LTC4296-1: PSE-Controller und Leistungsschalter;Z06_06.sch;Z06_06_1.kicad_sch;11
+Z;SPE Port1: Kopplung, Snubber und SCCP;Z07_07.sch;Z07_07_1.kicad_sch;12
+Z;SPE Port1: Kopplung, Snubber und SCCP;Z07_07.sch;Z07_07_2.kicad_sch;13
+Z;SPE Port2: Kopplung, Snubber und SCCP;Z08_08.sch;Z08_08_1.kicad_sch;14
+Z;SPE Port2: Kopplung, Snubber und SCCP;Z08_08.sch;Z08_08_2.kicad_sch;15
+S;SPE-Eingang und isolierte Versorgung;S01_01.sch;S01_01_1.kicad_sch;2
+S;ESP32-S3 und USB-C;S02_02.sch;S02_02_1.kicad_sch;3
+S;ESP32-S3 und USB-C;S02_02.sch;S02_02_2.kicad_sch;4
+S;ADIN1110 MAC-PHY;S03_03.sch;S03_03_1.kicad_sch;5
+S;ADIN1110 MAC-PHY;S03_03.sch;S03_03_2.kicad_sch;6
+S;Mikrofon, Lautsprecher und Notruftaster;S04_04.sch;S04_04_1.kicad_sch;7
+S;SPE-MDI und ADIN1110-Hybridnetz;S05_05.sch;S05_05_1.kicad_sch;8
+S;LTC9111, Gleichrichter, Hot-Swap und isolierter DC/DC;S06_06.sch;S06_06_1.kicad_sch;9
+S;LTC9111, Gleichrichter, Hot-Swap und isolierter DC/DC;S06_06.sch;S06_06_2.kicad_sch;10
+M;Steckverbinder, 3.8-V-Regler und Steuerung;M01_01.sch;M01_01_1.kicad_sch;2
+M;UART und PCM: 3.3V / 1.8V;M02_02.sch;M02_02_1.kicad_sch;3
+M;SIM7600E-H, SIM-Karte und HF;M03_03.sch;M03_03_1.kicad_sch;4
+M;SIM7600E-H, SIM-Karte und HF;M03_03.sch;M03_03_2.kicad_sch;5
+I;Versorgung und galvanisch getrennter SPI-Bus;I01_01.sch;I01_01_1.kicad_sch;2
+I;Versorgung und galvanisch getrennter SPI-Bus;I01_01.sch;I01_01_2.kicad_sch;3
+I;Portexpander und Hardware-Ausgangsfreigabe;I02_02.sch;I02_02_1.kicad_sch;4
+I;Portexpander und Hardware-Ausgangsfreigabe;I02_02.sch;I02_02_2.kicad_sch;5
+I;Isolierte Eingaenge 1...4 / 5...30V;I_DI1_03.sch;I_DI1_03_1.kicad_sch;6
+I;Isolierte Eingaenge 1...4 / 5...30V;I_DI1_03.sch;I_DI1_03_2.kicad_sch;7
+I;Isolierte Eingaenge 1...4 / 5...30V;I_DI1_04.sch;I_DI1_04_1.kicad_sch;8
+I;Isolierte Eingaenge 1...4 / 5...30V;I_DI1_04.sch;I_DI1_04_2.kicad_sch;9
+I;Isolierte Eingaenge 5...8 / 5...30V;I_DI5_05.sch;I_DI5_05_1.kicad_sch;10
+I;Isolierte Eingaenge 5...8 / 5...30V;I_DI5_05.sch;I_DI5_05_2.kicad_sch;11
+I;Isolierte Eingaenge 5...8 / 5...30V;I_DI5_06.sch;I_DI5_06_1.kicad_sch;12
+I;Isolierte Eingaenge 5...8 / 5...30V;I_DI5_06.sch;I_DI5_06_2.kicad_sch;13
+I;Geschuetzte Ausgaenge 1...4 / einzeln 5,12,24V;I_DO1_07.sch;I_DO1_07_1.kicad_sch;14
+I;Geschuetzte Ausgaenge 1...4 / einzeln 5,12,24V;I_DO1_07.sch;I_DO1_07_2.kicad_sch;15
+I;Geschuetzte Ausgaenge 1...4 / einzeln 5,12,24V;I_DO1_08.sch;I_DO1_08_1.kicad_sch;16
+I;Geschuetzte Ausgaenge 5...8 / einzeln 5,12,24V;I_DO5_09.sch;I_DO5_09_1.kicad_sch;17
+I;Geschuetzte Ausgaenge 5...8 / einzeln 5,12,24V;I_DO5_09.sch;I_DO5_09_2.kicad_sch;18
+I;Geschuetzte Ausgaenge 5...8 / einzeln 5,12,24V;I_DO5_10.sch;I_DO5_10_1.kicad_sch;19

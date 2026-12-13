@@ -1,0 +1,452 @@
+[
+  {
+    "source": "Gateway_Konzept_V01.pdf",
+    "output": "Unterlagen/Gateway_Konzept_V01.pdf",
+    "pages": 13,
+    "source_sha256": "9ef26e3079b7f441a601226d7cfcf56207175039f91c92b959f6e6fc5f3c0cba"
+  },
+  {
+    "source": "Schaltplaene_Notruf_V01.pdf",
+    "output": "Unterlagen/Schaltplaene_Notruf_V01.pdf",
+    "pages": 34,
+    "source_sha256": "e6c1feca91d9d358d0a2348767bed82b51d990d1a0f9691f67b71d2ed21b209f"
+  },
+  {
+    "source": "Schaltplaene_Notruf_V01_Einblatt.pdf",
+    "output": "Unterlagen/Schaltplaene_Notruf_V01_Einblatt.pdf",
+    "pages": 4,
+    "source_sha256": "1a63fa9ed89a90fb8842a9e519f1bae748a30b88e8695577ce2acb17a15762b4"
+  },
+  {
+    "source": "Schaltplaene_Notruf_V01_Einblatt_A4.pdf",
+    "output": "Unterlagen/Schaltplaene_Notruf_V01_Einblatt_A4.pdf",
+    "pages": 4,
+    "source_sha256": "0dcffd7d2f0bf9d4ae43d0da62ba6b05b6ce7d7a1a71e31c8519c33073aa8500"
+  },
+  {
+    "source": "Schaltplaene_Notruf_V01_KiCad_A4.pdf",
+    "output": "Unterlagen/Schaltplaene_Notruf_V01_KiCad_A4.pdf",
+    "pages": 49,
+    "source_sha256": "03362149b70c6ca31eaf044d1dfc840830c6583f88e3eeb2464f015164bc12c2"
+  },
+  {
+    "source": "Schaltplaene_Notruf_V02_Stromlauf.pdf",
+    "output": "Unterlagen/Schaltplaene_Notruf_V02_Stromlauf.pdf",
+    "pages": 4,
+    "source_sha256": "205cae5b566ab63b21fbf42dfea432e7120ef3f8dcc3838cc309339285bc21e2"
+  },
+  {
+    "source": "Schaltplaene_Notruf_V03_ERC.pdf",
+    "output": "Unterlagen/Schaltplaene_Notruf_V03_ERC.pdf",
+    "pages": 4,
+    "source_sha256": "284eee4e4c226ba7249cc7aa62aadce6e5adc0c1e68ac12be4a7f4bd9752e163"
+  },
+  {
+    "source": "amazon_ethernet_v04/Aufbauanleitung_ESP32S3_Ethernet_V04.pdf",
+    "output": "Unterlagen/amazon_ethernet_v04/Aufbauanleitung_ESP32S3_Ethernet_V04.pdf",
+    "pages": 23,
+    "source_sha256": "ddd8ff5a96c27c12ff6495795e1426d43ad31fe62640932550d7e18e77d63db4"
+  },
+  {
+    "source": "amazon_ethernet_v04/Einkaufsliste_Nur_Amazon.pdf",
+    "output": "Unterlagen/amazon_ethernet_v04/Einkaufsliste_Nur_Amazon.pdf",
+    "pages": 5,
+    "source_sha256": "221596a0a13047cd51df69801ca87f61c21b620a9bd7b82c3b75a36aea17e521"
+  },
+  {
+    "source": "aufbau_firmenwlan_v07/Aufbauanleitung_ESP32S3_FirmenWLAN_V07.pdf",
+    "output": "Unterlagen/aufbau_firmenwlan_v07/Aufbauanleitung_ESP32S3_FirmenWLAN_V07.pdf",
+    "pages": 14,
+    "source_sha256": "1f9a1cbf1b1a40216d32bcbc5f27e1cfe00023765625a82e02fd9e84adae965b"
+  },
+  {
+    "source": "aufbau_touch_v08/Aufbauanleitung_Touch_NotrufLabor_V08.pdf",
+    "output": "Unterlagen/aufbau_touch_v08/Aufbauanleitung_Touch_NotrufLabor_V08.pdf",
+    "pages": 9,
+    "source_sha256": "0b0259a09b58b190922e33c15488884fe480a6363c2642bb68d61dd39a6804bc"
+  },
+  {
+    "source": "aufbau_touch_v09/Aufbauanleitung_NotrufLabor_V09.pdf",
+    "output": "Unterlagen/aufbau_touch_v09/Aufbauanleitung_NotrufLabor_V09.pdf",
+    "pages": 6,
+    "source_sha256": "871259a5ea0aba71684dde7755ef46e42783e9f6a35f25a1951cf0b3db5a37c3"
+  },
+  {
+    "source": "aufzugssimulator_pico2w_v13/Pico2W_Umruestung_und_Bedienung.pdf",
+    "output": "Unterlagen/aufzugssimulator_pico2w_v13/Pico2W_Umruestung_und_Bedienung.pdf",
+    "pages": 5,
+    "source_sha256": "d107f5abc5d7ca27796e10765269aab000c6fd92d24c09db31fb8b76338620f8"
+  },
+  {
+    "source": "aufzugssimulator_pico2w_v14/Pico2W_Umruestung_und_Bedienung.pdf",
+    "output": "Unterlagen/aufzugssimulator_pico2w_v14/Pico2W_Umruestung_und_Bedienung.pdf",
+    "pages": 8,
+    "source_sha256": "7b1ff40008bc4da375b9d4b386645811af0d8e118bef1662c0361f89d5bebefb"
+  },
+  {
+    "source": "aufzugssimulator_v01/Benutzerhandbuch.pdf",
+    "output": "Unterlagen/aufzugssimulator_v01/Benutzerhandbuch.pdf",
+    "pages": 15,
+    "source_sha256": "ed69f09ee8f77ca62e6607491a0834dee1bb25c307e1fd0ae32e083ea0b7c0ad"
+  },
+  {
+    "source": "aufzugssimulator_v01/Testaufbau.pdf",
+    "output": "Unterlagen/aufzugssimulator_v01/Testaufbau.pdf",
+    "pages": 1,
+    "source_sha256": "61fb7c79c3568cfb954b5a1cc2e36b5103112cad7b7f3722cfdd670b04bc3c58"
+  },
+  {
+    "source": "breadboard_io_v07/Breadboard_MCP23017_8Taster_8LED_V07.pdf",
+    "output": "Unterlagen/breadboard_io_v07/Breadboard_MCP23017_8Taster_8LED_V07.pdf",
+    "pages": 6,
+    "source_sha256": "d107bae5809b4f2e28364c795d0197256d887d66966c94e5331017f3532d9537"
+  },
+  {
+    "source": "budget_voip_v05/Testaufbau_ESP32S3_VoIP_V05.pdf",
+    "output": "Unterlagen/budget_voip_v05/Testaufbau_ESP32S3_VoIP_V05.pdf",
+    "pages": 11,
+    "source_sha256": "71519cc086c8fc5a0d816dbf8439322c1421506c55038d58726902ad1c3c05ab"
+  },
+  {
+    "source": "esp32s3_versuchsaufbau_v01/Aufbauanleitung_ESP32S3_Zweidraht.pdf",
+    "output": "Unterlagen/esp32s3_versuchsaufbau_v01/Aufbauanleitung_ESP32S3_Zweidraht.pdf",
+    "pages": 15,
+    "source_sha256": "4b60fef0f000e5fe6fb933020b3a84e616b9a0b3e64e66005dfad26da4dbd030"
+  },
+  {
+    "source": "esp32s3_versuchsaufbau_v01/Verdrahtungsplaene_ESP32S3_A3.pdf",
+    "output": "Unterlagen/esp32s3_versuchsaufbau_v01/Verdrahtungsplaene_ESP32S3_A3.pdf",
+    "pages": 5,
+    "source_sha256": "eb0b4ebb497e3512c38c6270ff1d2dec7414b705fdbbbf2d1b72f58bebb6817d"
+  },
+  {
+    "source": "gateway_konzept_v01/VoIP_Mobilfunk_Gateway_Konzept_V01.pdf",
+    "output": "Unterlagen/gateway_konzept_v01/VoIP_Mobilfunk_Gateway_Konzept_V01.pdf",
+    "pages": 13,
+    "source_sha256": "9ef26e3079b7f441a601226d7cfcf56207175039f91c92b959f6e6fc5f3c0cba"
+  },
+  {
+    "source": "hardwarekonzept_v01/Hardwarekonzept_RP2040_Zweidraht_V01.pdf",
+    "output": "Unterlagen/hardwarekonzept_v01/Hardwarekonzept_RP2040_Zweidraht_V01.pdf",
+    "pages": 17,
+    "source_sha256": "84623206938fb91fc79039f1f94e19c23a46f3038823b7ebbddf8fa6b4fb870e"
+  },
+  {
+    "source": "io_lochraster_v03/Freenove_Systemanschluss_V03.pdf",
+    "output": "Unterlagen/io_lochraster_v03/Freenove_Systemanschluss_V03.pdf",
+    "pages": 4,
+    "source_sha256": "ad6193fa9d75d32966d913e6d1dc17475679f3b25edb87d49ad2979f739736f7"
+  },
+  {
+    "source": "io_lochraster_v03/IO_Bestueckung_Verdrahtung_A3.pdf",
+    "output": "Unterlagen/io_lochraster_v03/IO_Bestueckung_Verdrahtung_A3.pdf",
+    "pages": 8,
+    "source_sha256": "2d4ea4c18afadae1305f3eafb7bbf7ede404aa3180b6719c94822bdc3570d74e"
+  },
+  {
+    "source": "io_lochraster_v03/IO_Loetliste_Aufbau_Pruefung.pdf",
+    "output": "Unterlagen/io_lochraster_v03/IO_Loetliste_Aufbau_Pruefung.pdf",
+    "pages": 17,
+    "source_sha256": "5dabea6991de211076864b3afba5f1d28e1a8e6c09b7127d03707e0af26f9257"
+  },
+  {
+    "source": "kundenkonzept_esp32s3_v02/Kundenkonzept_ESP32S3_V02.pdf",
+    "output": "Unterlagen/kundenkonzept_esp32s3_v02/Kundenkonzept_ESP32S3_V02.pdf",
+    "pages": 6,
+    "source_sha256": "ab9b9f992ea5823a7cedf81b7783c4e44c53918cd68ddc032d983223fe284859"
+  },
+  {
+    "source": "kundenkonzept_freenove_v03/Kundenkonzept_Freenove_V03.pdf",
+    "output": "Unterlagen/kundenkonzept_freenove_v03/Kundenkonzept_Freenove_V03.pdf",
+    "pages": 6,
+    "source_sha256": "82b0287314079214ba28022ecf9c19debd0c221e8a72b7119b619488a3c9f555"
+  },
+  {
+    "source": "kundenkonzept_serie_v03/Kundenkonzept_ESP32S3_Serie_V03.pdf",
+    "output": "Unterlagen/kundenkonzept_serie_v03/Kundenkonzept_ESP32S3_Serie_V03.pdf",
+    "pages": 10,
+    "source_sha256": "d810e4269a33bdbbbac443a74f9a23c5492e9e3bab774aae81853a1d31acfc20"
+  },
+  {
+    "source": "kundenkonzept_touch_v08/Kundenkonzept_Touch_NotrufLabor_V08.pdf",
+    "output": "Unterlagen/kundenkonzept_touch_v08/Kundenkonzept_Touch_NotrufLabor_V08.pdf",
+    "pages": 5,
+    "source_sha256": "53ce392abe98bc32500e67ee319152c9e2d41be73e47f1b766be7d99c94dc847"
+  },
+  {
+    "source": "kundenkonzept_touch_v09/Kundenkonzept_NotrufLabor_V09.pdf",
+    "output": "Unterlagen/kundenkonzept_touch_v09/Kundenkonzept_NotrufLabor_V09.pdf",
+    "pages": 5,
+    "source_sha256": "07930de6bc991f907e223653b833074ea8b7720026f2c394952555dcd17d8fb6"
+  },
+  {
+    "source": "kundenkonzept_v01/Kundenkonzept_Zweidraht_Notruf_V01.pdf",
+    "output": "Unterlagen/kundenkonzept_v01/Kundenkonzept_Zweidraht_Notruf_V01.pdf",
+    "pages": 2,
+    "source_sha256": "71cbb967192a0b249b37c5a865dfaf37cf3f42fdd2eb19a8a7f8ba412cc4ba47"
+  },
+  {
+    "source": "schaltplaene_a3_v03/4G_VoLTE_Board_A3_V03.pdf",
+    "output": "Unterlagen/schaltplaene_a3_v03/4G_VoLTE_Board_A3_V03.pdf",
+    "pages": 3,
+    "source_sha256": "5ba0875c2a0c4e05644166a75296b09d2b17ae8042448a3bfbd3501cc94aef94"
+  },
+  {
+    "source": "schaltplaene_a3_v03/IO_Board_A3_V03.pdf",
+    "output": "Unterlagen/schaltplaene_a3_v03/IO_Board_A3_V03.pdf",
+    "pages": 10,
+    "source_sha256": "9d37de559387935f305c3b9f62d9af2ce38f10328fe277d41b3fd7b7f53303dc"
+  },
+  {
+    "source": "schaltplaene_a3_v03/Sprechstelle_A3_V03.pdf",
+    "output": "Unterlagen/schaltplaene_a3_v03/Sprechstelle_A3_V03.pdf",
+    "pages": 5,
+    "source_sha256": "e20f7220841e80b351393ca5d8bd037076ce97dea3e0092145119bf8e84d018b"
+  },
+  {
+    "source": "schaltplaene_a3_v03/Zentrale_A3_V03.pdf",
+    "output": "Unterlagen/schaltplaene_a3_v03/Zentrale_A3_V03.pdf",
+    "pages": 8,
+    "source_sha256": "dff7e8108310ad6cafdf893ad3b3c5e281a59c8c4930d64dc59fc3d3d57ce297"
+  },
+  {
+    "source": "schaltplaene_erc_v03/Schaltplaene_Notruf_V03_ERC.pdf",
+    "output": "Unterlagen/schaltplaene_erc_v03/Schaltplaene_Notruf_V03_ERC.pdf",
+    "pages": 4,
+    "source_sha256": "284eee4e4c226ba7249cc7aa62aadce6e5adc0c1e68ac12be4a7f4bd9752e163"
+  },
+  {
+    "source": "schaltplaene_serie_v01/Entwurfsbericht_V01.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/Entwurfsbericht_V01.pdf",
+    "pages": 7,
+    "source_sha256": "971ce2863e868511af5a8d9767ae22254d4266b821d3772660b615fe3c97730a"
+  },
+  {
+    "source": "schaltplaene_serie_v01/I_IO_8x8_V01.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/I_IO_8x8_V01.pdf",
+    "pages": 10,
+    "source_sha256": "ae0c7bbb32da135daca1136ffe3053c9e814e3ea1f1e570d4da3516c1269f354"
+  },
+  {
+    "source": "schaltplaene_serie_v01/M_LTE_VoLTE_V01.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/M_LTE_VoLTE_V01.pdf",
+    "pages": 3,
+    "source_sha256": "e5faf93da929c2e3fe9b89970f970c2ad2861ab7491534508e7f16613423922f"
+  },
+  {
+    "source": "schaltplaene_serie_v01/Schaltplaene_Notruf_Serie_V01.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/Schaltplaene_Notruf_Serie_V01.pdf",
+    "pages": 34,
+    "source_sha256": "e6c1feca91d9d358d0a2348767bed82b51d990d1a0f9691f67b71d2ed21b209f"
+  },
+  {
+    "source": "schaltplaene_serie_v01/S_Sprechstelle_V01.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/S_Sprechstelle_V01.pdf",
+    "pages": 6,
+    "source_sha256": "c9709ca38e5930b94a466b081bd3eed042cf4ab3db7ee3eb54cd17b7e6293506"
+  },
+  {
+    "source": "schaltplaene_serie_v01/Z_Zentrale_V01.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/Z_Zentrale_V01.pdf",
+    "pages": 8,
+    "source_sha256": "a264aeb2d30b7cef769938a21f8f4a45be87c11c5fb88e95d7c89f3a02744d1b"
+  },
+  {
+    "source": "schaltplaene_stromlauf_v02/Schaltplaene_Notruf_V02_Stromlauf.pdf",
+    "output": "Unterlagen/schaltplaene_stromlauf_v02/Schaltplaene_Notruf_V02_Stromlauf.pdf",
+    "pages": 4,
+    "source_sha256": "205cae5b566ab63b21fbf42dfea432e7120ef3f8dcc3838cc309339285bc21e2"
+  },
+  {
+    "source": "software_handbuch_v07/Benutzerhandbuch_NotrufLabor_Software_V07.pdf",
+    "output": "Unterlagen/software_handbuch_v07/Benutzerhandbuch_NotrufLabor_Software_V07.pdf",
+    "pages": 15,
+    "source_sha256": "7c70a3b9689ccb71b8a354158f977310810c09adad7e3381c17bf4139a82d027"
+  },
+  {
+    "source": "software_handbuch_v08/Benutzerhandbuch_NotrufLabor_Touch_V08.pdf",
+    "output": "Unterlagen/software_handbuch_v08/Benutzerhandbuch_NotrufLabor_Touch_V08.pdf",
+    "pages": 17,
+    "source_sha256": "64fe7eae0402106a31eaf01ed1f77fc5511a262a63ed840a714e323a376c62ff"
+  },
+  {
+    "source": "software_handbuch_v09/Benutzerhandbuch_NotrufLabor_V09.pdf",
+    "output": "Unterlagen/software_handbuch_v09/Benutzerhandbuch_NotrufLabor_V09.pdf",
+    "pages": 7,
+    "source_sha256": "e974f5a8710aa86433b640e44509aca3550de584ab86c0490d319fa75e45c01f"
+  },
+  {
+    "source": "wlan_p100_v06/WLAN_P100_PC_Testkonzept_V06.pdf",
+    "output": "Unterlagen/wlan_p100_v06/WLAN_P100_PC_Testkonzept_V06.pdf",
+    "pages": 6,
+    "source_sha256": "91365f35340c28c54820792072e86f3b3b6edef3219e3e66e87ab7d0ccbbf183"
+  },
+  {
+    "source": "amazon_ethernet_v04/io_detail/IO_Bestueckung_Verdrahtung_A3.pdf",
+    "output": "Unterlagen/amazon_ethernet_v04/io_detail/IO_Bestueckung_Verdrahtung_A3.pdf",
+    "pages": 8,
+    "source_sha256": "a77874629356a91ba0bcf81f59c4154aa3116834393469a70657f8501b40dd57"
+  },
+  {
+    "source": "amazon_ethernet_v04/io_detail/IO_Loetliste_Aufbau_Pruefung.pdf",
+    "output": "Unterlagen/amazon_ethernet_v04/io_detail/IO_Loetliste_Aufbau_Pruefung.pdf",
+    "pages": 17,
+    "source_sha256": "d06733bbff9e10f4a31effd79114fed0bed7db151974595ffd2c84da8d790051"
+  },
+  {
+    "source": "bopla_layout_v01/PDF/4G_VoLTE_Board_Layout_A3_V01.pdf",
+    "output": "Unterlagen/bopla_layout_v01/PDF/4G_VoLTE_Board_Layout_A3_V01.pdf",
+    "pages": 3,
+    "source_sha256": "3f3f7c21ff4c5879aded3e528b46ebd4e9ef28ebeb4c3a72bff8f9f8106a6623"
+  },
+  {
+    "source": "bopla_layout_v01/PDF/Explosionszeichnungen_A3_V01.pdf",
+    "output": "Unterlagen/bopla_layout_v01/PDF/Explosionszeichnungen_A3_V01.pdf",
+    "pages": 4,
+    "source_sha256": "25038357072371931912b5845d00a0bc6c6c68513d4bee50973b907bb25ccd09"
+  },
+  {
+    "source": "bopla_layout_v01/PDF/IO_Board_Layout_A3_V01.pdf",
+    "output": "Unterlagen/bopla_layout_v01/PDF/IO_Board_Layout_A3_V01.pdf",
+    "pages": 3,
+    "source_sha256": "9eddc73c77785b6cd8bd418ead5aef2dcdf385c8e3870eab28843aa889de9f2e"
+  },
+  {
+    "source": "bopla_layout_v01/PDF/Notruf_Bopla_Layout_Gesamt_A3_V01.pdf",
+    "output": "Unterlagen/bopla_layout_v01/PDF/Notruf_Bopla_Layout_Gesamt_A3_V01.pdf",
+    "pages": 21,
+    "source_sha256": "54a85d6a70a96e97aeb0eccfdc733bedd52251367a75ed97029a451ad0a5eb07"
+  },
+  {
+    "source": "bopla_layout_v01/PDF/Produktbilder_Ansichten_A3_V01.pdf",
+    "output": "Unterlagen/bopla_layout_v01/PDF/Produktbilder_Ansichten_A3_V01.pdf",
+    "pages": 5,
+    "source_sha256": "1de46ce9183d2c362bdfb1f64f859d906c7528f959f1355d9f8875d8c4c825ae"
+  },
+  {
+    "source": "bopla_layout_v01/PDF/Systemintegration_A3_V01.pdf",
+    "output": "Unterlagen/bopla_layout_v01/PDF/Systemintegration_A3_V01.pdf",
+    "pages": 3,
+    "source_sha256": "0dbd724d8906fa2cadd71a0e020c0bbbad3205e7fe71629d77fd5e7c0c3021f6"
+  },
+  {
+    "source": "bopla_layout_v01/PDF/Zentrale_Layout_A3_V01.pdf",
+    "output": "Unterlagen/bopla_layout_v01/PDF/Zentrale_Layout_A3_V01.pdf",
+    "pages": 3,
+    "source_sha256": "07038d897b3bf80e36c37eec7f1d1e22c7918bd0f1f41d8abbeb5e1f77c46e0e"
+  },
+  {
+    "source": "schaltplaene_erc_v03/PDF/I_Stromlauf_V03.pdf",
+    "output": "Unterlagen/schaltplaene_erc_v03/PDF/I_Stromlauf_V03.pdf",
+    "pages": 1,
+    "source_sha256": "dcb7970084bbca85368433d1ca3bae7e8a0fdeceb1b6a4aac123a4d912595c36"
+  },
+  {
+    "source": "schaltplaene_erc_v03/PDF/M_Stromlauf_V03.pdf",
+    "output": "Unterlagen/schaltplaene_erc_v03/PDF/M_Stromlauf_V03.pdf",
+    "pages": 1,
+    "source_sha256": "3784ea7ac9977d9b9bd99b69fde72093265ac826ee521a3ca5eba63e3f596039"
+  },
+  {
+    "source": "schaltplaene_erc_v03/PDF/S_Stromlauf_V03.pdf",
+    "output": "Unterlagen/schaltplaene_erc_v03/PDF/S_Stromlauf_V03.pdf",
+    "pages": 1,
+    "source_sha256": "56d0623f08073fd399c3b5a1a5f36058d4e659b87d3912ac6e58ca69830acfa5"
+  },
+  {
+    "source": "schaltplaene_erc_v03/PDF/Z_Stromlauf_V03.pdf",
+    "output": "Unterlagen/schaltplaene_erc_v03/PDF/Z_Stromlauf_V03.pdf",
+    "pages": 1,
+    "source_sha256": "07d5457ab22fd41510594b0dbe63246293b92236dccadad067ea37da3e45307e"
+  },
+  {
+    "source": "schaltplaene_serie_v01/a4_kicad/I_KiCad_A4.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/a4_kicad/I_KiCad_A4.pdf",
+    "pages": 19,
+    "source_sha256": "cf081cc36414b59b4700bfff2b61d42173552555c5faa910b13ccea21ebc1a0c"
+  },
+  {
+    "source": "schaltplaene_serie_v01/a4_kicad/M_KiCad_A4.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/a4_kicad/M_KiCad_A4.pdf",
+    "pages": 5,
+    "source_sha256": "9eb113338eabb8ef637c52c048d048133464c703b6442c7770d4714110508c76"
+  },
+  {
+    "source": "schaltplaene_serie_v01/a4_kicad/Schaltplaene_Notruf_V01_KiCad_A4.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/a4_kicad/Schaltplaene_Notruf_V01_KiCad_A4.pdf",
+    "pages": 49,
+    "source_sha256": "03362149b70c6ca31eaf044d1dfc840830c6583f88e3eeb2464f015164bc12c2"
+  },
+  {
+    "source": "schaltplaene_serie_v01/a4_kicad/S_KiCad_A4.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/a4_kicad/S_KiCad_A4.pdf",
+    "pages": 10,
+    "source_sha256": "e98327387ec33f19ddb9ac502bfc0b2c6291a805abf61149c1262b97006cec1b"
+  },
+  {
+    "source": "schaltplaene_serie_v01/a4_kicad/Z_KiCad_A4.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/a4_kicad/Z_KiCad_A4.pdf",
+    "pages": 15,
+    "source_sha256": "b054945835f4b6f4158bf0e03fa09134f4521b5736ed6808d5fc0dffa93378d3"
+  },
+  {
+    "source": "schaltplaene_serie_v01/einblatt_kicad/I_Einblatt.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/einblatt_kicad/I_Einblatt.pdf",
+    "pages": 1,
+    "source_sha256": "be404377846b8df612b5dc280b5f3e5b3f0618e947aa04d725898bd20680dadc"
+  },
+  {
+    "source": "schaltplaene_serie_v01/einblatt_kicad/M_Einblatt.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/einblatt_kicad/M_Einblatt.pdf",
+    "pages": 1,
+    "source_sha256": "f18865c1a8b929d9b3cac5b1e7e0d53dc6c5968272ada433564ef2e315b909cc"
+  },
+  {
+    "source": "schaltplaene_serie_v01/einblatt_kicad/Schaltplaene_Notruf_V01_Einblatt.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/einblatt_kicad/Schaltplaene_Notruf_V01_Einblatt.pdf",
+    "pages": 4,
+    "source_sha256": "1a63fa9ed89a90fb8842a9e519f1bae748a30b88e8695577ce2acb17a15762b4"
+  },
+  {
+    "source": "schaltplaene_serie_v01/einblatt_kicad/Schaltplaene_Notruf_V01_Einblatt_A4.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/einblatt_kicad/Schaltplaene_Notruf_V01_Einblatt_A4.pdf",
+    "pages": 4,
+    "source_sha256": "0dcffd7d2f0bf9d4ae43d0da62ba6b05b6ce7d7a1a71e31c8519c33073aa8500"
+  },
+  {
+    "source": "schaltplaene_serie_v01/einblatt_kicad/S_Einblatt.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/einblatt_kicad/S_Einblatt.pdf",
+    "pages": 1,
+    "source_sha256": "caab9f250f0bf9c192826d094d2b0cbf396af4c239018b6b8fbf43255fd06a5c"
+  },
+  {
+    "source": "schaltplaene_serie_v01/einblatt_kicad/Z_Einblatt.pdf",
+    "output": "Unterlagen/schaltplaene_serie_v01/einblatt_kicad/Z_Einblatt.pdf",
+    "pages": 1,
+    "source_sha256": "44bb7104cbc75643fd3b72d229244c1119368f0d0be61ec0aaf204e3051aa41b"
+  },
+  {
+    "source": "schaltplaene_stromlauf_v02/PDF/I_Stromlauf_V02.pdf",
+    "output": "Unterlagen/schaltplaene_stromlauf_v02/PDF/I_Stromlauf_V02.pdf",
+    "pages": 1,
+    "source_sha256": "12b71e734022fbfe09c18e8c22efa380585e461c205465abce41a09fc616b2a9"
+  },
+  {
+    "source": "schaltplaene_stromlauf_v02/PDF/M_Stromlauf_V02.pdf",
+    "output": "Unterlagen/schaltplaene_stromlauf_v02/PDF/M_Stromlauf_V02.pdf",
+    "pages": 1,
+    "source_sha256": "b902d3acd230db848445e4a87061901024e9cf613bdd2f4033e884d4242e2760"
+  },
+  {
+    "source": "schaltplaene_stromlauf_v02/PDF/S_Stromlauf_V02.pdf",
+    "output": "Unterlagen/schaltplaene_stromlauf_v02/PDF/S_Stromlauf_V02.pdf",
+    "pages": 1,
+    "source_sha256": "b313a64b5a0f4d15e6f9cd4a1e70222f71879021f3df1dac9bc9087602744c4b"
+  },
+  {
+    "source": "schaltplaene_stromlauf_v02/PDF/Z_Stromlauf_V02.pdf",
+    "output": "Unterlagen/schaltplaene_stromlauf_v02/PDF/Z_Stromlauf_V02.pdf",
+    "pages": 1,
+    "source_sha256": "a5cf4df0027b868af3fb2ca878975555d2fb88fcde2c497e6c4f3e03f74418e4"
+  }
+]

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="47" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start">Versorgung: vom Netzteil bis zu den Sprechstellen</text>
+<text x="35" y="79" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">Der erste Aufbau nutzt ein geschlossenes externes 24-V-Netzteil. Die Zweidrahtmodule versorgen beide Sprechstellen.</text>
+<polyline points="35,101 1565,101" fill="none" stroke="#B8CBD5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="1110" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">Kundenkonzept V0.3 | 11.12.2026 | Versuchsaufbau: Funktion und Zuverlässigkeit werden noch erprobt.</text>
+<text x="1565" y="1110" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="end">Blatt 6/6</text>
+<rect x="35" y="145" width="380" height="790" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="55" y="173" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">NETZ UND 24-V-VERTEILUNG</text>
+<rect x="55" y="225" width="340" height="100" rx="8" fill="#F6F9FB" stroke="#C78029" stroke-width="1.3"/>
+<text x="225.0" y="249" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Externes Tischnetzteil</text>
+<text x="225.0" y="272" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Mean Well GST120A24-P1M</text>
+<text x="225.0" y="290" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">230 V -&gt; 24 V / 5 A</text>
+<rect x="55" y="395" width="340" height="100" rx="8" fill="#F6F9FB" stroke="#C78029" stroke-width="1.3"/>
+<text x="225.0" y="419" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Hauptschalter + Sicherung</text>
+<text x="225.0" y="442" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">24-V-Verteilung mit Einzelabgängen</text>
+<polyline points="227.5,325.0 227.5,395.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="222.5,325.0 222.5,395.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="55" y="555" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">24 V / PSE1: Sicherung 1 A</text>
+<text x="55" y="597" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">24 V / PSE2: Sicherung 1 A</text>
+<text x="55" y="639" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">24 V / Switch: 0,5 A</text>
+<text x="55" y="681" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">24 V / 5-V-Wandler: 2 A</text>
+<text x="55" y="723" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">24 V / I/O-Feld: 1 A</text>
+<rect x="55" y="810" width="340" height="90" rx="8" fill="#FFFAF1" stroke="#C78029" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="225" y="845" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Spätere Erweiterung:</text>
+<text x="225" y="870" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">USV + Akku mit Überwachung</text>
+<rect x="470" y="145" width="1095" height="790" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="490" y="173" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">VERBRAUCHER UND LOKALE SPANNUNGEN</text>
+<rect x="490" y="215" width="340" height="105" rx="8" fill="#F6F9FB" stroke="#C78029" stroke-width="1.3"/>
+<text x="660.0" y="239" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">DDR-30G-5</text>
+<text x="660.0" y="262" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">24 V -&gt; 5 V / 6 A</text>
+<text x="660.0" y="280" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Zentrale und Modem</text>
+<rect x="935" y="215" width="300" height="105" rx="8" fill="#F6F9FB" stroke="#C78029" stroke-width="1.3"/>
+<text x="1085.0" y="239" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">5V_LOGIC über J_RUN</text>
+<text x="1085.0" y="262" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">ESP32-S3 / SD-Modul</text>
+<text x="1085.0" y="280" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Traco-Regler -&gt; 3,3-V-Peripherie</text>
+<rect x="1290" y="215" width="255" height="105" rx="8" fill="#F6F9FB" stroke="#C78029" stroke-width="1.3"/>
+<text x="1417.5" y="239" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">4G-Modem</text>
+<text x="1417.5" y="262" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Eigener 5-V-Abgang</text>
+<text x="1417.5" y="280" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Sicherung 3 A</text>
+<polyline points="830.0,262.5 935.0,262.5" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="830.0,267.5 935.0,267.5" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="830.0,292.5 867.5,292.5 867.5,352.5 1412.5,352.5 1412.5,320.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="830.0,297.5 862.5,297.5 862.5,357.5 1417.5,357.5 1417.5,320.0" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="490" y="445" width="340" height="100" rx="8" fill="#F6F9FB" stroke="#C78029" stroke-width="1.3"/>
+<text x="660.0" y="469" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">2x PSE-Speisemodul</text>
+<text x="660.0" y="492" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">24 V -&gt; Zweidrahtspeisung</text>
+<rect x="1025" y="425" width="520" height="105" rx="8" fill="#F6F9FB" stroke="#C78029" stroke-width="1.3"/>
+<text x="1285.0" y="449" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Fahrkorb: SPoE-Empfänger</text>
+<text x="1285.0" y="472" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Isolierte 5 V -&gt; ESP32-S3 + Verstärker</text>
+<text x="1285.0" y="490" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">S3-3V3 -&gt; Mikrofon + Datenempfänger</text>
+<rect x="1025" y="615" width="520" height="105" rx="8" fill="#F6F9FB" stroke="#C78029" stroke-width="1.3"/>
+<text x="1285.0" y="639" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Maschinenraum: SPoE-Empfänger</text>
+<text x="1285.0" y="662" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Isolierte 5 V -&gt; ESP32-S3 + Verstärker</text>
+<text x="1285.0" y="680" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">S3-3V3 -&gt; Mikrofon + Datenempfänger</text>
+<polyline points="830.0,472.5 1025.0,472.5" fill="none" stroke="#19789B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="830.0,477.5 1025.0,477.5" fill="none" stroke="#19789B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="830.0,512.5 902.5,512.5 902.5,662.5 1025.0,662.5" fill="none" stroke="#19789B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="830.0,517.5 897.5,517.5 897.5,667.5 1025.0,667.5" fill="none" stroke="#19789B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="850" y="451" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start">2 Adern</text>
+<text x="915" y="641" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start">2 Adern</text>
+<rect x="490" y="615" width="340" height="105" rx="8" fill="#F6F9FB" stroke="#C78029" stroke-width="1.3"/>
+<text x="660.0" y="639" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Ethernet-Switch + I/O</text>
+<text x="660.0" y="662" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">24 V direkt aus Einzelabgang</text>
+<text x="660.0" y="680" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">I/O-LEDs aus 24-V-Feldzweig</text>
+<polyline points="395.0,442.5 447.5,442.5 447.5,262.5 490.0,262.5" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="395.0,447.5 452.5,447.5 452.5,267.5 490.0,267.5" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="452.5,445.0 452.5,492.5 490.0,492.5" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="447.5,445.0 447.5,497.5 490.0,497.5" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="452.5,495.0 452.5,662.5 490.0,662.5" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="447.5,495.0 447.5,667.5 490.0,667.5" fill="none" stroke="#C78029" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="490" y="797" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">USB-Service: J_RUN öffnen, bevor ein PC-USB-Kabel angeschlossen wird.</text>
+<text x="490" y="831" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">USB versorgt dann ESP32-S3 und Logik. Modem und Netzwerkteile bleiben am externen Netzteil.</text>
+<text x="490" y="865" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Der Prototyp enthält noch keinen Akku. Notstromfunktion wird separat ergänzt und getestet.</text>
+<rect x="35" y="1000" width="1530" height="86" rx="9" fill="#EDF4F7" stroke="#EDF4F7" stroke-width="0"/>
+<text x="55" y="1028" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Orange: interne Energieverteilung. Blaues Aderpaar: Daten und Energie gemeinsam; je Sprechstelle eigener Anschluss.</text>
+<text x="55" y="1056" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Keine zusätzlichen 5-V- oder Masseadern zu den Stationen. Eine endgültige Leistungs- und Notstrombilanz folgt aus den Messungen.</text>
+</svg>

@@ -1,0 +1,32 @@
+{
+  "zentrale": {
+    "board": "ESP32-S3-Touch-LCD-4.3B",
+    "flash_mb": 16,
+    "environment": "zentrale_43b",
+    "offsets": {
+      "bootloader.bin": "0x0",
+      "partitions.bin": "0x8000",
+      "firmware.bin": "0x10000"
+    }
+  },
+  "fahrkorb": {
+    "board": "ESP32-S3-Touch-AMOLED-1.32",
+    "flash_mb": 8,
+    "environment": "fahrkorb_132",
+    "offsets": {
+      "bootloader.bin": "0x0",
+      "partitions.bin": "0x8000",
+      "firmware.bin": "0x10000"
+    }
+  },
+  "maschinenraum": {
+    "board": "ESP32-S3-Touch-AMOLED-1.32",
+    "flash_mb": 8,
+    "environment": "maschinenraum_132",
+    "offsets": {
+      "bootloader.bin": "0x0",
+      "partitions.bin": "0x8000",
+      "firmware.bin": "0x10000"
+    }
+  }
+}

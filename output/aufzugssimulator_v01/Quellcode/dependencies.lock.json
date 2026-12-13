@@ -1,0 +1,5 @@
+{
+  "pico-sdk": {"repository":"https://github.com/raspberrypi/pico-sdk.git","tag":"2.2.0","revision":"a1438dff1d38bd9c65dbd693f0e5db4b9ae91779"},
+  "tinyusb": {"repository":"https://github.com/hathach/tinyusb.git","revision":"86ad6e56c1700e85f1c5678607a762cfe3aa2f47"},
+  "fatfs": {"repository":"https://github.com/carlk3/no-OS-FatFS-SD-SPI-RPi-Pico.git","revision":"196016f525e5b9c161f2b965ddd3045a4ef87649"}
+}

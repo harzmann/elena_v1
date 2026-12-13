@@ -1,0 +1,4695 @@
+{
+  "version": "0.4",
+  "date": "2026-12-12",
+  "board": {
+    "mm": [
+      220,
+      100
+    ],
+    "full_grid": [
+      80,
+      38
+    ],
+    "pitch_mm": 2.54,
+    "used_grid": [
+      61,
+      37
+    ],
+    "origin": "top-left regular hole, component view"
+  },
+  "parts": {
+    "U1": {
+      "ref": "U1",
+      "type": "MCP23017-E/SP",
+      "pins": {
+        "1": {
+          "id": "U1.1",
+          "ref": "U1",
+          "pin": "1",
+          "c": 43,
+          "r": 16,
+          "net": "DI1_N"
+        },
+        "2": {
+          "id": "U1.2",
+          "ref": "U1",
+          "pin": "2",
+          "c": 43,
+          "r": 17,
+          "net": "DI2_N"
+        },
+        "3": {
+          "id": "U1.3",
+          "ref": "U1",
+          "pin": "3",
+          "c": 43,
+          "r": 18,
+          "net": "DI3_N"
+        },
+        "4": {
+          "id": "U1.4",
+          "ref": "U1",
+          "pin": "4",
+          "c": 43,
+          "r": 19,
+          "net": "DI4_N"
+        },
+        "5": {
+          "id": "U1.5",
+          "ref": "U1",
+          "pin": "5",
+          "c": 43,
+          "r": 20,
+          "net": "DI5_N"
+        },
+        "6": {
+          "id": "U1.6",
+          "ref": "U1",
+          "pin": "6",
+          "c": 43,
+          "r": 21,
+          "net": "DI6_N"
+        },
+        "7": {
+          "id": "U1.7",
+          "ref": "U1",
+          "pin": "7",
+          "c": 43,
+          "r": 22,
+          "net": "DI7_N"
+        },
+        "8": {
+          "id": "U1.8",
+          "ref": "U1",
+          "pin": "8",
+          "c": 43,
+          "r": 23,
+          "net": "DI8_N"
+        },
+        "9": {
+          "id": "U1.9",
+          "ref": "U1",
+          "pin": "9",
+          "c": 43,
+          "r": 24,
+          "net": "3V3"
+        },
+        "10": {
+          "id": "U1.10",
+          "ref": "U1",
+          "pin": "10",
+          "c": 43,
+          "r": 25,
+          "net": "GND"
+        },
+        "11": {
+          "id": "U1.11",
+          "ref": "U1",
+          "pin": "11",
+          "c": 43,
+          "r": 26,
+          "net": null
+        },
+        "12": {
+          "id": "U1.12",
+          "ref": "U1",
+          "pin": "12",
+          "c": 43,
+          "r": 27,
+          "net": "SCL"
+        },
+        "13": {
+          "id": "U1.13",
+          "ref": "U1",
+          "pin": "13",
+          "c": 43,
+          "r": 28,
+          "net": "SDA"
+        },
+        "14": {
+          "id": "U1.14",
+          "ref": "U1",
+          "pin": "14",
+          "c": 43,
+          "r": 29,
+          "net": null
+        },
+        "15": {
+          "id": "U1.15",
+          "ref": "U1",
+          "pin": "15",
+          "c": 46,
+          "r": 29,
+          "net": "3V3"
+        },
+        "16": {
+          "id": "U1.16",
+          "ref": "U1",
+          "pin": "16",
+          "c": 46,
+          "r": 28,
+          "net": "GND"
+        },
+        "17": {
+          "id": "U1.17",
+          "ref": "U1",
+          "pin": "17",
+          "c": 46,
+          "r": 27,
+          "net": "GND"
+        },
+        "18": {
+          "id": "U1.18",
+          "ref": "U1",
+          "pin": "18",
+          "c": 46,
+          "r": 26,
+          "net": "RESET_N"
+        },
+        "19": {
+          "id": "U1.19",
+          "ref": "U1",
+          "pin": "19",
+          "c": 46,
+          "r": 25,
+          "net": null
+        },
+        "20": {
+          "id": "U1.20",
+          "ref": "U1",
+          "pin": "20",
+          "c": 46,
+          "r": 24,
+          "net": null
+        },
+        "21": {
+          "id": "U1.21",
+          "ref": "U1",
+          "pin": "21",
+          "c": 46,
+          "r": 23,
+          "net": "DO1_CTRL"
+        },
+        "22": {
+          "id": "U1.22",
+          "ref": "U1",
+          "pin": "22",
+          "c": 46,
+          "r": 22,
+          "net": "DO2_CTRL"
+        },
+        "23": {
+          "id": "U1.23",
+          "ref": "U1",
+          "pin": "23",
+          "c": 46,
+          "r": 21,
+          "net": "DO3_CTRL"
+        },
+        "24": {
+          "id": "U1.24",
+          "ref": "U1",
+          "pin": "24",
+          "c": 46,
+          "r": 20,
+          "net": "DO4_CTRL"
+        },
+        "25": {
+          "id": "U1.25",
+          "ref": "U1",
+          "pin": "25",
+          "c": 46,
+          "r": 19,
+          "net": "DO5_CTRL"
+        },
+        "26": {
+          "id": "U1.26",
+          "ref": "U1",
+          "pin": "26",
+          "c": 46,
+          "r": 18,
+          "net": "DO6_CTRL"
+        },
+        "27": {
+          "id": "U1.27",
+          "ref": "U1",
+          "pin": "27",
+          "c": 46,
+          "r": 17,
+          "net": "DO7_CTRL"
+        },
+        "28": {
+          "id": "U1.28",
+          "ref": "U1",
+          "pin": "28",
+          "c": 46,
+          "r": 16,
+          "net": "DO8_CTRL"
+        }
+      },
+      "info": "Kerbe nach R01; Adresse 0x21. Entspricht IC2 im bisherigen Gesamtplan."
+    },
+    "U2": {
+      "ref": "U2",
+      "type": "LTV-847",
+      "pins": {
+        "1": {
+          "id": "U2.1",
+          "ref": "U2",
+          "pin": "1",
+          "c": 43,
+          "r": 3,
+          "net": "DI1_LED"
+        },
+        "2": {
+          "id": "U2.2",
+          "ref": "U2",
+          "pin": "2",
+          "c": 43,
+          "r": 4,
+          "net": "GND"
+        },
+        "3": {
+          "id": "U2.3",
+          "ref": "U2",
+          "pin": "3",
+          "c": 43,
+          "r": 5,
+          "net": "DI2_LED"
+        },
+        "4": {
+          "id": "U2.4",
+          "ref": "U2",
+          "pin": "4",
+          "c": 43,
+          "r": 6,
+          "net": "GND"
+        },
+        "5": {
+          "id": "U2.5",
+          "ref": "U2",
+          "pin": "5",
+          "c": 43,
+          "r": 7,
+          "net": "DI3_LED"
+        },
+        "6": {
+          "id": "U2.6",
+          "ref": "U2",
+          "pin": "6",
+          "c": 43,
+          "r": 8,
+          "net": "GND"
+        },
+        "7": {
+          "id": "U2.7",
+          "ref": "U2",
+          "pin": "7",
+          "c": 43,
+          "r": 9,
+          "net": "DI4_LED"
+        },
+        "8": {
+          "id": "U2.8",
+          "ref": "U2",
+          "pin": "8",
+          "c": 43,
+          "r": 10,
+          "net": "GND"
+        },
+        "9": {
+          "id": "U2.9",
+          "ref": "U2",
+          "pin": "9",
+          "c": 46,
+          "r": 10,
+          "net": "GND"
+        },
+        "10": {
+          "id": "U2.10",
+          "ref": "U2",
+          "pin": "10",
+          "c": 46,
+          "r": 9,
+          "net": "DI4_N"
+        },
+        "11": {
+          "id": "U2.11",
+          "ref": "U2",
+          "pin": "11",
+          "c": 46,
+          "r": 8,
+          "net": "GND"
+        },
+        "12": {
+          "id": "U2.12",
+          "ref": "U2",
+          "pin": "12",
+          "c": 46,
+          "r": 7,
+          "net": "DI3_N"
+        },
+        "13": {
+          "id": "U2.13",
+          "ref": "U2",
+          "pin": "13",
+          "c": 46,
+          "r": 6,
+          "net": "GND"
+        },
+        "14": {
+          "id": "U2.14",
+          "ref": "U2",
+          "pin": "14",
+          "c": 46,
+          "r": 5,
+          "net": "DI2_N"
+        },
+        "15": {
+          "id": "U2.15",
+          "ref": "U2",
+          "pin": "15",
+          "c": 46,
+          "r": 4,
+          "net": "GND"
+        },
+        "16": {
+          "id": "U2.16",
+          "ref": "U2",
+          "pin": "16",
+          "c": 46,
+          "r": 3,
+          "net": "DI1_N"
+        }
+      },
+      "info": "Kerbe nach R01; vier Optokoppler je Gehäuse."
+    },
+    "U3": {
+      "ref": "U3",
+      "type": "LTV-847",
+      "pins": {
+        "1": {
+          "id": "U3.1",
+          "ref": "U3",
+          "pin": "1",
+          "c": 50,
+          "r": 3,
+          "net": "DI5_LED"
+        },
+        "2": {
+          "id": "U3.2",
+          "ref": "U3",
+          "pin": "2",
+          "c": 50,
+          "r": 4,
+          "net": "GND"
+        },
+        "3": {
+          "id": "U3.3",
+          "ref": "U3",
+          "pin": "3",
+          "c": 50,
+          "r": 5,
+          "net": "DI6_LED"
+        },
+        "4": {
+          "id": "U3.4",
+          "ref": "U3",
+          "pin": "4",
+          "c": 50,
+          "r": 6,
+          "net": "GND"
+        },
+        "5": {
+          "id": "U3.5",
+          "ref": "U3",
+          "pin": "5",
+          "c": 50,
+          "r": 7,
+          "net": "DI7_LED"
+        },
+        "6": {
+          "id": "U3.6",
+          "ref": "U3",
+          "pin": "6",
+          "c": 50,
+          "r": 8,
+          "net": "GND"
+        },
+        "7": {
+          "id": "U3.7",
+          "ref": "U3",
+          "pin": "7",
+          "c": 50,
+          "r": 9,
+          "net": "DI8_LED"
+        },
+        "8": {
+          "id": "U3.8",
+          "ref": "U3",
+          "pin": "8",
+          "c": 50,
+          "r": 10,
+          "net": "GND"
+        },
+        "9": {
+          "id": "U3.9",
+          "ref": "U3",
+          "pin": "9",
+          "c": 53,
+          "r": 10,
+          "net": "GND"
+        },
+        "10": {
+          "id": "U3.10",
+          "ref": "U3",
+          "pin": "10",
+          "c": 53,
+          "r": 9,
+          "net": "DI8_N"
+        },
+        "11": {
+          "id": "U3.11",
+          "ref": "U3",
+          "pin": "11",
+          "c": 53,
+          "r": 8,
+          "net": "GND"
+        },
+        "12": {
+          "id": "U3.12",
+          "ref": "U3",
+          "pin": "12",
+          "c": 53,
+          "r": 7,
+          "net": "DI7_N"
+        },
+        "13": {
+          "id": "U3.13",
+          "ref": "U3",
+          "pin": "13",
+          "c": 53,
+          "r": 6,
+          "net": "GND"
+        },
+        "14": {
+          "id": "U3.14",
+          "ref": "U3",
+          "pin": "14",
+          "c": 53,
+          "r": 5,
+          "net": "DI6_N"
+        },
+        "15": {
+          "id": "U3.15",
+          "ref": "U3",
+          "pin": "15",
+          "c": 53,
+          "r": 4,
+          "net": "GND"
+        },
+        "16": {
+          "id": "U3.16",
+          "ref": "U3",
+          "pin": "16",
+          "c": 53,
+          "r": 3,
+          "net": "DI5_N"
+        }
+      },
+      "info": "Kerbe nach R01; vier Optokoppler je Gehäuse."
+    },
+    "U4": {
+      "ref": "U4",
+      "type": "ULN2803A ST",
+      "pins": {
+        "1": {
+          "id": "U4.1",
+          "ref": "U4",
+          "pin": "1",
+          "c": 51,
+          "r": 19,
+          "net": "DO1_CTRL"
+        },
+        "2": {
+          "id": "U4.2",
+          "ref": "U4",
+          "pin": "2",
+          "c": 51,
+          "r": 20,
+          "net": "DO2_CTRL"
+        },
+        "3": {
+          "id": "U4.3",
+          "ref": "U4",
+          "pin": "3",
+          "c": 51,
+          "r": 21,
+          "net": "DO3_CTRL"
+        },
+        "4": {
+          "id": "U4.4",
+          "ref": "U4",
+          "pin": "4",
+          "c": 51,
+          "r": 22,
+          "net": "DO4_CTRL"
+        },
+        "5": {
+          "id": "U4.5",
+          "ref": "U4",
+          "pin": "5",
+          "c": 51,
+          "r": 23,
+          "net": "DO5_CTRL"
+        },
+        "6": {
+          "id": "U4.6",
+          "ref": "U4",
+          "pin": "6",
+          "c": 51,
+          "r": 24,
+          "net": "DO6_CTRL"
+        },
+        "7": {
+          "id": "U4.7",
+          "ref": "U4",
+          "pin": "7",
+          "c": 51,
+          "r": 25,
+          "net": "DO7_CTRL"
+        },
+        "8": {
+          "id": "U4.8",
+          "ref": "U4",
+          "pin": "8",
+          "c": 51,
+          "r": 26,
+          "net": "DO8_CTRL"
+        },
+        "9": {
+          "id": "U4.9",
+          "ref": "U4",
+          "pin": "9",
+          "c": 51,
+          "r": 27,
+          "net": "GND"
+        },
+        "10": {
+          "id": "U4.10",
+          "ref": "U4",
+          "pin": "10",
+          "c": 54,
+          "r": 27,
+          "net": "24V"
+        },
+        "11": {
+          "id": "U4.11",
+          "ref": "U4",
+          "pin": "11",
+          "c": 54,
+          "r": 26,
+          "net": "DO8_SINK"
+        },
+        "12": {
+          "id": "U4.12",
+          "ref": "U4",
+          "pin": "12",
+          "c": 54,
+          "r": 25,
+          "net": "DO7_SINK"
+        },
+        "13": {
+          "id": "U4.13",
+          "ref": "U4",
+          "pin": "13",
+          "c": 54,
+          "r": 24,
+          "net": "DO6_SINK"
+        },
+        "14": {
+          "id": "U4.14",
+          "ref": "U4",
+          "pin": "14",
+          "c": 54,
+          "r": 23,
+          "net": "DO5_SINK"
+        },
+        "15": {
+          "id": "U4.15",
+          "ref": "U4",
+          "pin": "15",
+          "c": 54,
+          "r": 22,
+          "net": "DO4_SINK"
+        },
+        "16": {
+          "id": "U4.16",
+          "ref": "U4",
+          "pin": "16",
+          "c": 54,
+          "r": 21,
+          "net": "DO3_SINK"
+        },
+        "17": {
+          "id": "U4.17",
+          "ref": "U4",
+          "pin": "17",
+          "c": 54,
+          "r": 20,
+          "net": "DO2_SINK"
+        },
+        "18": {
+          "id": "U4.18",
+          "ref": "U4",
+          "pin": "18",
+          "c": 54,
+          "r": 19,
+          "net": "DO1_SINK"
+        }
+      },
+      "info": "Kerbe nach R01. Pin10 COM an +24 V; Pin9 an GND."
+    },
+    "SW1": {
+      "ref": "SW1",
+      "type": "8x SPST DIP16, VooGenzek",
+      "pins": {
+        "1": {
+          "id": "SW1.1",
+          "ref": "SW1",
+          "pin": "1",
+          "c": 3,
+          "r": 3,
+          "net": "24V"
+        },
+        "16": {
+          "id": "SW1.16",
+          "ref": "SW1",
+          "pin": "16",
+          "c": 3,
+          "r": 6,
+          "net": "DI1"
+        },
+        "2": {
+          "id": "SW1.2",
+          "ref": "SW1",
+          "pin": "2",
+          "c": 4,
+          "r": 3,
+          "net": "24V"
+        },
+        "15": {
+          "id": "SW1.15",
+          "ref": "SW1",
+          "pin": "15",
+          "c": 4,
+          "r": 6,
+          "net": "DI2"
+        },
+        "3": {
+          "id": "SW1.3",
+          "ref": "SW1",
+          "pin": "3",
+          "c": 5,
+          "r": 3,
+          "net": "24V"
+        },
+        "14": {
+          "id": "SW1.14",
+          "ref": "SW1",
+          "pin": "14",
+          "c": 5,
+          "r": 6,
+          "net": "DI3"
+        },
+        "4": {
+          "id": "SW1.4",
+          "ref": "SW1",
+          "pin": "4",
+          "c": 6,
+          "r": 3,
+          "net": "24V"
+        },
+        "13": {
+          "id": "SW1.13",
+          "ref": "SW1",
+          "pin": "13",
+          "c": 6,
+          "r": 6,
+          "net": "DI4"
+        },
+        "5": {
+          "id": "SW1.5",
+          "ref": "SW1",
+          "pin": "5",
+          "c": 7,
+          "r": 3,
+          "net": "24V"
+        },
+        "12": {
+          "id": "SW1.12",
+          "ref": "SW1",
+          "pin": "12",
+          "c": 7,
+          "r": 6,
+          "net": "DI5"
+        },
+        "6": {
+          "id": "SW1.6",
+          "ref": "SW1",
+          "pin": "6",
+          "c": 8,
+          "r": 3,
+          "net": "24V"
+        },
+        "11": {
+          "id": "SW1.11",
+          "ref": "SW1",
+          "pin": "11",
+          "c": 8,
+          "r": 6,
+          "net": "DI6"
+        },
+        "7": {
+          "id": "SW1.7",
+          "ref": "SW1",
+          "pin": "7",
+          "c": 9,
+          "r": 3,
+          "net": "24V"
+        },
+        "10": {
+          "id": "SW1.10",
+          "ref": "SW1",
+          "pin": "10",
+          "c": 9,
+          "r": 6,
+          "net": "DI7"
+        },
+        "8": {
+          "id": "SW1.8",
+          "ref": "SW1",
+          "pin": "8",
+          "c": 10,
+          "r": 3,
+          "net": "24V"
+        },
+        "9": {
+          "id": "SW1.9",
+          "ref": "SW1",
+          "pin": "9",
+          "c": 10,
+          "r": 6,
+          "net": "DI8"
+        }
+      },
+      "info": "Schalter 1 links; Paare 1-16, 2-15 ... 8-9. Pinzahlen hier eigene Planzählung, vor Einbau durchmessen."
+    },
+    "R1": {
+      "ref": "R1",
+      "type": "1,2 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R1.1",
+          "ref": "R1",
+          "pin": "1",
+          "c": 3,
+          "r": 8,
+          "net": "DI1"
+        },
+        "2": {
+          "id": "R1.2",
+          "ref": "R1",
+          "pin": "2",
+          "c": 3,
+          "r": 15,
+          "net": "DI1_PREZ"
+        }
+      },
+      "info": "Axial, Körper <=12 mm; Anschlussabstand 17,78 mm."
+    },
+    "Z1": {
+      "ref": "Z1",
+      "type": "1N4736A 6V8 / 1 W DO-41",
+      "pins": {
+        "K": {
+          "id": "Z1.K",
+          "ref": "Z1",
+          "pin": "K",
+          "c": 3,
+          "r": 17,
+          "net": "DI1_PREZ"
+        },
+        "A": {
+          "id": "Z1.A",
+          "ref": "Z1",
+          "pin": "A",
+          "c": 3,
+          "r": 20,
+          "net": "DI1_Y_A"
+        }
+      },
+      "info": "Ring/Kathode zeigt zu R01."
+    },
+    "LY1": {
+      "ref": "LY1",
+      "type": "LED 3 mm gelb",
+      "pins": {
+        "A": {
+          "id": "LY1.A",
+          "ref": "LY1",
+          "pin": "A",
+          "c": 3,
+          "r": 22,
+          "net": "DI1_Y_A"
+        },
+        "K": {
+          "id": "LY1.K",
+          "ref": "LY1",
+          "pin": "K",
+          "c": 3,
+          "r": 23,
+          "net": "DI1_LED"
+        }
+      },
+      "info": "Langes Bein Anode oben; kurzes Bein/Kathode unten."
+    },
+    "D1": {
+      "ref": "D1",
+      "type": "1N4148",
+      "pins": {
+        "K": {
+          "id": "D1.K",
+          "ref": "D1",
+          "pin": "K",
+          "c": 5,
+          "r": 21,
+          "net": "DI1_Y_A"
+        },
+        "A": {
+          "id": "D1.A",
+          "ref": "D1",
+          "pin": "A",
+          "c": 5,
+          "r": 24,
+          "net": "GND"
+        }
+      },
+      "info": "Ring/Kathode oben; antiparallel zur gelben LED plus Opto-LED."
+    },
+    "R9": {
+      "ref": "R9",
+      "type": "4,7 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R9.1",
+          "ref": "R9",
+          "pin": "1",
+          "c": 3,
+          "r": 27,
+          "net": "24V"
+        },
+        "2": {
+          "id": "R9.2",
+          "ref": "R9",
+          "pin": "2",
+          "c": 3,
+          "r": 33,
+          "net": "DO1_R"
+        }
+      },
+      "info": "Axial, 11-mm-Koerper; Anschlussabstand 15,24 mm."
+    },
+    "LR1": {
+      "ref": "LR1",
+      "type": "LED 3 mm rot",
+      "pins": {
+        "A": {
+          "id": "LR1.A",
+          "ref": "LR1",
+          "pin": "A",
+          "c": 3,
+          "r": 34,
+          "net": "DO1_R"
+        },
+        "K": {
+          "id": "LR1.K",
+          "ref": "LR1",
+          "pin": "K",
+          "c": 3,
+          "r": 35,
+          "net": "DO1_SINK"
+        }
+      },
+      "info": "Rote LED als Testlast; Kathode zum ULN-Ausgang."
+    },
+    "R2": {
+      "ref": "R2",
+      "type": "1,2 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R2.1",
+          "ref": "R2",
+          "pin": "1",
+          "c": 8,
+          "r": 8,
+          "net": "DI2"
+        },
+        "2": {
+          "id": "R2.2",
+          "ref": "R2",
+          "pin": "2",
+          "c": 8,
+          "r": 15,
+          "net": "DI2_PREZ"
+        }
+      },
+      "info": "Axial, Körper <=12 mm; Anschlussabstand 17,78 mm."
+    },
+    "Z2": {
+      "ref": "Z2",
+      "type": "1N4736A 6V8 / 1 W DO-41",
+      "pins": {
+        "K": {
+          "id": "Z2.K",
+          "ref": "Z2",
+          "pin": "K",
+          "c": 8,
+          "r": 17,
+          "net": "DI2_PREZ"
+        },
+        "A": {
+          "id": "Z2.A",
+          "ref": "Z2",
+          "pin": "A",
+          "c": 8,
+          "r": 20,
+          "net": "DI2_Y_A"
+        }
+      },
+      "info": "Ring/Kathode zeigt zu R01."
+    },
+    "LY2": {
+      "ref": "LY2",
+      "type": "LED 3 mm gelb",
+      "pins": {
+        "A": {
+          "id": "LY2.A",
+          "ref": "LY2",
+          "pin": "A",
+          "c": 8,
+          "r": 22,
+          "net": "DI2_Y_A"
+        },
+        "K": {
+          "id": "LY2.K",
+          "ref": "LY2",
+          "pin": "K",
+          "c": 8,
+          "r": 23,
+          "net": "DI2_LED"
+        }
+      },
+      "info": "Langes Bein Anode oben; kurzes Bein/Kathode unten."
+    },
+    "D2": {
+      "ref": "D2",
+      "type": "1N4148",
+      "pins": {
+        "K": {
+          "id": "D2.K",
+          "ref": "D2",
+          "pin": "K",
+          "c": 10,
+          "r": 21,
+          "net": "DI2_Y_A"
+        },
+        "A": {
+          "id": "D2.A",
+          "ref": "D2",
+          "pin": "A",
+          "c": 10,
+          "r": 24,
+          "net": "GND"
+        }
+      },
+      "info": "Ring/Kathode oben; antiparallel zur gelben LED plus Opto-LED."
+    },
+    "R10": {
+      "ref": "R10",
+      "type": "4,7 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R10.1",
+          "ref": "R10",
+          "pin": "1",
+          "c": 8,
+          "r": 27,
+          "net": "24V"
+        },
+        "2": {
+          "id": "R10.2",
+          "ref": "R10",
+          "pin": "2",
+          "c": 8,
+          "r": 33,
+          "net": "DO2_R"
+        }
+      },
+      "info": "Axial, 11-mm-Koerper; Anschlussabstand 15,24 mm."
+    },
+    "LR2": {
+      "ref": "LR2",
+      "type": "LED 3 mm rot",
+      "pins": {
+        "A": {
+          "id": "LR2.A",
+          "ref": "LR2",
+          "pin": "A",
+          "c": 8,
+          "r": 34,
+          "net": "DO2_R"
+        },
+        "K": {
+          "id": "LR2.K",
+          "ref": "LR2",
+          "pin": "K",
+          "c": 8,
+          "r": 35,
+          "net": "DO2_SINK"
+        }
+      },
+      "info": "Rote LED als Testlast; Kathode zum ULN-Ausgang."
+    },
+    "R3": {
+      "ref": "R3",
+      "type": "1,2 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R3.1",
+          "ref": "R3",
+          "pin": "1",
+          "c": 13,
+          "r": 8,
+          "net": "DI3"
+        },
+        "2": {
+          "id": "R3.2",
+          "ref": "R3",
+          "pin": "2",
+          "c": 13,
+          "r": 15,
+          "net": "DI3_PREZ"
+        }
+      },
+      "info": "Axial, Körper <=12 mm; Anschlussabstand 17,78 mm."
+    },
+    "Z3": {
+      "ref": "Z3",
+      "type": "1N4736A 6V8 / 1 W DO-41",
+      "pins": {
+        "K": {
+          "id": "Z3.K",
+          "ref": "Z3",
+          "pin": "K",
+          "c": 13,
+          "r": 17,
+          "net": "DI3_PREZ"
+        },
+        "A": {
+          "id": "Z3.A",
+          "ref": "Z3",
+          "pin": "A",
+          "c": 13,
+          "r": 20,
+          "net": "DI3_Y_A"
+        }
+      },
+      "info": "Ring/Kathode zeigt zu R01."
+    },
+    "LY3": {
+      "ref": "LY3",
+      "type": "LED 3 mm gelb",
+      "pins": {
+        "A": {
+          "id": "LY3.A",
+          "ref": "LY3",
+          "pin": "A",
+          "c": 13,
+          "r": 22,
+          "net": "DI3_Y_A"
+        },
+        "K": {
+          "id": "LY3.K",
+          "ref": "LY3",
+          "pin": "K",
+          "c": 13,
+          "r": 23,
+          "net": "DI3_LED"
+        }
+      },
+      "info": "Langes Bein Anode oben; kurzes Bein/Kathode unten."
+    },
+    "D3": {
+      "ref": "D3",
+      "type": "1N4148",
+      "pins": {
+        "K": {
+          "id": "D3.K",
+          "ref": "D3",
+          "pin": "K",
+          "c": 15,
+          "r": 21,
+          "net": "DI3_Y_A"
+        },
+        "A": {
+          "id": "D3.A",
+          "ref": "D3",
+          "pin": "A",
+          "c": 15,
+          "r": 24,
+          "net": "GND"
+        }
+      },
+      "info": "Ring/Kathode oben; antiparallel zur gelben LED plus Opto-LED."
+    },
+    "R11": {
+      "ref": "R11",
+      "type": "4,7 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R11.1",
+          "ref": "R11",
+          "pin": "1",
+          "c": 13,
+          "r": 27,
+          "net": "24V"
+        },
+        "2": {
+          "id": "R11.2",
+          "ref": "R11",
+          "pin": "2",
+          "c": 13,
+          "r": 33,
+          "net": "DO3_R"
+        }
+      },
+      "info": "Axial, 11-mm-Koerper; Anschlussabstand 15,24 mm."
+    },
+    "LR3": {
+      "ref": "LR3",
+      "type": "LED 3 mm rot",
+      "pins": {
+        "A": {
+          "id": "LR3.A",
+          "ref": "LR3",
+          "pin": "A",
+          "c": 13,
+          "r": 34,
+          "net": "DO3_R"
+        },
+        "K": {
+          "id": "LR3.K",
+          "ref": "LR3",
+          "pin": "K",
+          "c": 13,
+          "r": 35,
+          "net": "DO3_SINK"
+        }
+      },
+      "info": "Rote LED als Testlast; Kathode zum ULN-Ausgang."
+    },
+    "R4": {
+      "ref": "R4",
+      "type": "1,2 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R4.1",
+          "ref": "R4",
+          "pin": "1",
+          "c": 18,
+          "r": 8,
+          "net": "DI4"
+        },
+        "2": {
+          "id": "R4.2",
+          "ref": "R4",
+          "pin": "2",
+          "c": 18,
+          "r": 15,
+          "net": "DI4_PREZ"
+        }
+      },
+      "info": "Axial, Körper <=12 mm; Anschlussabstand 17,78 mm."
+    },
+    "Z4": {
+      "ref": "Z4",
+      "type": "1N4736A 6V8 / 1 W DO-41",
+      "pins": {
+        "K": {
+          "id": "Z4.K",
+          "ref": "Z4",
+          "pin": "K",
+          "c": 18,
+          "r": 17,
+          "net": "DI4_PREZ"
+        },
+        "A": {
+          "id": "Z4.A",
+          "ref": "Z4",
+          "pin": "A",
+          "c": 18,
+          "r": 20,
+          "net": "DI4_Y_A"
+        }
+      },
+      "info": "Ring/Kathode zeigt zu R01."
+    },
+    "LY4": {
+      "ref": "LY4",
+      "type": "LED 3 mm gelb",
+      "pins": {
+        "A": {
+          "id": "LY4.A",
+          "ref": "LY4",
+          "pin": "A",
+          "c": 18,
+          "r": 22,
+          "net": "DI4_Y_A"
+        },
+        "K": {
+          "id": "LY4.K",
+          "ref": "LY4",
+          "pin": "K",
+          "c": 18,
+          "r": 23,
+          "net": "DI4_LED"
+        }
+      },
+      "info": "Langes Bein Anode oben; kurzes Bein/Kathode unten."
+    },
+    "D4": {
+      "ref": "D4",
+      "type": "1N4148",
+      "pins": {
+        "K": {
+          "id": "D4.K",
+          "ref": "D4",
+          "pin": "K",
+          "c": 20,
+          "r": 21,
+          "net": "DI4_Y_A"
+        },
+        "A": {
+          "id": "D4.A",
+          "ref": "D4",
+          "pin": "A",
+          "c": 20,
+          "r": 24,
+          "net": "GND"
+        }
+      },
+      "info": "Ring/Kathode oben; antiparallel zur gelben LED plus Opto-LED."
+    },
+    "R12": {
+      "ref": "R12",
+      "type": "4,7 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R12.1",
+          "ref": "R12",
+          "pin": "1",
+          "c": 18,
+          "r": 27,
+          "net": "24V"
+        },
+        "2": {
+          "id": "R12.2",
+          "ref": "R12",
+          "pin": "2",
+          "c": 18,
+          "r": 33,
+          "net": "DO4_R"
+        }
+      },
+      "info": "Axial, 11-mm-Koerper; Anschlussabstand 15,24 mm."
+    },
+    "LR4": {
+      "ref": "LR4",
+      "type": "LED 3 mm rot",
+      "pins": {
+        "A": {
+          "id": "LR4.A",
+          "ref": "LR4",
+          "pin": "A",
+          "c": 18,
+          "r": 34,
+          "net": "DO4_R"
+        },
+        "K": {
+          "id": "LR4.K",
+          "ref": "LR4",
+          "pin": "K",
+          "c": 18,
+          "r": 35,
+          "net": "DO4_SINK"
+        }
+      },
+      "info": "Rote LED als Testlast; Kathode zum ULN-Ausgang."
+    },
+    "R5": {
+      "ref": "R5",
+      "type": "1,2 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R5.1",
+          "ref": "R5",
+          "pin": "1",
+          "c": 23,
+          "r": 8,
+          "net": "DI5"
+        },
+        "2": {
+          "id": "R5.2",
+          "ref": "R5",
+          "pin": "2",
+          "c": 23,
+          "r": 15,
+          "net": "DI5_PREZ"
+        }
+      },
+      "info": "Axial, Körper <=12 mm; Anschlussabstand 17,78 mm."
+    },
+    "Z5": {
+      "ref": "Z5",
+      "type": "1N4736A 6V8 / 1 W DO-41",
+      "pins": {
+        "K": {
+          "id": "Z5.K",
+          "ref": "Z5",
+          "pin": "K",
+          "c": 23,
+          "r": 17,
+          "net": "DI5_PREZ"
+        },
+        "A": {
+          "id": "Z5.A",
+          "ref": "Z5",
+          "pin": "A",
+          "c": 23,
+          "r": 20,
+          "net": "DI5_Y_A"
+        }
+      },
+      "info": "Ring/Kathode zeigt zu R01."
+    },
+    "LY5": {
+      "ref": "LY5",
+      "type": "LED 3 mm gelb",
+      "pins": {
+        "A": {
+          "id": "LY5.A",
+          "ref": "LY5",
+          "pin": "A",
+          "c": 23,
+          "r": 22,
+          "net": "DI5_Y_A"
+        },
+        "K": {
+          "id": "LY5.K",
+          "ref": "LY5",
+          "pin": "K",
+          "c": 23,
+          "r": 23,
+          "net": "DI5_LED"
+        }
+      },
+      "info": "Langes Bein Anode oben; kurzes Bein/Kathode unten."
+    },
+    "D5": {
+      "ref": "D5",
+      "type": "1N4148",
+      "pins": {
+        "K": {
+          "id": "D5.K",
+          "ref": "D5",
+          "pin": "K",
+          "c": 25,
+          "r": 21,
+          "net": "DI5_Y_A"
+        },
+        "A": {
+          "id": "D5.A",
+          "ref": "D5",
+          "pin": "A",
+          "c": 25,
+          "r": 24,
+          "net": "GND"
+        }
+      },
+      "info": "Ring/Kathode oben; antiparallel zur gelben LED plus Opto-LED."
+    },
+    "R13": {
+      "ref": "R13",
+      "type": "4,7 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R13.1",
+          "ref": "R13",
+          "pin": "1",
+          "c": 23,
+          "r": 27,
+          "net": "24V"
+        },
+        "2": {
+          "id": "R13.2",
+          "ref": "R13",
+          "pin": "2",
+          "c": 23,
+          "r": 33,
+          "net": "DO5_R"
+        }
+      },
+      "info": "Axial, 11-mm-Koerper; Anschlussabstand 15,24 mm."
+    },
+    "LR5": {
+      "ref": "LR5",
+      "type": "LED 3 mm rot",
+      "pins": {
+        "A": {
+          "id": "LR5.A",
+          "ref": "LR5",
+          "pin": "A",
+          "c": 23,
+          "r": 34,
+          "net": "DO5_R"
+        },
+        "K": {
+          "id": "LR5.K",
+          "ref": "LR5",
+          "pin": "K",
+          "c": 23,
+          "r": 35,
+          "net": "DO5_SINK"
+        }
+      },
+      "info": "Rote LED als Testlast; Kathode zum ULN-Ausgang."
+    },
+    "R6": {
+      "ref": "R6",
+      "type": "1,2 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R6.1",
+          "ref": "R6",
+          "pin": "1",
+          "c": 28,
+          "r": 8,
+          "net": "DI6"
+        },
+        "2": {
+          "id": "R6.2",
+          "ref": "R6",
+          "pin": "2",
+          "c": 28,
+          "r": 15,
+          "net": "DI6_PREZ"
+        }
+      },
+      "info": "Axial, Körper <=12 mm; Anschlussabstand 17,78 mm."
+    },
+    "Z6": {
+      "ref": "Z6",
+      "type": "1N4736A 6V8 / 1 W DO-41",
+      "pins": {
+        "K": {
+          "id": "Z6.K",
+          "ref": "Z6",
+          "pin": "K",
+          "c": 28,
+          "r": 17,
+          "net": "DI6_PREZ"
+        },
+        "A": {
+          "id": "Z6.A",
+          "ref": "Z6",
+          "pin": "A",
+          "c": 28,
+          "r": 20,
+          "net": "DI6_Y_A"
+        }
+      },
+      "info": "Ring/Kathode zeigt zu R01."
+    },
+    "LY6": {
+      "ref": "LY6",
+      "type": "LED 3 mm gelb",
+      "pins": {
+        "A": {
+          "id": "LY6.A",
+          "ref": "LY6",
+          "pin": "A",
+          "c": 28,
+          "r": 22,
+          "net": "DI6_Y_A"
+        },
+        "K": {
+          "id": "LY6.K",
+          "ref": "LY6",
+          "pin": "K",
+          "c": 28,
+          "r": 23,
+          "net": "DI6_LED"
+        }
+      },
+      "info": "Langes Bein Anode oben; kurzes Bein/Kathode unten."
+    },
+    "D6": {
+      "ref": "D6",
+      "type": "1N4148",
+      "pins": {
+        "K": {
+          "id": "D6.K",
+          "ref": "D6",
+          "pin": "K",
+          "c": 30,
+          "r": 21,
+          "net": "DI6_Y_A"
+        },
+        "A": {
+          "id": "D6.A",
+          "ref": "D6",
+          "pin": "A",
+          "c": 30,
+          "r": 24,
+          "net": "GND"
+        }
+      },
+      "info": "Ring/Kathode oben; antiparallel zur gelben LED plus Opto-LED."
+    },
+    "R14": {
+      "ref": "R14",
+      "type": "4,7 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R14.1",
+          "ref": "R14",
+          "pin": "1",
+          "c": 28,
+          "r": 27,
+          "net": "24V"
+        },
+        "2": {
+          "id": "R14.2",
+          "ref": "R14",
+          "pin": "2",
+          "c": 28,
+          "r": 33,
+          "net": "DO6_R"
+        }
+      },
+      "info": "Axial, 11-mm-Koerper; Anschlussabstand 15,24 mm."
+    },
+    "LR6": {
+      "ref": "LR6",
+      "type": "LED 3 mm rot",
+      "pins": {
+        "A": {
+          "id": "LR6.A",
+          "ref": "LR6",
+          "pin": "A",
+          "c": 28,
+          "r": 34,
+          "net": "DO6_R"
+        },
+        "K": {
+          "id": "LR6.K",
+          "ref": "LR6",
+          "pin": "K",
+          "c": 28,
+          "r": 35,
+          "net": "DO6_SINK"
+        }
+      },
+      "info": "Rote LED als Testlast; Kathode zum ULN-Ausgang."
+    },
+    "R7": {
+      "ref": "R7",
+      "type": "1,2 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R7.1",
+          "ref": "R7",
+          "pin": "1",
+          "c": 33,
+          "r": 8,
+          "net": "DI7"
+        },
+        "2": {
+          "id": "R7.2",
+          "ref": "R7",
+          "pin": "2",
+          "c": 33,
+          "r": 15,
+          "net": "DI7_PREZ"
+        }
+      },
+      "info": "Axial, Körper <=12 mm; Anschlussabstand 17,78 mm."
+    },
+    "Z7": {
+      "ref": "Z7",
+      "type": "1N4736A 6V8 / 1 W DO-41",
+      "pins": {
+        "K": {
+          "id": "Z7.K",
+          "ref": "Z7",
+          "pin": "K",
+          "c": 33,
+          "r": 17,
+          "net": "DI7_PREZ"
+        },
+        "A": {
+          "id": "Z7.A",
+          "ref": "Z7",
+          "pin": "A",
+          "c": 33,
+          "r": 20,
+          "net": "DI7_Y_A"
+        }
+      },
+      "info": "Ring/Kathode zeigt zu R01."
+    },
+    "LY7": {
+      "ref": "LY7",
+      "type": "LED 3 mm gelb",
+      "pins": {
+        "A": {
+          "id": "LY7.A",
+          "ref": "LY7",
+          "pin": "A",
+          "c": 33,
+          "r": 22,
+          "net": "DI7_Y_A"
+        },
+        "K": {
+          "id": "LY7.K",
+          "ref": "LY7",
+          "pin": "K",
+          "c": 33,
+          "r": 23,
+          "net": "DI7_LED"
+        }
+      },
+      "info": "Langes Bein Anode oben; kurzes Bein/Kathode unten."
+    },
+    "D7": {
+      "ref": "D7",
+      "type": "1N4148",
+      "pins": {
+        "K": {
+          "id": "D7.K",
+          "ref": "D7",
+          "pin": "K",
+          "c": 35,
+          "r": 21,
+          "net": "DI7_Y_A"
+        },
+        "A": {
+          "id": "D7.A",
+          "ref": "D7",
+          "pin": "A",
+          "c": 35,
+          "r": 24,
+          "net": "GND"
+        }
+      },
+      "info": "Ring/Kathode oben; antiparallel zur gelben LED plus Opto-LED."
+    },
+    "R15": {
+      "ref": "R15",
+      "type": "4,7 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R15.1",
+          "ref": "R15",
+          "pin": "1",
+          "c": 33,
+          "r": 27,
+          "net": "24V"
+        },
+        "2": {
+          "id": "R15.2",
+          "ref": "R15",
+          "pin": "2",
+          "c": 33,
+          "r": 33,
+          "net": "DO7_R"
+        }
+      },
+      "info": "Axial, 11-mm-Koerper; Anschlussabstand 15,24 mm."
+    },
+    "LR7": {
+      "ref": "LR7",
+      "type": "LED 3 mm rot",
+      "pins": {
+        "A": {
+          "id": "LR7.A",
+          "ref": "LR7",
+          "pin": "A",
+          "c": 33,
+          "r": 34,
+          "net": "DO7_R"
+        },
+        "K": {
+          "id": "LR7.K",
+          "ref": "LR7",
+          "pin": "K",
+          "c": 33,
+          "r": 35,
+          "net": "DO7_SINK"
+        }
+      },
+      "info": "Rote LED als Testlast; Kathode zum ULN-Ausgang."
+    },
+    "R8": {
+      "ref": "R8",
+      "type": "1,2 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R8.1",
+          "ref": "R8",
+          "pin": "1",
+          "c": 38,
+          "r": 8,
+          "net": "DI8"
+        },
+        "2": {
+          "id": "R8.2",
+          "ref": "R8",
+          "pin": "2",
+          "c": 38,
+          "r": 15,
+          "net": "DI8_PREZ"
+        }
+      },
+      "info": "Axial, Körper <=12 mm; Anschlussabstand 17,78 mm."
+    },
+    "Z8": {
+      "ref": "Z8",
+      "type": "1N4736A 6V8 / 1 W DO-41",
+      "pins": {
+        "K": {
+          "id": "Z8.K",
+          "ref": "Z8",
+          "pin": "K",
+          "c": 38,
+          "r": 17,
+          "net": "DI8_PREZ"
+        },
+        "A": {
+          "id": "Z8.A",
+          "ref": "Z8",
+          "pin": "A",
+          "c": 38,
+          "r": 20,
+          "net": "DI8_Y_A"
+        }
+      },
+      "info": "Ring/Kathode zeigt zu R01."
+    },
+    "LY8": {
+      "ref": "LY8",
+      "type": "LED 3 mm gelb",
+      "pins": {
+        "A": {
+          "id": "LY8.A",
+          "ref": "LY8",
+          "pin": "A",
+          "c": 38,
+          "r": 22,
+          "net": "DI8_Y_A"
+        },
+        "K": {
+          "id": "LY8.K",
+          "ref": "LY8",
+          "pin": "K",
+          "c": 38,
+          "r": 23,
+          "net": "DI8_LED"
+        }
+      },
+      "info": "Langes Bein Anode oben; kurzes Bein/Kathode unten."
+    },
+    "D8": {
+      "ref": "D8",
+      "type": "1N4148",
+      "pins": {
+        "K": {
+          "id": "D8.K",
+          "ref": "D8",
+          "pin": "K",
+          "c": 40,
+          "r": 21,
+          "net": "DI8_Y_A"
+        },
+        "A": {
+          "id": "D8.A",
+          "ref": "D8",
+          "pin": "A",
+          "c": 40,
+          "r": 24,
+          "net": "GND"
+        }
+      },
+      "info": "Ring/Kathode oben; antiparallel zur gelben LED plus Opto-LED."
+    },
+    "R16": {
+      "ref": "R16",
+      "type": "4,7 kOhm / 1 W",
+      "pins": {
+        "1": {
+          "id": "R16.1",
+          "ref": "R16",
+          "pin": "1",
+          "c": 38,
+          "r": 27,
+          "net": "24V"
+        },
+        "2": {
+          "id": "R16.2",
+          "ref": "R16",
+          "pin": "2",
+          "c": 38,
+          "r": 33,
+          "net": "DO8_R"
+        }
+      },
+      "info": "Axial, 11-mm-Koerper; Anschlussabstand 15,24 mm."
+    },
+    "LR8": {
+      "ref": "LR8",
+      "type": "LED 3 mm rot",
+      "pins": {
+        "A": {
+          "id": "LR8.A",
+          "ref": "LR8",
+          "pin": "A",
+          "c": 38,
+          "r": 34,
+          "net": "DO8_R"
+        },
+        "K": {
+          "id": "LR8.K",
+          "ref": "LR8",
+          "pin": "K",
+          "c": 38,
+          "r": 35,
+          "net": "DO8_SINK"
+        }
+      },
+      "info": "Rote LED als Testlast; Kathode zum ULN-Ausgang."
+    },
+    "RN1": {
+      "ref": "RN1",
+      "type": "SIL 9-8 10K",
+      "pins": {
+        "1": {
+          "id": "RN1.1",
+          "ref": "RN1",
+          "pin": "1",
+          "c": 41,
+          "r": 3,
+          "net": "3V3"
+        },
+        "2": {
+          "id": "RN1.2",
+          "ref": "RN1",
+          "pin": "2",
+          "c": 41,
+          "r": 4,
+          "net": "DI1_N"
+        },
+        "3": {
+          "id": "RN1.3",
+          "ref": "RN1",
+          "pin": "3",
+          "c": 41,
+          "r": 5,
+          "net": "DI2_N"
+        },
+        "4": {
+          "id": "RN1.4",
+          "ref": "RN1",
+          "pin": "4",
+          "c": 41,
+          "r": 6,
+          "net": "DI3_N"
+        },
+        "5": {
+          "id": "RN1.5",
+          "ref": "RN1",
+          "pin": "5",
+          "c": 41,
+          "r": 7,
+          "net": "DI4_N"
+        },
+        "6": {
+          "id": "RN1.6",
+          "ref": "RN1",
+          "pin": "6",
+          "c": 41,
+          "r": 8,
+          "net": "DI5_N"
+        },
+        "7": {
+          "id": "RN1.7",
+          "ref": "RN1",
+          "pin": "7",
+          "c": 41,
+          "r": 9,
+          "net": "DI6_N"
+        },
+        "8": {
+          "id": "RN1.8",
+          "ref": "RN1",
+          "pin": "8",
+          "c": 41,
+          "r": 10,
+          "net": "DI7_N"
+        },
+        "9": {
+          "id": "RN1.9",
+          "ref": "RN1",
+          "pin": "9",
+          "c": 41,
+          "r": 11,
+          "net": "DI8_N"
+        }
+      },
+      "info": "Punkt / gemeinsamer Pin1 nach R01. Acht Eingangs-Pull-ups."
+    },
+    "RN2": {
+      "ref": "RN2",
+      "type": "SIL 9-8 100K",
+      "pins": {
+        "1": {
+          "id": "RN2.1",
+          "ref": "RN2",
+          "pin": "1",
+          "c": 41,
+          "r": 16,
+          "net": "GND"
+        },
+        "2": {
+          "id": "RN2.2",
+          "ref": "RN2",
+          "pin": "2",
+          "c": 41,
+          "r": 17,
+          "net": "DO1_CTRL"
+        },
+        "3": {
+          "id": "RN2.3",
+          "ref": "RN2",
+          "pin": "3",
+          "c": 41,
+          "r": 18,
+          "net": "DO2_CTRL"
+        },
+        "4": {
+          "id": "RN2.4",
+          "ref": "RN2",
+          "pin": "4",
+          "c": 41,
+          "r": 19,
+          "net": "DO3_CTRL"
+        },
+        "5": {
+          "id": "RN2.5",
+          "ref": "RN2",
+          "pin": "5",
+          "c": 41,
+          "r": 20,
+          "net": "DO4_CTRL"
+        },
+        "6": {
+          "id": "RN2.6",
+          "ref": "RN2",
+          "pin": "6",
+          "c": 41,
+          "r": 21,
+          "net": "DO5_CTRL"
+        },
+        "7": {
+          "id": "RN2.7",
+          "ref": "RN2",
+          "pin": "7",
+          "c": 41,
+          "r": 22,
+          "net": "DO6_CTRL"
+        },
+        "8": {
+          "id": "RN2.8",
+          "ref": "RN2",
+          "pin": "8",
+          "c": 41,
+          "r": 23,
+          "net": "DO7_CTRL"
+        },
+        "9": {
+          "id": "RN2.9",
+          "ref": "RN2",
+          "pin": "9",
+          "c": 41,
+          "r": 24,
+          "net": "DO8_CTRL"
+        }
+      },
+      "info": "Punkt / gemeinsamer Pin1 nach R01. Acht Ausgangs-Pull-downs."
+    },
+    "R17": {
+      "ref": "R17",
+      "type": "10 kOhm",
+      "pins": {
+        "1": {
+          "id": "R17.1",
+          "ref": "R17",
+          "pin": "1",
+          "c": 48,
+          "r": 13,
+          "net": "3V3"
+        },
+        "2": {
+          "id": "R17.2",
+          "ref": "R17",
+          "pin": "2",
+          "c": 48,
+          "r": 17,
+          "net": "RESET_N"
+        }
+      },
+      "info": "Reset-Pull-up; 1-W-Koerper stehend montieren, Rueckleiter isolieren; 10,16-mm-Padabstand."
+    },
+    "R18": {
+      "ref": "R18",
+      "type": "4,7 kOhm, optional",
+      "pins": {
+        "1": {
+          "id": "R18.1",
+          "ref": "R18",
+          "pin": "1",
+          "c": 50,
+          "r": 12,
+          "net": "3V3"
+        },
+        "2": {
+          "id": "R18.2",
+          "ref": "R18",
+          "pin": "2",
+          "c": 50,
+          "r": 16,
+          "net": "SDA"
+        }
+      },
+      "info": "I2C-Pull-up, 1-W-Koerper stehend, Rueckleiter isolieren. Einzeltest: bestuecken. Zentrale: vorhandene Pull-ups berücksichtigen."
+    },
+    "R19": {
+      "ref": "R19",
+      "type": "4,7 kOhm, optional",
+      "pins": {
+        "1": {
+          "id": "R19.1",
+          "ref": "R19",
+          "pin": "1",
+          "c": 53,
+          "r": 12,
+          "net": "3V3"
+        },
+        "2": {
+          "id": "R19.2",
+          "ref": "R19",
+          "pin": "2",
+          "c": 53,
+          "r": 16,
+          "net": "SCL"
+        }
+      },
+      "info": "I2C-Pull-up, 1-W-Koerper stehend, Rueckleiter isolieren. Einzeltest: bestuecken. Zentrale: vorhandene Pull-ups berücksichtigen."
+    },
+    "C1": {
+      "ref": "C1",
+      "type": "100 nF / 50 V",
+      "pins": {
+        "1": {
+          "id": "C1.1",
+          "ref": "C1",
+          "pin": "1",
+          "c": 47,
+          "r": 24,
+          "net": "3V3"
+        },
+        "2": {
+          "id": "C1.2",
+          "ref": "C1",
+          "pin": "2",
+          "c": 49,
+          "r": 24,
+          "net": "GND"
+        }
+      },
+      "info": "Keramik RM5,08 nahe U1; ungepolt."
+    },
+    "C2": {
+      "ref": "C2",
+      "type": "10 uF / >=16 V",
+      "pins": {
+        "+": {
+          "id": "C2.+",
+          "ref": "C2",
+          "pin": "+",
+          "c": 51,
+          "r": 30,
+          "net": "3V3"
+        },
+        "-": {
+          "id": "C2.-",
+          "ref": "C2",
+          "pin": "-",
+          "c": 52,
+          "r": 30,
+          "net": "GND"
+        }
+      },
+      "info": "Radial, RM2,5; Minusstreifen zur Spalte C52."
+    },
+    "C3": {
+      "ref": "C3",
+      "type": "100 nF / 50 V",
+      "pins": {
+        "1": {
+          "id": "C3.1",
+          "ref": "C3",
+          "pin": "1",
+          "c": 58,
+          "r": 30,
+          "net": "24V"
+        },
+        "2": {
+          "id": "C3.2",
+          "ref": "C3",
+          "pin": "2",
+          "c": 60,
+          "r": 30,
+          "net": "GND"
+        }
+      },
+      "info": "Keramik RM5,08; ungepolt."
+    },
+    "JIO": {
+      "ref": "JIO",
+      "type": "2x5 Stiftleiste, RM2,54",
+      "pins": {
+        "1": {
+          "id": "JIO.1",
+          "ref": "JIO",
+          "pin": "1",
+          "c": 47,
+          "r": 32,
+          "net": "5V_RESERVE"
+        },
+        "2": {
+          "id": "JIO.2",
+          "ref": "JIO",
+          "pin": "2",
+          "c": 48,
+          "r": 32,
+          "net": "GND"
+        },
+        "3": {
+          "id": "JIO.3",
+          "ref": "JIO",
+          "pin": "3",
+          "c": 47,
+          "r": 33,
+          "net": "SDA"
+        },
+        "4": {
+          "id": "JIO.4",
+          "ref": "JIO",
+          "pin": "4",
+          "c": 48,
+          "r": 33,
+          "net": "GND"
+        },
+        "5": {
+          "id": "JIO.5",
+          "ref": "JIO",
+          "pin": "5",
+          "c": 47,
+          "r": 34,
+          "net": "SCL"
+        },
+        "6": {
+          "id": "JIO.6",
+          "ref": "JIO",
+          "pin": "6",
+          "c": 48,
+          "r": 34,
+          "net": "GND"
+        },
+        "7": {
+          "id": "JIO.7",
+          "ref": "JIO",
+          "pin": "7",
+          "c": 47,
+          "r": 35,
+          "net": "3V3"
+        },
+        "8": {
+          "id": "JIO.8",
+          "ref": "JIO",
+          "pin": "8",
+          "c": 48,
+          "r": 35,
+          "net": "GND"
+        },
+        "9": {
+          "id": "JIO.9",
+          "ref": "JIO",
+          "pin": "9",
+          "c": 47,
+          "r": 36,
+          "net": "24V"
+        },
+        "10": {
+          "id": "JIO.10",
+          "ref": "JIO",
+          "pin": "10",
+          "c": 48,
+          "r": 36,
+          "net": "GND"
+        }
+      },
+      "info": "Oberseitenansicht: ungerade links, gerade rechts; Pin1 = C47R32. 5-V-Reserve auf der Karte unbenutzt."
+    }
+  },
+  "wires": [
+    {
+      "id": "W001",
+      "net": "3V3",
+      "a": {
+        "id": "BUS_3V3_START",
+        "c": 56,
+        "r": 2
+      },
+      "b": {
+        "id": "BUS_3V3_END",
+        "c": 56,
+        "r": 36
+      },
+      "kind": "Busschiene"
+    },
+    {
+      "id": "W002",
+      "net": "3V3",
+      "a": {
+        "id": "BUS_3V3",
+        "c": 56,
+        "r": 3
+      },
+      "b": {
+        "id": "RN1.1",
+        "c": 41,
+        "r": 3
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W003",
+      "net": "3V3",
+      "a": {
+        "id": "BUS_3V3",
+        "c": 56,
+        "r": 12
+      },
+      "b": {
+        "id": "R19.1",
+        "c": 53,
+        "r": 12
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W004",
+      "net": "3V3",
+      "a": {
+        "id": "R19.1",
+        "c": 53,
+        "r": 12
+      },
+      "b": {
+        "id": "R18.1",
+        "c": 50,
+        "r": 12
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W005",
+      "net": "3V3",
+      "a": {
+        "id": "BUS_3V3",
+        "c": 56,
+        "r": 13
+      },
+      "b": {
+        "id": "R17.1",
+        "c": 48,
+        "r": 13
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W006",
+      "net": "3V3",
+      "a": {
+        "id": "BUS_3V3",
+        "c": 56,
+        "r": 24
+      },
+      "b": {
+        "id": "C1.1",
+        "c": 47,
+        "r": 24
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W007",
+      "net": "3V3",
+      "a": {
+        "id": "C1.1",
+        "c": 47,
+        "r": 24
+      },
+      "b": {
+        "id": "U1.9",
+        "c": 43,
+        "r": 24
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W008",
+      "net": "3V3",
+      "a": {
+        "id": "BUS_3V3",
+        "c": 56,
+        "r": 29
+      },
+      "b": {
+        "id": "U1.15",
+        "c": 46,
+        "r": 29
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W009",
+      "net": "3V3",
+      "a": {
+        "id": "BUS_3V3",
+        "c": 56,
+        "r": 30
+      },
+      "b": {
+        "id": "C2.+",
+        "c": 51,
+        "r": 30
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W010",
+      "net": "3V3",
+      "a": {
+        "id": "BUS_3V3",
+        "c": 56,
+        "r": 35
+      },
+      "b": {
+        "id": "JIO.7",
+        "c": 47,
+        "r": 35
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W011",
+      "net": "24V",
+      "a": {
+        "id": "BUS_24V_START",
+        "c": 58,
+        "r": 2
+      },
+      "b": {
+        "id": "BUS_24V_END",
+        "c": 58,
+        "r": 36
+      },
+      "kind": "Busschiene"
+    },
+    {
+      "id": "W012",
+      "net": "24V",
+      "a": {
+        "id": "BUS_24V",
+        "c": 58,
+        "r": 3
+      },
+      "b": {
+        "id": "SW1.8",
+        "c": 10,
+        "r": 3
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W013",
+      "net": "24V",
+      "a": {
+        "id": "SW1.8",
+        "c": 10,
+        "r": 3
+      },
+      "b": {
+        "id": "SW1.7",
+        "c": 9,
+        "r": 3
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W014",
+      "net": "24V",
+      "a": {
+        "id": "SW1.7",
+        "c": 9,
+        "r": 3
+      },
+      "b": {
+        "id": "SW1.6",
+        "c": 8,
+        "r": 3
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W015",
+      "net": "24V",
+      "a": {
+        "id": "SW1.6",
+        "c": 8,
+        "r": 3
+      },
+      "b": {
+        "id": "SW1.5",
+        "c": 7,
+        "r": 3
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W016",
+      "net": "24V",
+      "a": {
+        "id": "SW1.5",
+        "c": 7,
+        "r": 3
+      },
+      "b": {
+        "id": "SW1.4",
+        "c": 6,
+        "r": 3
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W017",
+      "net": "24V",
+      "a": {
+        "id": "SW1.4",
+        "c": 6,
+        "r": 3
+      },
+      "b": {
+        "id": "SW1.3",
+        "c": 5,
+        "r": 3
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W018",
+      "net": "24V",
+      "a": {
+        "id": "SW1.3",
+        "c": 5,
+        "r": 3
+      },
+      "b": {
+        "id": "SW1.2",
+        "c": 4,
+        "r": 3
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W019",
+      "net": "24V",
+      "a": {
+        "id": "SW1.2",
+        "c": 4,
+        "r": 3
+      },
+      "b": {
+        "id": "SW1.1",
+        "c": 3,
+        "r": 3
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W020",
+      "net": "24V",
+      "a": {
+        "id": "BUS_24V",
+        "c": 58,
+        "r": 27
+      },
+      "b": {
+        "id": "U4.10",
+        "c": 54,
+        "r": 27
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W021",
+      "net": "24V",
+      "a": {
+        "id": "U4.10",
+        "c": 54,
+        "r": 27
+      },
+      "b": {
+        "id": "R16.1",
+        "c": 38,
+        "r": 27
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W022",
+      "net": "24V",
+      "a": {
+        "id": "R16.1",
+        "c": 38,
+        "r": 27
+      },
+      "b": {
+        "id": "R15.1",
+        "c": 33,
+        "r": 27
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W023",
+      "net": "24V",
+      "a": {
+        "id": "R15.1",
+        "c": 33,
+        "r": 27
+      },
+      "b": {
+        "id": "R14.1",
+        "c": 28,
+        "r": 27
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W024",
+      "net": "24V",
+      "a": {
+        "id": "R14.1",
+        "c": 28,
+        "r": 27
+      },
+      "b": {
+        "id": "R13.1",
+        "c": 23,
+        "r": 27
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W025",
+      "net": "24V",
+      "a": {
+        "id": "R13.1",
+        "c": 23,
+        "r": 27
+      },
+      "b": {
+        "id": "R12.1",
+        "c": 18,
+        "r": 27
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W026",
+      "net": "24V",
+      "a": {
+        "id": "R12.1",
+        "c": 18,
+        "r": 27
+      },
+      "b": {
+        "id": "R11.1",
+        "c": 13,
+        "r": 27
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W027",
+      "net": "24V",
+      "a": {
+        "id": "R11.1",
+        "c": 13,
+        "r": 27
+      },
+      "b": {
+        "id": "R10.1",
+        "c": 8,
+        "r": 27
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W028",
+      "net": "24V",
+      "a": {
+        "id": "R10.1",
+        "c": 8,
+        "r": 27
+      },
+      "b": {
+        "id": "R9.1",
+        "c": 3,
+        "r": 27
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W029",
+      "net": "24V",
+      "a": {
+        "id": "BUS_24V",
+        "c": 58,
+        "r": 36
+      },
+      "b": {
+        "id": "JIO.9",
+        "c": 47,
+        "r": 36
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W030",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND_START",
+        "c": 60,
+        "r": 2
+      },
+      "b": {
+        "id": "BUS_GND_END",
+        "c": 60,
+        "r": 36
+      },
+      "kind": "Busschiene"
+    },
+    {
+      "id": "W031",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND",
+        "c": 60,
+        "r": 4
+      },
+      "b": {
+        "id": "U3.15",
+        "c": 53,
+        "r": 4
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W032",
+      "net": "GND",
+      "a": {
+        "id": "U3.15",
+        "c": 53,
+        "r": 4
+      },
+      "b": {
+        "id": "U3.2",
+        "c": 50,
+        "r": 4
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W033",
+      "net": "GND",
+      "a": {
+        "id": "U3.2",
+        "c": 50,
+        "r": 4
+      },
+      "b": {
+        "id": "U2.15",
+        "c": 46,
+        "r": 4
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W034",
+      "net": "GND",
+      "a": {
+        "id": "U2.15",
+        "c": 46,
+        "r": 4
+      },
+      "b": {
+        "id": "U2.2",
+        "c": 43,
+        "r": 4
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W035",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND",
+        "c": 60,
+        "r": 6
+      },
+      "b": {
+        "id": "U3.13",
+        "c": 53,
+        "r": 6
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W036",
+      "net": "GND",
+      "a": {
+        "id": "U3.13",
+        "c": 53,
+        "r": 6
+      },
+      "b": {
+        "id": "U3.4",
+        "c": 50,
+        "r": 6
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W037",
+      "net": "GND",
+      "a": {
+        "id": "U3.4",
+        "c": 50,
+        "r": 6
+      },
+      "b": {
+        "id": "U2.13",
+        "c": 46,
+        "r": 6
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W038",
+      "net": "GND",
+      "a": {
+        "id": "U2.13",
+        "c": 46,
+        "r": 6
+      },
+      "b": {
+        "id": "U2.4",
+        "c": 43,
+        "r": 6
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W039",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND",
+        "c": 60,
+        "r": 8
+      },
+      "b": {
+        "id": "U3.11",
+        "c": 53,
+        "r": 8
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W040",
+      "net": "GND",
+      "a": {
+        "id": "U3.11",
+        "c": 53,
+        "r": 8
+      },
+      "b": {
+        "id": "U3.6",
+        "c": 50,
+        "r": 8
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W041",
+      "net": "GND",
+      "a": {
+        "id": "U3.6",
+        "c": 50,
+        "r": 8
+      },
+      "b": {
+        "id": "U2.11",
+        "c": 46,
+        "r": 8
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W042",
+      "net": "GND",
+      "a": {
+        "id": "U2.11",
+        "c": 46,
+        "r": 8
+      },
+      "b": {
+        "id": "U2.6",
+        "c": 43,
+        "r": 8
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W043",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND",
+        "c": 60,
+        "r": 10
+      },
+      "b": {
+        "id": "U3.9",
+        "c": 53,
+        "r": 10
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W044",
+      "net": "GND",
+      "a": {
+        "id": "U3.9",
+        "c": 53,
+        "r": 10
+      },
+      "b": {
+        "id": "U3.8",
+        "c": 50,
+        "r": 10
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W045",
+      "net": "GND",
+      "a": {
+        "id": "U3.8",
+        "c": 50,
+        "r": 10
+      },
+      "b": {
+        "id": "U2.9",
+        "c": 46,
+        "r": 10
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W046",
+      "net": "GND",
+      "a": {
+        "id": "U2.9",
+        "c": 46,
+        "r": 10
+      },
+      "b": {
+        "id": "U2.8",
+        "c": 43,
+        "r": 10
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W047",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND",
+        "c": 60,
+        "r": 16
+      },
+      "b": {
+        "id": "RN2.1",
+        "c": 41,
+        "r": 16
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W048",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND",
+        "c": 60,
+        "r": 24
+      },
+      "b": {
+        "id": "C1.2",
+        "c": 49,
+        "r": 24
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W049",
+      "net": "GND",
+      "a": {
+        "id": "C1.2",
+        "c": 49,
+        "r": 24
+      },
+      "b": {
+        "id": "D8.A",
+        "c": 40,
+        "r": 24
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W050",
+      "net": "GND",
+      "a": {
+        "id": "D8.A",
+        "c": 40,
+        "r": 24
+      },
+      "b": {
+        "id": "D7.A",
+        "c": 35,
+        "r": 24
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W051",
+      "net": "GND",
+      "a": {
+        "id": "D7.A",
+        "c": 35,
+        "r": 24
+      },
+      "b": {
+        "id": "D6.A",
+        "c": 30,
+        "r": 24
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W052",
+      "net": "GND",
+      "a": {
+        "id": "D6.A",
+        "c": 30,
+        "r": 24
+      },
+      "b": {
+        "id": "D5.A",
+        "c": 25,
+        "r": 24
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W053",
+      "net": "GND",
+      "a": {
+        "id": "D5.A",
+        "c": 25,
+        "r": 24
+      },
+      "b": {
+        "id": "D4.A",
+        "c": 20,
+        "r": 24
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W054",
+      "net": "GND",
+      "a": {
+        "id": "D4.A",
+        "c": 20,
+        "r": 24
+      },
+      "b": {
+        "id": "D3.A",
+        "c": 15,
+        "r": 24
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W055",
+      "net": "GND",
+      "a": {
+        "id": "D3.A",
+        "c": 15,
+        "r": 24
+      },
+      "b": {
+        "id": "D2.A",
+        "c": 10,
+        "r": 24
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W056",
+      "net": "GND",
+      "a": {
+        "id": "D2.A",
+        "c": 10,
+        "r": 24
+      },
+      "b": {
+        "id": "D1.A",
+        "c": 5,
+        "r": 24
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W057",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND",
+        "c": 60,
+        "r": 25
+      },
+      "b": {
+        "id": "U1.10",
+        "c": 43,
+        "r": 25
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W058",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND",
+        "c": 60,
+        "r": 27
+      },
+      "b": {
+        "id": "U4.9",
+        "c": 51,
+        "r": 27
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W059",
+      "net": "GND",
+      "a": {
+        "id": "U4.9",
+        "c": 51,
+        "r": 27
+      },
+      "b": {
+        "id": "U1.17",
+        "c": 46,
+        "r": 27
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W060",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND",
+        "c": 60,
+        "r": 28
+      },
+      "b": {
+        "id": "U1.16",
+        "c": 46,
+        "r": 28
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W061",
+      "net": "GND",
+      "a": {
+        "id": "C3.2",
+        "c": 60,
+        "r": 30
+      },
+      "b": {
+        "id": "C2.-",
+        "c": 52,
+        "r": 30
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W062",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND",
+        "c": 60,
+        "r": 32
+      },
+      "b": {
+        "id": "JIO.2",
+        "c": 48,
+        "r": 32
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W063",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND",
+        "c": 60,
+        "r": 33
+      },
+      "b": {
+        "id": "JIO.4",
+        "c": 48,
+        "r": 33
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W064",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND",
+        "c": 60,
+        "r": 34
+      },
+      "b": {
+        "id": "JIO.6",
+        "c": 48,
+        "r": 34
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W065",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND",
+        "c": 60,
+        "r": 35
+      },
+      "b": {
+        "id": "JIO.8",
+        "c": 48,
+        "r": 35
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W066",
+      "net": "GND",
+      "a": {
+        "id": "BUS_GND",
+        "c": 60,
+        "r": 36
+      },
+      "b": {
+        "id": "JIO.10",
+        "c": 48,
+        "r": 36
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W067",
+      "net": "DI1_N",
+      "a": {
+        "id": "U1.1",
+        "c": 43,
+        "r": 16
+      },
+      "b": {
+        "id": "RN1.2",
+        "c": 41,
+        "r": 4
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W068",
+      "net": "DI1_N",
+      "a": {
+        "id": "RN1.2",
+        "c": 41,
+        "r": 4
+      },
+      "b": {
+        "id": "U2.16",
+        "c": 46,
+        "r": 3
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W069",
+      "net": "DI2_N",
+      "a": {
+        "id": "U1.2",
+        "c": 43,
+        "r": 17
+      },
+      "b": {
+        "id": "RN1.3",
+        "c": 41,
+        "r": 5
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W070",
+      "net": "DI2_N",
+      "a": {
+        "id": "RN1.3",
+        "c": 41,
+        "r": 5
+      },
+      "b": {
+        "id": "U2.14",
+        "c": 46,
+        "r": 5
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W071",
+      "net": "DI3_N",
+      "a": {
+        "id": "U1.3",
+        "c": 43,
+        "r": 18
+      },
+      "b": {
+        "id": "RN1.4",
+        "c": 41,
+        "r": 6
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W072",
+      "net": "DI3_N",
+      "a": {
+        "id": "RN1.4",
+        "c": 41,
+        "r": 6
+      },
+      "b": {
+        "id": "U2.12",
+        "c": 46,
+        "r": 7
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W073",
+      "net": "DI4_N",
+      "a": {
+        "id": "U1.4",
+        "c": 43,
+        "r": 19
+      },
+      "b": {
+        "id": "U2.10",
+        "c": 46,
+        "r": 9
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W074",
+      "net": "DI4_N",
+      "a": {
+        "id": "U2.10",
+        "c": 46,
+        "r": 9
+      },
+      "b": {
+        "id": "RN1.5",
+        "c": 41,
+        "r": 7
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W075",
+      "net": "DI5_N",
+      "a": {
+        "id": "U1.5",
+        "c": 43,
+        "r": 20
+      },
+      "b": {
+        "id": "RN1.6",
+        "c": 41,
+        "r": 8
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W076",
+      "net": "DI5_N",
+      "a": {
+        "id": "RN1.6",
+        "c": 41,
+        "r": 8
+      },
+      "b": {
+        "id": "U3.16",
+        "c": 53,
+        "r": 3
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W077",
+      "net": "DI6_N",
+      "a": {
+        "id": "U1.6",
+        "c": 43,
+        "r": 21
+      },
+      "b": {
+        "id": "RN1.7",
+        "c": 41,
+        "r": 9
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W078",
+      "net": "DI6_N",
+      "a": {
+        "id": "RN1.7",
+        "c": 41,
+        "r": 9
+      },
+      "b": {
+        "id": "U3.14",
+        "c": 53,
+        "r": 5
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W079",
+      "net": "DI7_N",
+      "a": {
+        "id": "U1.7",
+        "c": 43,
+        "r": 22
+      },
+      "b": {
+        "id": "RN1.8",
+        "c": 41,
+        "r": 10
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W080",
+      "net": "DI7_N",
+      "a": {
+        "id": "RN1.8",
+        "c": 41,
+        "r": 10
+      },
+      "b": {
+        "id": "U3.12",
+        "c": 53,
+        "r": 7
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W081",
+      "net": "DI8_N",
+      "a": {
+        "id": "U1.8",
+        "c": 43,
+        "r": 23
+      },
+      "b": {
+        "id": "RN1.9",
+        "c": 41,
+        "r": 11
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W082",
+      "net": "DI8_N",
+      "a": {
+        "id": "RN1.9",
+        "c": 41,
+        "r": 11
+      },
+      "b": {
+        "id": "U3.10",
+        "c": 53,
+        "r": 9
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W083",
+      "net": "SCL",
+      "a": {
+        "id": "U1.12",
+        "c": 43,
+        "r": 27
+      },
+      "b": {
+        "id": "JIO.5",
+        "c": 47,
+        "r": 34
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W084",
+      "net": "SCL",
+      "a": {
+        "id": "U1.12",
+        "c": 43,
+        "r": 27
+      },
+      "b": {
+        "id": "R19.2",
+        "c": 53,
+        "r": 16
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W085",
+      "net": "SDA",
+      "a": {
+        "id": "U1.13",
+        "c": 43,
+        "r": 28
+      },
+      "b": {
+        "id": "JIO.3",
+        "c": 47,
+        "r": 33
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W086",
+      "net": "SDA",
+      "a": {
+        "id": "U1.13",
+        "c": 43,
+        "r": 28
+      },
+      "b": {
+        "id": "R18.2",
+        "c": 50,
+        "r": 16
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W087",
+      "net": "RESET_N",
+      "a": {
+        "id": "U1.18",
+        "c": 46,
+        "r": 26
+      },
+      "b": {
+        "id": "R17.2",
+        "c": 48,
+        "r": 17
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W088",
+      "net": "DO1_CTRL",
+      "a": {
+        "id": "U1.21",
+        "c": 46,
+        "r": 23
+      },
+      "b": {
+        "id": "U4.1",
+        "c": 51,
+        "r": 19
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W089",
+      "net": "DO1_CTRL",
+      "a": {
+        "id": "U1.21",
+        "c": 46,
+        "r": 23
+      },
+      "b": {
+        "id": "RN2.2",
+        "c": 41,
+        "r": 17
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W090",
+      "net": "DO2_CTRL",
+      "a": {
+        "id": "U1.22",
+        "c": 46,
+        "r": 22
+      },
+      "b": {
+        "id": "U4.2",
+        "c": 51,
+        "r": 20
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W091",
+      "net": "DO2_CTRL",
+      "a": {
+        "id": "U1.22",
+        "c": 46,
+        "r": 22
+      },
+      "b": {
+        "id": "RN2.3",
+        "c": 41,
+        "r": 18
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W092",
+      "net": "DO3_CTRL",
+      "a": {
+        "id": "U1.23",
+        "c": 46,
+        "r": 21
+      },
+      "b": {
+        "id": "U4.3",
+        "c": 51,
+        "r": 21
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W093",
+      "net": "DO3_CTRL",
+      "a": {
+        "id": "U1.23",
+        "c": 46,
+        "r": 21
+      },
+      "b": {
+        "id": "RN2.4",
+        "c": 41,
+        "r": 19
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W094",
+      "net": "DO4_CTRL",
+      "a": {
+        "id": "U1.24",
+        "c": 46,
+        "r": 20
+      },
+      "b": {
+        "id": "RN2.5",
+        "c": 41,
+        "r": 20
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W095",
+      "net": "DO4_CTRL",
+      "a": {
+        "id": "U1.24",
+        "c": 46,
+        "r": 20
+      },
+      "b": {
+        "id": "U4.4",
+        "c": 51,
+        "r": 22
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W096",
+      "net": "DO5_CTRL",
+      "a": {
+        "id": "U1.25",
+        "c": 46,
+        "r": 19
+      },
+      "b": {
+        "id": "RN2.6",
+        "c": 41,
+        "r": 21
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W097",
+      "net": "DO5_CTRL",
+      "a": {
+        "id": "U1.25",
+        "c": 46,
+        "r": 19
+      },
+      "b": {
+        "id": "U4.5",
+        "c": 51,
+        "r": 23
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W098",
+      "net": "DO6_CTRL",
+      "a": {
+        "id": "U1.26",
+        "c": 46,
+        "r": 18
+      },
+      "b": {
+        "id": "RN2.7",
+        "c": 41,
+        "r": 22
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W099",
+      "net": "DO6_CTRL",
+      "a": {
+        "id": "U1.26",
+        "c": 46,
+        "r": 18
+      },
+      "b": {
+        "id": "U4.6",
+        "c": 51,
+        "r": 24
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W100",
+      "net": "DO7_CTRL",
+      "a": {
+        "id": "U1.27",
+        "c": 46,
+        "r": 17
+      },
+      "b": {
+        "id": "RN2.8",
+        "c": 41,
+        "r": 23
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W101",
+      "net": "DO7_CTRL",
+      "a": {
+        "id": "RN2.8",
+        "c": 41,
+        "r": 23
+      },
+      "b": {
+        "id": "U4.7",
+        "c": 51,
+        "r": 25
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W102",
+      "net": "DO8_CTRL",
+      "a": {
+        "id": "U1.28",
+        "c": 46,
+        "r": 16
+      },
+      "b": {
+        "id": "RN2.9",
+        "c": 41,
+        "r": 24
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W103",
+      "net": "DO8_CTRL",
+      "a": {
+        "id": "RN2.9",
+        "c": 41,
+        "r": 24
+      },
+      "b": {
+        "id": "U4.8",
+        "c": 51,
+        "r": 26
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W104",
+      "net": "DI1_LED",
+      "a": {
+        "id": "U2.1",
+        "c": 43,
+        "r": 3
+      },
+      "b": {
+        "id": "LY1.K",
+        "c": 3,
+        "r": 23
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W105",
+      "net": "DI2_LED",
+      "a": {
+        "id": "U2.3",
+        "c": 43,
+        "r": 5
+      },
+      "b": {
+        "id": "LY2.K",
+        "c": 8,
+        "r": 23
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W106",
+      "net": "DI3_LED",
+      "a": {
+        "id": "U2.5",
+        "c": 43,
+        "r": 7
+      },
+      "b": {
+        "id": "LY3.K",
+        "c": 13,
+        "r": 23
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W107",
+      "net": "DI4_LED",
+      "a": {
+        "id": "U2.7",
+        "c": 43,
+        "r": 9
+      },
+      "b": {
+        "id": "LY4.K",
+        "c": 18,
+        "r": 23
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W108",
+      "net": "DI5_LED",
+      "a": {
+        "id": "U3.1",
+        "c": 50,
+        "r": 3
+      },
+      "b": {
+        "id": "LY5.K",
+        "c": 23,
+        "r": 23
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W109",
+      "net": "DI6_LED",
+      "a": {
+        "id": "U3.3",
+        "c": 50,
+        "r": 5
+      },
+      "b": {
+        "id": "LY6.K",
+        "c": 28,
+        "r": 23
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W110",
+      "net": "DI7_LED",
+      "a": {
+        "id": "U3.5",
+        "c": 50,
+        "r": 7
+      },
+      "b": {
+        "id": "LY7.K",
+        "c": 33,
+        "r": 23
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W111",
+      "net": "DI8_LED",
+      "a": {
+        "id": "U3.7",
+        "c": 50,
+        "r": 9
+      },
+      "b": {
+        "id": "LY8.K",
+        "c": 38,
+        "r": 23
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W112",
+      "net": "DO8_SINK",
+      "a": {
+        "id": "U4.11",
+        "c": 54,
+        "r": 26
+      },
+      "b": {
+        "id": "LR8.K",
+        "c": 38,
+        "r": 35
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W113",
+      "net": "DO7_SINK",
+      "a": {
+        "id": "U4.12",
+        "c": 54,
+        "r": 25
+      },
+      "b": {
+        "id": "LR7.K",
+        "c": 33,
+        "r": 35
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W114",
+      "net": "DO6_SINK",
+      "a": {
+        "id": "U4.13",
+        "c": 54,
+        "r": 24
+      },
+      "b": {
+        "id": "LR6.K",
+        "c": 28,
+        "r": 35
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W115",
+      "net": "DO5_SINK",
+      "a": {
+        "id": "U4.14",
+        "c": 54,
+        "r": 23
+      },
+      "b": {
+        "id": "LR5.K",
+        "c": 23,
+        "r": 35
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W116",
+      "net": "DO4_SINK",
+      "a": {
+        "id": "U4.15",
+        "c": 54,
+        "r": 22
+      },
+      "b": {
+        "id": "LR4.K",
+        "c": 18,
+        "r": 35
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W117",
+      "net": "DO3_SINK",
+      "a": {
+        "id": "U4.16",
+        "c": 54,
+        "r": 21
+      },
+      "b": {
+        "id": "LR3.K",
+        "c": 13,
+        "r": 35
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W118",
+      "net": "DO2_SINK",
+      "a": {
+        "id": "U4.17",
+        "c": 54,
+        "r": 20
+      },
+      "b": {
+        "id": "LR2.K",
+        "c": 8,
+        "r": 35
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W119",
+      "net": "DO1_SINK",
+      "a": {
+        "id": "U4.18",
+        "c": 54,
+        "r": 19
+      },
+      "b": {
+        "id": "LR1.K",
+        "c": 3,
+        "r": 35
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W120",
+      "net": "DI1",
+      "a": {
+        "id": "SW1.16",
+        "c": 3,
+        "r": 6
+      },
+      "b": {
+        "id": "R1.1",
+        "c": 3,
+        "r": 8
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W121",
+      "net": "DI2",
+      "a": {
+        "id": "SW1.15",
+        "c": 4,
+        "r": 6
+      },
+      "b": {
+        "id": "R2.1",
+        "c": 8,
+        "r": 8
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W122",
+      "net": "DI3",
+      "a": {
+        "id": "SW1.14",
+        "c": 5,
+        "r": 6
+      },
+      "b": {
+        "id": "R3.1",
+        "c": 13,
+        "r": 8
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W123",
+      "net": "DI4",
+      "a": {
+        "id": "SW1.13",
+        "c": 6,
+        "r": 6
+      },
+      "b": {
+        "id": "R4.1",
+        "c": 18,
+        "r": 8
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W124",
+      "net": "DI5",
+      "a": {
+        "id": "SW1.12",
+        "c": 7,
+        "r": 6
+      },
+      "b": {
+        "id": "R5.1",
+        "c": 23,
+        "r": 8
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W125",
+      "net": "DI6",
+      "a": {
+        "id": "SW1.11",
+        "c": 8,
+        "r": 6
+      },
+      "b": {
+        "id": "R6.1",
+        "c": 28,
+        "r": 8
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W126",
+      "net": "DI7",
+      "a": {
+        "id": "SW1.10",
+        "c": 9,
+        "r": 6
+      },
+      "b": {
+        "id": "R7.1",
+        "c": 33,
+        "r": 8
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W127",
+      "net": "DI8",
+      "a": {
+        "id": "SW1.9",
+        "c": 10,
+        "r": 6
+      },
+      "b": {
+        "id": "R8.1",
+        "c": 38,
+        "r": 8
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W128",
+      "net": "DI1_PREZ",
+      "a": {
+        "id": "R1.2",
+        "c": 3,
+        "r": 15
+      },
+      "b": {
+        "id": "Z1.K",
+        "c": 3,
+        "r": 17
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W129",
+      "net": "DI1_Y_A",
+      "a": {
+        "id": "Z1.A",
+        "c": 3,
+        "r": 20
+      },
+      "b": {
+        "id": "LY1.A",
+        "c": 3,
+        "r": 22
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W130",
+      "net": "DI1_Y_A",
+      "a": {
+        "id": "LY1.A",
+        "c": 3,
+        "r": 22
+      },
+      "b": {
+        "id": "D1.K",
+        "c": 5,
+        "r": 21
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W131",
+      "net": "DO1_R",
+      "a": {
+        "id": "R9.2",
+        "c": 3,
+        "r": 33
+      },
+      "b": {
+        "id": "LR1.A",
+        "c": 3,
+        "r": 34
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W132",
+      "net": "DI2_PREZ",
+      "a": {
+        "id": "R2.2",
+        "c": 8,
+        "r": 15
+      },
+      "b": {
+        "id": "Z2.K",
+        "c": 8,
+        "r": 17
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W133",
+      "net": "DI2_Y_A",
+      "a": {
+        "id": "Z2.A",
+        "c": 8,
+        "r": 20
+      },
+      "b": {
+        "id": "LY2.A",
+        "c": 8,
+        "r": 22
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W134",
+      "net": "DI2_Y_A",
+      "a": {
+        "id": "LY2.A",
+        "c": 8,
+        "r": 22
+      },
+      "b": {
+        "id": "D2.K",
+        "c": 10,
+        "r": 21
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W135",
+      "net": "DO2_R",
+      "a": {
+        "id": "R10.2",
+        "c": 8,
+        "r": 33
+      },
+      "b": {
+        "id": "LR2.A",
+        "c": 8,
+        "r": 34
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W136",
+      "net": "DI3_PREZ",
+      "a": {
+        "id": "R3.2",
+        "c": 13,
+        "r": 15
+      },
+      "b": {
+        "id": "Z3.K",
+        "c": 13,
+        "r": 17
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W137",
+      "net": "DI3_Y_A",
+      "a": {
+        "id": "Z3.A",
+        "c": 13,
+        "r": 20
+      },
+      "b": {
+        "id": "LY3.A",
+        "c": 13,
+        "r": 22
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W138",
+      "net": "DI3_Y_A",
+      "a": {
+        "id": "LY3.A",
+        "c": 13,
+        "r": 22
+      },
+      "b": {
+        "id": "D3.K",
+        "c": 15,
+        "r": 21
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W139",
+      "net": "DO3_R",
+      "a": {
+        "id": "R11.2",
+        "c": 13,
+        "r": 33
+      },
+      "b": {
+        "id": "LR3.A",
+        "c": 13,
+        "r": 34
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W140",
+      "net": "DI4_PREZ",
+      "a": {
+        "id": "R4.2",
+        "c": 18,
+        "r": 15
+      },
+      "b": {
+        "id": "Z4.K",
+        "c": 18,
+        "r": 17
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W141",
+      "net": "DI4_Y_A",
+      "a": {
+        "id": "Z4.A",
+        "c": 18,
+        "r": 20
+      },
+      "b": {
+        "id": "LY4.A",
+        "c": 18,
+        "r": 22
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W142",
+      "net": "DI4_Y_A",
+      "a": {
+        "id": "LY4.A",
+        "c": 18,
+        "r": 22
+      },
+      "b": {
+        "id": "D4.K",
+        "c": 20,
+        "r": 21
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W143",
+      "net": "DO4_R",
+      "a": {
+        "id": "R12.2",
+        "c": 18,
+        "r": 33
+      },
+      "b": {
+        "id": "LR4.A",
+        "c": 18,
+        "r": 34
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W144",
+      "net": "DI5_PREZ",
+      "a": {
+        "id": "R5.2",
+        "c": 23,
+        "r": 15
+      },
+      "b": {
+        "id": "Z5.K",
+        "c": 23,
+        "r": 17
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W145",
+      "net": "DI5_Y_A",
+      "a": {
+        "id": "Z5.A",
+        "c": 23,
+        "r": 20
+      },
+      "b": {
+        "id": "LY5.A",
+        "c": 23,
+        "r": 22
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W146",
+      "net": "DI5_Y_A",
+      "a": {
+        "id": "LY5.A",
+        "c": 23,
+        "r": 22
+      },
+      "b": {
+        "id": "D5.K",
+        "c": 25,
+        "r": 21
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W147",
+      "net": "DO5_R",
+      "a": {
+        "id": "R13.2",
+        "c": 23,
+        "r": 33
+      },
+      "b": {
+        "id": "LR5.A",
+        "c": 23,
+        "r": 34
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W148",
+      "net": "DI6_PREZ",
+      "a": {
+        "id": "R6.2",
+        "c": 28,
+        "r": 15
+      },
+      "b": {
+        "id": "Z6.K",
+        "c": 28,
+        "r": 17
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W149",
+      "net": "DI6_Y_A",
+      "a": {
+        "id": "Z6.A",
+        "c": 28,
+        "r": 20
+      },
+      "b": {
+        "id": "LY6.A",
+        "c": 28,
+        "r": 22
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W150",
+      "net": "DI6_Y_A",
+      "a": {
+        "id": "LY6.A",
+        "c": 28,
+        "r": 22
+      },
+      "b": {
+        "id": "D6.K",
+        "c": 30,
+        "r": 21
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W151",
+      "net": "DO6_R",
+      "a": {
+        "id": "R14.2",
+        "c": 28,
+        "r": 33
+      },
+      "b": {
+        "id": "LR6.A",
+        "c": 28,
+        "r": 34
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W152",
+      "net": "DI7_PREZ",
+      "a": {
+        "id": "R7.2",
+        "c": 33,
+        "r": 15
+      },
+      "b": {
+        "id": "Z7.K",
+        "c": 33,
+        "r": 17
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W153",
+      "net": "DI7_Y_A",
+      "a": {
+        "id": "Z7.A",
+        "c": 33,
+        "r": 20
+      },
+      "b": {
+        "id": "LY7.A",
+        "c": 33,
+        "r": 22
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W154",
+      "net": "DI7_Y_A",
+      "a": {
+        "id": "LY7.A",
+        "c": 33,
+        "r": 22
+      },
+      "b": {
+        "id": "D7.K",
+        "c": 35,
+        "r": 21
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W155",
+      "net": "DO7_R",
+      "a": {
+        "id": "R15.2",
+        "c": 33,
+        "r": 33
+      },
+      "b": {
+        "id": "LR7.A",
+        "c": 33,
+        "r": 34
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W156",
+      "net": "DI8_PREZ",
+      "a": {
+        "id": "R8.2",
+        "c": 38,
+        "r": 15
+      },
+      "b": {
+        "id": "Z8.K",
+        "c": 38,
+        "r": 17
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W157",
+      "net": "DI8_Y_A",
+      "a": {
+        "id": "Z8.A",
+        "c": 38,
+        "r": 20
+      },
+      "b": {
+        "id": "LY8.A",
+        "c": 38,
+        "r": 22
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W158",
+      "net": "DI8_Y_A",
+      "a": {
+        "id": "LY8.A",
+        "c": 38,
+        "r": 22
+      },
+      "b": {
+        "id": "D8.K",
+        "c": 40,
+        "r": 21
+      },
+      "kind": "isoliert"
+    },
+    {
+      "id": "W159",
+      "net": "DO8_R",
+      "a": {
+        "id": "R16.2",
+        "c": 38,
+        "r": 33
+      },
+      "b": {
+        "id": "LR8.A",
+        "c": 38,
+        "r": 34
+      },
+      "kind": "isoliert"
+    }
+  ],
+  "rails": {
+    "3V3": 56,
+    "24V": 58,
+    "GND": 60
+  },
+  "checks": {
+    "component_pad_overlap": false,
+    "net_connectivity": "passed",
+    "input_switches": 8,
+    "leds": 16,
+    "physical_test": false
+  }
+}

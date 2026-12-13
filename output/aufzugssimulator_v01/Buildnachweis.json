@@ -1,0 +1,27 @@
+{
+  "target": "Raspberry Pi Pico H / RP2040 / 2MB",
+  "sdk": "a1438dff1d38bd9c65dbd693f0e5db4b9ae91779",
+  "tinyusb": "86ad6e56c1700e85f1c5678607a762cfe3aa2f47",
+  "fatfs": "196016f525e5b9c161f2b965ddd3045a4ef87649",
+  "binary_bytes": 179476,
+  "uf2_blocks": 702,
+  "uf2_family": "0xe48bff56",
+  "hardware_tested": false,
+  "files": {
+    "aufzug_sim_rp2040.bin": "86345933c95deb3e5d5e63488f813f45f7ec333dee85e78177af3ed9b26de158",
+    "aufzug_sim_rp2040.elf": "67b45639edb6941db579b698f37abc6c2eaa97738d6da48308790e1149f12997",
+    "aufzug_sim_rp2040.uf2": "27c8e5cb77e8e35785bdbcf3c22df14f31f108c44eb0805df390d61f7c47d586"
+  },
+  "sources": {
+    "src/clock.h": "8d19605d8ad25865a163e823ba53bd4175f96f60b5b5a5eb2134d76f4c995a3b",
+    "src/display.h": "a33d6cc1c16ed82f49c6551437468bb28da3b46c68f0b67cf7fab7e9ef23d677",
+    "src/font.h": "40d8da60139af37824306922a2734bad93fa411d8fb8786a6c1e9151ec3b5cf5",
+    "src/hw_config.c": "5d775926f9d9409081f9e289f7a1e814a67f8659ba8f965638197c5f4add10c3",
+    "src/main.cpp": "13a9fdd5af954a97c76e6425c76ac22b202c63c8af7a6f0fe81419f4fee62bc3",
+    "src/sim.h": "96cd558221e7440026895548ca0559a2c4206a78b721456d47258ae3d9b274f4",
+    "src/ui.h": "80186b1d46e5522823795f6948ce26b3165bbab87657a138829b4fd02faf1cf7",
+    "CMakeLists.txt": "c874362331f7886391783f6f8ab87247f8259b8533e375065125dc4f5de65e06",
+    "dependencies.lock.json": "a1432fe758f27a8185e72dc237e8926920d4a96e88315e0d37c44e968d6465a3"
+  },
+  "compiler": "arm-none-eabi-gcc (Arm GNU Toolchain 14.2.Rel1 (Build arm-14.52)) 14.2.1 20241119"
+}

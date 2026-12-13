@@ -1,0 +1,11 @@
+Kundenbeschreibung: Modulares Aufzugnotrufsystem
+
+Die Zentrale im Maschinenraum verbindet die Sprechstellen im Fahrkorb und im Maschinenraum mit einer Notrufzentrale. Wird der Notruftaster betätigt, übermittelt das System die Anlagenkennung und stellt eine Sprachverbindung her. Die Verbindung zur Leitstelle läuft über 4G-Mobilfunk.
+
+Jede Sprechstelle enthält Mikrofone, Lautsprecher, einen Taster, Statusanzeigen und die zugehörige Elektronik. Je Sprechstelle werden nur zwei Betriebsadern zur Zentrale benötigt. Über dasselbe Aderpaar laufen Sprache, Steuerdaten und Stromversorgung. Die beiden Sprechstellen haben jeweils einen eigenen Anschluss. Mikrofon- und Lautsprecherleitungen bleiben innerhalb der Sprechstelle.
+
+Die Zentrale zeigt den aktuellen Zustand auf einem kleinen OLED-Display an und zeichnet technische Ereignisse mit Datum und Uhrzeit auf einer SD-Karte auf. Über USB kann eine Service-Software die Einstellungen ändern und Protokolle auslesen. Ein Notstrommodul mit Akku versorgt die Notruffunktionen bei einem Netzausfall.
+
+Eine direkt aufgesteckte Erweiterungskarte erfasst acht 24-V-Schaltzustände und kann acht 24-V-Ausgänge schalten. Ihre externen Verbraucher erhalten eine eigene Stromversorgung. Die Karte wird intern über einen 20-poligen Platinenverbinder angeschlossen; dafür wird keine zusätzliche Leitung durch den Schacht benötigt.
+
+Die Zeichnungen zeigen das vereinbarte Funktionskonzept. Die endgültige Ausführung, Kabeltauglichkeit, Sprachqualität und Leitstellenkompatibilität werden am Prototyp geprüft. Stand 11.12.2026, V0.1.

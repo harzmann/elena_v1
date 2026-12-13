@@ -1,0 +1,14 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T17:01:51+0000",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/94cfc675-76d8-54b7-94e4-f27f8cee87e7",
+            "violations": []
+        }
+    ],
+    "source": "I_Stromlauf_V03.kicad_sch"
+}

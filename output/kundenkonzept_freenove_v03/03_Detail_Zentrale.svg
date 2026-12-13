@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="47" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start">Zentrale: die untergeordneten Baugruppen</text>
+<text x="35" y="79" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">Ein ESP32-S3 übernimmt die Anlagenlogik. Audio-, Netzwerk- und Speicherfunktionen sind als einzelne Module aufgebaut.</text>
+<polyline points="35,101 1565,101" fill="none" stroke="#B8CBD5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="1110" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">Kundenkonzept V0.3 | 11.12.2026 | Versuchsaufbau: Funktion und Zuverlässigkeit werden noch erprobt.</text>
+<text x="1565" y="1110" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="end">Blatt 3/6</text>
+<rect x="35" y="145" width="1530" height="825" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="55" y="173" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">ZENTRALE IM MASCHINENRAUM</text>
+<rect x="600" y="415" width="340" height="185" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="770.0" y="439" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Freenove S3 + FNK0091</text>
+<text x="770.0" y="462" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Notrufablauf und P100</text>
+<text x="770.0" y="480" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Kommunikation mit beiden Stationen</text>
+<text x="770.0" y="498" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">USB-Konfiguration / Ereignisprotokoll</text>
+<rect x="55" y="225" width="400" height="120" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="255.0" y="249" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Anzeige und Bedienung</text>
+<text x="255.0" y="272" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Tiny SH1107 OLED + 2 Tasten</text>
+<text x="255.0" y="290" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">SPI-Daten; Steuerleitungen über MCP23017</text>
+<rect x="55" y="445" width="400" height="120" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="255.0" y="469" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Datenspeicher</text>
+<text x="255.0" y="492" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Tiny SD-Modul + microSD-Karte</text>
+<text x="255.0" y="510" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Eigener SPI-Bus für das Logging</text>
+<rect x="55" y="695" width="400" height="120" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="255.0" y="719" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Zeit und Steuersignale</text>
+<text x="255.0" y="742" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Tiny DS3231-RTC + Pufferbatterie</text>
+<text x="255.0" y="760" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">MCP23017: OLED-Steuerung / I/O-Bus</text>
+<rect x="1090" y="215" width="455" height="125" rx="8" fill="#F6F9FB" stroke="#78629C" stroke-width="1.3"/>
+<text x="1317.5" y="239" fill="#78629C" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Mobilfunk / Notrufzentrale</text>
+<text x="1317.5" y="262" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">SIM7600E-H, 4G / VoLTE + Sprach-SIM</text>
+<text x="1317.5" y="280" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Antenne; Rufaufbau und Verbindungsstatus</text>
+<rect x="1090" y="445" width="455" height="125" rx="8" fill="#F6F9FB" stroke="#228565" stroke-width="1.3"/>
+<text x="1317.5" y="469" fill="#228565" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Sprachschnittstelle</text>
+<text x="1317.5" y="492" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">SGTL5000-Codec + 2 Audioübertrager</text>
+<text x="1317.5" y="510" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Wandelt digitale Sprache in Modem-Audio</text>
+<rect x="1090" y="695" width="455" height="125" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="1317.5" y="719" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Anschluss beider Sprechstellen</text>
+<text x="1317.5" y="742" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">W5500 -&gt; Ethernet-Switch</text>
+<text x="1317.5" y="760" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">2x ADIN1100D2Z: Zweidraht + Speisung</text>
+<rect x="600" y="225" width="340" height="100" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="770.0" y="249" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Service-PC über USB</text>
+<text x="770.0" y="272" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Konfiguration / RTC stellen / Logexport</text>
+<rect x="600" y="735" width="340" height="100" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="770.0" y="759" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">I/O-Aufsteckkarte</text>
+<text x="770.0" y="782" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">I2C + 3,3 V + 24-V-Feldabgang</text>
+<polyline points="455,285 530,285 530,445 600,445" fill="none" stroke="#19789B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="455,505 600,505" fill="none" stroke="#19789B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="455,755 550,755 550,565 600,565" fill="none" stroke="#19789B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="770,325 770,415" fill="none" stroke="#19789B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="940,455 1000,455 1000,280 1090,280" fill="none" stroke="#78629C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="940,505 1090,505" fill="none" stroke="#228565" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1310,445 1310,340" fill="none" stroke="#228565" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="940,555 1000,555 1000,755 1090,755" fill="none" stroke="#19789B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="770,600 770,735" fill="none" stroke="#19789B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="965" y="490" fill="#228565" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">I2S</text>
+<text x="960" y="250" fill="#78629C" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">UART</text>
+<text x="55" y="905" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Versorgung intern: 5 V für ESP32-S3 und SD; eigener 3,3-V-Regler für Codec, OLED, RTC, Ethernet und Expander.</text>
+<text x="55" y="935" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Blau: Steuerdaten / Netzwerk. Grün: Sprache. Violett: Mobilfunk. Die exakten GPIOs stehen im technischen Verdrahtungsplan.</text>
+<rect x="35" y="1000" width="1530" height="86" rx="9" fill="#EDF4F7" stroke="#EDF4F7" stroke-width="0"/>
+<text x="55" y="1028" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">P100 wird in der Software der Zentrale umgesetzt. Modem und Codec liefern die Telefonie- und Audioschnittstellen.</text>
+<text x="55" y="1056" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Vorhandene Tiny-Bauteile werden neu verdrahtet; die bisherige Pico-Firmware muss für den ESP32-S3 portiert werden.</text>
+</svg>

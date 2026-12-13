@@ -1,0 +1,28 @@
+﻿board;title;id;board_page
+Z;Versorgung, Sicherungen und Anschluesse;Z01;1
+Z;ESP32-S3, USB-C und Reset;Z02;2
+Z;RJ45-Ethernet, SD und RTC;Z03;3
+Z;ADIN2111: zwei 10BASE-T1L-Ports;Z04;4
+Z;SPE-Anschluesse und SCCP-Messpunkte;Z05;5
+Z;LTC4296-1: PSE-Controller und Leistungsschalter;Z06;6
+Z;SPE Port1: Kopplung, Snubber und SCCP;Z07;7
+Z;SPE Port2: Kopplung, Snubber und SCCP;Z08;8
+S;SPE-Eingang und isolierte Versorgung;S01;1
+S;ESP32-S3 und USB-C;S02;2
+S;ADIN1110 MAC-PHY;S03;3
+S;Mikrofon, Lautsprecher und Notruftaster;S04;4
+S;SPE-MDI und ADIN1110-Hybridnetz;S05;5
+S;LTC9111, Gleichrichter, Hot-Swap und isolierter DC/DC;S06;6
+M;Steckverbinder, 3.8-V-Regler und Steuerung;M01;1
+M;UART und PCM: 3.3V / 1.8V;M02;2
+M;SIM7600E-H, SIM-Karte und HF;M03;3
+I;Versorgung und galvanisch getrennter SPI-Bus;I01;1
+I;Portexpander und Hardware-Ausgangsfreigabe;I02;2
+I;Isolierte Eingaenge 1...4 / 5...30V;I_DI1;3
+I;Isolierte Eingaenge 1...4 / 5...30V;I_DI1;4
+I;Isolierte Eingaenge 5...8 / 5...30V;I_DI5;5
+I;Isolierte Eingaenge 5...8 / 5...30V;I_DI5;6
+I;Geschuetzte Ausgaenge 1...4 / einzeln 5,12,24V;I_DO1;7
+I;Geschuetzte Ausgaenge 1...4 / einzeln 5,12,24V;I_DO1;8
+I;Geschuetzte Ausgaenge 5...8 / einzeln 5,12,24V;I_DO5;9
+I;Geschuetzte Ausgaenge 5...8 / einzeln 5,12,24V;I_DO5;10

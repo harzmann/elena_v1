@@ -1,0 +1,75 @@
+{
+  "windows": {
+    "date": "2026-12-12",
+    "tests": 70,
+    "failures": [],
+    "errors": [],
+    "seconds": 40.02,
+    "success": true,
+    "scope": "Shared C++ P100/SIP/media policy/mix-minus/wire protocol + Windows PC simulator. No full firmware/peripheral or acoustic emulation."
+  },
+  "docker": {
+    "kind": "native C++ software-in-the-loop; not ESP32 CPU/peripheral emulation",
+    "tests": 70,
+    "failures": [],
+    "errors": [],
+    "success": true,
+    "seconds": 39.23,
+    "cross_container_p100": [
+      {
+        "type": 1,
+        "p100_phase": 4,
+        "rtp_packets_received": 144,
+        "sip_state_after_hangup": 0,
+        "transport": "separate Docker containers / real UDP"
+      },
+      {
+        "type": 2,
+        "p100_phase": 5,
+        "rtp_packets_received": 174,
+        "sip_state_after_hangup": 0,
+        "transport": "separate Docker containers / real UDP"
+      },
+      {
+        "type": 3,
+        "p100_phase": 5,
+        "rtp_packets_received": 144,
+        "sip_state_after_hangup": 0,
+        "transport": "separate Docker containers / real UDP"
+      }
+    ]
+  },
+  "aec": {
+    "command": [
+      "docker",
+      "exec",
+      "pico-notruf-v09-aec",
+      "/tmp/qemu/qemu/bin/qemu-system-xtensa",
+      "-M",
+      "esp32s3",
+      "-m",
+      "8M",
+      "-global",
+      "driver=ssi_psram,property=is_octal,value=true",
+      "-drive",
+      "file=/tmp/flash.bin,if=mtd,format=raw",
+      "-nographic",
+      "-no-reboot"
+    ],
+    "seconds": 3.72,
+    "cpu": "Espressif QEMU esp32s3 Xtensa",
+    "qemu_release": "esp-develop-9.2.2-20261109",
+    "sdk": "Arduino 3.3.11 / IDF 5.5.5",
+    "scope": "Real S3 binary: synthetic linear echo + near-end tone, direct Espressif FD_LOW_COST backend and RFC4231 HMAC. No I2S, WiFi, DMA timing or room acoustics emulated.",
+    "result": null,
+    "success": false,
+    "status": "blocked_by_emulator_instruction_support",
+    "limitation": "QEMU IllegalInstruction at recip0.s in div_rvf_rvf_rvf_728; no numeric AEC pass; hardware DSP/acoustic test required.",
+    "program_counter": "0x4202e424",
+    "backend_sha256": "df60c11bf9b35cba13e45bf18fc945875c2519ac667c0fa058d584b77d74cbfb",
+    "flash_sha256": "d5bf2117a406000d35fa37fdf4fa9570ab1c4a1b2de263c1d9cd8fc1aec89a15"
+  },
+  "distinct_tests": 70,
+  "full_firmware_emulated": false,
+  "physical_hardware_tested": false
+}

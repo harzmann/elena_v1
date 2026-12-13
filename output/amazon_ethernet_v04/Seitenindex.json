@@ -1,0 +1,94 @@
+[
+  {
+    "page": 1,
+    "title": "Drei ESP32-S3: der Ethernet-Testaufbau"
+  },
+  {
+    "page": 2,
+    "title": "Die wichtigsten neuen Module erkennen"
+  },
+  {
+    "page": 3,
+    "title": "Versorgung: 5 V und 24 V sauber verteilen"
+  },
+  {
+    "page": 4,
+    "title": "ESP32-S3 und FNK0091 richtig orientieren"
+  },
+  {
+    "page": 5,
+    "title": "Ethernet: an allen drei Knoten gleich anschließen"
+  },
+  {
+    "page": 6,
+    "title": "Sprechstelle: Mikrofon, Sprache und Status"
+  },
+  {
+    "page": 7,
+    "title": "Sprechstelle: vollständige Anschlussliste"
+  },
+  {
+    "page": 8,
+    "title": "Zentrale: Module und Datenwege"
+  },
+  {
+    "page": 9,
+    "title": "Zentrale: vollständige GPIO-Zuordnung"
+  },
+  {
+    "page": 10,
+    "title": "OLED-Hilfscontroller und I/O-Stecker"
+  },
+  {
+    "page": 11,
+    "title": "Tiny-Bestand: RTC, OLED und SD-Karte übernehmen"
+  },
+  {
+    "page": 12,
+    "title": "4G-HAT: Versorgung, UART und Antennen"
+  },
+  {
+    "page": 13,
+    "title": "Audio-Codec der Zentrale: digitale Seite"
+  },
+  {
+    "page": 14,
+    "title": "Audio zum Modem: zwei getrennte Übertragungswege"
+  },
+  {
+    "page": 15,
+    "title": "Audio prüfen und Klinkenkontakte sicher zuordnen"
+  },
+  {
+    "page": 16,
+    "title": "I/O-Lochraster: mit den Amazon-Teilen bestücken"
+  },
+  {
+    "page": 17,
+    "title": "I/O: ein Eingang und ein Ausgang als Schaltbild"
+  },
+  {
+    "page": 18,
+    "title": "J_IO: zehn Adern von der Zentrale zur I/O-Karte"
+  },
+  {
+    "page": 19,
+    "title": "Aufbaufolge: erst Versorgung, dann jedes Modul einzeln"
+  },
+  {
+    "page": 20,
+    "title": "Prüfliste für I/O, Logger und USB-Konfiguration"
+  },
+  {
+    "page": 21,
+    "title": "Später: Ethernet über genau ein Aderpaar"
+  },
+  {
+    "page": 22,
+    "title": "Bestand, Unterlagen und technische Grenzen"
+  },
+  {
+    "page": 23,
+    "title": "Technische Quellen und Dateien zum Nachschlagen"
+  }
+]

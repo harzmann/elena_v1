@@ -1,0 +1,184 @@
+Processing zentrale_43b (platform: https://github.com/pioarduino/platform-espressif32/releases/download/55.03.311/platform-espressif32.zip; board: notruf_s3_n16r8; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/notruf_s3_n16r8.html
+PLATFORM: Espressif 32 (55.3.311) > Notruf ESP32-S3 N16R8 (16MB QIO Flash / 8MB OPI PSRAM)
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 16MB Flash
+DEBUG: Current (esp-builtin) On-board (esp-builtin) External (cmsis-dap, esp-bridge, esp-prog, esp-prog-2, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - contrib-piohome @ 3.4.4 
+ - framework-arduinoespressif32 @ 3.3.11 
+ - framework-arduinoespressif32-libs @ 5.5.5+sha.b774170ff46 
+ - tool-esptoolpy @ 5.3.0 
+ - tool-xtensa-esp-elf-gdb @ 17.1.0+20260402 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 46 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- ArduinoJson @ 6.21.5
+|-- GFX Library for Arduino @ 1.6.9
+|-- Wire @ 3.3.11
+|-- WiFi @ 3.3.11
+|-- Preferences @ 3.3.11
+|-- SD @ 3.3.11
+|-- SPI @ 3.3.11
+|-- SD_MMC @ 3.3.11
+Building in release mode
+Compiling .pio\build\zentrale_43b\src\main.cpp.o
+Retrieving maximum program size .pio\build\zentrale_43b\firmware.elf
+Checking size .pio\build\zentrale_43b\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  18.8% (used 61700 bytes from 327680 bytes)
+Flash: [=         ]   7.6% (used 1269935 bytes from 16777216 bytes)
+========================= [SUCCESS] Took 26.91 seconds =========================
+
+Processing fahrkorb_132 (board: notruf_s3_n8r8; platform: https://github.com/pioarduino/platform-espressif32/releases/download/55.03.311/platform-espressif32.zip; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/notruf_s3_n8r8.html
+PLATFORM: Espressif 32 (55.3.311) > Waveshare ESP32-S3-Touch-AMOLED-1.32 N8R8
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 8MB Flash
+DEBUG: Current (esp-builtin) On-board (esp-builtin) External (cmsis-dap, esp-bridge, esp-prog, esp-prog-2, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - contrib-piohome @ 3.4.4 
+ - framework-arduinoespressif32 @ 3.3.11 
+ - framework-arduinoespressif32-libs @ 5.5.5+sha.b774170ff46 
+ - tool-esptoolpy @ 5.3.0 
+ - tool-xtensa-esp-elf-gdb @ 17.1.0+20260402 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 46 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- ArduinoJson @ 6.21.5
+|-- GFX Library for Arduino @ 1.6.9
+|-- Wire @ 3.3.11
+|-- WiFi @ 3.3.11
+|-- Preferences @ 3.3.11
+|-- SD @ 3.3.11
+|-- SPI @ 3.3.11
+|-- SD_MMC @ 3.3.11
+Building in release mode
+Compiling .pio\build\fahrkorb_132\src\main.cpp.o
+In file included from include/station_audio.h:4,
+                 from src/main.cpp:10:
+include/audio_duplex09.h: In function 'void audio07::enqueue(link07::AudioFrame&)':
+include/audio_duplex09.h:48:123: warning: '++' expression of 'volatile'-qualified type is deprecated [-Wvolatile]
+   48 |     if(xQueueSend(micQueue,&f,0)!=pdTRUE){link07::AudioFrame old;xQueueReceive(micQueue,&old,0);xQueueSend(micQueue,&f,0);micDrops++;}
+      |                                                                                                                           ^~~~~~~~
+include/audio_duplex09.h: In function 'void audio07::receiveTask(void*)':
+include/audio_duplex09.h:56:43: warning: '++' expression of 'volatile'-qualified type is deprecated [-Wvolatile]
+   56 |         if(e!=ESP_OK||bytes!=sizeof(raw)){rxErrors++;fault(2);vTaskDelay(1);continue;}
+      |                                           ^~~~~~~~
+include/audio_duplex09.h:69:31: warning: '++' expression of 'volatile'-qualified type is deprecated [-Wvolatile]
+   69 |                 aec.process();aecFrames++;chunk=0;
+      |                               ^~~~~~~~~
+include/audio_duplex09.h: In function 'void audio07::transmitTask(void*)':
+include/audio_duplex09.h:85:43: warning: '++' expression of 'volatile'-qualified type is deprecated [-Wvolatile]
+   85 |         if(e!=ESP_OK||bytes!=sizeof(raw)){txErrors++;fault(3);vTaskDelay(1);}
+      |                                           ^~~~~~~~
+include/audio_duplex09.h: In function 'void audio07::push(const link07::AudioFrame&)':
+include/audio_duplex09.h:112:229: warning: '++' expression of 'volatile'-qualified type is deprecated [-Wvolatile]
+  112 | inline void push(const link07::AudioFrame& f){if(!playQueue||!contextReady()||f.epoch!=contextEpoch)return;if(xQueueSend(playQueue,&f,0)!=pdTRUE){link07::AudioFrame old;xQueueReceive(playQueue,&old,0);xQueueSend(playQueue,&f,0);playDrops++;}}
+      |                                                                                                                                                                                                                                     ^~~~~~~~~
+Linking .pio\build\fahrkorb_132\firmware.elf
+Firmware metrics can not be shown. Set the terminal codepage to "utf-8" or "cp65001" on Windows.
+Retrieving maximum program size .pio\build\fahrkorb_132\firmware.elf
+Checking size .pio\build\fahrkorb_132\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  21.3% (used 69704 bytes from 327680 bytes)
+Flash: [=         ]  13.0% (used 1093235 bytes from 8388608 bytes)
+Building .pio\build\fahrkorb_132\firmware.bin
+esptool v5.3.0
+Creating ESP32-S3 image...
+Merged 3 ELF sections.
+Successfully created ESP32-S3 image.
+Creating binary "firmware.factory.bin" with:
+    Offset   | File
+ -  0x0000   | bootloader.bin
+ -  0x8000   | partitions.bin
+ -  0xe000   | boot_app0.bin
+ -  0x10000  | firmware.bin
+Successfully created combined binary image.
+========================= [SUCCESS] Took 33.64 seconds =========================
+
+Processing maschinenraum_132 (board: notruf_s3_n8r8; platform: https://github.com/pioarduino/platform-espressif32/releases/download/55.03.311/platform-espressif32.zip; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/notruf_s3_n8r8.html
+PLATFORM: Espressif 32 (55.3.311) > Waveshare ESP32-S3-Touch-AMOLED-1.32 N8R8
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 8MB Flash
+DEBUG: Current (esp-builtin) On-board (esp-builtin) External (cmsis-dap, esp-bridge, esp-prog, esp-prog-2, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - contrib-piohome @ 3.4.4 
+ - framework-arduinoespressif32 @ 3.3.11 
+ - framework-arduinoespressif32-libs @ 5.5.5+sha.b774170ff46 
+ - tool-esptoolpy @ 5.3.0 
+ - tool-xtensa-esp-elf-gdb @ 17.1.0+20260402 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 46 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- ArduinoJson @ 6.21.5
+|-- GFX Library for Arduino @ 1.6.9
+|-- Wire @ 3.3.11
+|-- WiFi @ 3.3.11
+|-- Preferences @ 3.3.11
+|-- SD @ 3.3.11
+|-- SPI @ 3.3.11
+|-- SD_MMC @ 3.3.11
+Building in release mode
+Compiling .pio\build\maschinenraum_132\src\main.cpp.o
+In file included from include/station_audio.h:4,
+                 from src/main.cpp:10:
+include/audio_duplex09.h: In function 'void audio07::enqueue(link07::AudioFrame&)':
+include/audio_duplex09.h:48:123: warning: '++' expression of 'volatile'-qualified type is deprecated [-Wvolatile]
+   48 |     if(xQueueSend(micQueue,&f,0)!=pdTRUE){link07::AudioFrame old;xQueueReceive(micQueue,&old,0);xQueueSend(micQueue,&f,0);micDrops++;}
+      |                                                                                                                           ^~~~~~~~
+include/audio_duplex09.h: In function 'void audio07::receiveTask(void*)':
+include/audio_duplex09.h:56:43: warning: '++' expression of 'volatile'-qualified type is deprecated [-Wvolatile]
+   56 |         if(e!=ESP_OK||bytes!=sizeof(raw)){rxErrors++;fault(2);vTaskDelay(1);continue;}
+      |                                           ^~~~~~~~
+include/audio_duplex09.h:69:31: warning: '++' expression of 'volatile'-qualified type is deprecated [-Wvolatile]
+   69 |                 aec.process();aecFrames++;chunk=0;
+      |                               ^~~~~~~~~
+include/audio_duplex09.h: In function 'void audio07::transmitTask(void*)':
+include/audio_duplex09.h:85:43: warning: '++' expression of 'volatile'-qualified type is deprecated [-Wvolatile]
+   85 |         if(e!=ESP_OK||bytes!=sizeof(raw)){txErrors++;fault(3);vTaskDelay(1);}
+      |                                           ^~~~~~~~
+include/audio_duplex09.h: In function 'void audio07::push(const link07::AudioFrame&)':
+include/audio_duplex09.h:112:229: warning: '++' expression of 'volatile'-qualified type is deprecated [-Wvolatile]
+  112 | inline void push(const link07::AudioFrame& f){if(!playQueue||!contextReady()||f.epoch!=contextEpoch)return;if(xQueueSend(playQueue,&f,0)!=pdTRUE){link07::AudioFrame old;xQueueReceive(playQueue,&old,0);xQueueSend(playQueue,&f,0);playDrops++;}}
+      |                                                                                                                                                                                                                                     ^~~~~~~~~
+Linking .pio\build\maschinenraum_132\firmware.elf
+Firmware metrics can not be shown. Set the terminal codepage to "utf-8" or "cp65001" on Windows.
+Retrieving maximum program size .pio\build\maschinenraum_132\firmware.elf
+Checking size .pio\build\maschinenraum_132\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  21.3% (used 69704 bytes from 327680 bytes)
+Flash: [=         ]  13.0% (used 1093839 bytes from 8388608 bytes)
+Building .pio\build\maschinenraum_132\firmware.bin
+esptool v5.3.0
+Creating ESP32-S3 image...
+Merged 3 ELF sections.
+Successfully created ESP32-S3 image.
+Creating binary "firmware.factory.bin" with:
+    Offset   | File
+ -  0x0000   | bootloader.bin
+ -  0x8000   | partitions.bin
+ -  0xe000   | boot_app0.bin
+ -  0x10000  | firmware.bin
+Successfully created combined binary image.
+========================= [SUCCESS] Took 33.86 seconds =========================
+
+Environment        Status    Duration
+-----------------  --------  ------------
+zentrale_43b       SUCCESS   00:00:26.914
+fahrkorb_132       SUCCESS   00:00:33.639
+maschinenraum_132  SUCCESS   00:00:33.864
+========================= 3 succeeded in 00:01:34.417 =========================

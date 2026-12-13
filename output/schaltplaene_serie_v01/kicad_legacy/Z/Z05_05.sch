@@ -1,0 +1,186 @@
+EESchema Schematic File Version 4
+LIBS:Notruf
+EELAYER 29 0
+EELAYER END
+$Descr A3 16535 11693
+Sheet 6 9
+Title "SPE-Anschluesse und SCCP-Messpunkte"
+Date "2026-12-12"
+Rev "V01 - ENTWURF"
+Comp "Zentrale"
+Comment1 "Keine Fertigungsfreigabe. Referenzbaugruppen separat ausarbeiten."
+$EndDescr
+$Comp
+L Notruf:NF_Z_R350 R350
+U 1 1 00001389
+P 2900 1500
+F 0 "R350" H 2900 1250 40 0000 C CNN
+F 1 "1k5 / SDO Open Drain" H 2900 1350 40 0000 C CNN
+F 2 "" H 2900 1500 40 0001 C CNN
+F 3 "" H 2900 1500 40 0001 C CNN
+	1 2900 1500
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1800 1500 1700 1500
+Text GLabel 1700 1500 2 35 BiDi ~ 0
++3V3
+Wire Wire Line
+	3850 1500 3950 1500
+Text GLabel 3950 1500 0 35 BiDi ~ 0
+SPI_MISO
+$Comp
+L Notruf:NF_Z_J30 J30
+U 1 1 0000138A
+P 2900 2050
+F 0 "J30" H 2900 1800 40 0000 C CNN
+F 1 "Fahrkorb / SPE + SPoE" H 2900 1900 40 0000 C CNN
+F 2 "" H 2900 2050 40 0001 C CNN
+F 3 "" H 2900 2050 40 0001 C CNN
+	1 2900 2050
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1600 2200 1500 2200
+Text GLabel 1500 2200 2 35 BiDi ~ 0
+SPE1_A
+Wire Wire Line
+	1600 2350 1500 2350
+Text GLabel 1500 2350 2 35 BiDi ~ 0
+SPE1_B
+Wire Wire Line
+	4200 2200 4300 2200
+Text GLabel 4300 2200 0 35 BiDi ~ 0
+CHASSIS
+$Comp
+L Notruf:NF_Z_J31 J31
+U 1 1 0000138B
+P 2900 3000
+F 0 "J31" H 2900 2750 40 0000 C CNN
+F 1 "Maschinenraum / SPE + SPoE" H 2900 2850 40 0000 C CNN
+F 2 "" H 2900 3000 40 0001 C CNN
+F 3 "" H 2900 3000 40 0001 C CNN
+	1 2900 3000
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1600 3150 1500 3150
+Text GLabel 1500 3150 2 35 BiDi ~ 0
+SPE2_A
+Wire Wire Line
+	1600 3300 1500 3300
+Text GLabel 1500 3300 2 35 BiDi ~ 0
+SPE2_B
+Wire Wire Line
+	4200 3150 4300 3150
+Text GLabel 4300 3150 0 35 BiDi ~ 0
+CHASSIS
+$Comp
+L Notruf:NF_Z_TP30 TP30
+U 1 1 0000138C
+P 2900 3950
+F 0 "TP30" H 2900 3700 40 0000 C CNN
+F 1 "Messpunkte / beruehrgeschuetzt" H 2900 3800 40 0000 C CNN
+F 2 "" H 2900 3950 40 0001 C CNN
+F 3 "" H 2900 3950 40 0001 C CNN
+	1 2900 3950
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1600 4100 1500 4100
+Text GLabel 1500 4100 2 35 BiDi ~ 0
++55V_PSE
+Wire Wire Line
+	1600 4250 1500 4250
+Text GLabel 1500 4250 2 35 BiDi ~ 0
+GND
+Wire Wire Line
+	1600 4400 1500 4400
+Text GLabel 1500 4400 2 35 BiDi ~ 0
+SPE1_A
+Wire Wire Line
+	4200 4100 4300 4100
+Text GLabel 4300 4100 0 35 BiDi ~ 0
+SPE1_B
+Wire Wire Line
+	4200 4250 4300 4250
+Text GLabel 4300 4250 0 35 BiDi ~ 0
+SPE2_A
+Wire Wire Line
+	4200 4400 4300 4400
+Text GLabel 4300 4400 0 35 BiDi ~ 0
+SPE2_B
+$Comp
+L Notruf:NF_Z_R352 R352
+U 1 1 0000138D
+P 2900 5100
+F 0 "R352" H 2900 4850 40 0000 C CNN
+F 1 "47k" H 2900 4950 40 0000 C CNN
+F 2 "" H 2900 5100 40 0001 C CNN
+F 3 "" H 2900 5100 40 0001 C CNN
+	1 2900 5100
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1800 5100 1700 5100
+Text GLabel 1700 5100 2 35 BiDi ~ 0
+SCCP_TX1
+Wire Wire Line
+	3850 5100 3950 5100
+Text GLabel 3950 5100 0 35 BiDi ~ 0
+GND
+$Comp
+L Notruf:NF_Z_R353 R353
+U 1 1 0000138E
+P 2900 5650
+F 0 "R353" H 2900 5400 40 0000 C CNN
+F 1 "47k" H 2900 5500 40 0000 C CNN
+F 2 "" H 2900 5650 40 0001 C CNN
+F 3 "" H 2900 5650 40 0001 C CNN
+	1 2900 5650
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1800 5650 1700 5650
+Text GLabel 1700 5650 2 35 BiDi ~ 0
+SCCP_TX2
+Wire Wire Line
+	3850 5650 3950 5650
+Text GLabel 3950 5650 0 35 BiDi ~ 0
+GND
+$Comp
+L Notruf:NF_Z_TP31 TP31
+U 1 1 0000138F
+P 2900 6200
+F 0 "TP31" H 2900 5950 40 0000 C CNN
+F 1 "SCCP / 3.3V Messpunkte" H 2900 6050 40 0000 C CNN
+F 2 "" H 2900 6200 40 0001 C CNN
+F 3 "" H 2900 6200 40 0001 C CNN
+	1 2900 6200
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1600 6350 1500 6350
+Text GLabel 1500 6350 2 35 BiDi ~ 0
+SCCP_TX1
+Wire Wire Line
+	1600 6500 1500 6500
+Text GLabel 1500 6500 2 35 BiDi ~ 0
+SCCP_RX1
+Wire Wire Line
+	1600 6650 1500 6650
+Text GLabel 1500 6650 2 35 BiDi ~ 0
+SCCP_TX2
+Wire Wire Line
+	4200 6350 4300 6350
+Text GLabel 4300 6350 0 35 BiDi ~ 0
+SCCP_RX2
+Wire Wire Line
+	4200 6500 4300 6500
+Text GLabel 4300 6500 0 35 BiDi ~ 0
+GND
+Text Notes 400 10900 0 45 ~ 0
+Zwei Punkt-zu-Punkt-Links. Je Port direkter SCCP-TX/RX am ESP32, SPI-Steuerung separat. PSE-Leistungselektronik auf Z06, Kopplung/SCCP auf Z07/Z08. Leitung/Stecker fuer
+Text Notes 400 11020 0 45 ~ 0
+SPoE und EMV qualifizieren.
+$EndSCHEMATC

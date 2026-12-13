@@ -1,0 +1,932 @@
+[
+  {
+    "board": "Z",
+    "format": "A0",
+    "width_mm": 1189,
+    "height_mm": 841,
+    "parts": 192,
+    "groups": 19,
+    "routing": {
+      "Z_00": {
+        "wire_segments": 38,
+        "junctions": 5,
+        "local_nets": 3,
+        "direct_nets": 3
+      },
+      "Z_01": {
+        "wire_segments": 35,
+        "junctions": 2,
+        "local_nets": 3,
+        "direct_nets": 3
+      },
+      "Z_02": {
+        "wire_segments": 23,
+        "junctions": 1,
+        "local_nets": 2,
+        "direct_nets": 1
+      },
+      "Z_03": {
+        "wire_segments": 89,
+        "junctions": 11,
+        "local_nets": 22,
+        "direct_nets": 0
+      },
+      "Z_04": {
+        "wire_segments": 76,
+        "junctions": 10,
+        "local_nets": 8,
+        "direct_nets": 6
+      },
+      "Z_05": {
+        "wire_segments": 31,
+        "junctions": 2,
+        "local_nets": 4,
+        "direct_nets": 3
+      },
+      "Z_06": {
+        "wire_segments": 126,
+        "junctions": 5,
+        "local_nets": 34,
+        "direct_nets": 8
+      },
+      "Z_07": {
+        "wire_segments": 22,
+        "junctions": 0,
+        "local_nets": 6,
+        "direct_nets": 1
+      },
+      "Z_08": {
+        "wire_segments": 13,
+        "junctions": 0,
+        "local_nets": 4,
+        "direct_nets": 0
+      },
+      "Z_09": {
+        "wire_segments": 14,
+        "junctions": 0,
+        "local_nets": 3,
+        "direct_nets": 1
+      },
+      "Z_10": {
+        "wire_segments": 50,
+        "junctions": 3,
+        "local_nets": 17,
+        "direct_nets": 3
+      },
+      "Z_11": {
+        "wire_segments": 113,
+        "junctions": 6,
+        "local_nets": 27,
+        "direct_nets": 15
+      },
+      "Z_12": {
+        "wire_segments": 72,
+        "junctions": 8,
+        "local_nets": 10,
+        "direct_nets": 6
+      },
+      "Z_13": {
+        "wire_segments": 41,
+        "junctions": 0,
+        "local_nets": 9,
+        "direct_nets": 6
+      },
+      "Z_14": {
+        "wire_segments": 115,
+        "junctions": 6,
+        "local_nets": 16,
+        "direct_nets": 11
+      },
+      "Z_15": {
+        "wire_segments": 70,
+        "junctions": 8,
+        "local_nets": 9,
+        "direct_nets": 6
+      },
+      "Z_16": {
+        "wire_segments": 100,
+        "junctions": 11,
+        "local_nets": 13,
+        "direct_nets": 10
+      },
+      "Z_17": {
+        "wire_segments": 70,
+        "junctions": 8,
+        "local_nets": 9,
+        "direct_nets": 6
+      },
+      "Z_18": {
+        "wire_segments": 100,
+        "junctions": 11,
+        "local_nets": 13,
+        "direct_nets": 10
+      }
+    },
+    "layout": [
+      {
+        "id": "Z_00",
+        "title": "24-V-Eingang, Schutz und isolierte 5-V-Versorgung",
+        "x": 144,
+        "y": 666,
+        "w": 286,
+        "h": 122
+      },
+      {
+        "id": "Z_01",
+        "title": "3,3-V-Abwaertswandler",
+        "x": 859,
+        "y": 547,
+        "w": 142,
+        "h": 143
+      },
+      {
+        "id": "Z_02",
+        "title": "55-V-PSE-Versorgung / externes DIN-Modul",
+        "x": 989,
+        "y": 136,
+        "w": 155,
+        "h": 122
+      },
+      {
+        "id": "Z_03",
+        "title": "Erweiterungsanschluesse / LTE, I/O und Anzeige",
+        "x": 989,
+        "y": 18,
+        "w": 165,
+        "h": 112
+      },
+      {
+        "id": "Z_04",
+        "title": "USB-C-Konfiguration und ESD-Schutz",
+        "x": 520,
+        "y": 566,
+        "w": 219,
+        "h": 162
+      },
+      {
+        "id": "Z_05",
+        "title": "Reset, Boot und externer Watchdog",
+        "x": 698,
+        "y": 401,
+        "w": 204,
+        "h": 140
+      },
+      {
+        "id": "Z_06",
+        "title": "ESP32-S3 / SPI, I2C, PCM und Steuerung",
+        "x": 12,
+        "y": 418,
+        "w": 126,
+        "h": 373
+      },
+      {
+        "id": "Z_07",
+        "title": "RJ45-Ethernet / WIZ850io-Modul",
+        "x": 745,
+        "y": 547,
+        "w": 108,
+        "h": 157
+      },
+      {
+        "id": "Z_08",
+        "title": "microSD / SPI",
+        "x": 859,
+        "y": 696,
+        "w": 143,
+        "h": 93
+      },
+      {
+        "id": "Z_09",
+        "title": "RTC und Pufferbatterie",
+        "x": 387,
+        "y": 266,
+        "w": 116,
+        "h": 125
+      },
+      {
+        "id": "Z_10",
+        "title": "I2C-Portexpander / Modemsteuerung",
+        "x": 548,
+        "y": 18,
+        "w": 126,
+        "h": 190
+      },
+      {
+        "id": "Z_11",
+        "title": "ADIN2111 / Quarz, Konfiguration und SPI",
+        "x": 698,
+        "y": 18,
+        "w": 161,
+        "h": 258
+      },
+      {
+        "id": "Z_12",
+        "title": "ADIN2111 / Versorgung und Entkopplung",
+        "x": 12,
+        "y": 18,
+        "w": 154,
+        "h": 394
+      },
+      {
+        "id": "Z_13",
+        "title": "SPE-Anschluesse und SCCP-Messpunkte",
+        "x": 865,
+        "y": 18,
+        "w": 118,
+        "h": 243
+      },
+      {
+        "id": "Z_14",
+        "title": "LTC4296-1: PSE-Controller und Leistungsschalter",
+        "x": 520,
+        "y": 266,
+        "w": 172,
+        "h": 294
+      },
+      {
+        "id": "Z_15",
+        "title": "SPE-Port 1 / CMC, DMI und Datenuebertrager",
+        "x": 172,
+        "y": 266,
+        "w": 209,
+        "h": 128
+      },
+      {
+        "id": "Z_16",
+        "title": "SPE-Port 1 / Snubber und SCCP-TX/RX",
+        "x": 144,
+        "y": 418,
+        "w": 370,
+        "h": 242
+      },
+      {
+        "id": "Z_17",
+        "title": "SPE-Port 2 / CMC, DMI und Datenuebertrager",
+        "x": 865,
+        "y": 267,
+        "w": 209,
+        "h": 128
+      },
+      {
+        "id": "Z_18",
+        "title": "SPE-Port 2 / Snubber und SCCP-TX/RX",
+        "x": 172,
+        "y": 18,
+        "w": 370,
+        "h": 242
+      }
+    ]
+  },
+  {
+    "board": "S",
+    "format": "A0",
+    "width_mm": 1189,
+    "height_mm": 841,
+    "parts": 114,
+    "groups": 11,
+    "routing": {
+      "S_00": {
+        "wire_segments": 20,
+        "junctions": 0,
+        "local_nets": 2,
+        "direct_nets": 0
+      },
+      "S_01": {
+        "wire_segments": 76,
+        "junctions": 10,
+        "local_nets": 8,
+        "direct_nets": 6
+      },
+      "S_02": {
+        "wire_segments": 15,
+        "junctions": 1,
+        "local_nets": 2,
+        "direct_nets": 2
+      },
+      "S_03": {
+        "wire_segments": 79,
+        "junctions": 6,
+        "local_nets": 21,
+        "direct_nets": 4
+      },
+      "S_04": {
+        "wire_segments": 73,
+        "junctions": 3,
+        "local_nets": 21,
+        "direct_nets": 9
+      },
+      "S_05": {
+        "wire_segments": 37,
+        "junctions": 4,
+        "local_nets": 6,
+        "direct_nets": 3
+      },
+      "S_06": {
+        "wire_segments": 15,
+        "junctions": 1,
+        "local_nets": 3,
+        "direct_nets": 1
+      },
+      "S_07": {
+        "wire_segments": 35,
+        "junctions": 3,
+        "local_nets": 7,
+        "direct_nets": 3
+      },
+      "S_08": {
+        "wire_segments": 29,
+        "junctions": 2,
+        "local_nets": 6,
+        "direct_nets": 4
+      },
+      "S_09": {
+        "wire_segments": 110,
+        "junctions": 12,
+        "local_nets": 14,
+        "direct_nets": 12
+      },
+      "S_10": {
+        "wire_segments": 167,
+        "junctions": 20,
+        "local_nets": 19,
+        "direct_nets": 19
+      }
+    },
+    "layout": [
+      {
+        "id": "S_00",
+        "title": "SPE-Eingang und isolierte Versorgung",
+        "x": 419,
+        "y": 127,
+        "w": 192,
+        "h": 138
+      },
+      {
+        "id": "S_01",
+        "title": "USB-C-Konfiguration und ESD-Schutz",
+        "x": 919,
+        "y": 247,
+        "w": 219,
+        "h": 162
+      },
+      {
+        "id": "S_02",
+        "title": "Reset und Boot",
+        "x": 617,
+        "y": 256,
+        "w": 122,
+        "h": 92
+      },
+      {
+        "id": "S_03",
+        "title": "ESP32-S3 und USB-C",
+        "x": 12,
+        "y": 415,
+        "w": 154,
+        "h": 184
+      },
+      {
+        "id": "S_04",
+        "title": "ADIN1110 / Quarz, SPI und Konfiguration",
+        "x": 919,
+        "y": 18,
+        "w": 161,
+        "h": 223
+      },
+      {
+        "id": "S_05",
+        "title": "ADIN1110 / Versorgung und Entkopplung",
+        "x": 759,
+        "y": 18,
+        "w": 154,
+        "h": 248
+      },
+      {
+        "id": "S_06",
+        "title": "I2S-Mikrofon",
+        "x": 617,
+        "y": 127,
+        "w": 108,
+        "h": 123
+      },
+      {
+        "id": "S_07",
+        "title": "I2S-Verstaerker und Lautsprecher",
+        "x": 12,
+        "y": 605,
+        "w": 154,
+        "h": 147
+      },
+      {
+        "id": "S_08",
+        "title": "Notruftaster und LED-Anzeigen",
+        "x": 12,
+        "y": 248,
+        "w": 182,
+        "h": 146
+      },
+      {
+        "id": "S_09",
+        "title": "SPE-MDI und ADIN1110-Hybridnetz",
+        "x": 419,
+        "y": 18,
+        "w": 334,
+        "h": 103
+      },
+      {
+        "id": "S_10",
+        "title": "LTC9111, Gleichrichter, Hot-Swap und isolierter DC/DC",
+        "x": 12,
+        "y": 18,
+        "w": 401,
+        "h": 224
+      }
+    ]
+  },
+  {
+    "board": "I",
+    "format": "A0",
+    "width_mm": 1189,
+    "height_mm": 841,
+    "parts": 277,
+    "groups": 24,
+    "routing": {
+      "I_00": {
+        "wire_segments": 37,
+        "junctions": 0,
+        "local_nets": 3,
+        "direct_nets": 3
+      },
+      "I_01": {
+        "wire_segments": 83,
+        "junctions": 3,
+        "local_nets": 14,
+        "direct_nets": 8
+      },
+      "I_02": {
+        "wire_segments": 16,
+        "junctions": 1,
+        "local_nets": 3,
+        "direct_nets": 1
+      },
+      "I_03": {
+        "wire_segments": 72,
+        "junctions": 7,
+        "local_nets": 22,
+        "direct_nets": 1
+      },
+      "I_04": {
+        "wire_segments": 35,
+        "junctions": 2,
+        "local_nets": 14,
+        "direct_nets": 1
+      },
+      "I_05": {
+        "wire_segments": 42,
+        "junctions": 3,
+        "local_nets": 5,
+        "direct_nets": 2
+      },
+      "I_06": {
+        "wire_segments": 45,
+        "junctions": 3,
+        "local_nets": 9,
+        "direct_nets": 5
+      },
+      "I_07": {
+        "wire_segments": 45,
+        "junctions": 3,
+        "local_nets": 9,
+        "direct_nets": 5
+      },
+      "I_08": {
+        "wire_segments": 88,
+        "junctions": 14,
+        "local_nets": 10,
+        "direct_nets": 10
+      },
+      "I_09": {
+        "wire_segments": 88,
+        "junctions": 14,
+        "local_nets": 10,
+        "direct_nets": 10
+      },
+      "I_10": {
+        "wire_segments": 88,
+        "junctions": 14,
+        "local_nets": 10,
+        "direct_nets": 10
+      },
+      "I_11": {
+        "wire_segments": 88,
+        "junctions": 14,
+        "local_nets": 10,
+        "direct_nets": 10
+      },
+      "I_12": {
+        "wire_segments": 88,
+        "junctions": 14,
+        "local_nets": 10,
+        "direct_nets": 10
+      },
+      "I_13": {
+        "wire_segments": 88,
+        "junctions": 14,
+        "local_nets": 10,
+        "direct_nets": 10
+      },
+      "I_14": {
+        "wire_segments": 88,
+        "junctions": 14,
+        "local_nets": 10,
+        "direct_nets": 10
+      },
+      "I_15": {
+        "wire_segments": 88,
+        "junctions": 14,
+        "local_nets": 10,
+        "direct_nets": 10
+      },
+      "I_16": {
+        "wire_segments": 68,
+        "junctions": 6,
+        "local_nets": 9,
+        "direct_nets": 9
+      },
+      "I_17": {
+        "wire_segments": 68,
+        "junctions": 6,
+        "local_nets": 9,
+        "direct_nets": 9
+      },
+      "I_18": {
+        "wire_segments": 68,
+        "junctions": 6,
+        "local_nets": 9,
+        "direct_nets": 9
+      },
+      "I_19": {
+        "wire_segments": 68,
+        "junctions": 6,
+        "local_nets": 9,
+        "direct_nets": 9
+      },
+      "I_20": {
+        "wire_segments": 68,
+        "junctions": 6,
+        "local_nets": 9,
+        "direct_nets": 9
+      },
+      "I_21": {
+        "wire_segments": 68,
+        "junctions": 6,
+        "local_nets": 9,
+        "direct_nets": 9
+      },
+      "I_22": {
+        "wire_segments": 68,
+        "junctions": 6,
+        "local_nets": 9,
+        "direct_nets": 9
+      },
+      "I_23": {
+        "wire_segments": 68,
+        "junctions": 6,
+        "local_nets": 9,
+        "direct_nets": 9
+      }
+    },
+    "layout": [
+      {
+        "id": "I_00",
+        "title": "Feldversorgung / 5 V, 12 V und 24 V",
+        "x": 12,
+        "y": 18,
+        "w": 127,
+        "h": 279
+      },
+      {
+        "id": "I_01",
+        "title": "Host-Schnittstelle und galvanische SPI-Trennung",
+        "x": 765,
+        "y": 426,
+        "w": 170,
+        "h": 185
+      },
+      {
+        "id": "I_02",
+        "title": "Power-on-Reset und Heartbeat-Pegel",
+        "x": 1032,
+        "y": 18,
+        "w": 131,
+        "h": 117
+      },
+      {
+        "id": "I_03",
+        "title": "SPI-Portexpander / DI1...8 und DO1...8",
+        "x": 765,
+        "y": 617,
+        "w": 108,
+        "h": 145
+      },
+      {
+        "id": "I_04",
+        "title": "SPI-Portexpander / Fehlerdiagnose",
+        "x": 879,
+        "y": 617,
+        "w": 112,
+        "h": 109
+      },
+      {
+        "id": "I_05",
+        "title": "Hardware-Watchdog / retriggerbares Monoflop",
+        "x": 789,
+        "y": 278,
+        "w": 140,
+        "h": 133
+      },
+      {
+        "id": "I_06",
+        "title": "Ausgangsfreigabe DO1...4",
+        "x": 941,
+        "y": 278,
+        "w": 108,
+        "h": 184
+      },
+      {
+        "id": "I_07",
+        "title": "Ausgangsfreigabe DO5...8",
+        "x": 1055,
+        "y": 278,
+        "w": 108,
+        "h": 184
+      },
+      {
+        "id": "I_08",
+        "title": "DI1 / 5...30 V, isoliert, LED",
+        "x": 279,
+        "y": 435,
+        "w": 237,
+        "h": 124
+      },
+      {
+        "id": "I_09",
+        "title": "DI2 / 5...30 V, isoliert, LED",
+        "x": 279,
+        "y": 565,
+        "w": 237,
+        "h": 124
+      },
+      {
+        "id": "I_10",
+        "title": "DI3 / 5...30 V, isoliert, LED",
+        "x": 522,
+        "y": 435,
+        "w": 237,
+        "h": 124
+      },
+      {
+        "id": "I_11",
+        "title": "DI4 / 5...30 V, isoliert, LED",
+        "x": 546,
+        "y": 296,
+        "w": 237,
+        "h": 124
+      },
+      {
+        "id": "I_12",
+        "title": "DI5 / 5...30 V, isoliert, LED",
+        "x": 522,
+        "y": 565,
+        "w": 237,
+        "h": 124
+      },
+      {
+        "id": "I_13",
+        "title": "DI6 / 5...30 V, isoliert, LED",
+        "x": 789,
+        "y": 18,
+        "w": 237,
+        "h": 124
+      },
+      {
+        "id": "I_14",
+        "title": "DI7 / 5...30 V, isoliert, LED",
+        "x": 679,
+        "y": 148,
+        "w": 237,
+        "h": 124
+      },
+      {
+        "id": "I_15",
+        "title": "DI8 / 5...30 V, isoliert, LED",
+        "x": 922,
+        "y": 148,
+        "w": 237,
+        "h": 124
+      },
+      {
+        "id": "I_16",
+        "title": "DO1 / einzeln 5 / 12 / 24 V, High Side",
+        "x": 12,
+        "y": 303,
+        "w": 261,
+        "h": 133
+      },
+      {
+        "id": "I_17",
+        "title": "DO2 / einzeln 5 / 12 / 24 V, High Side",
+        "x": 145,
+        "y": 18,
+        "w": 261,
+        "h": 133
+      },
+      {
+        "id": "I_18",
+        "title": "DO3 / einzeln 5 / 12 / 24 V, High Side",
+        "x": 145,
+        "y": 157,
+        "w": 261,
+        "h": 133
+      },
+      {
+        "id": "I_19",
+        "title": "DO4 / einzeln 5 / 12 / 24 V, High Side",
+        "x": 12,
+        "y": 442,
+        "w": 261,
+        "h": 133
+      },
+      {
+        "id": "I_20",
+        "title": "DO5 / einzeln 5 / 12 / 24 V, High Side",
+        "x": 12,
+        "y": 581,
+        "w": 261,
+        "h": 133
+      },
+      {
+        "id": "I_21",
+        "title": "DO6 / einzeln 5 / 12 / 24 V, High Side",
+        "x": 279,
+        "y": 296,
+        "w": 261,
+        "h": 133
+      },
+      {
+        "id": "I_22",
+        "title": "DO7 / einzeln 5 / 12 / 24 V, High Side",
+        "x": 412,
+        "y": 18,
+        "w": 261,
+        "h": 133
+      },
+      {
+        "id": "I_23",
+        "title": "DO8 / einzeln 5 / 12 / 24 V, High Side",
+        "x": 412,
+        "y": 157,
+        "w": 261,
+        "h": 133
+      }
+    ]
+  },
+  {
+    "board": "M",
+    "format": "A1",
+    "width_mm": 841,
+    "height_mm": 594,
+    "parts": 50,
+    "groups": 9,
+    "routing": {
+      "M_00": {
+        "wire_segments": 63,
+        "junctions": 6,
+        "local_nets": 14,
+        "direct_nets": 1
+      },
+      "M_01": {
+        "wire_segments": 44,
+        "junctions": 3,
+        "local_nets": 3,
+        "direct_nets": 3
+      },
+      "M_02": {
+        "wire_segments": 25,
+        "junctions": 3,
+        "local_nets": 4,
+        "direct_nets": 2
+      },
+      "M_03": {
+        "wire_segments": 24,
+        "junctions": 0,
+        "local_nets": 9,
+        "direct_nets": 0
+      },
+      "M_04": {
+        "wire_segments": 24,
+        "junctions": 0,
+        "local_nets": 9,
+        "direct_nets": 0
+      },
+      "M_05": {
+        "wire_segments": 32,
+        "junctions": 2,
+        "local_nets": 5,
+        "direct_nets": 4
+      },
+      "M_06": {
+        "wire_segments": 41,
+        "junctions": 3,
+        "local_nets": 7,
+        "direct_nets": 4
+      },
+      "M_07": {
+        "wire_segments": 8,
+        "junctions": 0,
+        "local_nets": 5,
+        "direct_nets": 0
+      },
+      "M_08": {
+        "wire_segments": 46,
+        "junctions": 3,
+        "local_nets": 20,
+        "direct_nets": 0
+      }
+    },
+    "layout": [
+      {
+        "id": "M_00",
+        "title": "Steckverbinder zur Zentrale und Messpunkte",
+        "x": 160,
+        "y": 18,
+        "w": 114,
+        "h": 173
+      },
+      {
+        "id": "M_01",
+        "title": "3,8-V-Modemversorgung / Lastspruenge",
+        "x": 12,
+        "y": 18,
+        "w": 142,
+        "h": 192
+      },
+      {
+        "id": "M_02",
+        "title": "PWRKEY und RESET / Open Drain",
+        "x": 433,
+        "y": 18,
+        "w": 102,
+        "h": 90
+      },
+      {
+        "id": "M_03",
+        "title": "UART / 3,3 V <-> 1,8 V",
+        "x": 280,
+        "y": 18,
+        "w": 147,
+        "h": 95
+      },
+      {
+        "id": "M_04",
+        "title": "PCM-Audio / 3,3 V <-> 1,8 V",
+        "x": 357,
+        "y": 119,
+        "w": 147,
+        "h": 95
+      },
+      {
+        "id": "M_05",
+        "title": "Pegelwandler-Freigabe und Modemstatus",
+        "x": 12,
+        "y": 399,
+        "w": 182,
+        "h": 129
+      },
+      {
+        "id": "M_06",
+        "title": "SIM-Karte / Serienwiderstaende und ESD",
+        "x": 206,
+        "y": 197,
+        "w": 145,
+        "h": 151
+      },
+      {
+        "id": "M_07",
+        "title": "HF-Anschluesse und USB-Service",
+        "x": 200,
+        "y": 399,
+        "w": 165,
+        "h": 85
+      },
+      {
+        "id": "M_08",
+        "title": "SIM7600E-H / VoLTE, UART und PCM",
+        "x": 12,
+        "y": 216,
+        "w": 188,
+        "h": 177
+      }
+    ]
+  }
+]

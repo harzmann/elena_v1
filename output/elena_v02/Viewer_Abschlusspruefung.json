@@ -1,0 +1,29 @@
+{
+  "offline": true,
+  "parts": {
+    "Z": 191,
+    "I": 277,
+    "M": 50
+  },
+  "desktop": true,
+  "mobile": true,
+  "explode": true,
+  "transparent": true,
+  "connector_closeup": true,
+  "keyboard_slider": true,
+  "network_requests": [],
+  "js_errors": [],
+  "uniform_logo_mm": [
+    9.3850493653,
+    12
+  ],
+  "logo_left_top_mm": [
+    5,
+    2
+  ],
+  "logo_above_curved_lid_mm": [
+    0.040807,
+    0.040807,
+    0.046101
+  ]
+}

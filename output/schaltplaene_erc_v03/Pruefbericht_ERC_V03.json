@@ -1,0 +1,201 @@
+{
+  "version": "V03",
+  "date": "2026-12-12",
+  "kicad": "9.0.2",
+  "parts": 633,
+  "physical_pins": 2155,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "erc_exclusions": 0,
+  "disabled_rules": [],
+  "connection_grid_mm": 1.0,
+  "boards": [
+    {
+      "board": "Z",
+      "parts": 192,
+      "pins": 683,
+      "net_pin_sets": "exact match",
+      "pin_types": "verified in native XML",
+      "project_library": "identical to embedded symbols",
+      "format": "A0",
+      "pages": 1,
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "erc_exclusions": 0,
+      "pdf_sha256": "07d5457ab22fd41510594b0dbe63246293b92236dccadad067ea37da3e45307e"
+    },
+    {
+      "board": "S",
+      "parts": 114,
+      "pins": 386,
+      "net_pin_sets": "exact match",
+      "pin_types": "verified in native XML",
+      "project_library": "identical to embedded symbols",
+      "format": "A0",
+      "pages": 1,
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "erc_exclusions": 0,
+      "pdf_sha256": "56d0623f08073fd399c3b5a1a5f36058d4e659b87d3912ac6e58ca69830acfa5"
+    },
+    {
+      "board": "I",
+      "parts": 277,
+      "pins": 838,
+      "net_pin_sets": "exact match",
+      "pin_types": "verified in native XML",
+      "project_library": "identical to embedded symbols",
+      "format": "A0",
+      "pages": 1,
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "erc_exclusions": 0,
+      "pdf_sha256": "dcb7970084bbca85368433d1ca3bae7e8a0fdeceb1b6a4aac123a4d912595c36"
+    },
+    {
+      "board": "M",
+      "parts": 50,
+      "pins": 248,
+      "net_pin_sets": "exact match",
+      "pin_types": "verified in native XML",
+      "project_library": "identical to embedded symbols",
+      "format": "A1",
+      "pages": 1,
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "erc_exclusions": 0,
+      "pdf_sha256": "3784ea7ac9977d9b9bd99b69fde72093265ac826ee521a3ca5eba63e3f596039"
+    }
+  ],
+  "changes": [
+    [
+      "Z",
+      "U20",
+      "Pin 5",
+      "NC",
+      "GND"
+    ],
+    [
+      "Z",
+      "U20",
+      "Pin 6",
+      "NC",
+      "GND"
+    ],
+    [
+      "Z",
+      "U20",
+      "Pin 7",
+      "NC",
+      "GND"
+    ],
+    [
+      "Z",
+      "U20",
+      "Pin 8",
+      "NC",
+      "GND"
+    ],
+    [
+      "Z",
+      "U20",
+      "Pin 9",
+      "NC",
+      "GND"
+    ],
+    [
+      "Z",
+      "U20",
+      "Pin 10",
+      "NC",
+      "GND"
+    ],
+    [
+      "Z",
+      "U20",
+      "Pin 11",
+      "NC",
+      "GND"
+    ],
+    [
+      "Z",
+      "U20",
+      "Pin 12",
+      "NC",
+      "GND"
+    ],
+    [
+      "Z",
+      "R350",
+      "Pin 2",
+      "SPI_MISO",
+      "PSE_MISO_RAW"
+    ],
+    [
+      "Z",
+      "U40",
+      "Pin 10",
+      "SPI_MISO",
+      "PSE_MISO_RAW"
+    ],
+    [
+      "Z",
+      "U41",
+      "Neues Bauteil",
+      "",
+      "SN74LVC1G125DBVR"
+    ],
+    [
+      "Z",
+      "C450",
+      "Neues Bauteil",
+      "",
+      "100n / 16V"
+    ],
+    [
+      "S",
+      "U20",
+      "Pin 26",
+      "NC",
+      "PHY_TEST1"
+    ],
+    [
+      "S",
+      "R205",
+      "Neues Bauteil",
+      "",
+      "1k5 / TEST1 Pflicht-Pull-up"
+    ],
+    [
+      "I",
+      "J1",
+      "Pin 11",
+      "IO_RST_H_N",
+      "NC"
+    ]
+  ],
+  "method": "Native KiCad CLI ERC --severity-all --exit-code-violations. Jede Netz-Pinmenge gegen das korrigierte Schaltungsmodell geprueft. Bauteile, Werte, Pin-Typen und Projektbibliotheken abgeglichen.",
+  "limits": "ERC ist keine Fertigungsfreigabe. Footprints, Magnetics-Padzuordnung, Leistungs-/Schutzauslegung sowie Hardware-, EMV- und Systempruefung bleiben offen.",
+  "pdf_visual_review": {
+    "renderer": "Poppler pdftoppm",
+    "pages_rendered_and_inspected": 4,
+    "detail_checks": [
+      "DS3231 GND und Batterie",
+      "LTC4296 mit U41 und C450",
+      "ADIN1110 und R205",
+      "I/O Host / NC-Reserve und DO1",
+      "SIM7600 und PCM-Pegelwandler"
+    ],
+    "stacked_pin_text": "Duplicate text suppressed; all physical pins preserved and electrically checked"
+  },
+  "copyright": "© 2026 Jörg Harzmann",
+  "copyright_update_date": "2026-12-13",
+  "copyright_change": "Nur Titelblock / grafischer Hinweis und PDF-Metadaten. Elektrische S-Expressions exakt unveraendert.",
+  "copyright_pages_checked": 4,
+  "copyright_visual_review": {
+    "native_pdf_pages": 4,
+    "a3_pdf_pages": 26,
+    "notice": "© 2026 Jörg Harzmann",
+    "electrical_change": false
+  }
+}

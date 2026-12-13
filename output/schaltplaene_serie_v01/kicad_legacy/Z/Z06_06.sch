@@ -1,0 +1,380 @@
+EESchema Schematic File Version 4
+LIBS:Notruf
+EELAYER 29 0
+EELAYER END
+$Descr A3 16535 11693
+Sheet 7 9
+Title "LTC4296-1: PSE-Controller und Leistungsschalter"
+Date "2026-12-12"
+Rev "V01 - ENTWURF"
+Comp "Zentrale"
+Comment1 "Keine Fertigungsfreigabe. Referenzbaugruppen separat ausarbeiten."
+$EndDescr
+$Comp
+L Notruf:NF_Z_U40 U40
+U 1 1 00001771
+P 2900 1500
+F 0 "U40" H 2900 1250 40 0000 C CNN
+F 1 "LTC4296AUK-1#PBF" H 2900 1350 40 0000 C CNN
+F 2 "" H 2900 1500 40 0001 C CNN
+F 3 "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc4296-1.pdf" H 2900 1500 40 0001 C CNN
+	1 2900 1500
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1600 1650 1500 1650
+Text GLabel 1500 1650 2 35 BiDi ~ 0
+PSE_P1
+Wire Wire Line
+	1600 1800 1500 1800
+Text GLabel 1500 1800 2 35 BiDi ~ 0
+PSE_G1
+Wire Wire Line
+	1600 1950 1500 1950
+Text GLabel 1500 1950 2 35 BiDi ~ 0
+PSE_D1
+Wire Wire Line
+	1600 2100 1500 2100
+Text GLabel 1500 2100 2 35 BiDi ~ 0
++55V_PSE
+NoConn ~ 1600 2250
+Wire Wire Line
+	1600 2400 1500 2400
+Text GLabel 1500 2400 2 35 BiDi ~ 0
++55V_PSE
+Wire Wire Line
+	1600 2550 1500 2550
+Text GLabel 1500 2550 2 35 BiDi ~ 0
+PSE_CPO
+Wire Wire Line
+	1600 2700 1500 2700
+Text GLabel 1500 2700 2 35 BiDi ~ 0
+PSE_INT
+Wire Wire Line
+	1600 2850 1500 2850
+Text GLabel 1500 2850 2 35 BiDi ~ 0
+SPI_MOSI
+Wire Wire Line
+	1600 3000 1500 3000
+Text GLabel 1500 3000 2 35 BiDi ~ 0
+SPI_MISO
+Wire Wire Line
+	1600 3150 1500 3150
+Text GLabel 1500 3150 2 35 BiDi ~ 0
+SPI_SCK
+Wire Wire Line
+	1600 3300 1500 3300
+Text GLabel 1500 3300 2 35 BiDi ~ 0
+PSE_CS_N
+Wire Wire Line
+	1600 3450 1500 3450
+Text GLabel 1500 3450 2 35 BiDi ~ 0
+GND
+NoConn ~ 1600 3600
+NoConn ~ 1600 3750
+Wire Wire Line
+	1600 3900 1500 3900
+Text GLabel 1500 3900 2 35 BiDi ~ 0
+PSE_SW1
+Wire Wire Line
+	1600 4050 1500 4050
+Text GLabel 1500 4050 2 35 BiDi ~ 0
+PSE_SW2
+NoConn ~ 1600 4200
+NoConn ~ 1600 4350
+NoConn ~ 1600 4500
+Wire Wire Line
+	1600 4650 1500 4650
+Text GLabel 1500 4650 2 35 BiDi ~ 0
+GND
+Wire Wire Line
+	1600 4800 1500 4800
+Text GLabel 1500 4800 2 35 BiDi ~ 0
+PSE_RT
+NoConn ~ 1600 4950
+Wire Wire Line
+	1600 5100 1500 5100
+Text GLabel 1500 5100 2 35 BiDi ~ 0
+GND
+Wire Wire Line
+	1600 5250 1500 5250
+Text GLabel 1500 5250 2 35 BiDi ~ 0
+GND
+Wire Wire Line
+	4200 1650 4300 1650
+Text GLabel 4300 1650 0 35 BiDi ~ 0
+GND
+Wire Wire Line
+	4200 1800 4300 1800
+Text GLabel 4300 1800 0 35 BiDi ~ 0
+GND
+Wire Wire Line
+	4200 1950 4300 1950
+Text GLabel 4300 1950 0 35 BiDi ~ 0
+GND
+Wire Wire Line
+	4200 2100 4300 2100
+Text GLabel 4300 2100 0 35 BiDi ~ 0
+GND
+Wire Wire Line
+	4200 2250 4300 2250
+Text GLabel 4300 2250 0 35 BiDi ~ 0
+GND
+Wire Wire Line
+	4200 2400 4300 2400
+Text GLabel 4300 2400 0 35 BiDi ~ 0
+GND
+Wire Wire Line
+	4200 2550 4300 2550
+Text GLabel 4300 2550 0 35 BiDi ~ 0
+GND
+Wire Wire Line
+	4200 2700 4300 2700
+Text GLabel 4300 2700 0 35 BiDi ~ 0
+PSE_P2
+Wire Wire Line
+	4200 2850 4300 2850
+Text GLabel 4300 2850 0 35 BiDi ~ 0
+PSE_G2
+Wire Wire Line
+	4200 3000 4300 3000
+Text GLabel 4300 3000 0 35 BiDi ~ 0
+PSE_D2
+Wire Wire Line
+	4200 3150 4300 3150
+Text GLabel 4300 3150 0 35 BiDi ~ 0
++55V_PSE
+NoConn ~ 4200 3300
+NoConn ~ 4200 3450
+Wire Wire Line
+	4200 3600 4300 3600
+Text GLabel 4300 3600 0 35 BiDi ~ 0
++55V_PSE
+Wire Wire Line
+	4200 3750 4300 3750
+Text GLabel 4300 3750 0 35 BiDi ~ 0
++55V_PSE
+NoConn ~ 4200 3900
+NoConn ~ 4200 4050
+Wire Wire Line
+	4200 4200 4300 4200
+Text GLabel 4300 4200 0 35 BiDi ~ 0
++55V_PSE
+Wire Wire Line
+	4200 4350 4300 4350
+Text GLabel 4300 4350 0 35 BiDi ~ 0
++55V_PSE
+NoConn ~ 4200 4500
+NoConn ~ 4200 4650
+Wire Wire Line
+	4200 4800 4300 4800
+Text GLabel 4300 4800 0 35 BiDi ~ 0
++55V_PSE
+Wire Wire Line
+	4200 4950 4300 4950
+Text GLabel 4300 4950 0 35 BiDi ~ 0
++55V_PSE
+Wire Wire Line
+	4200 5100 4300 5100
+Text GLabel 4300 5100 0 35 BiDi ~ 0
+GND
+$Comp
+L Notruf:NF_Z_C400 C400
+U 1 1 00001772
+P 2900 5900
+F 0 "C400" H 2900 5650 40 0000 C CNN
+F 1 "1u / 160V X7R" H 2900 5750 40 0000 C CNN
+F 2 "" H 2900 5900 40 0001 C CNN
+F 3 "" H 2900 5900 40 0001 C CNN
+	1 2900 5900
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1800 5900 1700 5900
+Text GLabel 1700 5900 2 35 BiDi ~ 0
++55V_PSE
+Wire Wire Line
+	3850 5900 3950 5900
+Text GLabel 3950 5900 0 35 BiDi ~ 0
+GND
+$Comp
+L Notruf:NF_Z_C401 C401
+U 1 1 00001773
+P 2900 6450
+F 0 "C401" H 2900 6200 40 0000 C CNN
+F 1 "1n / 16V" H 2900 6300 40 0000 C CNN
+F 2 "" H 2900 6450 40 0001 C CNN
+F 3 "" H 2900 6450 40 0001 C CNN
+	1 2900 6450
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1800 6450 1700 6450
+Text GLabel 1700 6450 2 35 BiDi ~ 0
+PSE_CPO
+Wire Wire Line
+	3850 6450 3950 6450
+Text GLabel 3950 6450 0 35 BiDi ~ 0
++55V_PSE
+$Comp
+L Notruf:NF_Z_C402 C402
+U 1 1 00001774
+P 2900 7050
+F 0 "C402" H 2900 6800 40 0000 C CNN
+F 1 "470n / 10V" H 2900 6900 40 0000 C CNN
+F 2 "" H 2900 7050 40 0001 C CNN
+F 3 "" H 2900 7050 40 0001 C CNN
+	1 2900 7050
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1800 7050 1700 7050
+Text GLabel 1700 7050 2 35 BiDi ~ 0
+PSE_INT
+Wire Wire Line
+	3850 7050 3950 7050
+Text GLabel 3950 7050 0 35 BiDi ~ 0
+GND
+$Comp
+L Notruf:NF_Z_R400 R400
+U 1 1 00001775
+P 2900 7600
+F 0 "R400" H 2900 7350 40 0000 C CNN
+F 1 "24k3 / 1%" H 2900 7450 40 0000 C CNN
+F 2 "" H 2900 7600 40 0001 C CNN
+F 3 "" H 2900 7600 40 0001 C CNN
+	1 2900 7600
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1800 7600 1700 7600
+Text GLabel 1700 7600 2 35 BiDi ~ 0
+PSE_RT
+Wire Wire Line
+	3850 7600 3950 7600
+Text GLabel 3950 7600 0 35 BiDi ~ 0
+GND
+$Comp
+L Notruf:NF_Z_D400 D400
+U 1 1 00001776
+P 2900 8200
+F 0 "D400" H 2900 7950 40 0000 C CNN
+F 1 "SMAJ58A / Klemmpegel pruefen" H 2900 8050 40 0000 C CNN
+F 2 "" H 2900 8200 40 0001 C CNN
+F 3 "" H 2900 8200 40 0001 C CNN
+	1 2900 8200
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1800 8200 1700 8200
+Text GLabel 1700 8200 2 35 BiDi ~ 0
+GND
+Wire Wire Line
+	3850 8200 3950 8200
+Text GLabel 3950 8200 0 35 BiDi ~ 0
++55V_PSE
+$Comp
+L Notruf:NF_Z_R401 R401
+U 1 1 00001777
+P 2900 8750
+F 0 "R401" H 2900 8500 40 0000 C CNN
+F 1 "0R68 / 1% / 0.25W" H 2900 8600 40 0000 C CNN
+F 2 "" H 2900 8750 40 0001 C CNN
+F 3 "" H 2900 8750 40 0001 C CNN
+	1 2900 8750
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1800 8750 1700 8750
+Text GLabel 1700 8750 2 35 BiDi ~ 0
++55V_PSE
+Wire Wire Line
+	3850 8750 3950 8750
+Text GLabel 3950 8750 0 35 BiDi ~ 0
+PSE_D1
+$Comp
+L Notruf:NF_Z_Q41 Q41
+U 1 1 00001778
+P 2900 9350
+F 0 "Q41" H 2900 9100 40 0000 C CNN
+F 1 "PSMN075-100MSE / LFPAK33" H 2900 9200 40 0000 C CNN
+F 2 "" H 2900 9350 40 0001 C CNN
+F 3 "https://assets.nexperia.com/documents/data-sheet/PSMN075-100MSE.pdf" H 2900 9350 40 0001 C CNN
+	1 2900 9350
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	1600 9500 1500 9500
+Text GLabel 1500 9500 2 35 BiDi ~ 0
+PSE_P1
+Wire Wire Line
+	1600 9650 1500 9650
+Text GLabel 1500 9650 2 35 BiDi ~ 0
+PSE_P1
+Wire Wire Line
+	1600 9800 1500 9800
+Text GLabel 1500 9800 2 35 BiDi ~ 0
+PSE_P1
+Wire Wire Line
+	4200 9500 4300 9500
+Text GLabel 4300 9500 0 35 BiDi ~ 0
+PSE_G1
+Wire Wire Line
+	4200 9650 4300 9650
+Text GLabel 4300 9650 0 35 BiDi ~ 0
+PSE_D1
+$Comp
+L Notruf:NF_Z_R402 R402
+U 1 1 00001779
+P 8200 1500
+F 0 "R402" H 8200 1250 40 0000 C CNN
+F 1 "0R68 / 1% / 0.25W" H 8200 1350 40 0000 C CNN
+F 2 "" H 8200 1500 40 0001 C CNN
+F 3 "" H 8200 1500 40 0001 C CNN
+	1 8200 1500
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	7100 1500 7000 1500
+Text GLabel 7000 1500 2 35 BiDi ~ 0
++55V_PSE
+Wire Wire Line
+	9150 1500 9250 1500
+Text GLabel 9250 1500 0 35 BiDi ~ 0
+PSE_D2
+$Comp
+L Notruf:NF_Z_Q42 Q42
+U 1 1 0000177A
+P 8200 2050
+F 0 "Q42" H 8200 1800 40 0000 C CNN
+F 1 "PSMN075-100MSE / LFPAK33" H 8200 1900 40 0000 C CNN
+F 2 "" H 8200 2050 40 0001 C CNN
+F 3 "https://assets.nexperia.com/documents/data-sheet/PSMN075-100MSE.pdf" H 8200 2050 40 0001 C CNN
+	1 8200 2050
+	1 0 0 -1
+$EndComp
+Wire Wire Line
+	6900 2200 6800 2200
+Text GLabel 6800 2200 2 35 BiDi ~ 0
+PSE_P2
+Wire Wire Line
+	6900 2350 6800 2350
+Text GLabel 6800 2350 2 35 BiDi ~ 0
+PSE_P2
+Wire Wire Line
+	6900 2500 6800 2500
+Text GLabel 6800 2500 2 35 BiDi ~ 0
+PSE_P2
+Wire Wire Line
+	9500 2200 9600 2200
+Text GLabel 9600 2200 0 35 BiDi ~ 0
+PSE_G2
+Wire Wire Line
+	9500 2350 9600 2350
+Text GLabel 9600 2350 0 35 BiDi ~ 0
+PSE_D2
+Text Notes 400 10900 0 45 ~ 0
+Klasse13: Stromgrenze mit0R68 (1%) ca.274mA. AUTO=LOW, unbenutzte Ports deaktivieren. Low-side-Circuit-Breaker hier nicht bestueckt (LSRC/LSNS/OUTM=GND), PD-Applikation
+Text Notes 400 11020 0 45 ~ 0
+isoliert. TVS-Klemmung gegen80V-IC-Grenze im Surge-Test koordinieren.
+$EndSCHEMATC

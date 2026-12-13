@@ -1,0 +1,137 @@
+{
+  "revision": "V01-MECH",
+  "copyright": "© 2026 Jörg Harzmann",
+  "pcb_components": 518,
+  "external_components": 1,
+  "electrical_source_refs": 519,
+  "unassigned_source_footprints": 519,
+  "copper_pads": 0,
+  "routed_tracks": 0,
+  "case_family": "BOPLA CombiNorm Control",
+  "case_geometry": "simplified, not manufacturer STEP",
+  "placement_validation": "all body boxes inside nominal PCB outline; pairwise gap >= 0.45 mm; simplified height envelope checked",
+  "pcb_z_datum": "8.4 mm planning value, original guide datum not qualified",
+  "documents": [
+    {
+      "file": "Systemintegration_A3_V01.pdf",
+      "pages": 3,
+      "a3": true,
+      "sha256": "0dbd724d8906fa2cadd71a0e020c0bbbad3205e7fe71629d77fd5e7c0c3021f6"
+    },
+    {
+      "file": "Zentrale_Layout_A3_V01.pdf",
+      "pages": 3,
+      "a3": true,
+      "sha256": "07038d897b3bf80e36c37eec7f1d1e22c7918bd0f1f41d8abbeb5e1f77c46e0e"
+    },
+    {
+      "file": "IO_Board_Layout_A3_V01.pdf",
+      "pages": 3,
+      "a3": true,
+      "sha256": "9eddc73c77785b6cd8bd418ead5aef2dcdf385c8e3870eab28843aa889de9f2e"
+    },
+    {
+      "file": "4G_VoLTE_Board_Layout_A3_V01.pdf",
+      "pages": 3,
+      "a3": true,
+      "sha256": "3f3f7c21ff4c5879aded3e528b46ebd4e9ef28ebeb4c3a72bff8f9f8106a6623"
+    },
+    {
+      "file": "Produktbilder_Ansichten_A3_V01.pdf",
+      "pages": 5,
+      "a3": true,
+      "sha256": "1de46ce9183d2c362bdfb1f64f859d906c7528f959f1355d9f8875d8c4c825ae"
+    },
+    {
+      "file": "Explosionszeichnungen_A3_V01.pdf",
+      "pages": 4,
+      "a3": true,
+      "sha256": "25038357072371931912b5845d00a0bc6c6c68513d4bee50973b907bb25ccd09"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CNC 210.0 Herstellerzeichnung",
+      "url": "https://www.bopla.de/fileadmin/product_data/Alle_CN-Control/65610210_CNC-210.0.pdf",
+      "drawing": "1K 5465.023.02",
+      "sha256": "cae733da1801595dd3430946e748971aebdaa1b3f8d597b97d051cc8679cf2f5"
+    },
+    {
+      "title": "CNC 175.0 Herstellerzeichnung",
+      "url": "https://www.bopla.de/fileadmin/product_data/Alle_CN-Control/65610175_CNC-175.0.pdf",
+      "drawing": "1K 5465.004.02",
+      "sha256": "f100f8ba136a2b1123b45db72d43186afa9f557a31d6d809bf4d48ed1fd58d1d"
+    },
+    {
+      "title": "CNC 105.0 Herstellerzeichnung",
+      "url": "https://www.bopla.de/fileadmin/product_data/Alle_CN-Control/65610105_CNC-105.0.pdf",
+      "drawing": "1K 5465.002.02",
+      "sha256": "b26106c9aaa48b3afd4907ff0bf9d22012748d2ff70d4eda95f8f696e73fbd88"
+    },
+    {
+      "title": "WIZ850io Produkt",
+      "url": "https://wiznet.io/products/ethernet-modules/wiz850io"
+    },
+    {
+      "title": "THN 30WI Datenblatt",
+      "url": "https://www.tracopower.com/products/thn30wi.pdf"
+    },
+    {
+      "title": "ESP32-S3-WROOM-1",
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+    },
+    {
+      "title": "SIM7600 Hardware Design",
+      "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/4998/SIM7600_Series_Hardware_Design.pdf"
+    }
+  ],
+  "release": "NOT RELEASED FOR FABRICATION",
+  "final_validation": {
+    "reference_and_body_checks": {
+      "Z": {
+        "onboard_refs": 191,
+        "min_body_gap_mm": 0.5,
+        "source_reference_coverage": true,
+        "no_copper_pads_tracks_vias": true,
+        "native_kicad_sha256": "51495f1f5f5f265b4f3819a4689305d64a3ced5da66de9cb2eed2ccdcd2bc923"
+      },
+      "I": {
+        "onboard_refs": 277,
+        "min_body_gap_mm": 0.5,
+        "source_reference_coverage": true,
+        "no_copper_pads_tracks_vias": true,
+        "native_kicad_sha256": "b2433c3f792f2e16242d9931e93656837b8c3f7b51c7302f71bb326cb1330ce6"
+      },
+      "M": {
+        "onboard_refs": 50,
+        "min_body_gap_mm": 0.5,
+        "source_reference_coverage": true,
+        "no_copper_pads_tracks_vias": true,
+        "native_kicad_sha256": "0e61f4d264d23f49a658b911c19f3c18b63a68c4d37cf704e4eaf04ba956d42d"
+      }
+    },
+    "csv_rows": 518,
+    "pdf_pages": 21,
+    "pdf_a3_and_copyright": true,
+    "native_kicad_import": "3 boards parsed by KiCad 9 CLI; SVG export succeeded",
+    "viewer_standalone_offline_desktop_mobile": {
+      "standalone_html": true,
+      "network_requests": [],
+      "component_counts": {
+        "Z": 191,
+        "I": 277,
+        "M": 50
+      },
+      "desktop": "1600x1000",
+      "mobile": "390x900",
+      "explosion": true,
+      "transparency": true,
+      "camera": true,
+      "keyboard": true,
+      "no_horizontal_overflow": true,
+      "js_errors": []
+    },
+    "visual_review": "All 21 latest A3 pages rendered with Poppler and inspected; source-table overlap and origin-label overlap corrected.",
+    "electrical_layout_drc": "Not applicable to this mechanical proposal; no real landpatterns or routed copper."
+  }
+}

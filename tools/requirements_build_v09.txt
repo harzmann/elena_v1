@@ -1,0 +1,8 @@
+-r ../pc/requirements.txt
+pioarduino==6.1.19
+ziglang==0.13.0
+pyinstaller==6.16.0
+reportlab==4.4.4
+pillow==12.0.0
+pypdf==6.4.1
+pymupdf==1.26.7

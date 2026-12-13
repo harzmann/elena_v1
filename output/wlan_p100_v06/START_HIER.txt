@@ -1,0 +1,7 @@
+Aktuell V0.6: WLAN-only / PC als P100-Testgegenstelle
+
+output/wlan_p100_v06/Aufbauanleitung.html
+output/wlan_p100_v06/WLAN_P100_PC_Testkonzept_V06.pdf
+output/wlan_p100_v06/Einkaufsliste_Amazon_V06.html
+
+Warenkorb geprüft:4Positionen /5Bestelleinheiten /61,55EUR, keineBestellung. W5500entfernt. DreiESP32-S3 plusPC imselben2,4GHz-WLAN; FRITZ!Box alsAccessPoint, Telefoniefunktion nichtvorausgesetzt. PC-SIP/RTP/P100-Simulator undESP-Firmware sind geplant, nochnichtimplementiert. IO:8Taster/8LEDs überMCP23017 wieV0.5; GPA7/GPB7 nurAusgänge. HistorischeVersionenV0.1–V0.5 nichtalsaktuellenNetzwerkplanverwenden.

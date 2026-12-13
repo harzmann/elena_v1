@@ -1,0 +1,25 @@
+0x4202e424: div_rvf_rvf_rvf_728 at /home/sunxiangyu/workspace/esp_sr_lib/components/esp_audio_processor/dl_audio_base/tie728/div_rvf_rvf_rvf_728.S:31
+
+
+C:\Users\harzmann.EH-SYSTEMHAUS\AppData\Local\NotrufLaborBuildV09\aec\.pio\build\aec_selftest\firmware.elf:     file format elf32-xtensa-le
+
+
+Disassembly of section .flash.text:
+
+4202e40c <div_rvf_rvf_rvf_728+0x10>:
+4202e40c:	018303        	lsip	f0, a3, 4
+4202e40f:	018333        	lsip	f3, a3, 4
+4202e412:	018363        	lsip	f6, a3, 4
+4202e415:	018393        	lsip	f9, a3, 4
+4202e418:	0a00f0        	add.s	f0, f0, f15
+4202e41b:	0a33f0        	add.s	f3, f3, f15
+4202e41e:	0a66f0        	add.s	f6, f6, f15
+4202e421:	0a99f0        	add.s	f9, f9, f15
+4202e424:	fa1080        	recip0.s	f1, f0
+4202e427:	fa4380        	recip0.s	f4, f3
+4202e42a:	fa7680        	recip0.s	f7, f6
+4202e42d:	faa980        	recip0.s	f10, f9
+4202e430:	fa2130        	const.s	f2, 1
+4202e433:	fa5130        	const.s	f5, 1
+4202e436:	fa8130        	const.s	f8, 1
+4202e439:	fab130        	const.s	f11, 1

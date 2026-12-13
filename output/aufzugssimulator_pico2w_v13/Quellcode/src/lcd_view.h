@@ -1,0 +1,68 @@
+#pragma once
+#include <stdint.h>
+#include <stdio.h>
+#include <string.h>
+#include <algorithm>
+#include "sim.h"
+#include "ui.h"
+#include "font.h"
+namespace lift {
+struct LcdCanvas {
+ static constexpr int width=240,height=240;
+ static constexpr uint16_t Black=0,Background=0x0841,White=0xffff,Muted=0x9cf3,Cyan=0x07ff,Green=0x07e0,Red=0xf800,Amber=0xfd20;
+ uint16_t pixels[width*height]{}; // Native RGB565 words; DMA sends 16-bit MSB first.
+ void pixel(int x,int y,uint16_t color){if(x>0&&x<239&&y>0&&y<239)pixels[y*width+x]=color;}
+ void fill(int x,int y,int w,int h,uint16_t color){for(int row=y;row<y+h;row++)for(int col=x;col<x+w;col++)pixel(col,row,color);}
+ void clear(){memset(pixels,0,sizeof pixels);fill(1,1,238,238,Background);}
+ void rect(int x,int y,int w,int h,uint16_t color){fill(x,y,w,1,color);fill(x,y+h-1,w,1,color);fill(x,y,1,h,color);fill(x+w-1,y,1,h,color);}
+ void text(int x,int y,const char*t,int scale=2,uint16_t color=White){while(*t){unsigned c=(unsigned char)*t++;if(c<32||c>95)c=63;for(int col=0;col<5;col++)for(int row=0;row<7;row++)if(font[c-32][col]&(1<<row))fill(x+col*scale,y+row*scale,scale,scale,color);x+=6*scale;}}
+};
+inline int lcd_car_y(float pos){return 5+int(lroundf((1.f-std::max(0.f,std::min(12.f,pos))/12.f)*196.f));}
+inline void lcd_shaft(LcdCanvas&c,const Snapshot&s){
+ c.rect(164,1,75,238,LcdCanvas::Muted);int y=lcd_car_y(s.pos);
+ for(int f=0;f<5;f++){int fy=lcd_car_y(f*3.f)+17;char label[2]={char('0'+f),0};c.text(169,fy-7,label,2,LcdCanvas::Muted);c.fill(180,fy,5,1,LcdCanvas::Muted);}
+ uint16_t color=s.fault!=Fault::None?LcdCanvas::Amber:s.paused?LcdCanvas::Amber:LcdCanvas::Cyan;
+ if(s.load>100)color=LcdCanvas::Red;
+ c.rect(185,y,49,34,color);
+ int gap=std::max(0,std::min(45,int(lroundf(s.door*45.f/100.f))));int l=(45-gap)/2,r=45-gap-l;
+ c.fill(187,y+4,l,13,color);c.fill(232-r,y+4,r,13,color);c.fill(187,y+20,45,1,LcdCanvas::Muted);
+ int load=std::max(0,std::min(45,int(lroundf(s.load*45.f/100.f))));c.fill(187,y+25,load,5,s.load>100?LcdCanvas::Red:LcdCanvas::Green);
+ if(s.load>100)c.text(223,y+24,"!",1,LcdCanvas::White);
+}
+inline void lcd_render(LcdCanvas&c,const Snapshot&s,unsigned page,uint32_t epoch,uint8_t health,uint32_t lost){
+ c.clear();char b[48];
+ c.text(7,8,"UTC",1,LcdCanvas::Muted);
+ if(epoch)snprintf(b,sizeof b,"%02lu:%02lu:%02lu",(unsigned long)(epoch/3600%24),(unsigned long)(epoch/60%60),(unsigned long)(epoch%60));else snprintf(b,sizeof b,"UNBEKANNT");
+ c.text(7,21,b);c.fill(7,41,page==0?148:226,1,LcdCanvas::Muted);
+ if(page==0){
+  c.fill(149,8,5,5,!s.running?LcdCanvas::Muted:s.paused?LcdCanvas::Amber:LcdCanvas::Green);
+  c.text(7,51,!s.running?"STOPP":s.paused?"PAUSE":name(s.state),2,s.fault==Fault::None?LcdCanvas::White:LcdCanvas::Amber);
+  const char* f=s.floor<0?"--":s.floor==0?"EG":s.floor==1?"1":s.floor==2?"2":s.floor==3?"3":"4";c.text(7,80,f,4);
+  if(s.dir){int tip=s.dir>0?82:104,d=s.dir>0?1:-1;c.fill(131,s.dir>0?82:86,3,19,LcdCanvas::Cyan);for(int i=0;i<5;i++)c.fill(132-i,tip+i*d,2*i+1,2,LcdCanvas::Cyan);}
+  snprintf(b,sizeof b,"ZIEL %d",s.target);c.text(7,119,b);
+  snprintf(b,sizeof b,"V %d",int(lroundf(s.vel*1000)));c.text(7,146,b);c.text(7,164,"MM/S",1,LcdCanvas::Muted);
+  snprintf(b,sizeof b,"P %d MM",int(lroundf(s.pos*1000)));c.text(7,174,b,1,LcdCanvas::Muted);
+  snprintf(b,sizeof b,"LAST %u%%",s.load);c.text(7,194,b,2,s.load>100?LcdCanvas::Red:LcdCanvas::Green);
+  snprintf(b,sizeof b,"TUER %d%%",int(s.door));c.text(7,219,b);lcd_shaft(c,s);
+ }else if(page==1){
+  c.text(7,51,s.mode==Mode::Normal?"NORMAL":s.mode==Mode::Demo?"DEMO":"MANUELL",2,LcdCanvas::Cyan);
+  snprintf(b,sizeof b,"RUFE %c%c%c%c%c",s.calls&1?'0':'-',s.calls&2?'1':'-',s.calls&4?'2':'-',s.calls&8?'3':'-',s.calls&16?'4':'-');c.text(7,80,b);
+  c.text(7,110,"FAHRTEN",1,LcdCanvas::Muted);snprintf(b,sizeof b,"%lu",(unsigned long)s.trips);c.text(7,125,b,3);
+  snprintf(b,sizeof b,"FEHLER %u",unsigned(s.fault));c.text(7,161,b);snprintf(b,sizeof b,"FLAGS %04X",flags(s));c.text(7,187,b);
+  c.text(7,219,!s.running?"GESTOPPT":s.paused?"PAUSE":"LAEUFT",2,LcdCanvas::Green);
+ }else{
+  c.text(7,51,(health&1)?"RTC OK / UTC":"RTC UNGUELTIG",2,(health&1)?LcdCanvas::Green:LcdCanvas::Amber);
+  c.text(7,79,(health&2)?"SD AKTIV":(health&32)?"SD FREI":"SD FEHLER",2,(health&2)?LcdCanvas::Green:LcdCanvas::Amber);
+  c.text(7,108,"LOGVERLUST",1,LcdCanvas::Muted);snprintf(b,sizeof b,"%lu",(unsigned long)lost);c.text(7,123,b);
+  c.text(7,153,"I2C1 0X42 / 100KHZ",2,LcdCanvas::Cyan);c.text(7,176,"SDA26 SCL27",2);
+  c.text(7,205,(health&16)?"TIMING FEHLER":"TIMING OK",2,(health&16)?LcdCanvas::Red:LcdCanvas::Green);
+  c.text(7,228,"A: MENUE  B: PAUSE",1,LcdCanvas::Muted);
+ }
+}
+inline void lcd_render_menu(LcdCanvas&c,const Snapshot&s,unsigned selected){
+ c.clear();c.text(7,9,"SIMULATOR",2,LcdCanvas::Cyan);c.text(165,10,!s.running?"STOPP":s.paused?"PAUSE":"LAUF",2,s.paused?LcdCanvas::Amber:LcdCanvas::Green);
+ c.text(7,33,s.mode==Mode::Normal?"NORMAL":s.mode==Mode::Demo?"DEMO":"MANUELL",2,LcdCanvas::Muted);
+ for(unsigned i=0;i<6;i++){int y=61+i*24;if(i==selected)c.fill(5,y-3,230,21,LcdCanvas::Cyan);c.text(12,y,Menu::label(s,i),2,i==selected?LcdCanvas::Black:LcdCanvas::White);}
+ c.text(7,211,"A: WAHL",2,LcdCanvas::Muted);c.text(145,211,"B: OK",2,LcdCanvas::Muted);c.text(7,231,"X: PAUSE  Y: MENUE",1,LcdCanvas::Muted);
+}
+}

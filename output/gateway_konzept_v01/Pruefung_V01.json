@@ -1,0 +1,22 @@
+{
+  "version": "0.1",
+  "status": "concept_only",
+  "pages": 13,
+  "base": "output/aufbau_touch_v09/Aufbauanleitung_NotrufLabor_V09.pdf",
+  "changes_to_existing_firmware": false,
+  "rs485_budget_ms": 5.556,
+  "files": {
+    "output\\gateway_konzept_v01\\VoIP_Mobilfunk_Gateway_Konzept_V01.pdf": {
+      "bytes": 114544,
+      "sha256": "9ef26e3079b7f441a601226d7cfcf56207175039f91c92b959f6e6fc5f3c0cba"
+    },
+    "docs\\GATEWAY_KONZEPT_V01.md": {
+      "bytes": 29260,
+      "sha256": "fe28095a789daa61e66215d328553bb1ea1bcacbd3097dfea9b9b6a0dd6a1c9a"
+    },
+    "output\\gateway_konzept_v01\\Konfigurationsbeispiel_V01.json": {
+      "bytes": 1129,
+      "sha256": "8596bae2853213c5c30a91d78d04b21d0ef55e1b64fb024db28e87965db600dc"
+    }
+  }
+}

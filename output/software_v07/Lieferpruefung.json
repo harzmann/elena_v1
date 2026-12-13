@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-12",
+  "host_tests": 21,
+  "host_success": true,
+  "firmware_roles_built": [
+    "zentrale",
+    "fahrkorb",
+    "maschinenraum"
+  ],
+  "windows_gui_start": "ok",
+  "windows_loopback_server_start": "ok",
+  "pdf_page_counts": {
+    "software_handbuch_v07/Benutzerhandbuch_NotrufLabor_Software_V07.pdf": 15,
+    "breadboard_io_v07/Breadboard_MCP23017_8Taster_8LED_V07.pdf": 6,
+    "aufbau_firmenwlan_v07/Aufbauanleitung_ESP32S3_FirmenWLAN_V07.pdf": 14,
+    "kundenkonzept_serie_v03/Kundenkonzept_ESP32S3_Serie_V03.pdf": 10
+  },
+  "breadboard": {
+    "one_breadboard": true,
+    "rows": 63,
+    "module": "B08YD61LFZ",
+    "io_inputs": [
+      "PA0",
+      "PA1",
+      "PA2",
+      "PA3",
+      "PA4",
+      "PA5",
+      "PA6",
+      "PB0"
+    ],
+    "io_outputs": [
+      "PA7",
+      "PB1",
+      "PB2",
+      "PB3",
+      "PB4",
+      "PB5",
+      "PB6",
+      "PB7"
+    ],
+    "jumpers": 50,
+    "components": 34,
+    "no_power_short": true,
+    "no_double_occupied_holes": true,
+    "all_channels_match_firmware": true,
+    "physical_test": "ausstehend"
+  },
+  "original_v02_sha256": "ab9b9f992ea5823a7cedf81b7783c4e44c53918cd68ddc032d983223fe284859",
+  "firmware_matches_delivered_source": true,
+  "physical_hardware_tests": "ausstehend",
+  "independent_emergency_centre_interoperability": "ausstehend",
+  "html_links": "ok"
+}

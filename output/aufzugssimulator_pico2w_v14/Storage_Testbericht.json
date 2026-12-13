@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "cases": [
+    {
+      "scenario": "normal",
+      "success": true,
+      "output": "PASS real FatFs: EXE installation, free space, log drain, exclusive handover, MSC read/write/range/eject and RTC nonce protocol (46 checks)\n"
+    },
+    {
+      "scenario": "same",
+      "success": true,
+      "output": "PASS real FatFs: EXE installation, free space, log drain, exclusive handover, MSC read/write/range/eject and RTC nonce protocol (60 checks)\n"
+    },
+    {
+      "scenario": "recover",
+      "success": true,
+      "output": "PASS real FatFs: EXE installation, free space, log drain, exclusive handover, MSC read/write/range/eject and RTC nonce protocol (60 checks)\n"
+    },
+    {
+      "scenario": "replace",
+      "success": true,
+      "output": "PASS real FatFs: EXE installation, free space, log drain, exclusive handover, MSC read/write/range/eject and RTC nonce protocol (57 checks)\n"
+    },
+    {
+      "scenario": "full",
+      "success": true,
+      "output": "PASS full/unformatted SD exposed exclusively for PC cleanup/format; no automatic formatting\n"
+    },
+    {
+      "scenario": "unformatted",
+      "success": true,
+      "output": "PASS full/unformatted SD exposed exclusively for PC cleanup/format; no automatic formatting\n"
+    },
+    {
+      "scenario": "missing",
+      "success": true,
+      "output": "PASS failed/missing SD remains unavailable to MSC\n"
+    },
+    {
+      "scenario": "writefail",
+      "success": true,
+      "output": "PASS failed/missing SD remains unavailable to MSC\n"
+    },
+    {
+      "scenario": "hosterror",
+      "success": true,
+      "output": "PASS host media errors are latched without unsafe remount\n"
+    }
+  ],
+  "scope": "Actual FatFs C code + actual storage service + actual MSC callbacks, mocked RAM block device; no physical USB bus or SD hardware",
+  "hardware_tested": false
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-12",
+  "tests": 40,
+  "failures": [],
+  "errors": [],
+  "seconds": 40.86,
+  "success": true,
+  "scope": "Actual C++ protocol and touch/clock decisions + Windows simulator over loopback. Hardware, display, RTC and acoustics not tested."
+}

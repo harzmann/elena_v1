@@ -1,0 +1,66 @@
+{
+  "version": "0.3",
+  "date": "2026-12-12",
+  "status": "Serienziel / Architektur, keine Produktfreigabe",
+  "original": "Z:\\Entwicklung\\pico_notruf_datenlogger\\output\\kundenkonzept_esp32s3_v02\\Kundenkonzept_ESP32S3_V02.pdf",
+  "original_sha256": "ab9b9f992ea5823a7cedf81b7783c4e44c53918cd68ddc032d983223fe284859",
+  "changes": [
+    "Feste USV",
+    "Zweidraht mit Daten und Energie",
+    "Geschützte 12/24V 8DI/8DO-Feldkarte",
+    "Eigene Industrieplatinen",
+    "Serienprüfung und Freigabeplan"
+  ],
+  "sources": [
+    [
+      "Zweidraht / zentrale Datenports",
+      "ADI ADIN2111",
+      "https://www.analog.com/en/products/adin2111.html"
+    ],
+    [
+      "Sprechstelle / Daten und Energie",
+      "ADI CN0575: ADIN1110 + LTC9111 + LT8304",
+      "https://www.analog.com/en/resources/reference-designs/circuits-from-the-lab/cn0575.html"
+    ],
+    [
+      "Zentrale / SPoE-Energie",
+      "ADI LTC4296-1",
+      "https://www.analog.com/en/products/ltc4296-1.html"
+    ],
+    [
+      "12/24-V-Eingänge",
+      "TI ISO1212; 12-V-Schwellwerte eigens dimensionieren",
+      "https://www.ti.com/product/ISO1212"
+    ],
+    [
+      "Geschützte Schaltausgänge",
+      "TI TPS4H160-Q1",
+      "https://www.ti.com/product/TPS4H160-Q1"
+    ],
+    [
+      "Laderegler-Kandidat",
+      "TI BQ25756",
+      "https://www.ti.com/product/BQ25756"
+    ],
+    [
+      "MCU / Temperaturvarianten",
+      "Espressif ESP32-S3-WROOM-1/-1U Datenblatt",
+      "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+    ],
+    [
+      "P100 / Referenzprotokoll",
+      "2N P100-Beschreibung",
+      "https://www.2n.com/pl-PL/faqs/Functionality-of-the-P100-Protocol-in-2N-Lift-Products-kA05x000000XjzICAS"
+    ],
+    [
+      "Vergleichssysteme / Funktionsrahmen",
+      "2N Lift8",
+      "https://www.2n.com/de-DE/produkte/aufzugssysteme/2n-lift8/"
+    ],
+    [
+      "Vergleichssysteme / Aufzugnotruf",
+      "Telegärtner Elektronik",
+      "https://www.telegaertner-elektronik.de/de/aufzugnotruf"
+    ]
+  ]
+}

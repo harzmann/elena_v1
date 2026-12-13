@@ -1,0 +1,31 @@
+{
+  "kind": "native C++ software-in-the-loop; not ESP32 CPU/peripheral emulation",
+  "tests": 63,
+  "failures": [],
+  "errors": [],
+  "success": true,
+  "seconds": 39.31,
+  "cross_container_p100": [
+    {
+      "type": 1,
+      "p100_phase": 4,
+      "rtp_packets_received": 144,
+      "sip_state_after_hangup": 0,
+      "transport": "separate Docker containers / real UDP"
+    },
+    {
+      "type": 2,
+      "p100_phase": 5,
+      "rtp_packets_received": 175,
+      "sip_state_after_hangup": 0,
+      "transport": "separate Docker containers / real UDP"
+    },
+    {
+      "type": 3,
+      "p100_phase": 5,
+      "rtp_packets_received": 144,
+      "sip_state_after_hangup": 0,
+      "transport": "separate Docker containers / real UDP"
+    }
+  ]
+}

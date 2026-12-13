@@ -1,0 +1,16 @@
+Aktueller Plan V0.3 - Freenove / I/O-Lochraster
+
+Gesamt: 3x FNK0091 + 3x Freenove S3-Lite N16R8.
+Neu beschaffen: 2x FNK0091 (B0CD2512JV), 3x FNK0099H (B0FRRH9NCP).
+Alternativ 1x FNK0099K Zweierpack (B0FRRJCDHF) + 1x FNK0099H.
+
+1. Freenove_Systemanschluss_V03.pdf lesen. Ersetzt die alten Nano-GPIOs.
+2. IO_Bestueckung_Verdrahtung_A3.pdf: Bauteile oben / Loetansichten unten.
+3. IO_Loetliste_Aufbau_Pruefung.pdf: alle Positionen, Pins und 159 Verbindungen.
+4. Loetverbindungen.html: dieselben Verbindungen zum Abhaken.
+5. Einkauf_Amazon_Reichelt_V03.html: komplette I/O-BOM und System-Bezugspruefung.
+
+Alle Endpunkte sind Lochkoordinaten CxxRyy. Keine Streifenrasterplatine.
+Plaene und Netzverbindungen konstruktiv geprueft, noch nicht aufgebaut.
+Amazon-Livebestaende sind nicht bestaetigt. SPE/SPoE-Spezialmodule brauchen
+nach dieser Pruefung zusaetzliche Bezugsquellen ausser Amazon/Reichelt.

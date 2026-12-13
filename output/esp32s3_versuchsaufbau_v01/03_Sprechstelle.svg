@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="47" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start">Sprechstelle: identisch zweimal aufbauen</text>
+<text x="35" y="79" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">CN0575-Stecker: physische 40-Pin-Nummern. Kein Raspberry Pi und kein passives Durchschleifen nötig.</text>
+<polyline points="35,100 1565,100" fill="none" stroke="#B8CBD5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="1110" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">Versuchsaufbau V0.1 | 11.12.2026 | Planung, noch kein erprobtes Notrufgerät</text>
+<text x="1565" y="1110" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="end">Blatt 3/5</text>
+<rect x="35" y="145" width="410" height="875" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="55" y="173" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">CN0575 / SPoE-PD</text>
+<text x="55" y="218" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">P1.1: Ader A / blau</text>
+<text x="55" y="249" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">P1.2: Ader B / weiß-blau</text>
+<text x="55" y="280" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">P1.3: frei (kein Schirm)</text>
+<text x="55" y="311" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">5 V entstehen aus dem Aderpaar.</text>
+<rect x="660" y="145" width="410" height="875" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="680" y="173" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">ESP32-S3-NANO-M</text>
+<text x="55" y="385" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">Pin23 SCLK</text>
+<text x="685" y="385" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">GPIO48 / D13</text>
+<polyline points="290,379 660,379" fill="none" stroke="#19789B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="55" y="434" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">Pin19 MOSI</text>
+<text x="685" y="434" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">GPIO38 / D11</text>
+<polyline points="290,428 660,428" fill="none" stroke="#19789B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="55" y="483" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">Pin21 MISO</text>
+<text x="685" y="483" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">GPIO47 / D12</text>
+<polyline points="290,477 660,477" fill="none" stroke="#19789B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="55" y="532" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">Pin24 CS0</text>
+<text x="685" y="532" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">GPIO21 / D10</text>
+<polyline points="290,526 660,526" fill="none" stroke="#19789B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="55" y="581" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">Pin22 IRQ</text>
+<text x="685" y="581" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">GPIO18 / D9</text>
+<polyline points="290,575 660,575" fill="none" stroke="#19789B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="55" y="630" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">Pin13 RESET</text>
+<text x="685" y="630" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">GPIO17 / D8</text>
+<polyline points="290,624 660,624" fill="none" stroke="#19789B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="55" y="679" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">Pin1: 3V3-EINGANG</text>
+<text x="685" y="679" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">3V3 OUT</text>
+<polyline points="290,673 660,673" fill="none" stroke="#19789B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="55" y="728" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">Pin2: 5V-AUSGANG</text>
+<text x="685" y="728" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">J_RUN -&gt; VUSB</text>
+<polyline points="290,722 660,722" fill="none" stroke="#C78029" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="55" y="777" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">Pin6 GND</text>
+<text x="685" y="777" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">GND lokal</text>
+<polyline points="290,771 660,771" fill="none" stroke="#19789B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="55" y="900" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">JP1: 2-3 / JP2: 1-2 (Class12)</text>
+<text x="55" y="928" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">JP4/5: Generic SPI, kein SPI-CRC</text>
+<text x="55" y="956" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">JP9: Resetleitung verbinden</text>
+<rect x="1130" y="145" width="435" height="875" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="1150" y="173" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">LOKALE AUDIO- / BEDIENTEILE</text>
+<rect x="1150" y="215" width="395" height="145" rx="8" fill="#F6F9FB" stroke="#228565" stroke-width="1.3"/>
+<text x="1347.5" y="239" fill="#228565" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">INMP441 (3,3 V)</text>
+<text x="1347.5" y="262" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">SCK &lt;- GPIO5; WS &lt;- GPIO6</text>
+<text x="1347.5" y="280" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">SD -&gt; GPIO10; L/R -&gt; GND</text>
+<text x="1347.5" y="298" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">VDD = Nano3V3; 100 nF an VDD</text>
+<rect x="1150" y="410" width="395" height="170" rx="8" fill="#F6F9FB" stroke="#228565" stroke-width="1.3"/>
+<text x="1347.5" y="434" fill="#228565" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">MAX98357A (5 V vom PD)</text>
+<text x="1347.5" y="457" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">BCLK &lt;- GPIO5; LRC &lt;- GPIO6</text>
+<text x="1347.5" y="475" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">DIN &lt;- GPIO9; GAIN offen</text>
+<text x="1347.5" y="493" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">SD &lt;- GPIO11 über 1 kOhm</text>
+<text x="1347.5" y="511" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">SD -&gt; 100 kOhm -&gt; GND</text>
+<rect x="1150" y="630" width="395" height="85" rx="8" fill="#F6F9FB" stroke="#228565" stroke-width="1.3"/>
+<text x="1347.5" y="654" fill="#228565" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">8-Ohm-Lautsprecher</text>
+<text x="1347.5" y="677" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Nur zwischen AMP OUT+ und OUT-</text>
+<polyline points="1350,580 1350,630" fill="none" stroke="#228565" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1150" y="770" width="395" height="100" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="1347.5" y="794" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Taster + 2 LEDs</text>
+<text x="1347.5" y="817" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Taster GPIO4 -&gt; GND, Pull-up 10 kOhm</text>
+<text x="1347.5" y="835" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Gelb GPIO1 / Grün GPIO2; je 1 kOhm</text>
+<polyline points="1070,280 1150,280" fill="none" stroke="#228565" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1070,495 1150,495" fill="none" stroke="#228565" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1070,820 1150,820" fill="none" stroke="#19789B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1150" y="930" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Alle GND hier nur lokale Stationsmasse.</text>
+<text x="1150" y="958" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">100 uF + 100 nF direkt am Verstärker.</text>
+<text x="1150" y="986" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">I2S-Leitungen möglichst unter 10 cm.</text>
+<text x="55" y="1060" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start">K1/K2 werden nur am P1-Paar angeschlossen. Keine Masseleitung zurück zur Zentrale hinzufügen.</text>
+</svg>

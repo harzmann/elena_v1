@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="47" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start">Aufsteckbare 8/8-I/O-Karte: Standardschaltung</text>
+<text x="35" y="79" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Eine Lochrasterbaugruppe für den Versuch; keine gefertigte Industrie-I/O-Platine. Kanalschaltungen jeweils achtmal.</text>
+<polyline points="35,100 1565,100" fill="none" stroke="#B8CBD5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="1110" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">Versuchsaufbau V0.1 | 11.12.2026 | Planung, noch kein erprobtes Notrufgerät</text>
+<text x="1565" y="1110" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="end">Blatt 4/5</text>
+<rect x="35" y="145" width="360" height="360" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="55" y="173" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">J_IO: 2x5 / 2,54 mm</text>
+<text x="55" y="235" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">1  +5V_LOGIC (Reserve)</text>
+<text x="245" y="235" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">2  GND</text>
+<text x="55" y="283" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">3  SDA / GPIO7</text>
+<text x="245" y="283" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">4  GND</text>
+<text x="55" y="331" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">5  SCL / GPIO8</text>
+<text x="245" y="331" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">6  GND</text>
+<text x="55" y="379" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">7  3V3_PER</text>
+<text x="245" y="379" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">8  GND</text>
+<text x="55" y="427" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">9  +24V_IO, F=1 A</text>
+<text x="245" y="427" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start">10 IO0V = GND</text>
+<rect x="440" y="145" width="490" height="360" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="460" y="173" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">IC2: MCP23017, 0x21</text>
+<text x="460" y="220" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">VDD9 -&gt; 3V3_PER; VSS10 -&gt; GND</text>
+<text x="460" y="258" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">SDA13 / SCL12; 100 nF an VDD</text>
+<text x="460" y="296" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">A0/15 -&gt; 3V3; A1/16, A2/17 -&gt; GND</text>
+<text x="460" y="334" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">RESET18 -&gt; 10 kOhm -&gt; 3V3</text>
+<text x="460" y="372" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">GPB0..7 / Pins1..8: Eingänge</text>
+<text x="460" y="410" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">GPA0..7 / Pins21..28: Ausgänge</text>
+<rect x="975" y="145" width="590" height="360" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="995" y="173" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">EINGANG DI1 (DI2..DI8 GLEICH)</text>
+<text x="995" y="220" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">+24V_IO -&gt; Testschalter -&gt; DI1</text>
+<text x="995" y="258" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">DI1 -&gt; 1,2 kOhm / 1 W -&gt; Z6V8 (rückwärts)</text>
+<text x="995" y="296" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">-&gt; gelbe LED -&gt; OP1 Anode1; K2 -&gt; IO0V</text>
+<text x="995" y="334" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">1N4148 antiparallel zu beiden LEDs in Reihe</text>
+<text x="995" y="372" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Collector16 -&gt; GPB0 + Pull-up10k; E15 -&gt; GND</text>
+<text x="995" y="410" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Z6V8: Kathode zum Widerstand / Anode zur LED</text>
+<rect x="35" y="550" width="895" height="450" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="55" y="578" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">AUSGANG DO1 (DO2..DO8 GLEICH)</text>
+<rect x="55" y="630" width="220" height="90" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="165.0" y="654" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">IC2 GPA0 / Pin21</text>
+<text x="165.0" y="677" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">100 kOhm nach GND</text>
+<rect x="345" y="630" width="255" height="90" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="472.5" y="654" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">ULN2803A</text>
+<text x="472.5" y="677" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">IN1 Pin1; OUT1 Pin18</text>
+<rect x="670" y="630" width="240" height="90" rx="8" fill="#F6F9FB" stroke="#19789B" stroke-width="1.3"/>
+<text x="790.0" y="654" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Test-LED rot</text>
+<text x="790.0" y="677" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">+24V -&gt; 4,7 kOhm -&gt; LED</text>
+<text x="790.0" y="695" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LED-Kathode -&gt; DO1</text>
+<polyline points="275,675 345,675" fill="none" stroke="#19789B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="600,675 670,675" fill="none" stroke="#19789B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="790,630 790,590 900,590" fill="none" stroke="#C78029" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="795" y="580" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start">+24V_IO</text>
+<polyline points="470,720 470,765" fill="none" stroke="#C78029" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="792" fill="#C78029" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle">Pin9 -&gt; IO0V</text>
+<text x="55" y="855" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">ULN Pin10 COM -&gt; +24V_IO: interne Freilaufdioden nutzen.</text>
+<text x="55" y="888" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">ULN Eingänge1..8 -&gt; GPA0..7; Ausgänge18..11 -&gt; DO1..8.</text>
+<text x="55" y="921" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">Je Ausgang 50 mA inklusive LED. Feldsicherung 1 A; Abwärme prüfen.</text>
+<text x="55" y="954" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">DO1 ist der geschaltete Last-Minuspol. Kein potentialfreier Kontakt.</text>
+<rect x="975" y="550" width="590" height="450" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="995" y="578" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">OP1/OP2: LTV-847, DIP-16</text>
+<text x="995" y="625" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Kanal   Anode / Kathode   Collector / Emitter</text>
+<text x="995" y="664" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">1                  1 / 2                       16 / 15</text>
+<text x="995" y="703" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">2                  3 / 4                       14 / 13</text>
+<text x="995" y="742" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">3                  5 / 6                       12 / 11</text>
+<text x="995" y="781" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">4                  7 / 8                       10 / 9</text>
+<text x="995" y="820" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">OP1: DI1..4 -&gt; GPB0..3</text>
+<text x="995" y="859" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">OP2: DI5..8 -&gt; GPB4..7</text>
+<text x="55" y="1055" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">Kein I/O-Stecken unter Spannung. Steckverbinder codieren; 24-V-Pin darf nie auf Logikpins versetzt werden.</text>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "firmware/partitions.csv": "44de4e443f52e203187264ab83de226cad77bcf6cc7f6931158a9b559e7151b3",
+  "firmware/platformio.ini": "84eea741e1e3b523da9993067833f8a858a2f9ce3508695187b5076aaf47453b",
+  "firmware/boards/notruf_s3_n16r8.json": "94cd10cf5645c395a9ceea6485fd49c9b13479b8f551924126c544de3e65b541",
+  "firmware/boards/notruf_s3_n8r8.json": "075ff461cdc90e8cf8dc08be900cf7ab0be7a23f419467563162ccd338afe737",
+  "firmware/include/audio_touch132.h": "7f4f059e72896693657d92cc57530e782b0691155d23467653a75ec13e2ca317",
+  "firmware/include/device_config.h": "3f25d8377f301531788dcc896208694fc1ef268a2d222859e1bff7c5f066e72a",
+  "firmware/include/es8311.h": "70fb26aaff58e01a187312ea58d23891c371a5b81ca54e69fb4892f73f763cd6",
+  "firmware/include/es8311_reg.h": "01ecdadfdc848e27913c481861794c9d7b3b55ad641b50d8c637c3023c8fc00e",
+  "firmware/include/lab_core.h": "2ecdd8fe91c421e070d0f56428805f615f8dc65707eb7d330ebc4b40aa4871c1",
+  "firmware/include/lab_hardware.h": "a5dabc1b4e2d23d430ec6d6cb69a315548acf22f187b97057d1c5c7f35b33856",
+  "firmware/include/service_intercom.h": "43adf8afe70b3c18f37d41bdf03c5b183896668c27696b83e28549a57f4e138d",
+  "firmware/include/sip_lite.h": "4063465ba2dbf32cb8799ae33937a8fec41c207999dbe4484f7644233a249ec1",
+  "firmware/include/station_audio.h": "4f8c5446d6c155714e0602fd2c065c32c476a0c8093b263e59b33d2e486a4590",
+  "firmware/include/station_link.h": "25d8e4cd8e9d309fd6dafbe1eabf63459a69d57adb2e3d8b98bf32aa0d795e2a",
+  "firmware/include/touch_board.h": "4311dea1f728334412994dcecf25dcea3258eadf3073c54226accf40b747b34f",
+  "firmware/include/touch_core.h": "2c89371422b0550f0f572a3bc42a96c4d48411d1da80ddbd791fc7e7213c5bb8",
+  "firmware/include/touch_display.h": "2e70481fc62b81dcc37603b95b720ad09d2b418514727d83f09a49c3606b850c",
+  "firmware/include/touch_hardware.h": "28c3ea43bc428e8e395a2c1a239b1b08a59897385ec13095b50849931922731d",
+  "firmware/include/touch_panel_alt.h": "080b0c011f58f9423d25f0f217236131a89f38a2a4e57469b3179a9dbf57289d",
+  "firmware/src/es8311.c": "9ea3e8bcbbac55f9883181589e8cffa46abb884c6feefc643db9984a570697aa",
+  "firmware/src/main.cpp": "33b118fed5dbd569d3752f8c77aa18974b27e259d835525395f5613ae7ad1bea"
+}

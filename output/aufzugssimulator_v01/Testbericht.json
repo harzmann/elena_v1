@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-12",
+  "success": true,
+  "checks": [
+    "PASS portrait 64x128 rotation, full-height shaft, all landings, monotonic door gap, load gauge and overload marker",
+    "PASS one-pixel black border on every page, state and landing; shaft remains complete inside border",
+    "PASS button menu: stopped boot, start, pause/resume, end/reset, mode, pages, SD release, I2C stopped flag and black menu border",
+    "PASS RTC driver with mock I2C: all 2000..2099 dates, leap years, 12h/24h, BCD, OSF, missing RTC, write verification and monotonic anchor",
+    "PASS real-time trajectory up/down, 5 floors and door interlocks",
+    "PASS same-floor calls do not create journeys",
+    "PASS pause and resume",
+    "PASS landing-only faults, persistent holds and manual reset",
+    "PASS inspection travel at 0.3m/s and independent alarm signal",
+    "PASS emergency brake, power loss, safety chain and slow rescue",
+    "PASS door injection rejected while moving",
+    "PASS rejected fault replacement/reset preserves active fault and demo recovery",
+    "PASS fire recall to ground floor and open hold",
+    "PASS I2C bytes, signed velocity, little endian, wrap and CRC-8 vector",
+    "PASS 40-minute demo covers all 20 states and all 9 fault scenarios",
+    "PASS 24-hour normal operation, >2000 trips and continuous invariants",
+    "SUCCESS 18998095 assertions"
+  ],
+  "independent_packet_decoder": true,
+  "csv_rows": 3512,
+  "seconds": 9.89,
+  "scope": "Actual C++ simulator, 24-hour normal + 40-minute demo, actual display framebuffer; no physical RP2040/OLED/RTC/SD/I2C tests",
+  "hardware_tested": false
+}

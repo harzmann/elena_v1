@@ -1,0 +1,10 @@
+ELENA-Logo – Bearbeitungsprotokoll
+
+Original: öffentlich verlinktes Kundenlogo, als Original.webp/PNG unverändert erhalten.
+Freistellung: integrierte image_gen-Bildbearbeitung, kein CLI-/API-Fallback.
+Ausgabe: ELENA_Logo_Transparent.png mit RGBA-Alphakanal (0 bis 255), ohne deckende weiße Pixel.
+Einfarbige Druckfassung: native SVG-Maske mit unveränderter Alpha-Silhouette und fester Farbe #0B2545.
+Gehäuse: 9,385 × 12,000 mm, links 5,000 mm, oben 2,000 mm auf allen drei Deckeln.
+
+Verwendeter Bearbeitungsprompt:
+Use case: background-extraction. Edit target: supplied ELENA logo. Remove only the white background, including all enclosed white regions, to genuine alpha transparency. Preserve the existing logo precisely: all elevator-frame strokes, arrows, nodes, heartbeat curve, wireless arcs, and exact typography and layout. Single solid dark navy #0B2545 ink throughout, clean antialiased edges. Text must remain exactly 'ELENA' and 'ELEVATOR NETWORK ASSISTENT'. Do not redesign, recompose, add shadows, colors, gradients, white rectangles or a checkerboard. Tight transparent margins. This is a technical decal asset for printing and CAD overlays, not a new logo design.

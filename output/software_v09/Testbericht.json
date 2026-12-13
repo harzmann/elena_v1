@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-12",
+  "tests": 70,
+  "failures": [],
+  "errors": [],
+  "seconds": 40.02,
+  "success": true,
+  "scope": "Shared C++ P100/SIP/media policy/mix-minus/wire protocol + Windows PC simulator. No full firmware/peripheral or acoustic emulation."
+}

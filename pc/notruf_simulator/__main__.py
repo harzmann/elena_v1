@@ -1,0 +1,28 @@
+import argparse,json,time,sys
+from pathlib import Path
+
+def main():
+    p=argparse.ArgumentParser(description='Notruf-Labor V0.8')
+    p.add_argument('--headless',action='store_true');p.add_argument('--bind',default='127.0.0.1');p.add_argument('--allowed',default='127.0.0.1');p.add_argument('--sip-port',type=int,default=5080);p.add_argument('--rtp-port',type=int,default=41000);p.add_argument('--duration',type=float,default=0);p.add_argument('--mode',default='normal');p.add_argument('--report');p.add_argument('--smoke-gui',action='store_true')
+    a=p.parse_args()
+    if a.smoke_gui:
+        import tkinter as tk
+        from .ui import App
+        root=tk.Tk();root.withdraw();app=App(root);root.update_idletasks();root.update();result={'gui':'ok','tabs':4,'fields':len(app.fields)};root.destroy()
+        if a.report:Path(a.report).write_text(json.dumps(result),encoding='utf-8')
+        return
+    if a.headless:
+        from .server import Simulator,Settings
+        s=Simulator(Settings(bind_ip=a.bind,allowed_ip=a.allowed,sip_port=a.sip_port,rtp_port=a.rtp_port,mode=a.mode,log_dir=str(Path(a.report).parent/'logs') if a.report else 'logs'))
+        s.start();started=time.monotonic()
+        try:
+            while s.running and (a.duration<=0 or time.monotonic()-started<a.duration):time.sleep(.05)
+        except KeyboardInterrupt:pass
+        finally:
+            s.stop()
+            if a.report:Path(a.report).write_text(json.dumps(dict(status=s.snapshot(),events=s.events,errors=s.errors),ensure_ascii=False,indent=2),encoding='utf-8')
+        return
+    from .ui import run
+    run()
+
+if __name__=='__main__':main()

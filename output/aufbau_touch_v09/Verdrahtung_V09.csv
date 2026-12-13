@@ -1,0 +1,17 @@
+﻿Von;Anschluss;Nach;Anschluss;Adern;Hinweis
+Netzteil 12V;Plus;Zentrale;VIN (Klemme 1);1;12 V DC
+Netzteil 12V;Minus;Zentrale;GND (2/4/14);1;Masse / LED-Rückweg
+Taster T1;Kontakt A;Zentrale;DI0 (15);1;Potentialfreier Kontakt
+Taster T1;Kontakt B;Zentrale;GND (14);1;Keine Fremdspannung
+Taster T2;Kontakt A;Zentrale;DI1 (16);1;Potentialfreier Kontakt
+Taster T2;Kontakt B;Zentrale;GND (14);1;DI COM (13) offen
+12V Plus;+12 V;LED1 über R1 4,7kΩ/0,25W;Anode;1;LED-Kathode an DO0
+LED1;Kathode;Zentrale;DO0 (11);1;Ausgang senkt Strom
+12V Plus;+12 V;LED2 über R2 4,7kΩ/0,25W;Anode;1;LED-Kathode an DO1
+LED2;Kathode;Zentrale;DO1 (12);1;Ausgang senkt Strom
+Fahrkorb;SPK, MX1.25 2-polig;Lautsprecher F;Beide Anschlüsse;2;Keine SPK-Ader an GND
+Maschinenraum;SPK, MX1.25 2-polig;Lautsprecher M;Beide Anschlüsse;2;Nicht Batterieanschluss verwenden
+USB-C Netzteil F;5 V;Fahrkorb;USB-C;USB-Kabel;Vor PC-Konfiguration abziehen
+USB-C Netzteil M;5 V;Maschinenraum;USB-C;USB-Kabel;Vor PC-Konfiguration abziehen
+PC;USB-Datenkabel;Gewähltes Board;USB-C;USB-Kabel;Externe Versorgung vorher trennen
+Accesspoint;2,4 GHz WPA2-Personal;Alle Boards / PC;WLAN / Firmennetz;0 zum Board;Keine Ethernet-/Zweidraht-Datenadern im Versuch

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "components": 62,
+  "pads": 230,
+  "wires": 159,
+  "connected_nets": 71,
+  "distinct_gpio_maps": "PASS (in generator)",
+  "scope": "Konstruktive Planpruefung; kein physischer Test",
+  "pdf_pages": {
+    "IO_Bestueckung_Verdrahtung_A3.pdf": 8,
+    "IO_Loetliste_Aufbau_Pruefung.pdf": 17,
+    "Freenove_Systemanschluss_V03.pdf": 4
+  }
+}

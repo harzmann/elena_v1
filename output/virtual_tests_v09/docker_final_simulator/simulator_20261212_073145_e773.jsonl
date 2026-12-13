@@ -1,0 +1,58 @@
+{"time": "2026-12-12T07:31:45.236+00:00", "event": "started", "bind": "172.22.0.2", "sip": 5080, "rtp": 41000, "allowed": "172.22.0.3", "audio": false}
+{"time": "2026-12-12T07:32:24.826+00:00", "event": "invite", "source": "172.22.0.3", "rtp": 53091, "station": 1}
+{"time": "2026-12-12T07:32:24.827+00:00", "event": "sip_connected"}
+{"time": "2026-12-12T07:32:25.034+00:00", "event": "p100_ready_tone"}
+{"time": "2026-12-12T07:32:25.174+00:00", "event": "dtmf", "digit": "1"}
+{"time": "2026-12-12T07:32:25.374+00:00", "event": "dtmf", "digit": "8"}
+{"time": "2026-12-12T07:32:25.574+00:00", "event": "dtmf", "digit": "1"}
+{"time": "2026-12-12T07:32:25.774+00:00", "event": "dtmf", "digit": "2"}
+{"time": "2026-12-12T07:32:25.974+00:00", "event": "dtmf", "digit": "3"}
+{"time": "2026-12-12T07:32:26.174+00:00", "event": "dtmf", "digit": "4"}
+{"time": "2026-12-12T07:32:26.374+00:00", "event": "dtmf", "digit": "5"}
+{"time": "2026-12-12T07:32:26.574+00:00", "event": "dtmf", "digit": "6"}
+{"time": "2026-12-12T07:32:26.774+00:00", "event": "dtmf", "digit": "7"}
+{"time": "2026-12-12T07:32:26.974+00:00", "event": "dtmf", "digit": "8"}
+{"time": "2026-12-12T07:32:27.174+00:00", "event": "dtmf", "digit": "2"}
+{"time": "2026-12-12T07:32:27.374+00:00", "event": "dtmf", "digit": "D"}
+{"time": "2026-12-12T07:32:27.374+00:00", "event": "telegram", "raw": "18123456782D", "kind": 1, "data": "12345678", "checksum_ok": true, "semantic_ok": true, "lift_id": "12345678", "failure_code": null}
+{"time": "2026-12-12T07:32:27.625+00:00", "event": "control_tone", "digit": "A"}
+{"time": "2026-12-12T07:32:27.706+00:00", "event": "call_closed", "reason": "Gegenstelle legt auf"}
+{"time": "2026-12-12T07:32:27.712+00:00", "event": "invite", "source": "172.22.0.3", "rtp": 48636, "station": 1}
+{"time": "2026-12-12T07:32:27.715+00:00", "event": "sip_connected"}
+{"time": "2026-12-12T07:32:27.914+00:00", "event": "p100_ready_tone"}
+{"time": "2026-12-12T07:32:28.074+00:00", "event": "dtmf", "digit": "2"}
+{"time": "2026-12-12T07:32:28.274+00:00", "event": "dtmf", "digit": "B"}
+{"time": "2026-12-12T07:32:28.474+00:00", "event": "dtmf", "digit": "1"}
+{"time": "2026-12-12T07:32:28.674+00:00", "event": "dtmf", "digit": "2"}
+{"time": "2026-12-12T07:32:28.874+00:00", "event": "dtmf", "digit": "3"}
+{"time": "2026-12-12T07:32:29.074+00:00", "event": "dtmf", "digit": "4"}
+{"time": "2026-12-12T07:32:29.274+00:00", "event": "dtmf", "digit": "5"}
+{"time": "2026-12-12T07:32:29.474+00:00", "event": "dtmf", "digit": "6"}
+{"time": "2026-12-12T07:32:29.674+00:00", "event": "dtmf", "digit": "7"}
+{"time": "2026-12-12T07:32:29.874+00:00", "event": "dtmf", "digit": "8"}
+{"time": "2026-12-12T07:32:30.074+00:00", "event": "dtmf", "digit": "2"}
+{"time": "2026-12-12T07:32:30.274+00:00", "event": "dtmf", "digit": "0"}
+{"time": "2026-12-12T07:32:30.474+00:00", "event": "dtmf", "digit": "0"}
+{"time": "2026-12-12T07:32:30.674+00:00", "event": "dtmf", "digit": "3"}
+{"time": "2026-12-12T07:32:30.874+00:00", "event": "dtmf", "digit": "3"}
+{"time": "2026-12-12T07:32:30.875+00:00", "event": "telegram", "raw": "2B1234567820033", "kind": 2, "data": "12345678200", "checksum_ok": true, "semantic_ok": true, "lift_id": "12345678", "failure_code": "200"}
+{"time": "2026-12-12T07:32:31.125+00:00", "event": "control_tone", "digit": "A"}
+{"time": "2026-12-12T07:32:31.213+00:00", "event": "call_closed", "reason": "Gegenstelle legt auf"}
+{"time": "2026-12-12T07:32:31.221+00:00", "event": "invite", "source": "172.22.0.3", "rtp": 53579, "station": 1}
+{"time": "2026-12-12T07:32:31.223+00:00", "event": "sip_connected"}
+{"time": "2026-12-12T07:32:31.431+00:00", "event": "p100_ready_tone"}
+{"time": "2026-12-12T07:32:31.574+00:00", "event": "dtmf", "digit": "3"}
+{"time": "2026-12-12T07:32:31.774+00:00", "event": "dtmf", "digit": "8"}
+{"time": "2026-12-12T07:32:31.974+00:00", "event": "dtmf", "digit": "1"}
+{"time": "2026-12-12T07:32:32.174+00:00", "event": "dtmf", "digit": "2"}
+{"time": "2026-12-12T07:32:32.374+00:00", "event": "dtmf", "digit": "3"}
+{"time": "2026-12-12T07:32:32.574+00:00", "event": "dtmf", "digit": "4"}
+{"time": "2026-12-12T07:32:32.774+00:00", "event": "dtmf", "digit": "5"}
+{"time": "2026-12-12T07:32:32.974+00:00", "event": "dtmf", "digit": "6"}
+{"time": "2026-12-12T07:32:33.174+00:00", "event": "dtmf", "digit": "7"}
+{"time": "2026-12-12T07:32:33.374+00:00", "event": "dtmf", "digit": "8"}
+{"time": "2026-12-12T07:32:33.574+00:00", "event": "dtmf", "digit": "2"}
+{"time": "2026-12-12T07:32:33.774+00:00", "event": "dtmf", "digit": "#"}
+{"time": "2026-12-12T07:32:33.774+00:00", "event": "telegram", "raw": "38123456782#", "kind": 3, "data": "12345678", "checksum_ok": true, "semantic_ok": true, "lift_id": "12345678", "failure_code": null}
+{"time": "2026-12-12T07:32:34.031+00:00", "event": "control_tone", "digit": "A"}
+{"time": "2026-12-12T07:32:34.101+00:00", "event": "call_closed", "reason": "Gegenstelle legt auf"}

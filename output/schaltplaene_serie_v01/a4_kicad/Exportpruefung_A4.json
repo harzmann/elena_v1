@@ -1,0 +1,36 @@
+{
+  "kicad_version": "9.0.2",
+  "format": "A4 landscape 297 x 210 mm",
+  "pdf_pages": 49,
+  "parts": 630,
+  "pins_checked": 2146,
+  "boards": [
+    {
+      "board": "Z",
+      "components": 190,
+      "pdf_pages": 15,
+      "pin_nets": "identical to legacy source"
+    },
+    {
+      "board": "S",
+      "components": 113,
+      "pdf_pages": 10,
+      "pin_nets": "identical to legacy source"
+    },
+    {
+      "board": "M",
+      "components": 50,
+      "pdf_pages": 5,
+      "pin_nets": "identical to legacy source"
+    },
+    {
+      "board": "I",
+      "components": 277,
+      "pdf_pages": 19,
+      "pin_nets": "identical to legacy source"
+    }
+  ],
+  "source": "Existing output/schaltplaene_serie_v01/kicad_legacy .sch and .lib; electrical data read from these files.",
+  "conversion": "Inline modern KiCad symbols; label orientation repaired; A4 reflow. PDF graphics generated exclusively by kicad-cli.",
+  "limits": "Kein elektrischer Funktionstest oder Serienfreigabe. Der Netlist-Abgleich ersetzt kein vollstaendiges ERC."
+}

@@ -1,0 +1,11 @@
+{
+  "release": "1.2.0",
+  "display": "64x128 portrait, one-pixel black border, shaft, animated doors, load gauge and overload marker",
+  "uf2_family": "RP2040 / 0xe48bff56",
+  "uf2_reconstructs_binary": true,
+  "build_source_match": true,
+  "firmware_hash_match": true,
+  "manual_pages": 15,
+  "host_tests_pass": true,
+  "physical_hardware_tested": false
+}

@@ -1,0 +1,1917 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/work/M/M_Stromlauf_V03.kicad_sch</source>
+    <date>2026-12-12T17:01:57+0000</date>
+    <tool>Eeschema 9.0.2+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>LTE / VoLTE / Stromlaufplan</title>
+        <company/>
+        <rev>V03</rev>
+        <date>2026-12-12</date>
+        <source>M_Stromlauf_V03.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100n</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6ea378d7-86fb-5184-8715-cf8a69b524d1</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>22u / 10V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a3ba95d7-8600-5bb9-9c05-638b25d10551</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>22u / 10V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a231ddb8-11f3-527a-8210-41df27830b10</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>22u / 10V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>22c323b9-1c00-5f36-b2f5-c7f02a035124</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>22u / 10V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fae35b26-ce0d-54ba-8622-8252a892dabc</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>470u lowESR / 6V3</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>67b6e820-708f-5d7b-90cf-c910123b909b</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>100n</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C7" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>763f56ef-96d7-53ba-814d-fd5f2a968e9e</tstamps>
+    </comp>
+    <comp ref="C20">
+      <value>100n / 16V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C20" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9fd95a9e-a39a-5a5e-9d01-189e89db929c</tstamps>
+    </comp>
+    <comp ref="C21">
+      <value>100n / 16V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C21" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d245210d-7bb3-5b06-94d1-a30e8a80d1af</tstamps>
+    </comp>
+    <comp ref="C22">
+      <value>100n / 16V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C22" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>71b94517-ccb4-5bc9-a416-25df1fc507b8</tstamps>
+    </comp>
+    <comp ref="C23">
+      <value>100n / 16V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C23" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c8ba613e-4f02-59d2-8fa9-96ce63125cd7</tstamps>
+    </comp>
+    <comp ref="C30">
+      <value>100n</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C30" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8e51d8b5-1f1a-5994-88c8-f162ddd48f0c</tstamps>
+    </comp>
+    <comp ref="C31">
+      <value>100n / 16V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C31" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>302f559f-0f74-5591-9211-fb80de2f85e5</tstamps>
+    </comp>
+    <comp ref="C32">
+      <value>100n / 16V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C32" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>63017cc2-28b4-5362-8d4b-339c091eb153</tstamps>
+    </comp>
+    <comp ref="C33">
+      <value>100n / 16V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C33" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dec4bc96-5af2-5f6d-b5bb-32dd3db4dd86</tstamps>
+    </comp>
+    <comp ref="C34">
+      <value>100n / 16V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C34" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>383dfa43-f6e4-57e9-9ce2-5a8602adc593</tstamps>
+    </comp>
+    <comp ref="C35">
+      <value>100u / 6V3</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C35" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1184e4c-4f22-58f7-815f-b0377fe73517</tstamps>
+    </comp>
+    <comp ref="C36">
+      <value>100n / 16V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_C36" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e10654ff-04ee-5424-ba20-9d9a009f3b11</tstamps>
+    </comp>
+    <comp ref="D30">
+      <value>ESD &lt;10pF / &gt;=5V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_D30" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>349b07f0-2173-5ce4-b0e7-f801ab060981</tstamps>
+    </comp>
+    <comp ref="D31">
+      <value>ESD &lt;10pF / &gt;=5V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_D31" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>49ecd301-0371-5078-9b00-c9de35b22119</tstamps>
+    </comp>
+    <comp ref="D32">
+      <value>ESD &lt;10pF / &gt;=5V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_D32" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2a7e0bb7-461a-5f01-a2e9-ea7868e0250d</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>Zur Zentrale J3 / 2x9</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_J1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>24e4aa32-1fd0-5386-9b22-38cb2c6c232e</tstamps>
+    </comp>
+    <comp ref="J20">
+      <value>Nano-SIM / ISO7816</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_J20" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b2c6e7a6-3efb-59d6-8a6b-8a4b7207ac39</tstamps>
+    </comp>
+    <comp ref="J21">
+      <value>U.FL MAIN</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_J21" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25b37238-8a0f-5e14-8c08-90ea90df54bf</tstamps>
+    </comp>
+    <comp ref="J22">
+      <value>U.FL AUX</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_J22" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fd63de66-4055-52ba-a29c-70e15d5c4f42</tstamps>
+    </comp>
+    <comp ref="J23">
+      <value>Modem USB-Service 4pol / Adapter</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_J23" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>58857678-dbce-53bd-a944-b40208024bef</tstamps>
+    </comp>
+    <comp ref="L1">
+      <value>4u7 / Isat &gt;=5A</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_L1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>75e10330-f767-536a-b15c-c1e3ccb8e32d</tstamps>
+    </comp>
+    <comp ref="Q1">
+      <value>2N7002</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_Q1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77bd9fb4-d287-59bb-8b20-a316cfb8fbbd</tstamps>
+    </comp>
+    <comp ref="Q2">
+      <value>2N7002</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_Q2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>574ea744-738d-5afc-9a16-0c694188cd59</tstamps>
+    </comp>
+    <comp ref="Q10">
+      <value>BC847B / OE Freigabe</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_Q10" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f921ba59-803c-5605-9992-6a19117f9acf</tstamps>
+    </comp>
+    <comp ref="Q11">
+      <value>BC847B</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_Q11" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b3af0269-eac4-51a3-a7c9-b060e5d6743c</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>0R / Anwesenheit</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_R1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>43afe4af-84bc-5012-a7d0-f434283704cb</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>53k6 / 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_R2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1c086149-02d3-5a0c-a34b-6a4979a76c34</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>10k / 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_R3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08ecd073-0e9a-5940-ab50-e617a70ecdeb</tstamps>
+    </comp>
+    <comp ref="R11">
+      <value>100k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_R11" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ce291b68-2fae-5949-a3ce-6e12976f2750</tstamps>
+    </comp>
+    <comp ref="R12">
+      <value>100k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_R12" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bddb96dc-0b38-52da-82f1-caef91401d13</tstamps>
+    </comp>
+    <comp ref="R20">
+      <value>10k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_R20" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6c6b85ce-0397-53a4-81fb-3ace9f77c835</tstamps>
+    </comp>
+    <comp ref="R21">
+      <value>22k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_R21" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2384a9a7-7fb9-5ade-819c-a153107a6352</tstamps>
+    </comp>
+    <comp ref="R22">
+      <value>100k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_R22" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d32a2bf-d52c-51ac-a39d-d5c48fac7a0c</tstamps>
+    </comp>
+    <comp ref="R23">
+      <value>10k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_R23" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>27e54ae8-e670-5e50-a9b5-8700c717fff0</tstamps>
+    </comp>
+    <comp ref="R24">
+      <value>22k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_R24" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d37c6a31-cc04-5970-9045-5436d4a9427b</tstamps>
+    </comp>
+    <comp ref="R25">
+      <value>100k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_R25" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>87837add-668b-578c-b498-0f1a02bd9942</tstamps>
+    </comp>
+    <comp ref="R30">
+      <value>22R</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_R30" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6080b420-ef84-56a3-a1f0-149c9d3be482</tstamps>
+    </comp>
+    <comp ref="R31">
+      <value>22R</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_R31" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ab17ee1-eebd-57e5-b444-9399d822520d</tstamps>
+    </comp>
+    <comp ref="R32">
+      <value>22R</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_R32" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b9f27b9a-712a-5824-a057-f2de166bcc37</tstamps>
+    </comp>
+    <comp ref="TP1">
+      <value>Modem Messpunkte</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_TP1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e45d2916-811c-5d80-a24a-bad4bf86b3bb</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>TPS54302DDCR</value>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps54302.pdf</datasheet>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps54302.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_U1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e450cf3-ac05-5867-851f-49e43054d6c3</tstamps>
+    </comp>
+    <comp ref="U10">
+      <value>SN74AXC4T774PW / UART</value>
+      <datasheet>https://www.ti.com/lit/ds/symlink/sn74axc4t774.pdf</datasheet>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74axc4t774.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_U10" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>59c74e40-f7bf-5b34-a627-14a8b01f62dd</tstamps>
+    </comp>
+    <comp ref="U11">
+      <value>SN74AXC4T774PW / PCM</value>
+      <datasheet>https://www.ti.com/lit/ds/symlink/sn74axc4t774.pdf</datasheet>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74axc4t774.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_U11" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cdfea4eb-4396-51fd-b0a1-de0f5b14e94b</tstamps>
+    </comp>
+    <comp ref="U20">
+      <value>SIM7600E-H / LCC87</value>
+      <datasheet>https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/4998/SIM7600_Series_Hardware_Design.pdf</datasheet>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/4998/SIM7600_Series_Hardware_Design.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NotrufV03" part="M_U20" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="M_Stromlauf_V03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4467eae2-1452-52fa-83c1-23fe88d5d818</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="NotrufV03" part="M_C1">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C2">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">22u / 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C20">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n / 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C21">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n / 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C22">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n / 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C23">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n / 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C3">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">22u / 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C30">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C31">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n / 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C32">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n / 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C33">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n / 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C34">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n / 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C35">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100u / 6V3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C36">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n / 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C4">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">22u / 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C5">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">22u / 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C6">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">470u lowESR / 6V3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_C7">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_D30">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">ESD &lt;10pF / &gt;=5V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_D31">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">ESD &lt;10pF / &gt;=5V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_D32">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">ESD &lt;10pF / &gt;=5V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Zur Zentrale J3 / 2x9</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+        <pin num="3" name="PIN3" type="passive"/>
+        <pin num="4" name="PIN4" type="passive"/>
+        <pin num="5" name="PIN5" type="passive"/>
+        <pin num="6" name="PIN6" type="passive"/>
+        <pin num="7" name="PIN7" type="passive"/>
+        <pin num="8" name="PIN8" type="passive"/>
+        <pin num="9" name="PIN9" type="passive"/>
+        <pin num="10" name="PIN10" type="passive"/>
+        <pin num="11" name="PIN11" type="passive"/>
+        <pin num="12" name="PIN12" type="passive"/>
+        <pin num="13" name="PIN13" type="passive"/>
+        <pin num="14" name="PIN14" type="passive"/>
+        <pin num="15" name="PIN15" type="passive"/>
+        <pin num="16" name="PIN16" type="passive"/>
+        <pin num="17" name="PIN17" type="passive"/>
+        <pin num="18" name="PIN18" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_J20">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Nano-SIM / ISO7816</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCC" type="passive"/>
+        <pin num="2" name="RST" type="passive"/>
+        <pin num="3" name="CLK" type="passive"/>
+        <pin num="5" name="GND" type="passive"/>
+        <pin num="6" name="VPP" type="passive"/>
+        <pin num="7" name="IO" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_J21">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">U.FL MAIN</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RF" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_J22">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">U.FL AUX</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RF" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_J23">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Modem USB-Service 4pol / Adapter</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+        <pin num="3" name="PIN3" type="passive"/>
+        <pin num="4" name="PIN4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_L1">
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">4u7 / Isat &gt;=5A</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_Q1">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">2N7002</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_Q10">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">BC847B / OE Freigabe</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="passive"/>
+        <pin num="2" name="E" type="passive"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_Q11">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">BC847B</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="passive"/>
+        <pin num="2" name="E" type="passive"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_Q2">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">2N7002</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_R1">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">0R / Anwesenheit</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_R11">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_R12">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_R2">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">53k6 / 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_R20">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_R21">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">22k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_R22">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_R23">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_R24">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">22k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_R25">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_R3">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k / 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_R30">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">22R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_R31">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">22R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_R32">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">22R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_TP1">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">Modem Messpunkte</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+        <pin num="3" name="PIN3" type="passive"/>
+        <pin num="4" name="PIN4" type="passive"/>
+        <pin num="5" name="PIN5" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_U1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS54302DDCR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="SW" type="power_out"/>
+        <pin num="3" name="VIN" type="power_in"/>
+        <pin num="4" name="FB" type="input"/>
+        <pin num="5" name="EN" type="input"/>
+        <pin num="6" name="BOOT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_U10">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74AXC4T774PW / UART</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="DIR1" type="input"/>
+        <pin num="2" name="DIR2" type="input"/>
+        <pin num="3" name="A1" type="bidirectional"/>
+        <pin num="4" name="A2" type="bidirectional"/>
+        <pin num="5" name="A3" type="bidirectional"/>
+        <pin num="6" name="A4" type="bidirectional"/>
+        <pin num="7" name="DIR3" type="input"/>
+        <pin num="8" name="DIR4" type="input"/>
+        <pin num="9" name="OE_N" type="input"/>
+        <pin num="10" name="GND" type="power_in"/>
+        <pin num="11" name="B4" type="bidirectional"/>
+        <pin num="12" name="B3" type="bidirectional"/>
+        <pin num="13" name="B2" type="bidirectional"/>
+        <pin num="14" name="B1" type="bidirectional"/>
+        <pin num="15" name="VCCB" type="power_in"/>
+        <pin num="16" name="VCCA" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_U11">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74AXC4T774PW / PCM</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="DIR1" type="input"/>
+        <pin num="2" name="DIR2" type="input"/>
+        <pin num="3" name="A1" type="bidirectional"/>
+        <pin num="4" name="A2" type="bidirectional"/>
+        <pin num="5" name="A3" type="bidirectional"/>
+        <pin num="6" name="A4" type="bidirectional"/>
+        <pin num="7" name="DIR3" type="input"/>
+        <pin num="8" name="DIR4" type="input"/>
+        <pin num="9" name="OE_N" type="input"/>
+        <pin num="10" name="GND" type="power_in"/>
+        <pin num="11" name="B4" type="bidirectional"/>
+        <pin num="12" name="B3" type="bidirectional"/>
+        <pin num="13" name="B2" type="bidirectional"/>
+        <pin num="14" name="B1" type="bidirectional"/>
+        <pin num="15" name="VCCB" type="power_in"/>
+        <pin num="16" name="VCCA" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="NotrufV03" part="M_U20">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SIM7600E-H / LCC87</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="PWRKEY" type="input"/>
+        <pin num="4" name="RESET" type="input"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="SPI_CLK" type="output"/>
+        <pin num="7" name="SPI_MISO" type="input"/>
+        <pin num="8" name="SPI_MOSI" type="output"/>
+        <pin num="9" name="SPI_CS" type="output"/>
+        <pin num="10" name="GND" type="power_in"/>
+        <pin num="11" name="USB_VBUS" type="input"/>
+        <pin num="12" name="USB_DN" type="bidirectional"/>
+        <pin num="13" name="USB_DP" type="bidirectional"/>
+        <pin num="14" name="GND" type="power_in"/>
+        <pin num="15" name="VDD_1V8" type="power_out"/>
+        <pin num="16" name="USB_ID" type="input"/>
+        <pin num="17" name="USIM_DATA" type="bidirectional"/>
+        <pin num="18" name="USIM_RST" type="output"/>
+        <pin num="19" name="USIM_CLK" type="output"/>
+        <pin num="20" name="USIM_VDD" type="power_out"/>
+        <pin num="21" name="SD_CMD" type="output"/>
+        <pin num="22" name="SD_DATA0" type="bidirectional"/>
+        <pin num="23" name="SD_DATA1" type="bidirectional"/>
+        <pin num="24" name="SD_DATA2" type="bidirectional"/>
+        <pin num="25" name="SD_DATA3" type="bidirectional"/>
+        <pin num="26" name="SD_CLK" type="output"/>
+        <pin num="27" name="SDIO_DATA1" type="bidirectional"/>
+        <pin num="28" name="SDIO_DATA2" type="bidirectional"/>
+        <pin num="29" name="SDIO_CMD" type="output"/>
+        <pin num="30" name="SDIO_DATA0" type="bidirectional"/>
+        <pin num="31" name="SDIO_DATA3" type="bidirectional"/>
+        <pin num="32" name="SDIO_CLK" type="output"/>
+        <pin num="33" name="GPIO3" type="bidirectional"/>
+        <pin num="34" name="GPIO6" type="bidirectional"/>
+        <pin num="35" name="HSIC_STROBE" type="bidirectional"/>
+        <pin num="36" name="HSIC_DATA" type="bidirectional"/>
+        <pin num="37" name="GND" type="power_in"/>
+        <pin num="38" name="VBAT" type="power_in"/>
+        <pin num="39" name="VBAT" type="power_in"/>
+        <pin num="40" name="GND" type="power_in"/>
+        <pin num="41" name="GND" type="power_in"/>
+        <pin num="42" name="NC" type="no_connect"/>
+        <pin num="43" name="GND" type="power_in"/>
+        <pin num="44" name="VDD_AUX" type="power_out"/>
+        <pin num="45" name="ISINK" type="open_collector"/>
+        <pin num="46" name="ADC2" type="input"/>
+        <pin num="47" name="ADC1" type="input"/>
+        <pin num="48" name="SD_DET" type="bidirectional"/>
+        <pin num="49" name="STATUS" type="output"/>
+        <pin num="50" name="GPIO43" type="bidirectional"/>
+        <pin num="51" name="NETLIGHT" type="output"/>
+        <pin num="52" name="GPIO41" type="bidirectional"/>
+        <pin num="53" name="USIM_DET" type="bidirectional"/>
+        <pin num="54" name="FLIGHTMODE" type="input"/>
+        <pin num="55" name="SCL" type="open_collector"/>
+        <pin num="56" name="SDA" type="bidirectional"/>
+        <pin num="57" name="GND" type="power_in"/>
+        <pin num="58" name="GND" type="power_in"/>
+        <pin num="59" name="AUX_ANT" type="passive"/>
+        <pin num="60" name="GND" type="power_in"/>
+        <pin num="61" name="GND" type="power_in"/>
+        <pin num="62" name="VBAT" type="power_in"/>
+        <pin num="63" name="VBAT" type="power_in"/>
+        <pin num="64" name="GND" type="power_in"/>
+        <pin num="65" name="GND" type="power_in"/>
+        <pin num="66" name="RTS_OUT" type="output"/>
+        <pin num="67" name="CTS_IN" type="input"/>
+        <pin num="68" name="RXD_IN" type="input"/>
+        <pin num="69" name="RI" type="output"/>
+        <pin num="70" name="DCD" type="output"/>
+        <pin num="71" name="TXD_OUT" type="output"/>
+        <pin num="72" name="DTR" type="input"/>
+        <pin num="73" name="PCM_OUT" type="output"/>
+        <pin num="74" name="PCM_IN" type="input"/>
+        <pin num="75" name="PCM_SYNC" type="output"/>
+        <pin num="76" name="PCM_CLK" type="output"/>
+        <pin num="77" name="GND" type="power_in"/>
+        <pin num="78" name="GND" type="power_in"/>
+        <pin num="79" name="GNSS_ANT" type="passive"/>
+        <pin num="80" name="GND" type="power_in"/>
+        <pin num="81" name="GND" type="power_in"/>
+        <pin num="82" name="MAIN_ANT" type="passive"/>
+        <pin num="83" name="COEX1" type="bidirectional"/>
+        <pin num="84" name="COEX2" type="bidirectional"/>
+        <pin num="85" name="USB_BOOT" type="input"/>
+        <pin num="86" name="COEX3" type="bidirectional"/>
+        <pin num="87" name="GPIO77" type="bidirectional"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="NotrufV03">
+      <uri>/work/M/NotrufV03.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3V3" class="Default">
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="J1" pin="17" pinfunction="PIN17" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+      <node ref="U10" pin="1" pinfunction="DIR1" pintype="input"/>
+      <node ref="U10" pin="16" pinfunction="VCCA" pintype="power_in"/>
+      <node ref="U10" pin="2" pinfunction="DIR2" pintype="input"/>
+      <node ref="U11" pin="16" pinfunction="VCCA" pintype="power_in"/>
+      <node ref="U11" pin="8" pinfunction="DIR4" pintype="input"/>
+    </net>
+    <net code="2" name="+5V" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="PIN1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="PIN2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="VIN" pintype="power_in"/>
+    </net>
+    <net code="3" name="/ANT_AUX" class="Default">
+      <node ref="J22" pin="1" pinfunction="RF" pintype="passive"/>
+      <node ref="U20" pin="59" pinfunction="AUX_ANT" pintype="passive"/>
+    </net>
+    <net code="4" name="/ANT_MAIN" class="Default">
+      <node ref="J21" pin="1" pinfunction="RF" pintype="passive"/>
+      <node ref="U20" pin="82" pinfunction="MAIN_ANT" pintype="passive"/>
+    </net>
+    <net code="5" name="/LV_OE_N" class="Default">
+      <node ref="Q10" pin="3" pinfunction="C" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="U10" pin="9" pinfunction="OE_N" pintype="input"/>
+      <node ref="U11" pin="9" pinfunction="OE_N" pintype="input"/>
+    </net>
+    <net code="6" name="/MODEM_KEY" class="Default">
+      <node ref="J1" pin="13" pinfunction="PIN13" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="G" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/MODEM_OK" class="Default">
+      <node ref="J1" pin="15" pinfunction="PIN15" pintype="passive"/>
+      <node ref="Q11" pin="3" pinfunction="C" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+    </net>
+    <net code="8" name="/MODEM_RST" class="Default">
+      <node ref="J1" pin="14" pinfunction="PIN14" pintype="passive"/>
+      <node ref="Q2" pin="1" pinfunction="G" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="/MODEM_UDM" class="Default">
+      <node ref="J23" pin="2" pinfunction="PIN2" pintype="passive"/>
+      <node ref="U20" pin="12" pinfunction="USB_DN" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="/MODEM_UDP" class="Default">
+      <node ref="J23" pin="3" pinfunction="PIN3" pintype="passive"/>
+      <node ref="U20" pin="13" pinfunction="USB_DP" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="/MODEM_USB5" class="Default">
+      <node ref="J23" pin="1" pinfunction="PIN1" pintype="passive"/>
+      <node ref="U20" pin="11" pinfunction="USB_VBUS" pintype="input"/>
+    </net>
+    <net code="12" name="/M_CTS" class="Default">
+      <node ref="J1" pin="8" pinfunction="PIN8" pintype="passive"/>
+      <node ref="U10" pin="6" pinfunction="A4" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="/M_RTS" class="Default">
+      <node ref="J1" pin="7" pinfunction="PIN7" pintype="passive"/>
+      <node ref="U10" pin="4" pinfunction="A2" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="/M_RX" class="Default">
+      <node ref="J1" pin="6" pinfunction="PIN6" pintype="passive"/>
+      <node ref="U10" pin="5" pinfunction="A3" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="/M_TX" class="Default">
+      <node ref="J1" pin="5" pinfunction="PIN5" pintype="passive"/>
+      <node ref="U10" pin="3" pinfunction="A1" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="/PCM_BCLK" class="Default">
+      <node ref="J1" pin="9" pinfunction="PIN9" pintype="passive"/>
+      <node ref="U11" pin="3" pinfunction="A1" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="/PCM_CLK18" class="Default">
+      <node ref="U11" pin="14" pinfunction="B1" pintype="bidirectional"/>
+      <node ref="U20" pin="76" pinfunction="PCM_CLK" pintype="output"/>
+    </net>
+    <net code="18" name="/PCM_FS" class="Default">
+      <node ref="J1" pin="10" pinfunction="PIN10" pintype="passive"/>
+      <node ref="U11" pin="4" pinfunction="A2" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="/PCM_IN18" class="Default">
+      <node ref="U11" pin="11" pinfunction="B4" pintype="bidirectional"/>
+      <node ref="U20" pin="74" pinfunction="PCM_IN" pintype="input"/>
+    </net>
+    <net code="20" name="/PCM_OUT18" class="Default">
+      <node ref="U11" pin="12" pinfunction="B3" pintype="bidirectional"/>
+      <node ref="U20" pin="73" pinfunction="PCM_OUT" pintype="output"/>
+    </net>
+    <net code="21" name="/PCM_RX" class="Default">
+      <node ref="J1" pin="12" pinfunction="PIN12" pintype="passive"/>
+      <node ref="U11" pin="5" pinfunction="A3" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="/PCM_SYNC18" class="Default">
+      <node ref="U11" pin="13" pinfunction="B2" pintype="bidirectional"/>
+      <node ref="U20" pin="75" pinfunction="PCM_SYNC" pintype="output"/>
+    </net>
+    <net code="23" name="/PCM_TX" class="Default">
+      <node ref="J1" pin="11" pinfunction="PIN11" pintype="passive"/>
+      <node ref="U11" pin="6" pinfunction="A4" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="/PWRKEY_N" class="Default">
+      <node ref="Q1" pin="3" pinfunction="D" pintype="passive"/>
+      <node ref="TP1" pin="4" pinfunction="PIN4" pintype="passive"/>
+      <node ref="U20" pin="3" pinfunction="PWRKEY" pintype="input"/>
+    </net>
+    <net code="25" name="/RESET_N" class="Default">
+      <node ref="Q2" pin="3" pinfunction="D" pintype="passive"/>
+      <node ref="TP1" pin="5" pinfunction="PIN5" pintype="passive"/>
+      <node ref="U20" pin="4" pinfunction="RESET" pintype="input"/>
+    </net>
+    <net code="26" name="/SIM_CLK_RAW" class="Default">
+      <node ref="R31" pin="1" pintype="passive"/>
+      <node ref="U20" pin="19" pinfunction="USIM_CLK" pintype="output"/>
+    </net>
+    <net code="27" name="/SIM_IO_RAW" class="Default">
+      <node ref="R32" pin="1" pintype="passive"/>
+      <node ref="U20" pin="17" pinfunction="USIM_DATA" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="/SIM_RST_RAW" class="Default">
+      <node ref="R30" pin="1" pintype="passive"/>
+      <node ref="U20" pin="18" pinfunction="USIM_RST" pintype="output"/>
+    </net>
+    <net code="29" name="/SIM_VDD" class="Default">
+      <node ref="C30" pin="1" pintype="passive"/>
+      <node ref="J20" pin="1" pinfunction="VCC" pintype="passive"/>
+      <node ref="U20" pin="20" pinfunction="USIM_VDD" pintype="power_out"/>
+    </net>
+    <net code="30" name="/STATUS18" class="Default">
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="U20" pin="49" pinfunction="STATUS" pintype="output"/>
+    </net>
+    <net code="31" name="/UART_CTS18" class="Default">
+      <node ref="U10" pin="13" pinfunction="B2" pintype="bidirectional"/>
+      <node ref="U20" pin="67" pinfunction="CTS_IN" pintype="input"/>
+    </net>
+    <net code="32" name="/UART_RTS18" class="Default">
+      <node ref="U10" pin="11" pinfunction="B4" pintype="bidirectional"/>
+      <node ref="U20" pin="66" pinfunction="RTS_OUT" pintype="output"/>
+    </net>
+    <net code="33" name="/UART_RX18" class="Default">
+      <node ref="U10" pin="14" pinfunction="B1" pintype="bidirectional"/>
+      <node ref="U20" pin="68" pinfunction="RXD_IN" pintype="input"/>
+    </net>
+    <net code="34" name="/UART_TX18" class="Default">
+      <node ref="U10" pin="12" pinfunction="B3" pintype="bidirectional"/>
+      <node ref="U20" pin="71" pinfunction="TXD_OUT" pintype="output"/>
+    </net>
+    <net code="35" name="GND" class="Default">
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C30" pin="2" pintype="passive"/>
+      <node ref="C31" pin="2" pintype="passive"/>
+      <node ref="C32" pin="2" pintype="passive"/>
+      <node ref="C33" pin="2" pintype="passive"/>
+      <node ref="C34" pin="2" pintype="passive"/>
+      <node ref="C35" pin="2" pintype="passive"/>
+      <node ref="C36" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="D30" pin="2" pintype="passive"/>
+      <node ref="D31" pin="2" pintype="passive"/>
+      <node ref="D32" pin="2" pintype="passive"/>
+      <node ref="J1" pin="16" pinfunction="PIN16" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="PIN3" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="PIN4" pintype="passive"/>
+      <node ref="J20" pin="5" pinfunction="GND" pintype="passive"/>
+      <node ref="J21" pin="2" pinfunction="GND" pintype="passive"/>
+      <node ref="J21" pin="3" pinfunction="GND" pintype="passive"/>
+      <node ref="J22" pin="2" pinfunction="GND" pintype="passive"/>
+      <node ref="J22" pin="3" pinfunction="GND" pintype="passive"/>
+      <node ref="J23" pin="4" pinfunction="PIN4" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S" pintype="passive"/>
+      <node ref="Q10" pin="2" pinfunction="E" pintype="passive"/>
+      <node ref="Q11" pin="2" pinfunction="E" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="S" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="R25" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="TP1" pin="2" pinfunction="PIN2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U10" pin="10" pinfunction="GND" pintype="power_in"/>
+      <node ref="U10" pin="7" pinfunction="DIR3" pintype="input"/>
+      <node ref="U10" pin="8" pinfunction="DIR4" pintype="input"/>
+      <node ref="U11" pin="1" pinfunction="DIR1" pintype="input"/>
+      <node ref="U11" pin="10" pinfunction="GND" pintype="power_in"/>
+      <node ref="U11" pin="2" pinfunction="DIR2" pintype="input"/>
+      <node ref="U11" pin="7" pinfunction="DIR3" pintype="input"/>
+      <node ref="U20" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="10" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="14" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="37" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="40" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="41" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="43" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="5" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="57" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="58" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="60" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="61" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="64" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="65" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="72" pinfunction="DTR" pintype="input"/>
+      <node ref="U20" pin="77" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="78" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="80" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="81" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="36" name="M_1V8" class="Default">
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="C36" pin="1" pintype="passive"/>
+      <node ref="R24" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="3" pinfunction="PIN3" pintype="passive"/>
+      <node ref="U10" pin="15" pinfunction="VCCB" pintype="power_in"/>
+      <node ref="U11" pin="15" pinfunction="VCCB" pintype="power_in"/>
+      <node ref="U20" pin="15" pinfunction="VDD_1V8" pintype="power_out"/>
+    </net>
+    <net code="37" name="Net-(J1-PIN18)" class="Default">
+      <node ref="J1" pin="18" pinfunction="PIN18" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="38" name="Net-(J20-CLK)" class="Default">
+      <node ref="D32" pin="1" pintype="passive"/>
+      <node ref="J20" pin="3" pinfunction="CLK" pintype="passive"/>
+      <node ref="R31" pin="2" pintype="passive"/>
+    </net>
+    <net code="39" name="Net-(J20-IO)" class="Default">
+      <node ref="D30" pin="1" pintype="passive"/>
+      <node ref="J20" pin="7" pinfunction="IO" pintype="passive"/>
+      <node ref="R32" pin="2" pintype="passive"/>
+    </net>
+    <net code="40" name="Net-(J20-RST)" class="Default">
+      <node ref="D31" pin="1" pintype="passive"/>
+      <node ref="J20" pin="2" pinfunction="RST" pintype="passive"/>
+      <node ref="R30" pin="2" pintype="passive"/>
+    </net>
+    <net code="41" name="Net-(Q10-B)" class="Default">
+      <node ref="Q10" pin="1" pinfunction="B" pintype="passive"/>
+      <node ref="R24" pin="2" pintype="passive"/>
+      <node ref="R25" pin="1" pintype="passive"/>
+    </net>
+    <net code="42" name="Net-(Q11-B)" class="Default">
+      <node ref="Q11" pin="1" pinfunction="B" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="R22" pin="1" pintype="passive"/>
+    </net>
+    <net code="43" name="Net-(U1-BOOT)" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="BOOT" pintype="passive"/>
+    </net>
+    <net code="44" name="Net-(U1-FB)" class="Default">
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="FB" pintype="input"/>
+    </net>
+    <net code="45" name="Net-(U1-SW)" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="L1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="SW" pintype="power_out"/>
+    </net>
+    <net code="46" name="VBAT" class="Default">
+      <node ref="C31" pin="1" pintype="passive"/>
+      <node ref="C32" pin="1" pintype="passive"/>
+      <node ref="C33" pin="1" pintype="passive"/>
+      <node ref="C34" pin="1" pintype="passive"/>
+      <node ref="C35" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="L1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="PIN1" pintype="passive"/>
+      <node ref="U20" pin="38" pinfunction="VBAT" pintype="power_in"/>
+      <node ref="U20" pin="39" pinfunction="VBAT" pintype="power_in"/>
+      <node ref="U20" pin="62" pinfunction="VBAT" pintype="power_in"/>
+      <node ref="U20" pin="63" pinfunction="VBAT" pintype="power_in"/>
+    </net>
+    <net code="47" name="unconnected-(J20-VPP-Pad6)" class="Default">
+      <node ref="J20" pin="6" pinfunction="VPP" pintype="passive+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(U1-EN-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="EN" pintype="input+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(U20-ADC1-Pad47)" class="Default">
+      <node ref="U20" pin="47" pinfunction="ADC1" pintype="input+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(U20-ADC2-Pad46)" class="Default">
+      <node ref="U20" pin="46" pinfunction="ADC2" pintype="input+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(U20-COEX1-Pad83)" class="Default">
+      <node ref="U20" pin="83" pinfunction="COEX1" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(U20-COEX2-Pad84)" class="Default">
+      <node ref="U20" pin="84" pinfunction="COEX2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(U20-COEX3-Pad86)" class="Default">
+      <node ref="U20" pin="86" pinfunction="COEX3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(U20-DCD-Pad70)" class="Default">
+      <node ref="U20" pin="70" pinfunction="DCD" pintype="output+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(U20-FLIGHTMODE-Pad54)" class="Default">
+      <node ref="U20" pin="54" pinfunction="FLIGHTMODE" pintype="input+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(U20-GNSS_ANT-Pad79)" class="Default">
+      <node ref="U20" pin="79" pinfunction="GNSS_ANT" pintype="passive+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(U20-GPIO3-Pad33)" class="Default">
+      <node ref="U20" pin="33" pinfunction="GPIO3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(U20-GPIO6-Pad34)" class="Default">
+      <node ref="U20" pin="34" pinfunction="GPIO6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(U20-GPIO41-Pad52)" class="Default">
+      <node ref="U20" pin="52" pinfunction="GPIO41" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(U20-GPIO43-Pad50)" class="Default">
+      <node ref="U20" pin="50" pinfunction="GPIO43" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(U20-GPIO77-Pad87)" class="Default">
+      <node ref="U20" pin="87" pinfunction="GPIO77" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(U20-HSIC_DATA-Pad36)" class="Default">
+      <node ref="U20" pin="36" pinfunction="HSIC_DATA" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(U20-HSIC_STROBE-Pad35)" class="Default">
+      <node ref="U20" pin="35" pinfunction="HSIC_STROBE" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(U20-ISINK-Pad45)" class="Default">
+      <node ref="U20" pin="45" pinfunction="ISINK" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(U20-NC-Pad42)" class="Default">
+      <node ref="U20" pin="42" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(U20-NETLIGHT-Pad51)" class="Default">
+      <node ref="U20" pin="51" pinfunction="NETLIGHT" pintype="output+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(U20-RI-Pad69)" class="Default">
+      <node ref="U20" pin="69" pinfunction="RI" pintype="output+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(U20-SCL-Pad55)" class="Default">
+      <node ref="U20" pin="55" pinfunction="SCL" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(U20-SDA-Pad56)" class="Default">
+      <node ref="U20" pin="56" pinfunction="SDA" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(U20-SDIO_CLK-Pad32)" class="Default">
+      <node ref="U20" pin="32" pinfunction="SDIO_CLK" pintype="output+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(U20-SDIO_CMD-Pad29)" class="Default">
+      <node ref="U20" pin="29" pinfunction="SDIO_CMD" pintype="output+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(U20-SDIO_DATA0-Pad30)" class="Default">
+      <node ref="U20" pin="30" pinfunction="SDIO_DATA0" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(U20-SDIO_DATA1-Pad27)" class="Default">
+      <node ref="U20" pin="27" pinfunction="SDIO_DATA1" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(U20-SDIO_DATA2-Pad28)" class="Default">
+      <node ref="U20" pin="28" pinfunction="SDIO_DATA2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(U20-SDIO_DATA3-Pad31)" class="Default">
+      <node ref="U20" pin="31" pinfunction="SDIO_DATA3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(U20-SD_CLK-Pad26)" class="Default">
+      <node ref="U20" pin="26" pinfunction="SD_CLK" pintype="output+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(U20-SD_CMD-Pad21)" class="Default">
+      <node ref="U20" pin="21" pinfunction="SD_CMD" pintype="output+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(U20-SD_DATA0-Pad22)" class="Default">
+      <node ref="U20" pin="22" pinfunction="SD_DATA0" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U20-SD_DATA1-Pad23)" class="Default">
+      <node ref="U20" pin="23" pinfunction="SD_DATA1" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(U20-SD_DATA2-Pad24)" class="Default">
+      <node ref="U20" pin="24" pinfunction="SD_DATA2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(U20-SD_DATA3-Pad25)" class="Default">
+      <node ref="U20" pin="25" pinfunction="SD_DATA3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(U20-SD_DET-Pad48)" class="Default">
+      <node ref="U20" pin="48" pinfunction="SD_DET" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(U20-SPI_CLK-Pad6)" class="Default">
+      <node ref="U20" pin="6" pinfunction="SPI_CLK" pintype="output+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U20-SPI_CS-Pad9)" class="Default">
+      <node ref="U20" pin="9" pinfunction="SPI_CS" pintype="output+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U20-SPI_MISO-Pad7)" class="Default">
+      <node ref="U20" pin="7" pinfunction="SPI_MISO" pintype="input+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(U20-SPI_MOSI-Pad8)" class="Default">
+      <node ref="U20" pin="8" pinfunction="SPI_MOSI" pintype="output+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(U20-USB_BOOT-Pad85)" class="Default">
+      <node ref="U20" pin="85" pinfunction="USB_BOOT" pintype="input+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(U20-USB_ID-Pad16)" class="Default">
+      <node ref="U20" pin="16" pinfunction="USB_ID" pintype="input+no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(U20-USIM_DET-Pad53)" class="Default">
+      <node ref="U20" pin="53" pinfunction="USIM_DET" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(U20-VDD_AUX-Pad44)" class="Default">
+      <node ref="U20" pin="44" pinfunction="VDD_AUX" pintype="power_out+no_connect"/>
+    </net>
+  </nets>
+</export>

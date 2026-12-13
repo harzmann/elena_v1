@@ -1,0 +1,110 @@
+{
+  "version": "0.7",
+  "date": "2026-12-12",
+  "status": "Planung; Firmware und Simulator nicht geliefert",
+  "wifi": {
+    "mode": "WPA2-Personal",
+    "band": "2.4GHz",
+    "ssid": "<LOKAL_EINTRAGEN>",
+    "psk": "<LOKAL_EINTRAGEN_NICHT_LOGGEN>"
+  },
+  "nodes": {
+    "ZENTRALE": {
+      "ip": "<DHCP>",
+      "sip_port": 5070,
+      "rtp_ports": [
+        40000,
+        40031
+      ],
+      "station_udp": 42000
+    },
+    "FAHRKORB": {
+      "ip": "<DHCP>",
+      "station_udp": 42000
+    },
+    "MASCHINENRAUM": {
+      "ip": "<DHCP>",
+      "station_udp": 42000
+    }
+  },
+  "pc": {
+    "ip": "<PC_IP>",
+    "sip_port": 5080,
+    "rtp_ports": [
+      41000,
+      41031
+    ]
+  },
+  "display": {
+    "model": "ARCELI LCD1602 B0CK1JBMGS",
+    "volts": 5,
+    "i2c_bus": 1,
+    "sda": 9,
+    "scl": 10,
+    "expected_address": "0x27",
+    "level_shifter": "bidirectional 3.3/5V required"
+  },
+  "i2c0": {
+    "sda": 7,
+    "scl": 8,
+    "addresses": {
+      "RTC": "0x68",
+      "MCP": "0x20"
+    }
+  },
+  "sd": {
+    "sck": 14,
+    "mosi": 15,
+    "miso": 16,
+    "cs": 17
+  },
+  "io": {
+    "input_pins": [
+      "GPA0",
+      "GPA1",
+      "GPA2",
+      "GPA3",
+      "GPA4",
+      "GPA5",
+      "GPA6",
+      "GPB0"
+    ],
+    "output_pins": [
+      "GPA7",
+      "GPB1",
+      "GPB2",
+      "GPB3",
+      "GPB4",
+      "GPB5",
+      "GPB6",
+      "GPB7"
+    ]
+  },
+  "wire_count": 124,
+  "sources": [
+    [
+      "Vorhandenes ARCELI-LCD (5 V, 0x27)",
+      "https://www.amazon.de/dp/B0CK1JBMGS"
+    ],
+    [
+      "ESP32-S3 / WLAN-Sicherheit",
+      "https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/api-guides/wifi-security.html"
+    ],
+    [
+      "NXP PCF8574 / Logikpegel",
+      "https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf"
+    ],
+    [
+      "Microchip MCP23017 Rev. D",
+      "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf"
+    ],
+    [
+      "Espressif SIP-Beispiel",
+      "https://components.espressif.com/components/espressif/adf_examples/examples/sip_cli"
+    ],
+    [
+      "2N P100-Beschreibung",
+      "https://www.2n.com/pl-PL/faqs/Functionality-of-the-P100-Protocol-in-2N-Lift-Products-kA05x000000XjzICAS"
+    ]
+  ]
+}

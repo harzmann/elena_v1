@@ -1,0 +1,52 @@
+{
+  "release": "1.4.0",
+  "board": "pico2_w",
+  "target": "RP2350 Arm Cortex-M33 / Pico 2 W / 4 MB / ST7789 240x240",
+  "sdk": "a1438dff1d38bd9c65dbd693f0e5db4b9ae91779",
+  "tinyusb": "86ad6e56c1700e85f1c5678607a762cfe3aa2f47",
+  "fatfs": "196016f525e5b9c161f2b965ddd3045a4ef87649",
+  "picotool": {
+    "version": "2.2.0-a4",
+    "url": "https://github.com/raspberrypi/pico-sdk-tools/releases/download/v2.2.0-1/picotool-2.2.0-a4-x64-win.zip",
+    "sha256": "ba9d91cec5558d65917345fccc7f8a88642d11bbab3900aa515f689f7be3f529"
+  },
+  "uf2_families": [
+    "0xe48bff57",
+    "0xe48bff59"
+  ],
+  "uf2_blocks": 793,
+  "binary_bytes": 202596,
+  "hardware_tested": false,
+  "files": {
+    "aufzug_sim_pico2_w.elf": "06aa6bbc309bfc241fa288ffe0e7dd86340f69a4aa66d88439dfab304428a7b3",
+    "aufzug_sim_pico2_w.bin": "702cb9a3082a4b17257adc4dd519bec774a26c1ba23c08f83a5ac5458c75147b",
+    "aufzug_sim_pico2_w.uf2": "5efddef97a0594bda528178b6cdde608f627c31b6991635f50db189252b8ef86"
+  },
+  "sources": {
+    "src/board_profile.h": "65ae5ac52bbe6f1e6e6b8764519bb20503bdf27d572a9d8196fffd820d1d3903",
+    "src/calendar.h": "e0637f825cf922a049876ca0b14760ae624cbb4749bab3b52cadafa9d48db590",
+    "src/clock.h": "dfb0e7c58f753bc0458510623b4a4eb3b52f384dc900d679dff3f479d7744546",
+    "src/display.h": "a33d6cc1c16ed82f49c6551437468bb28da3b46c68f0b67cf7fab7e9ef23d677",
+    "src/fatfs_clock.cpp": "e5e388056b91d278d56c0e0f24da7f7735d56243f325eb137741fb0fe6f4e443",
+    "src/font.h": "19a9337c1129680c048fd4ef0a00d1861d15c7665bd6beab46f993a53aaeabbf",
+    "src/hw_config.c": "6d407f8beeea4c5e8f52de2798fbf5addbee80cccea9b022033f679fa8b987e4",
+    "src/lcd_st7789.cpp": "58731e125ad3773c26280f74815fd13536b981a58c7fae4015537aa194814d88",
+    "src/lcd_st7789.h": "0d564c6d52c83085bf674e755ef0c9047f33d9c096bb5abddf7261a46dc6ece8",
+    "src/lcd_view.h": "96c02383b4dfec155d7f9be4bf5fb97db3efcb3a01733e33dd4341d6996becc0",
+    "src/lift_tusb_config.h": "327abd32518541709fec150dd775951db184db35845a59f0cc6bfefd80b1fe00",
+    "src/main.cpp": "ede9b494ea2b0ed2e805c1d02640c0caa92c16b77f9028605a17867b1a1f54cd",
+    "src/rtcsync_payload.h": "6fef2154bb0c5453e2e9c2f68a39c6f4bd1ec8e3565f4da0af0cdd238801289e",
+    "src/sim.h": "96cd558221e7440026895548ca0559a2c4206a78b721456d47258ae3d9b274f4",
+    "src/storage_record.h": "e3e5025d00476f4c7e9bc724aeeb804a79b10b7847f1803e443d41aaf0375df5",
+    "src/storage_service.cpp": "8a1cc2197fd5a313e852bb0f425edfa75a34179a309add5c1b4f01ad218a75e3",
+    "src/storage_service.h": "5f4ad8e66113eb4a54522f5c58a4cd0cdbddc55fd51599a012fc1de431830931",
+    "src/storage_status.h": "89b88031423337f9d0aa19b463b8309301aaf4b4a21b83ade1be291890dea665",
+    "src/time_protocol.h": "2574ff5800bb38839fa73ee18b61af78331c01c20cbee7d83bd8d5160345e1a2",
+    "src/ui.h": "80186b1d46e5522823795f6948ce26b3165bbab87657a138829b4fd02faf1cf7",
+    "src/usb_device.cpp": "ae1c4d148c01c26b799871352444737fcabcb1175d11a9880417c370f34db4cf",
+    "src/usb_device.h": "0e5033785ea095363d4c419821f6ea03995dfb6dd8781e9d8e27eb8d3368c67b",
+    "src/usb_msc.cpp": "1cc5c317dcfeafc25f0d39c43297ad221b1b9e7ebcde76cdc1d715d17cc7e124",
+    "CMakeLists.txt": "d0c527c7a9a1c6999a4626ecf272bb034474eed52255303a273771ae59834a17",
+    "dependencies.lock.json": "4a31f6d6d3889517042ba0727b8e9c297c3e7370dd0520664b14fcc09845eda5"
+  }
+}

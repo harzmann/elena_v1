@@ -1,0 +1,18 @@
+﻿Verbindung;Pico-Netz;Pico-Pin;HAT-Pin;Bedeutung
+SD VCC;VBUS;40;2 (oder 4);Nur bestätigtes 5-V-Modul
+SD GND;GND;38;6;Gemeinsame Masse
+SD CS;GP13;17;33;Nicht GP17: dort liegt KEY1
+SD MISO / DO;GP16;21;36;SPI0 RX
+SD SCK / CLK;GP18;24;12;SPI0, Betrieb 1 MHz
+SD MOSI / DI;GP19;25;35;SPI0 TX
+RTC VCC;3V3 OUT;36;1 (oder 17);3,3 V
+RTC GND;GND;38;6;Gemeinsame Masse
+RTC SDA;GP6;9;31;I2C1, 100 kHz
+RTC SCL;GP7;10;26;I2C1, 0x68
+OLED DC / CS;GP8 / GP9;11 / 12;24 / 32;Gestecktes Modul
+OLED SCK / MOSI;GP10 / GP11;14 / 15;23 / 19;SPI1, 2 MHz
+OLED RESET;GP12;16;21;Gestecktes Modul
+KEY0 / KEY1;GP15 / GP17;20 / 22;29 / 11;Aktiv LOW, interne Pull-ups
+Später I2C SDA;GP4;6;8;Simulator ist Slave 0x42
+Später I2C SCL;GP5;7;10;Gegenstelle ist Master
+Später I2C GND;GND;38;6;Nur Masse gemeinsam

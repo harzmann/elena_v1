@@ -1,0 +1,14 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-13T05:41:02+0000",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/a2c83ff3-5529-554a-ba97-e2b0ea8d8356",
+            "violations": []
+        }
+    ],
+    "source": "Z_Layout_V02.kicad_sch"
+}

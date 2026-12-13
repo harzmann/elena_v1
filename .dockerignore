@@ -1,0 +1,12 @@
+**
+!pc/
+!pc/**
+!firmware/
+!firmware/include/
+!firmware/include/**
+!tests/
+!tests/*.py
+!tests/native_core.cpp
+!docker/
+!docker/**
+**/__pycache__/**

@@ -1,0 +1,14 @@
+{
+  "zentrale_43b": {
+    "aec_process": false,
+    "idF5_i2s_channel": false
+  },
+  "fahrkorb_132": {
+    "aec_process": true,
+    "idF5_i2s_channel": true
+  },
+  "maschinenraum_132": {
+    "aec_process": true,
+    "idF5_i2s_channel": true
+  }
+}

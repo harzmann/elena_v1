@@ -1,0 +1,13 @@
+\\qnap\Entwicklung\Entwicklung\pico_notruf_datenlogger\simulator_rp2040\tests\core_tests.cpp:36:4: warning: misleading indentation; statement is not part of the previous 'for' [-Wmisleading-indentation]
+   36 |   }puts("PASS one-pixel black border on every page, state and landing; shaft remains complete inside border");}
+      |    ^
+\\qnap\Entwicklung\Entwicklung\pico_notruf_datenlogger\simulator_rp2040\tests\core_tests.cpp:30:37: note: previous statement is here
+   30 |  {for(unsigned page=0;page<3;page++)for(int state=0;state<20;state++)for(int floor=0;floor<5;floor++){
+      |                                     ^
+\\qnap\Entwicklung\Entwicklung\pico_notruf_datenlogger\simulator_rp2040\tests\core_tests.cpp:36:4: warning: misleading indentation; statement is not part of the previous 'for' [-Wmisleading-indentation]
+   36 |   }puts("PASS one-pixel black border on every page, state and landing; shaft remains complete inside border");}
+      |    ^
+\\qnap\Entwicklung\Entwicklung\pico_notruf_datenlogger\simulator_rp2040\tests\core_tests.cpp:30:3: note: previous statement is here
+   30 |  {for(unsigned page=0;page<3;page++)for(int state=0;state<20;state++)for(int floor=0;floor<5;floor++){
+      |   ^
+2 warnings generated.

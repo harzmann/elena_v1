@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-12",
+  "version": "0.9.0",
+  "windows_tests": 70,
+  "docker_tests": 70,
+  "cross_container_p100": 3,
+  "firmware_builds": 3,
+  "original_v02_unchanged": true,
+  "software_checks_passed": true,
+  "hardware_release": false,
+  "aec_numeric_test": "blocked: QEMU recip0.s unsupported",
+  "pdfs": {
+    "aufbau_touch_v09/Aufbauanleitung_NotrufLabor_V09.pdf": {
+      "pages": 6,
+      "sha256": "871259a5ea0aba71684dde7755ef46e42783e9f6a35f25a1951cf0b3db5a37c3",
+      "visual_review": "all pages rendered and visually inspected"
+    },
+    "software_handbuch_v09/Benutzerhandbuch_NotrufLabor_V09.pdf": {
+      "pages": 7,
+      "sha256": "e974f5a8710aa86433b640e44509aca3550de584ab86c0490d319fa75e45c01f",
+      "visual_review": "all pages rendered and visually inspected"
+    },
+    "kundenkonzept_touch_v09/Kundenkonzept_NotrufLabor_V09.pdf": {
+      "pages": 5,
+      "sha256": "07930de6bc991f907e223653b833074ea8b7720026f2c394952555dcd17d8fb6",
+      "visual_review": "all pages rendered and visually inspected"
+    }
+  },
+  "ui_assets": 34,
+  "packages": {
+    "Notruf_Labor_V09_Quellcode.zip": {
+      "bytes": 1231932,
+      "sha256": "6c05a4cf2dba2fd301ed7c87a3ee41cf7e193422a7175043282442683c06958b"
+    },
+    "Notruf_Labor_V09_komplett.zip": {
+      "bytes": 81787567,
+      "sha256": "b2499688cd40c35ee26fbde67c9afaa22aa5945c0f905339d2de6837c1787ecd"
+    }
+  }
+}

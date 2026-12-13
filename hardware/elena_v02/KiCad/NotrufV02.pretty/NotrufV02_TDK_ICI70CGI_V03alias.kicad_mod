@@ -1,0 +1,113 @@
+(footprint "NotrufV02_TDK_ICI70CGI_V03alias"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "TDK ICI70CGI drawing IND0163-B; primary1-4 secondary2-3.")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "6e7474aa-f17d-452f-a4ae-8b8a09aaa3d4")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "ICI70CGI-222N / 1:1"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "dee11e8a-da76-4806-8bc1-12a32678afad")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3dea916c-7ff2-48a3-b968-b3a955106dc5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae8d65b2-8ca7-4bb7-8ef6-4514d9e83ecc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -4.7 -3)
+		(end -3.7 -3)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "23111c31-18e6-44ef-9814-db567a50f8af")
+	)
+	(fp_rect
+		(start -5.2 -3.5)
+		(end 5.2 3.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "96d0c35a-cf2c-4e47-8c4b-d6439414053c")
+	)
+	(fp_rect
+		(start -4.7 -3)
+		(end 4.7 3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f1d6a5dd-7829-49c2-849f-d857f426d9dc")
+	)
+	(pad "P1" smd rect
+		(at -3.675 -1.25)
+		(size 2.85 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1bc4160d-37ea-4cc8-9ea6-e7147ffd31ea")
+	)
+	(pad "P2" smd roundrect
+		(at -3.675 1.25)
+		(size 2.85 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "da1b5a6d-1e04-4257-9349-09f279793ee0")
+	)
+	(pad "S1" smd roundrect
+		(at 3.675 -1.25)
+		(size 2.85 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "6e8c5837-fdf4-468e-b34a-e2f84835d124")
+	)
+	(pad "S2" smd roundrect
+		(at 3.675 1.25)
+		(size 2.85 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "b0045122-6b5c-47f8-922b-c77cfe86fafe")
+	)
+	(embedded_fonts no)
+)

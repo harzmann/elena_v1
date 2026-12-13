@@ -1,0 +1,14 @@
+﻿Anschluss;Netz;Pico-Pin;HAT-Pin
+SD MISO / DO;GP4;6;8
+SD CS;GP5;7;10
+SD SCK / CLK;GP6;9;31
+SD MOSI / DI;GP7;10;26
+SD VCC, bekanntes 5-V-Modul;VBUS;40;2 oder 4
+SD GND;GND;38;6
+RTC SDA / I2C0;GP0;1;27 oder 16, messen
+RTC SCL / I2C0;GP1;2;28 oder 18, messen
+RTC VCC;3V3 OUT;36;1 oder 17
+RTC GND;GND;38;6
+Später I2C1-Slave SDA;GP26;31;37
+Später I2C1-Slave SCL;GP27;32;13
+Später I2C-Masse;GND;38;6

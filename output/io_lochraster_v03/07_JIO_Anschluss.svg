@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+<rect width="100%" height="100%" fill="white"/>
+<text x="35" y="47" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="start">Steckverbinder J_IO und Anschlussvarianten</text>
+<text x="35" y="79" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Der Stecker führt I2C mit 3,3-V-Pegeln und die getrennten Versorgungsanschlüsse. Kabellänge für den Tischversuch &lt;=20 cm.</text>
+<text x="35" y="122" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Koordinate C = Spalte, R = Reihe. C01R01 ist das oberste linke Lötauge in der Bestückungsansicht.</text>
+<text x="35" y="150" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">61 x 37 genutzte Rasterpunkte, RM 2,54 mm. Alle übrigen Randlöcher bleiben frei. Keine Streifenrasterplatine verwenden.</text>
+<text x="35" y="1109" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">I/O-Lochraster V0.3 | 11.12.2026 | Konstruktionsplan, noch nicht aufgebaut oder elektrisch vermessen.</text>
+<text x="1565" y="1109" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="end">Blatt 7/8</text>
+<rect x="35" y="210" width="520" height="720" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="55" y="238" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">J_IO - BLICK VON OBEN AUF DIE STIFTE</text>
+<circle cx="80" cy="320" r="12" fill="white" stroke="#19789B" stroke-width="2"/>
+<text x="80" y="325" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">1</text>
+<text x="102" y="325" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">+5 V Reserve: nicht benutzt</text>
+<circle cx="310" cy="320" r="12" fill="white" stroke="#19789B" stroke-width="2"/>
+<text x="310" y="325" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">2</text>
+<text x="332" y="325" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">GND</text>
+<text x="80" y="351" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">C47R32</text>
+<text x="310" y="351" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">C48R32</text>
+<circle cx="80" cy="425" r="12" fill="white" stroke="#19789B" stroke-width="2"/>
+<text x="80" y="430" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">3</text>
+<text x="102" y="430" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">SDA</text>
+<circle cx="310" cy="425" r="12" fill="white" stroke="#19789B" stroke-width="2"/>
+<text x="310" y="430" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">4</text>
+<text x="332" y="430" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">GND</text>
+<text x="80" y="456" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">C47R33</text>
+<text x="310" y="456" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">C48R33</text>
+<circle cx="80" cy="530" r="12" fill="white" stroke="#19789B" stroke-width="2"/>
+<text x="80" y="535" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">5</text>
+<text x="102" y="535" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">SCL</text>
+<circle cx="310" cy="530" r="12" fill="white" stroke="#19789B" stroke-width="2"/>
+<text x="310" y="535" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">6</text>
+<text x="332" y="535" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">GND</text>
+<text x="80" y="561" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">C47R34</text>
+<text x="310" y="561" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">C48R34</text>
+<circle cx="80" cy="635" r="12" fill="white" stroke="#19789B" stroke-width="2"/>
+<text x="80" y="640" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">7</text>
+<text x="102" y="640" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">+3,3 V für diese Karte</text>
+<circle cx="310" cy="635" r="12" fill="white" stroke="#19789B" stroke-width="2"/>
+<text x="310" y="640" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">8</text>
+<text x="332" y="640" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">GND</text>
+<text x="80" y="666" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">C47R35</text>
+<text x="310" y="666" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">C48R35</text>
+<circle cx="80" cy="740" r="12" fill="white" stroke="#19789B" stroke-width="2"/>
+<text x="80" y="745" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">9</text>
+<text x="102" y="745" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">+24 V, extern abgesichert</text>
+<circle cx="310" cy="740" r="12" fill="white" stroke="#19789B" stroke-width="2"/>
+<text x="310" y="745" fill="#19789B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">10</text>
+<text x="332" y="745" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start">GND / 24-V-Rückleiter</text>
+<text x="80" y="771" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">C47R36</text>
+<text x="310" y="771" fill="#586E7A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">C48R36</text>
+<rect x="600" y="210" width="965" height="720" rx="14" fill="white" stroke="#203E52" stroke-width="2"/>
+<text x="620" y="238" fill="#203E52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start">ZUR ZENTRALE ODER ZUM VORHANDENEN TEST-ESP32</text>
+<text x="625" y="295" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">A: Neue Freenove-S3-Zentrale mit FNK0091</text>
+<text x="625" y="338" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">J3 -&gt; GPIO7; J5 -&gt; GPIO8; J7 -&gt; 3V3_PER; GND -&gt; zentrale Masse.</text>
+<text x="625" y="381" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">B: Vorhandener AZDelivery ESP32-WROOM-32 als I/O-Testcontroller</text>
+<text x="625" y="424" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">J3 -&gt; GPIO21; J5 -&gt; GPIO22; J7 -&gt; Board3V3; GND -&gt; BoardGND.</text>
+<text x="625" y="467" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">USB versorgt nur ESP32 und die 3,3-V-Logik. 24 V kommen separat an J9.</text>
+<text x="625" y="510" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">C: Freenove-S3-Einzeltest mit FNK0091</text>
+<text x="625" y="553" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">J3 -&gt; S-Anschluss von GPIO7; J5 -&gt; S-Anschluss von GPIO8;</text>
+<text x="625" y="596" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">J7 -&gt; FNK +3V3-Ausgang; GND -&gt; FNK GND. DC-Buchse bleibt frei.</text>
+<text x="625" y="639" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">S-Klemmen per Durchgangsmessung dem GPIO des gesteckten S3 zuordnen.</text>
+<text x="625" y="682" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">Nur eine der drei 3,3-V-Quellen verwenden; Regler nicht parallel schalten.</text>
+<text x="625" y="725" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">24 V niemals auf die FNK-S-Klemmen, DC-Buchse oder GPIOs legen.</text>
+<text x="625" y="768" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">J_IO ist kein direkt passender Stecker des Freenove-Breakouts:</text>
+<text x="625" y="811" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">ein 10-poliger Kabel-/Trägeradapter verbindet die aufgeführten Signale.</text>
+<text x="55" y="1015" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Unterseitenansicht J_IO: gerade Pins links, ungerade rechts. Beim Kabel Gegenstecker durchmessen; keine Farbfolge voraussetzen.</text>
+<text x="55" y="1045" fill="#253C49" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">Als Aufsteckkarte: gleiche 2x5-Belegung auf der Zentralen-Trägerplatine, codierte Führung und Abstandshalter vorsehen.</text>
+</svg>

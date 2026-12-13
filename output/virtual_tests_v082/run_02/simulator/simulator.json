@@ -1,0 +1,329 @@
+{
+  "status": {
+    "running": false,
+    "phase": "GESTOPPT",
+    "talk": false,
+    "station": 1,
+    "digits": "38123456782#",
+    "telegrams": 3,
+    "acks": 1,
+    "rtp_lost": 0,
+    "rtp_late": 0,
+    "audio_xruns": 0
+  },
+  "events": [
+    {
+      "time": "2026-12-12T06:39:38.204+00:00",
+      "event": "started",
+      "bind": "172.22.0.2",
+      "sip": 5080,
+      "rtp": 41000,
+      "allowed": "172.22.0.3",
+      "audio": false
+    },
+    {
+      "time": "2026-12-12T06:40:16.495+00:00",
+      "event": "invite",
+      "source": "172.22.0.3",
+      "rtp": 47035,
+      "station": 1
+    },
+    {
+      "time": "2026-12-12T06:40:16.496+00:00",
+      "event": "sip_connected"
+    },
+    {
+      "time": "2026-12-12T06:40:16.699+00:00",
+      "event": "p100_ready_tone"
+    },
+    {
+      "time": "2026-12-12T06:40:16.839+00:00",
+      "event": "dtmf",
+      "digit": "1"
+    },
+    {
+      "time": "2026-12-12T06:40:17.039+00:00",
+      "event": "dtmf",
+      "digit": "8"
+    },
+    {
+      "time": "2026-12-12T06:40:17.239+00:00",
+      "event": "dtmf",
+      "digit": "1"
+    },
+    {
+      "time": "2026-12-12T06:40:17.439+00:00",
+      "event": "dtmf",
+      "digit": "2"
+    },
+    {
+      "time": "2026-12-12T06:40:17.639+00:00",
+      "event": "dtmf",
+      "digit": "3"
+    },
+    {
+      "time": "2026-12-12T06:40:17.839+00:00",
+      "event": "dtmf",
+      "digit": "4"
+    },
+    {
+      "time": "2026-12-12T06:40:18.039+00:00",
+      "event": "dtmf",
+      "digit": "5"
+    },
+    {
+      "time": "2026-12-12T06:40:18.239+00:00",
+      "event": "dtmf",
+      "digit": "6"
+    },
+    {
+      "time": "2026-12-12T06:40:18.439+00:00",
+      "event": "dtmf",
+      "digit": "7"
+    },
+    {
+      "time": "2026-12-12T06:40:18.639+00:00",
+      "event": "dtmf",
+      "digit": "8"
+    },
+    {
+      "time": "2026-12-12T06:40:18.840+00:00",
+      "event": "dtmf",
+      "digit": "2"
+    },
+    {
+      "time": "2026-12-12T06:40:19.040+00:00",
+      "event": "dtmf",
+      "digit": "D"
+    },
+    {
+      "time": "2026-12-12T06:40:19.040+00:00",
+      "event": "telegram",
+      "raw": "18123456782D",
+      "kind": 1,
+      "data": "12345678",
+      "checksum_ok": true,
+      "semantic_ok": true,
+      "lift_id": "12345678",
+      "failure_code": null
+    },
+    {
+      "time": "2026-12-12T06:40:19.290+00:00",
+      "event": "control_tone",
+      "digit": "A"
+    },
+    {
+      "time": "2026-12-12T06:40:19.374+00:00",
+      "event": "call_closed",
+      "reason": "Gegenstelle legt auf"
+    },
+    {
+      "time": "2026-12-12T06:40:19.382+00:00",
+      "event": "invite",
+      "source": "172.22.0.3",
+      "rtp": 43446,
+      "station": 1
+    },
+    {
+      "time": "2026-12-12T06:40:19.383+00:00",
+      "event": "sip_connected"
+    },
+    {
+      "time": "2026-12-12T06:40:19.592+00:00",
+      "event": "p100_ready_tone"
+    },
+    {
+      "time": "2026-12-12T06:40:19.740+00:00",
+      "event": "dtmf",
+      "digit": "2"
+    },
+    {
+      "time": "2026-12-12T06:40:19.939+00:00",
+      "event": "dtmf",
+      "digit": "B"
+    },
+    {
+      "time": "2026-12-12T06:40:20.139+00:00",
+      "event": "dtmf",
+      "digit": "1"
+    },
+    {
+      "time": "2026-12-12T06:40:20.340+00:00",
+      "event": "dtmf",
+      "digit": "2"
+    },
+    {
+      "time": "2026-12-12T06:40:20.539+00:00",
+      "event": "dtmf",
+      "digit": "3"
+    },
+    {
+      "time": "2026-12-12T06:40:20.739+00:00",
+      "event": "dtmf",
+      "digit": "4"
+    },
+    {
+      "time": "2026-12-12T06:40:20.939+00:00",
+      "event": "dtmf",
+      "digit": "5"
+    },
+    {
+      "time": "2026-12-12T06:40:21.139+00:00",
+      "event": "dtmf",
+      "digit": "6"
+    },
+    {
+      "time": "2026-12-12T06:40:21.339+00:00",
+      "event": "dtmf",
+      "digit": "7"
+    },
+    {
+      "time": "2026-12-12T06:40:21.539+00:00",
+      "event": "dtmf",
+      "digit": "8"
+    },
+    {
+      "time": "2026-12-12T06:40:21.739+00:00",
+      "event": "dtmf",
+      "digit": "2"
+    },
+    {
+      "time": "2026-12-12T06:40:21.939+00:00",
+      "event": "dtmf",
+      "digit": "0"
+    },
+    {
+      "time": "2026-12-12T06:40:22.139+00:00",
+      "event": "dtmf",
+      "digit": "0"
+    },
+    {
+      "time": "2026-12-12T06:40:22.339+00:00",
+      "event": "dtmf",
+      "digit": "3"
+    },
+    {
+      "time": "2026-12-12T06:40:22.539+00:00",
+      "event": "dtmf",
+      "digit": "3"
+    },
+    {
+      "time": "2026-12-12T06:40:22.540+00:00",
+      "event": "telegram",
+      "raw": "2B1234567820033",
+      "kind": 2,
+      "data": "12345678200",
+      "checksum_ok": true,
+      "semantic_ok": true,
+      "lift_id": "12345678",
+      "failure_code": "200"
+    },
+    {
+      "time": "2026-12-12T06:40:22.792+00:00",
+      "event": "control_tone",
+      "digit": "A"
+    },
+    {
+      "time": "2026-12-12T06:40:22.862+00:00",
+      "event": "call_closed",
+      "reason": "Gegenstelle legt auf"
+    },
+    {
+      "time": "2026-12-12T06:40:22.870+00:00",
+      "event": "invite",
+      "source": "172.22.0.3",
+      "rtp": 33204,
+      "station": 1
+    },
+    {
+      "time": "2026-12-12T06:40:22.872+00:00",
+      "event": "sip_connected"
+    },
+    {
+      "time": "2026-12-12T06:40:23.079+00:00",
+      "event": "p100_ready_tone"
+    },
+    {
+      "time": "2026-12-12T06:40:23.219+00:00",
+      "event": "dtmf",
+      "digit": "3"
+    },
+    {
+      "time": "2026-12-12T06:40:23.420+00:00",
+      "event": "dtmf",
+      "digit": "8"
+    },
+    {
+      "time": "2026-12-12T06:40:23.619+00:00",
+      "event": "dtmf",
+      "digit": "1"
+    },
+    {
+      "time": "2026-12-12T06:40:23.820+00:00",
+      "event": "dtmf",
+      "digit": "2"
+    },
+    {
+      "time": "2026-12-12T06:40:24.019+00:00",
+      "event": "dtmf",
+      "digit": "3"
+    },
+    {
+      "time": "2026-12-12T06:40:24.219+00:00",
+      "event": "dtmf",
+      "digit": "4"
+    },
+    {
+      "time": "2026-12-12T06:40:24.419+00:00",
+      "event": "dtmf",
+      "digit": "5"
+    },
+    {
+      "time": "2026-12-12T06:40:24.619+00:00",
+      "event": "dtmf",
+      "digit": "6"
+    },
+    {
+      "time": "2026-12-12T06:40:24.819+00:00",
+      "event": "dtmf",
+      "digit": "7"
+    },
+    {
+      "time": "2026-12-12T06:40:25.019+00:00",
+      "event": "dtmf",
+      "digit": "8"
+    },
+    {
+      "time": "2026-12-12T06:40:25.220+00:00",
+      "event": "dtmf",
+      "digit": "2"
+    },
+    {
+      "time": "2026-12-12T06:40:25.419+00:00",
+      "event": "dtmf",
+      "digit": "#"
+    },
+    {
+      "time": "2026-12-12T06:40:25.420+00:00",
+      "event": "telegram",
+      "raw": "38123456782#",
+      "kind": 3,
+      "data": "12345678",
+      "checksum_ok": true,
+      "semantic_ok": true,
+      "lift_id": "12345678",
+      "failure_code": null
+    },
+    {
+      "time": "2026-12-12T06:40:25.670+00:00",
+      "event": "control_tone",
+      "digit": "A"
+    },
+    {
+      "time": "2026-12-12T06:40:25.750+00:00",
+      "event": "call_closed",
+      "reason": "Gegenstelle legt auf"
+    }
+  ],
+  "errors": []
+}

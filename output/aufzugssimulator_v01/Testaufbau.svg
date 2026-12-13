@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1250" viewBox="0 0 1800 1250">
+<rect width="100%" height="100%" fill="white"/>
+<text x="45" y="55" font-family="Arial,sans-serif" font-size="39" font-weight="700" fill="#17374B">Fünf Haltestellen. Ein vorhandener Tiny-Aufbau.</text>
+<text x="45" y="98" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#546975">Pico H / RP2040 + Pico-To-HAT + SH1107 + DS3231 + microSD | Funktionszeichnung V1.2</text>
+<polyline points="45,120 1755,120" fill="none" stroke="#C3D4DB" stroke-width="2" stroke-linejoin="round"/>
+<rect x="640" y="145" width="440" height="92" rx="12" fill="#EEF5F7" stroke="#17374B" stroke-width="2"/>
+<text x="660" y="180" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17374B">USB: PC oder Powerbank</text>
+<text x="660" y="215" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">Nur Pico-Micro-USB verwenden.</text>
+<polyline points="860,237 860,275" fill="none" stroke="#8E97A0" stroke-width="10" stroke-linejoin="round"/>
+<rect x="550" y="275" width="675" height="640" rx="24" fill="#253642" stroke="#C2A065" stroke-width="2"/>
+<text x="577" y="315" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#F1DDA6">Pico-To-HAT / vorhandener Breakout</text>
+<rect x="760" y="345" width="165" height="490" rx="9" fill="#1A8062" stroke="#87C8A7" stroke-width="2"/>
+<rect x="799" y="340" width="86" height="40" rx="4" fill="#CDD4D8" stroke="#758894" stroke-width="2"/>
+<text x="783" y="415" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="white">Pico H</text>
+<text x="780" y="450" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="white">RP2040</text>
+<rect x="799" y="500" width="88" height="88" rx="2" fill="#18232C" stroke="#A5B6C0" stroke-width="2"/>
+<text x="774" y="649" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="white">D1 bleibt</text>
+<text x="774" y="679" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="white">bestückt</text>
+<text x="778" y="800" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="white">2 MB Flash</text>
+<rect x="962" y="345" width="230" height="490" rx="10" fill="#198F9A" stroke="#B3DBDF" stroke-width="2"/>
+<text x="980" y="385" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="white">Pico-OLED-1.3</text>
+<rect x="983" y="413" width="187" height="269" rx="5" fill="#080F17" stroke="#AABAC4" stroke-width="2"/>
+<text x="1000" y="475" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#D6F6FB">SH1107</text>
+<text x="995" y="520" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#D6F6FB">64 x 128</text>
+<text x="998" y="559" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#D6F6FB">SPI1</text>
+<text x="995" y="623" font-family="Arial,sans-serif" font-size="22" font-weight="400" fill="#D6F6FB">Hochformat</text>
+<rect x="994" y="713" width="65" height="56" rx="8" fill="#DCE2DF" stroke="#8DA3A7" stroke-width="2"/>
+<text x="997" y="790" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="white">KEY0</text>
+<rect x="1091" y="713" width="65" height="56" rx="8" fill="#DCE2DF" stroke="#8DA3A7" stroke-width="2"/>
+<text x="1094" y="790" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="white">KEY1</text>
+<text x="575" y="869" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#D8E9EF">Links: HAT-Leiste | Mitte: Pico | Rechts: OLED</text>
+<rect x="568" y="380" width="173" height="100" rx="6" fill="#354F60" stroke="#62BCC3" stroke-width="2"/>
+<text x="581" y="407" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#62BCC3">SD SPI0</text>
+<text x="580" y="438" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="white">HAT 33 / 36</text>
+<text x="580" y="464" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="white">12 / 35</text>
+<rect x="568" y="565" width="173" height="100" rx="6" fill="#354F60" stroke="#ECC276" stroke-width="2"/>
+<text x="581" y="592" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#ECC276">RTC I2C1</text>
+<text x="580" y="623" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="white">HAT 31 / 26</text>
+<text x="580" y="649" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="white">SDA / SCL</text>
+<rect x="568" y="745" width="173" height="100" rx="6" fill="#354F60" stroke="#BC9DE8" stroke-width="2"/>
+<text x="581" y="772" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#BC9DE8">I2C0 0x42</text>
+<text x="580" y="803" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="white">HAT 8 / 10</text>
+<text x="580" y="829" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="white">GP4 / GP5</text>
+<rect x="45" y="285" width="365" height="286" rx="12" fill="#EEF5F7" stroke="#17374B" stroke-width="2"/>
+<text x="65" y="320" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17374B">microSD-Modul</text>
+<text x="65" y="355" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">Vorhandene 5-V-Variante</text>
+<text x="65" y="385" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">VCC: HAT2 / Pico40</text>
+<text x="65" y="415" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">GND: HAT6 / Pico38</text>
+<text x="65" y="445" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">CS13 / MISO16</text>
+<text x="65" y="475" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">SCK18 / MOSI19</text>
+<rect x="65" y="506" width="75" height="47" rx="3" fill="#D7DFE3" stroke="#8AA1AF" stroke-width="2"/>
+<text x="166" y="539" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#087F89">FAT32 / SDHC</text>
+<polyline points="410,425 480,425 480,430 568,430" fill="none" stroke="#087F89" stroke-width="7" stroke-linejoin="round"/>
+<text x="425" y="399" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#087F89">SPI0</text>
+<rect x="45" y="665" width="365" height="235" rx="12" fill="#EEF5F7" stroke="#17374B" stroke-width="2"/>
+<text x="65" y="700" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17374B">RTC DS3231</text>
+<text x="65" y="735" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">0x68 / 100 kHz / UTC</text>
+<text x="65" y="765" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">VCC: HAT1 / Pico36</text>
+<text x="65" y="795" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">GND: HAT6 / Pico38</text>
+<text x="65" y="825" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">SDA6 / SCL7</text>
+<text x="65" y="855" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">Batterie und Pull-ups prüfen</text>
+<polyline points="410,731 505,731 505,615 568,615" fill="none" stroke="#C67C29" stroke-width="7" stroke-linejoin="round"/>
+<text x="424" y="705" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#C67C29">I2C1</text>
+<rect x="1320" y="345" width="430" height="344" rx="12" fill="#EEF5F7" stroke="#17374B" stroke-width="2"/>
+<text x="1340" y="380" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17374B">Später: Notruf-Datenlogger</text>
+<text x="1340" y="415" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">Master auf eigenem I2C-Bus</text>
+<text x="1340" y="445" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">SDA: GP4 / Pico6 / HAT8</text>
+<text x="1340" y="475" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">SCL: GP5 / Pico7 / HAT10</text>
+<text x="1340" y="505" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">GND: gemeinsame Masse</text>
+<text x="1340" y="535" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">Je 4,7 kOhm nach 3,3 V</text>
+<text x="1340" y="565" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">100 kHz, kurze Leitungen</text>
+<text x="1340" y="595" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">Keine 5-V-Pull-ups verwenden</text>
+<polyline points="741,795 750,795 750,942 1270,942 1270,527 1320,527" fill="none" stroke="#8360B0" stroke-width="6" stroke-linejoin="round"/>
+<text x="1320" y="748" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#546975">Noch keine Verbindung zur</text>
+<text x="1320" y="782" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#546975">produktiven Notrufanlage.</text>
+<text x="1320" y="836" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#8360B0">32 Byte Status + CRC-8</text>
+<text x="1320" y="875" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#546975">10 Abfragen/s vorgesehen</text>
+<rect x="45" y="997" width="1710" height="204" rx="12" fill="#EEF5F7" stroke="#17374B" stroke-width="2"/>
+<text x="65" y="1032" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17374B">Vor dem Einschalten</text>
+<text x="65" y="1067" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">1  Nur eine USB-Stromquelle. Zusatz-USB am Pico-To-HAT frei lassen. Keine Versorgung der zwei Geräte parallel schalten.</text>
+<text x="65" y="1097" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">2  SD nur bei bestätigtem 5-V-Modul an VBUS. RTC/OLED/I2C bleiben 3,3 V. 100 nF + 10-47 µF am SD-Modul.</text>
+<text x="65" y="1127" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">3  Netze und Pinarten unterscheiden: GP = GPIO, Pico = physischer Pico-Pin, HAT = physischer linker Adapter-Pin.</text>
+<text x="65" y="1157" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#546975">4  Leitungsendpunkte sind funktional gruppiert. Modul-Pinreihenfolge und Durchgang am echten Aufbau prüfen.</text>
+<text x="45" y="1230" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#546975">Symbolische Ansicht, kein Foto und kein maßstäblicher Bestückungsplan. MAX3232, Leser und Zusatzmodule sind für diesen Simulator nicht nötig.</text>
+</svg>

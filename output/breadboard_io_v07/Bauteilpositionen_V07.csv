@@ -1,0 +1,35 @@
+﻿Bauteil;Wert;Anschluss 1;Anschluss 2;Hinweis
+RR;10 kΩ;c24;c28;"Reset-Pull-up; vorhandener Modul-Pull-up darf parallel bleiben"
+C1;100 nF;c14;c15;"An zweitem VCC/GND-Paar; Beinabstand passend formen"
+T1;Taster;e30;f30;"4 Beine e30/e32/f30/f32; linkes und rechtes Paar vorher durchmessen"
+RP1;10 kΩ;c30;c31;stehend montieren
+RL1;1 kΩ;h3;h4;stehend montieren
+LED1;LED;j4;j5;"a=Anode, b=Kathode; kurzes Bein/Abflachung an Kathode"
+T2;Taster;e34;f34;"4 Beine e34/e36/f34/f36; linkes und rechtes Paar vorher durchmessen"
+RP2;10 kΩ;c34;c35;stehend montieren
+RL2;1 kΩ;h6;h7;stehend montieren
+LED2;LED;j7;j8;"a=Anode, b=Kathode; kurzes Bein/Abflachung an Kathode"
+T3;Taster;e38;f38;"4 Beine e38/e40/f38/f40; linkes und rechtes Paar vorher durchmessen"
+RP3;10 kΩ;c38;c39;stehend montieren
+RL3;1 kΩ;h9;h10;stehend montieren
+LED3;LED;j10;j11;"a=Anode, b=Kathode; kurzes Bein/Abflachung an Kathode"
+T4;Taster;e42;f42;"4 Beine e42/e44/f42/f44; linkes und rechtes Paar vorher durchmessen"
+RP4;10 kΩ;c42;c43;stehend montieren
+RL4;1 kΩ;h12;h13;stehend montieren
+LED4;LED;j13;j14;"a=Anode, b=Kathode; kurzes Bein/Abflachung an Kathode"
+T5;Taster;e46;f46;"4 Beine e46/e48/f46/f48; linkes und rechtes Paar vorher durchmessen"
+RP5;10 kΩ;c46;c47;stehend montieren
+RL5;1 kΩ;h15;h16;stehend montieren
+LED5;LED;j16;j17;"a=Anode, b=Kathode; kurzes Bein/Abflachung an Kathode"
+T6;Taster;e50;f50;"4 Beine e50/e52/f50/f52; linkes und rechtes Paar vorher durchmessen"
+RP6;10 kΩ;c50;c51;stehend montieren
+RL6;1 kΩ;h18;h19;stehend montieren
+LED6;LED;j19;j20;"a=Anode, b=Kathode; kurzes Bein/Abflachung an Kathode"
+T7;Taster;e54;f54;"4 Beine e54/e56/f54/f56; linkes und rechtes Paar vorher durchmessen"
+RP7;10 kΩ;c54;c55;stehend montieren
+RL7;1 kΩ;h21;h22;stehend montieren
+LED7;LED;j22;j23;"a=Anode, b=Kathode; kurzes Bein/Abflachung an Kathode"
+T8;Taster;e58;f58;"4 Beine e58/e60/f58/f60; linkes und rechtes Paar vorher durchmessen"
+RP8;10 kΩ;c58;c59;stehend montieren
+RL8;1 kΩ;h24;h25;stehend montieren
+LED8;LED;j25;j26;"a=Anode, b=Kathode; kurzes Bein/Abflachung an Kathode"

@@ -1,0 +1,51 @@
+{
+  "schema": "notruf-gateway-concept-0.1",
+  "example_only": true,
+  "gateway": {
+    "device_name": "Notruf-Gateway",
+    "backend": "ethernet_sip",
+    "fallback": "disabled"
+  },
+  "ethernet": {
+    "ipv4_mode": "dhcp"
+  },
+  "central_link": {
+    "transport": "rs485",
+    "baud": 921600,
+    "format": "8N1",
+    "pair_key_set": false
+  },
+  "sip": {
+    "registrar": "sip.example.invalid",
+    "domain": "example.invalid",
+    "auth_id": "LAB-ONLY",
+    "password_set": false,
+    "transport": "tls",
+    "port": 5061,
+    "media_policy": "profile_specific",
+    "outbound_proxy": "sbc.example.invalid"
+  },
+  "p100": {
+    "id": "12345678",
+    "profile": "lab_2n_inband",
+    "tone_ms": 100,
+    "gap_ms": 100
+  },
+  "calls": {
+    "primary": "sip:test@example.invalid",
+    "secondary": "",
+    "max_duration_s": 180,
+    "total_attempts": 3,
+    "test_interval_min": 0
+  },
+  "cellular": {
+    "modem": "not_selected",
+    "apn": "",
+    "sim_pin_set": false
+  },
+  "usb": {
+    "role": "GATEWAY",
+    "secrets_readback": false,
+    "writes_during_call": false
+  }
+}

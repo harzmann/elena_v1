@@ -1,0 +1,19 @@
+{
+  "name": "Aufzug-RTCSync.exe",
+  "size": 17920,
+  "sha256": "26f1d7f18079ab65476ba995b80b2aeada391e2b580278201a6f6c4fe300f2b6",
+  "payload_sha256": "6fef2154bb0c5453e2e9c2f68a39c6f4bd1ec8e3565f4da0af0cdd238801289e",
+  "self_test": true,
+  "sources": {
+    "tools/windows_rtcsync/Program.cs": "92cf53a3cf6872dfac4064c95092cb3f4b2c757fe0559a7a27879cc652b4b23a",
+    "tools/windows_rtcsync/Window.cs": "0283618ed16388f700927a1654614843b4333084358864b6398c05a7a7d3dd5c"
+  },
+  "upstream": {
+    "project": "Tiny DLTNG",
+    "path": "Z:\\Entwicklung\\dtco_download\\dtco_download_pico\\tools\\windows_time\\Program.cs",
+    "sha256": "3b20d90216f5d9a14c13776819293c74632788ab866bd5be21aa0d6aa25bd789",
+    "reuse": "Device discovery, bounded line replies, nonce/version exchange and protocol self-tests; product ID/protocol renamed for the simulator",
+    "original_project_modified": false
+  },
+  "physical_serial_tested": false
+}
