@@ -1,0 +1,446 @@
+[
+  {
+    "variant": "E",
+    "offline": true,
+    "explosion": true,
+    "transparency": true,
+    "camera": true,
+    "keyboard": true,
+    "mobile": true,
+    "js_errors": [],
+    "parts": [
+      {
+        "id": "M1",
+        "name": "Isolierender Frontträger / FR4 1,6 mm",
+        "position": [
+          0,
+          0,
+          0.8
+        ],
+        "explosion": [
+          0,
+          0,
+          -40
+        ]
+      },
+      {
+        "id": "A1",
+        "name": "Gemeinsame SPE/Audio-Hauptplatine / sechs Lagen",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "explosion": [
+          0,
+          0,
+          32
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "M4 Befestigung / isolierende Distanzhülse 12 mm",
+        "position": [
+          28.5,
+          61,
+          7.6
+        ],
+        "explosion": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "M4 Befestigung / isolierende Distanzhülse 12 mm",
+        "position": [
+          -28.5,
+          61,
+          7.6
+        ],
+        "explosion": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "M4 Befestigung / isolierende Distanzhülse 12 mm",
+        "position": [
+          28.5,
+          -61,
+          7.6
+        ],
+        "explosion": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "id": "M5",
+        "name": "M4 Befestigung / isolierende Distanzhülse 12 mm",
+        "position": [
+          -28.5,
+          -61,
+          7.6
+        ],
+        "explosion": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "id": "M8",
+        "name": "Lautsprecher-Haltering / drei M1,6-Schrauben",
+        "position": [
+          0,
+          37.5,
+          1.6
+        ],
+        "explosion": [
+          0,
+          0,
+          -12
+        ]
+      },
+      {
+        "id": "M9",
+        "name": "Lautsprecher-Dichtung / OD50 ID46",
+        "position": [
+          0,
+          37.5,
+          1.6
+        ],
+        "explosion": [
+          0,
+          0,
+          -30
+        ]
+      },
+      {
+        "id": "M10",
+        "name": "Mikrofon-Dichtung und Haltering",
+        "position": [
+          0,
+          -58,
+          1.6
+        ],
+        "explosion": [
+          0,
+          0,
+          -14
+        ]
+      },
+      {
+        "id": "LS1",
+        "name": "VISATON K50FL / Ø50 × 8,1 mm / 8 Ω",
+        "position": [
+          0,
+          37.5,
+          2.1
+        ],
+        "explosion": [
+          0,
+          0,
+          -24
+        ]
+      },
+      {
+        "id": "MIC1",
+        "name": "Elektretmikrofon / Ø9,7 × 4,5 mm",
+        "position": [
+          0,
+          -58,
+          2.1
+        ],
+        "explosion": [
+          0,
+          0,
+          -20
+        ]
+      },
+      {
+        "id": "D980",
+        "name": "5-mm-LED / Ruf bzw. Verbindung",
+        "position": [
+          10,
+          -48,
+          4.3
+        ],
+        "explosion": [
+          0,
+          0,
+          -16
+        ]
+      },
+      {
+        "id": "D981",
+        "name": "5-mm-LED / Ruf bzw. Verbindung",
+        "position": [
+          -10,
+          -48,
+          4.3
+        ],
+        "explosion": [
+          0,
+          0,
+          -16
+        ]
+      },
+      {
+        "id": "M6",
+        "name": "Rückseitiger Berührungsschutz / PC 0,6 mm",
+        "position": [
+          0,
+          0,
+          23.7
+        ],
+        "explosion": [
+          0,
+          0,
+          68
+        ]
+      }
+    ]
+  },
+  {
+    "variant": "XE",
+    "offline": true,
+    "explosion": true,
+    "transparency": true,
+    "camera": true,
+    "keyboard": true,
+    "mobile": true,
+    "js_errors": [],
+    "parts": [
+      {
+        "id": "M1",
+        "name": "Isolierender Frontträger / FR4 1,6 mm",
+        "position": [
+          0,
+          0,
+          0.8
+        ],
+        "explosion": [
+          0,
+          0,
+          -40
+        ]
+      },
+      {
+        "id": "A1",
+        "name": "Gemeinsame SPE/Audio-Hauptplatine / sechs Lagen",
+        "position": [
+          0,
+          0,
+          14.2
+        ],
+        "explosion": [
+          0,
+          0,
+          32
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "M4 Befestigung / isolierende Distanzhülse 12 mm",
+        "position": [
+          28.5,
+          61,
+          7.6
+        ],
+        "explosion": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "M4 Befestigung / isolierende Distanzhülse 12 mm",
+        "position": [
+          -28.5,
+          61,
+          7.6
+        ],
+        "explosion": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "M4 Befestigung / isolierende Distanzhülse 12 mm",
+        "position": [
+          28.5,
+          -61,
+          7.6
+        ],
+        "explosion": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "id": "M5",
+        "name": "M4 Befestigung / isolierende Distanzhülse 12 mm",
+        "position": [
+          -28.5,
+          -61,
+          7.6
+        ],
+        "explosion": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "id": "M11",
+        "name": "Externer Lautsprecherträger / 60 x 60 mm",
+        "position": [
+          70.5,
+          37.5,
+          0.8
+        ],
+        "explosion": [
+          -15,
+          0,
+          -40
+        ]
+      },
+      {
+        "id": "M8",
+        "name": "Lautsprecher-Haltering / drei M1,6-Schrauben",
+        "position": [
+          70.5,
+          37.5,
+          1.6
+        ],
+        "explosion": [
+          0,
+          0,
+          -12
+        ]
+      },
+      {
+        "id": "M9",
+        "name": "Lautsprecher-Dichtung / OD50 ID46",
+        "position": [
+          70.5,
+          37.5,
+          1.6
+        ],
+        "explosion": [
+          0,
+          0,
+          -30
+        ]
+      },
+      {
+        "id": "M10",
+        "name": "Mikrofon-Dichtung und Haltering",
+        "position": [
+          -79.5,
+          -46,
+          1.6
+        ],
+        "explosion": [
+          0,
+          0,
+          -14
+        ]
+      },
+      {
+        "id": "LS1",
+        "name": "VISATON K50FL / Ø50 × 8,1 mm / 8 Ω",
+        "position": [
+          70.5,
+          37.5,
+          2.1
+        ],
+        "explosion": [
+          -15,
+          0,
+          -24
+        ]
+      },
+      {
+        "id": "M7",
+        "name": "Externer Mikrofonhalter / 25 × 25 mm",
+        "position": [
+          -79.5,
+          -46,
+          0.8
+        ],
+        "explosion": [
+          20,
+          0,
+          -20
+        ]
+      },
+      {
+        "id": "MIC1",
+        "name": "Elektretmikrofon / Ø9,7 × 4,5 mm",
+        "position": [
+          -79.5,
+          -46,
+          2.1
+        ],
+        "explosion": [
+          20,
+          0,
+          -20
+        ]
+      },
+      {
+        "id": "D980",
+        "name": "5-mm-LED / Ruf bzw. Verbindung",
+        "position": [
+          -71.5,
+          -10,
+          4.3
+        ],
+        "explosion": [
+          18,
+          0,
+          -16
+        ]
+      },
+      {
+        "id": "D981",
+        "name": "5-mm-LED / Ruf bzw. Verbindung",
+        "position": [
+          -91.5,
+          -10,
+          4.3
+        ],
+        "explosion": [
+          18,
+          0,
+          -16
+        ]
+      },
+      {
+        "id": "M6",
+        "name": "Rückseitiger Berührungsschutz / PC 0,6 mm",
+        "position": [
+          0,
+          0,
+          23.7
+        ],
+        "explosion": [
+          0,
+          0,
+          68
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,232 @@
+(footprint "Inductor_SMD_L_Bourns_SRP5030T"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Inductor, Bourns, SRP5030T, 5.7x5.2x2.8mm, (https://www.bourns.com/data/global/pdfs/SRP5030T.pdf), generated with kicad-footprint-generator gen_inductor.py")
+	(tags "Inductor power shielded")
+	(property "Reference" "REF**"
+		(at 0 -3.6 0)
+		(layer "F.SilkS")
+		(uuid "292d43da-7720-4c84-b61f-d8c04690e777")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "4u7 / >=3A / Isat>=4A"
+		(at 0 3.6 0)
+		(layer "F.Fab")
+		(uuid "63325f17-5599-4497-90b2-54320523bc6c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c309f05f-d13c-4c03-ae08-5d7c04824fe2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1af705da-924e-41b2-929d-f8e87dc918c7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.11 -2.86)
+		(end -3.11 -1.16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "13e87edd-04f8-44ad-a831-119b7b9f6e12")
+	)
+	(fp_line
+		(start -3.11 -2.86)
+		(end 3.11 -2.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7cf2800e-1b2b-4623-b618-683ee11f5e25")
+	)
+	(fp_line
+		(start -3.11 2.86)
+		(end -3.11 1.16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "87aacbec-5db9-4825-bef8-b6637ba23063")
+	)
+	(fp_line
+		(start -3.11 2.86)
+		(end 3.11 2.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "38158689-688b-4dc2-be3e-86599a6a9f88")
+	)
+	(fp_line
+		(start 3.11 -2.86)
+		(end 3.11 -1.16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aad7bdca-9599-4742-a500-1d5dba8bf999")
+	)
+	(fp_line
+		(start 3.11 2.86)
+		(end 3.11 1.16)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6b81919-d307-42a5-b207-6367f7d766ad")
+	)
+	(fp_line
+		(start -3.5 -2.85)
+		(end -3.5 2.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f0d9fd57-4375-4397-8842-435c61c77dde")
+	)
+	(fp_line
+		(start -3.5 2.85)
+		(end 3.5 2.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6118452b-df19-4f1c-8dd8-0e70dbf76cd3")
+	)
+	(fp_line
+		(start 3.5 -2.85)
+		(end -3.5 -2.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e6736a92-3d72-4e1f-9d1f-0ae7c824a86d")
+	)
+	(fp_line
+		(start 3.5 2.85)
+		(end 3.5 -2.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fa74bff7-f9f7-4943-9fc1-5698bdb8bd5a")
+	)
+	(fp_line
+		(start -2.85 -2.6)
+		(end -2.85 2.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "17522b5f-9c42-4683-b60b-f06e15e05eb8")
+	)
+	(fp_line
+		(start -2.85 2.6)
+		(end 2.85 2.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fdeeb730-6ba7-4396-92d0-e6fe06e24f56")
+	)
+	(fp_line
+		(start 2.85 -2.6)
+		(end -2.85 -2.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "91d3f2a0-f285-4ba0-a451-159067a529d7")
+	)
+	(fp_line
+		(start 2.85 2.6)
+		(end 2.85 -2.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bd9aa089-497e-4c9c-bb88-10669f9f41fc")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "9ba51d5a-3403-4ff9-8db0-e3e81bab3f8b")
+		(effects
+			(font
+				(size 0.666667 0.666667)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2.25 0)
+		(size 2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.138889)
+		(uuid "b2d543f0-9c27-4807-9eb6-7eb88ac6c39f")
+	)
+	(pad "2" smd roundrect
+		(at 2.25 0)
+		(size 2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.138889)
+		(uuid "0b94f789-609f-4d0e-a022-03674e4ee3de")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Bourns_SRP5030T.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,248 @@
+﻿Ref;Anzahl;Bauteil/Spezifikation;Footprint;Montage;Hinweis
+J1;1;2-Draht SPE + SPoE;COP:Connector_Phoenix_MC_PhoenixContact_MC_1_5_3-G-3.81_1x03_P3.81mm_Horizontal;Hauptplatine;
+C1;1;220u / 10V;COP:NotrufS_Capacitor_SMD_CP_Elec_6.3x7.7_VIP1;Hauptplatine;
+C2;1;1u / 10V;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C3;1;10u / 10V;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C4;1;22u / 6V3;COP:NotrufS_Capacitor_SMD_C_1206_3216Metric_VIP1;Hauptplatine;
+TP1;1;Sekundaere Messpunkte;COP:NotrufV02_COP_Rail_Testpads_3;Hauptplatine;
+U10;1;ESP32-S3-WROOM-1U-N16R8;COP:NotrufS_RF_Module_ESP32-S3-WROOM-1U;Hauptplatine;ESP
+J100;1;USB-C USB2 / Konfiguration;COP:NotrufS_Connector_USB_USB_C_Receptacle_HRO_TYPE-C-31-M-12;Hauptplatine;USB
+R100;1;5k1;COP:NotrufS_Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R101;1;5k1;COP:NotrufS_Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R102;1;22R;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+R103;1;22R;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+U100;1;USBLC6-2SC6;COP:NotrufS_Package_TO_SOT_SMD_SOT-23-6;Hauptplatine;USB
+C100;1;1u / 10V;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+R104;1;100k;COP:NotrufS_Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R105;1;150k;COP:NotrufS_Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R110;1;10k;COP:NotrufS_Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C110;1;1u;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+SW110;1;RESET (NO);COP:NotrufS_Button_Switch_SMD_SW_SPST_TL3342;Hauptplatine;
+R111;1;10k;COP:NotrufS_Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+SW111;1;BOOT (NO);COP:NotrufS_Button_Switch_SMD_SW_SPST_TL3342;Hauptplatine;
+C111;1;100n / 16V;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C112;1;100n / 16V;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C113;1;22u / 6V3;COP:NotrufS_Capacitor_SMD_C_1206_3216Metric_VIP1;Hauptplatine;
+R120;1;10k;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+R121;1;10k;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+J10;1;JST-GH 4 / OLED Status;COP:NotrufS_Connector_JST_JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal_V03alias;Hauptplatine;
+R122;1;2k2;COP:NotrufS_Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R123;1;2k2;COP:NotrufS_Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+U20;1;ADIN1110BCPZ;COP:NotrufS_Package_DFN_QFN_VQFN-40-1EP_6x6mm_P0.5mm_EP3.5x3.5mm_ThermalVias;Hauptplatine;ADIN1110
+Y20;1;25MHz / CL=10pF;COP:NotrufS_Crystal_Crystal_SMD_5032-2Pin_5.0x3.2mm;Hauptplatine;
+C200;1;15p / C0G (CL pruefen);COP:NotrufS_Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+C201;1;15p / C0G (CL pruefen);COP:NotrufS_Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+R200;1;1k5;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+R201;1;4k7;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+R202;1;4k7;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+R203;1;4k7;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+R204;1;4k7;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+FB20;1;Ferrit / ADI-BOM;COP:NotrufS_Inductor_SMD_L_0805_2012Metric;Hauptplatine;
+C210;1;1u;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C211;1;100n;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C212;1;10n;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+FB21;1;Ferrit / ADI-BOM;COP:NotrufS_Inductor_SMD_L_0805_2012Metric;Hauptplatine;
+C213;1;1u;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C214;1;100n;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C215;1;10n;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C220;1;100n;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C221;1;1u;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C222;1;680n;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C223;1;100n;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C224;1;100n / 16V;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+R205;1;1k5 / TEST1 Pflicht-Pull-up;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;ADIN1110
+L400;1;SRF0905A-471Y / Class14 CMC;COP:Filter_Filter_Bourns_SRF0905_6.0x9.2mm_alias;Hauptplatine;PSE
+R400;1;10k / 1206;COP:NotrufS_Resistor_SMD_R_1206_3216Metric;Hauptplatine;
+R401;1;10k / 1206;COP:NotrufS_Resistor_SMD_R_1206_3216Metric;Hauptplatine;
+L401;1;MSD1048H-683MED / Class14 DMI;COP:NotrufV02_Coilcraft_MSD1048H;Hauptplatine;DMI
+C400;1;220n / 100V X7R;COP:NotrufS_Capacitor_SMD_C_1210_3225Metric;Hauptplatine;
+C401;1;220n / 100V X7R;COP:NotrufS_Capacitor_SMD_C_1210_3225Metric;Hauptplatine;
+R402;1;1M / 1206;COP:NotrufS_Resistor_SMD_R_1206_3216Metric;Hauptplatine;
+R403;1;1M / 1206;COP:NotrufS_Resistor_SMD_R_1206_3216Metric;Hauptplatine;
+T400;1;ICI70CGI-222N / 1:1;COP:NotrufS_NotrufV02_TDK_ICI70CGI_V03alias;Hauptplatine;PSE
+R410;1;49R9 / 1%;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+R411;1;49R9 / 1%;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+R412;1;5k1 / 1%;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+R413;1;5k1 / 1%;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+R414;1;10k2 / 1%;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+R415;1;10k2 / 1%;COP:NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12;Hauptplatine;
+U40;1;LTC9111RDE#PBF;COP:NotrufS_Package_DFN_QFN_DFN-12-1EP_3x4mm_P0.5mm_EP1.7x3.3mm;Hauptplatine;PD_IC
+D41;1;PMEG10020AELRX;COP:NotrufS_Diode_SMD_Nexperia_CFP3_SOD-123W;Hauptplatine;
+Q41;1;BUK9M120-100E / Gleichrichter;COP:NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias;Hauptplatine;PD_BRIDGE
+Q43;1;BSS123LT1G;COP:NotrufS_Package_TO_SOT_SMD_SOT-23;Hauptplatine;PD_IC
+R501;1;3R3 / 0.25W;COP:NotrufS_Resistor_SMD_R_1206_3216Metric;Hauptplatine;
+D42;1;PMEG10020AELRX;COP:NotrufS_Diode_SMD_Nexperia_CFP3_SOD-123W;Hauptplatine;
+Q42;1;BUK9M120-100E / Gleichrichter;COP:NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias;Hauptplatine;PD_BRIDGE
+Q44;1;BSS123LT1G;COP:NotrufS_Package_TO_SOT_SMD_SOT-23;Hauptplatine;PD_IC
+R502;1;3R3 / 0.25W;COP:NotrufS_Resistor_SMD_R_1206_3216Metric;Hauptplatine;
+Q45;1;PSMN075-100MSE / Hot-Swap;COP:NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias;Hauptplatine;PSE_MOS
+C500;1;47n / 100V;COP:NotrufS_Capacitor_SMD_C_1206_3216Metric;Hauptplatine;
+D43;1;PTVS58VP1UTP;COP:NotrufS_Diode_SMD_D_SOD-128;Hauptplatine;
+C501;1;47u / 100V;COP:NotrufS_Capacitor_SMD_CP_Elec_10x10.5;Hauptplatine;
+R503;1;10k;COP:NotrufS_Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C502;1;22n / 100V C0G;COP:NotrufS_Capacitor_SMD_C_1206_3216Metric;Hauptplatine;
+C503;1;2u2 / 10V;COP:NotrufS_Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+R504;1;40R / 0.25W;COP:NotrufS_Resistor_SMD_R_1206_3216Metric;Hauptplatine;
+C504;1;150n / 100V;COP:NotrufS_Capacitor_SMD_C_1206_3216Metric;Hauptplatine;
+R505;1;100R;COP:NotrufS_Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C505;1;47n / 100V;COP:NotrufS_Capacitor_SMD_C_1206_3216Metric;Hauptplatine;
+R506;1;47k;COP:NotrufS_Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R507;1;220k /1% /100V;COP:NotrufS_Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+Q46;1;DMN2056U-7;COP:NotrufS_Package_TO_SOT_SMD_SOT-23;Hauptplatine;https://www.diodes.com/datasheet/download/DMN2056U.pdf
+R508;1;22k;COP:NotrufS_Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R509;1;100k;COP:NotrufS_Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+Q47;1;BC847B;COP:NotrufS_Package_TO_SOT_SMD_SOT-23;Hauptplatine;TRACO
+U41;1;THN30-4812WI / isoliert12V;COP:NotrufS_Converter_DCDC_Converter_DCDC_TRACO_THN30-xxxx_THT;Hauptplatine;TRACO
+U600;1;TPS54302DDCR;COP:Package_TO_SOT_SMD_SOT-23-6;Hauptplatine;
+L600;1;4u7 / >=3A / Isat>=4A;COP:Inductor_SMD_L_Bourns_SRP5030T;Hauptplatine;
+C600;1;100n /25V;COP:Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+C601;1;10u /25V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C602;1;22u /10V;COP:Capacitor_SMD_C_1206_3216Metric_VIP1;Hauptplatine;
+C603;1;22u /10V;COP:Capacitor_SMD_C_1206_3216Metric_VIP1;Hauptplatine;
+R600;1;100k /1%;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R601;1;13k7 /1%;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+U620;1;TPS54302DDCR;COP:Package_TO_SOT_SMD_SOT-23-6;Hauptplatine;
+L620;1;4u7 / >=3A / Isat>=4A;COP:Inductor_SMD_L_Bourns_SRP5030T;Hauptplatine;
+C620;1;100n /25V;COP:Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+C621;1;10u /25V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C622;1;22u /10V;COP:Capacitor_SMD_C_1206_3216Metric_VIP1;Hauptplatine;
+C623;1;22u /10V;COP:Capacitor_SMD_C_1206_3216Metric_VIP1;Hauptplatine;
+R620;1;100k /1%;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R621;1;22k /1%;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+U640;1;TPS3828-33DBVR;COP:Package_TO_SOT_SMD_SOT-23-5;Hauptplatine;
+R640;1;1k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C640;1;100n /16V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+JP640;1;RUN /offen=SERVICE-WD-disable;COP:Connector_PinHeader_2.54mm_PinHeader_1x02_P2.54mm_Vertical;Hauptplatine;
+U700;1;TLV320AIC3100IRHBR;COP:Package_DFN_QFN_Texas_RHB0032E_VQFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm;Hauptplatine;https://www.ti.com/lit/ds/symlink/tlv320aic3100.pdf
+U701;1;TLV70018DDCR;COP:Package_TO_SOT_SMD_SOT-23-5;Hauptplatine;https://www.ti.com/lit/ds/symlink/tlv700.pdf
+C700;1;1u /10V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C701;1;1u /10V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C702;1;100n /16V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C703;1;100n /16V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C704;1;100n /16V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C705;1;100n /16V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C706;1;100u /10V;COP:Capacitor_SMD_CP_Elec_6.3x7.7_VIP1;Hauptplatine;
+C707;1;100n /16V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C712;1;100n /16V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+C713;1;1u /10V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+R700;1;10k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R701;1;2k2;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C708;1;1u /16V;COP:Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+C709;1;100p /C0G;COP:Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+J700;1;MIC /2-Draht Elektret / geschirmt;COP:Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias;Hauptplatine;
+FB700;1;BLM21PG221SN1 /2A;COP:Inductor_SMD_L_0805_2012Metric;Hauptplatine;
+R703;1;1R1 /1% /0.5W;COP:Resistor_SMD_R_1210_3225Metric;Hauptplatine;
+FB701;1;BLM21PG221SN1 /2A;COP:Inductor_SMD_L_0805_2012Metric;Hauptplatine;
+R704;1;1R1 /1% /0.5W;COP:Resistor_SMD_R_1210_3225Metric;Hauptplatine;
+C710;1;1n /50V;COP:Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+C711;1;1n /50V;COP:Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+J30;1;Lautsprecher8Ohm /BTL /max1W;COP:Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias;Hauptplatine;
+J750;1;ALARM1 potentialfreier NO/NC;COP:Connector_Phoenix_MC_PhoenixContact_MC_1_5_2-G-3.81_1x02_P3.81mm_Horizontal;Hauptplatine;
+R750;1;1k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R751;1;10k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C750;1;100n /16V;COP:Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+D750;1;PESD3V3S1BA;COP:Diode_SMD_D_SOD-323;Hauptplatine;
+J760;1;ALARM2 potentialfreier NO/NC;COP:Connector_Phoenix_MC_PhoenixContact_MC_1_5_2-G-3.81_1x02_P3.81mm_Horizontal;Hauptplatine;
+R760;1;1k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R761;1;10k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C760;1;100n /16V;COP:Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+D760;1;PESD3V3S1BA;COP:Diode_SMD_D_SOD-323;Hauptplatine;
+J770;1;CANCEL potentialfreier NO/NC;COP:Connector_Phoenix_MC_PhoenixContact_MC_1_5_2-G-3.81_1x02_P3.81mm_Horizontal;Hauptplatine;
+R770;1;1k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R771;1;10k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C770;1;100n /16V;COP:Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+D770;1;PESD3V3S1BA;COP:Diode_SMD_D_SOD-323;Hauptplatine;
+J800;1;ALARM16–30VDC /bipolar;COP:Connector_Phoenix_MC_PhoenixContact_MC_1_5_2-G-3.81_1x02_P3.81mm_Horizontal;Hauptplatine;
+D800;1;BAS21H /200V;COP:Diode_SMD_D_SOD-123F_alias;Hauptplatine;
+D801;1;BAS21H /200V;COP:Diode_SMD_D_SOD-123F_alias;Hauptplatine;
+D802;1;BAS21H /200V;COP:Diode_SMD_D_SOD-123F_alias;Hauptplatine;
+D803;1;BAS21H /200V;COP:Diode_SMD_D_SOD-123F_alias;Hauptplatine;
+R800;1;1k1 /0.5W;COP:Resistor_SMD_R_1210_3225Metric;Hauptplatine;
+R801;1;1k1 /0.5W;COP:Resistor_SMD_R_1210_3225Metric;Hauptplatine;
+U800;1;VOS618A-3T;COP:NotrufV02_Vishay_VOS618A_SSOP4;Hauptplatine;https://www.vishay.com/docs/83465/vos618a.pdf
+R802;1;47k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C800;1;10n /16V;COP:Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+J820;1;CANCEL6–30VDC /bipolar;COP:Connector_Phoenix_MC_PhoenixContact_MC_1_5_2-G-3.81_1x02_P3.81mm_Horizontal;Hauptplatine;
+D820;1;BAS21H /200V;COP:Diode_SMD_D_SOD-123F_alias;Hauptplatine;
+D821;1;BAS21H /200V;COP:Diode_SMD_D_SOD-123F_alias;Hauptplatine;
+D822;1;BAS21H /200V;COP:Diode_SMD_D_SOD-123F_alias;Hauptplatine;
+D823;1;BAS21H /200V;COP:Diode_SMD_D_SOD-123F_alias;Hauptplatine;
+R820;1;1k1 /0.5W;COP:Resistor_SMD_R_1210_3225Metric;Hauptplatine;
+R821;1;1k1 /0.5W;COP:Resistor_SMD_R_1210_3225Metric;Hauptplatine;
+U820;1;VOS618A-3T;COP:NotrufV02_Vishay_VOS618A_SSOP4;Hauptplatine;https://www.vishay.com/docs/83465/vos618a.pdf
+R822;1;47k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C820;1;10n /16V;COP:Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+U850;1;TPS1H200AQDGNRQ1;COP:Package_SO_MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias;Hauptplatine;
+R850;1;5k62 /1%;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R855;1;100k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C851;1;1u /25V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+J850;1;12V / NOTLICHT-Y-G-AUX / gemeinsame isolierte Versorgung;COP:Connector_Phoenix_MC_PhoenixContact_MC_1_5_8-G-3.81_1x08_P3.81mm_Horizontal;Hauptplatine;
+U860;1;TPS1H200AQDGNRQ1;COP:Package_SO_MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias;Hauptplatine;
+R860;1;7k5 /1%;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R865;1;100k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C861;1;1u /25V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+U870;1;TPS1H200AQDGNRQ1;COP:Package_SO_MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias;Hauptplatine;
+R870;1;7k5 /1%;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R875;1;100k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C871;1;1u /25V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+U880;1;TPS1H200AQDGNRQ1;COP:Package_SO_MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias;Hauptplatine;
+R880;1;6k65 /1%;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R885;1;100k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C881;1;1u /25V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+R852;1;10k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R853;1;100k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R854;1;22k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+C854;1;100n /16V;COP:Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+Q900;1;DMN2056U-7;COP:Package_TO_SOT_SMD_SOT-23;Hauptplatine;https://www.diodes.com/datasheet/download/DMN2056U.pdf
+R900;1;4k7;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R901;1;1k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+J900;1;LEDGELB5mm /2mA;COP:Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias;Hauptplatine;
+Q910;1;DMN2056U-7;COP:Package_TO_SOT_SMD_SOT-23;Hauptplatine;https://www.diodes.com/datasheet/download/DMN2056U.pdf
+R910;1;4k7;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R911;1;1k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+J910;1;LEDGRUEN5mm /2mA;COP:Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias;Hauptplatine;
+U930;1;SN74LVC1G08DBVR;COP:Package_TO_SOT_SMD_SOT-23-5;Hauptplatine;https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf
+C930;1;100n /16V;COP:Capacitor_SMD_C_0805_2012Metric_VIP1;Hauptplatine;
+R931;1;4k7;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+K1;1;G6K-2F-Y DC5;COP:Relay_SMD_Relay_DPDT_Omron_G6K-2F-Y;Hauptplatine;
+Q940;1;DMN2056U-7;COP:Package_TO_SOT_SMD_SOT-23;Hauptplatine;https://www.diodes.com/datasheet/download/DMN2056U.pdf
+R940;1;4k7;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+D940;1;1N4148W;COP:Diode_SMD_D_SOD-123_alias;Hauptplatine;
+J940;1;K1 SELV24V /1A;COP:Connector_Phoenix_MC_PhoenixContact_MC_1_5_3-G-3.81_1x03_P3.81mm_Horizontal;Hauptplatine;
+K2;1;G6K-2F-Y DC5;COP:Relay_SMD_Relay_DPDT_Omron_G6K-2F-Y;Hauptplatine;
+Q950;1;DMN2056U-7;COP:Package_TO_SOT_SMD_SOT-23;Hauptplatine;https://www.diodes.com/datasheet/download/DMN2056U.pdf
+R950;1;4k7;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+D950;1;1N4148W;COP:Diode_SMD_D_SOD-123_alias;Hauptplatine;
+J950;1;K2 SELV24V /1A;COP:Connector_Phoenix_MC_PhoenixContact_MC_1_5_3-G-3.81_1x03_P3.81mm_Horizontal;Hauptplatine;
+C970;1;1u /16V;COP:Capacitor_SMD_C_0805_2012Metric;Hauptplatine;
+R970;1;1k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+R971;1;100k;COP:Resistor_SMD_R_0805_2012Metric;Hauptplatine;
+J970;1;AUDIO AUX /externer Schleifenverstärker;COP:Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias;Hauptplatine;
+LS1;1;VISATON K50FL 2948 /8Ohm /1W;extern;Extern / Kabelsatz1m;
+MIC1;1;CMA-4544PF-W /Elektret;extern;Extern / Kabelsatz1m;
+D980;1;L-53LYD /GELB /5mm;extern;Extern / Kabelsatz1m;
+D981;1;L-53LGD /GRUEN /5mm;extern;Extern / Kabelsatz1m;
+R990;1;953R /1% /1W;COP:Resistor_SMD_R_2010_5025Metric;Hauptplatine;
+R991;1;953R /1% /1W;COP:Resistor_SMD_R_2010_5025Metric;Hauptplatine;
+R992;1;953R /1% /1W;COP:Resistor_SMD_R_2010_5025Metric;Hauptplatine;
+DZ508;1;BZT52C12 /12V;COP:Diode_SMD_D_SOD-123_alias;Hauptplatine;https://assets.nexperia.com/documents/data-sheet/BZT52_SER.pdf
+M1;1;Fronttraeger FR4 65x130x1.6;Mechanik/Kabel;Montage;CAD-Variante beachten
+M2-5;4;Isolierhuelse OD6.8 ID4.5 x12mm;Mechanik/Kabel;Montage;M4-Bolzen pruefen
+M6;1;Rueckdeckel PC65x130x0.6;Mechanik/Kabel;Montage;Logo COP-XE
+NUT4;4;Runde M4-Distanzmutter OD7 x6mm;Mechanik/Kabel;Montage;Bolzengewinde / Clipkraft am Muster
+CLIP4;4;Deckelclip OD7.8 ID6.8 x3.2mm;Mechanik/Kabel;Montage;Prototyp, Passung abstimmen
+M9;1;Schaum OD50.0 ID46, komprimiert0.5mm;Mechanik/Kabel;Montage;geschlossenporig, akustisch dicht
+M8;1;COP_Speaker_Haltering;Mechanik/Kabel;Montage;"3xM1.6x6 Senkschrauben + Muttern; eigene Traegerbohrungen"
+M10a;1;COP_Mikrofon_Haltering;Mechanik/Kabel;Montage;"Elastischer elektroniktauglicher Klebstoff; Retention pruefen"
+M10b;1;Schaum OD9.5 ID3 x0.5mm;Mechanik/Kabel;Montage;Schalloeffnung frei halten
+KABEL_MIC;1;Geschirmtes Mikrofonpaar;Mechanik/Kabel;Montage;1m
+KABEL_LS;1;2x0.25mm2 verdrillt;Mechanik/Kabel;Montage;1m
+KABEL_LED;2;2x0.14mm2;Mechanik/Kabel;Montage;je1m
+GH2;5;JST GHR-02V-S + passende Kontakte;Mechanik/Kabel;Montage;"fuer J30,J700,J900,J910,J970; Kabelquerschnitte mit Kontakten abstimmen"
+MC2;5;MC1.5/2-ST-3.81 passender Phoenix-Gegenstecker;Mechanik/Kabel;Montage;3Kontakt- und2Spannungseingaenge
+MC3;3;MC1.5/3-ST-3.81 passender Phoenix-Gegenstecker;Mechanik/Kabel;Montage;SPE sowie2Relais
+MC8;1;MC1.5/8-ST-3.81 passender Phoenix-Gegenstecker;Mechanik/Kabel;Montage;J850 Leistung
+JP640_SHUNT;1;2.54mm-Kurzschlussbruecke;Mechanik/Kabel;Montage;RUN: gesteckt
+M7;1;COP_XE_Mikrofonhalter;CAD/Halter;Extern;Eigener Halter, OEM-Musterabgleich offen
+M11;1;COP_XE_Speakerhalter;CAD/Halter;Extern;Eigener Halter, OEM-Musterabgleich offen
+HINWEIS;;Generische R/C/L-Spezifikationen vor Einkauf in konkrete freigegebene Bestelltypen umsetzen.;;;C501:47uF/100V, D10/H<=10.5mm, ESR/Ripple passend zum DC/DC. Alle Teile Temperatur/Derating prüfen.

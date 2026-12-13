@@ -3,7 +3,7 @@
   "date": "2026-12-13",
   "copyright": "© 2026 Jörg Harzmann",
   "hash_basis": "Canonical Git index blob bytes, after text line-ending normalization. This manifest excludes itself.",
-  "file_count_excluding_manifest": 2839,
+  "file_count_excluding_manifest": 3082,
   "files": [
     {
       "path": ".dockerignore",
@@ -73,9 +73,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 7704,
-      "sha256": "82b2a18523ca216709e4fcac042efb0234b91f4bc0d3652a744903098c641d0d",
-      "git_blob_sha1": "b4c44de483ea110b028741dc0a7820bfc2f75e81"
+      "bytes": 9529,
+      "sha256": "4f98f43a1845f1b7523eaa468164eadae200452c8538ae8cd8139671ed387570",
+      "git_blob_sha1": "f14857a8efcadba8eb9021d8f743029841d4998b"
     },
     {
       "path": "START_HIER.txt",
@@ -85,9 +85,9 @@
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 2814,
-      "sha256": "7bc04b03be218f958c118533f2ee8ccc15882762c5cac6dbf975ca595286791c",
-      "git_blob_sha1": "628bfcfcc6921dce19d45be89f69bfe0638dd86c"
+      "bytes": 3625,
+      "sha256": "2f1ad612e394e5ee9851080868648d88010ab5114e4c150a4de9b4956411e5a4",
+      "git_blob_sha1": "53a49880cb6b53b9ad4497385d44529af8c417b6"
     },
     {
       "path": "docker/Dockerfile",
@@ -370,6 +370,564 @@
       "bytes": 38671,
       "sha256": "71a2267490edb594c2a6ed3d8284736e33c9d5d6339e4996e3f9d02d53bff4c0",
       "git_blob_sha1": "8935ae0de50f7f3a569600e499f3b0eab98c7964"
+    },
+    {
+      "path": "hardware/elena_cop_v01/FERTIGUNG.md",
+      "bytes": 4305,
+      "sha256": "e84dd24582801fd7e3fd3ac4ac460cebdacc424cccafa4edc92765eed3b390e7",
+      "git_blob_sha1": "cb383617847dfca20b251f15eb3a54f862981352"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Capacitor_SMD_CP_Elec_6.3x7.7_VIP1.kicad_mod",
+      "bytes": 7424,
+      "sha256": "02fa1e7aa65ec9cf481310e5156b0a113cdef7d9ae0837dc6caff6f52d09732f",
+      "git_blob_sha1": "fc3f571f2f79a1296364611a0eb2221a0a0ce894"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Capacitor_SMD_C_0805_2012Metric.kicad_mod",
+      "bytes": 3643,
+      "sha256": "c481a97fbafcb8e3fc3eb3bdb74b098794797b48dabcab48becf02e5ea7379b7",
+      "git_blob_sha1": "f0a7886a1d17445f73ba1f1af4520743ed364581"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Capacitor_SMD_C_0805_2012Metric_VIP1.kicad_mod",
+      "bytes": 3836,
+      "sha256": "e20f8a69b9abca6b6d105b37780a251a0ad010b508947cd3e26bb8f1181f8dc9",
+      "git_blob_sha1": "b35dfc8596c9159ac96114a48565465013782746"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Capacitor_SMD_C_1206_3216Metric_VIP1.kicad_mod",
+      "bytes": 3745,
+      "sha256": "6f70d21f11b208fb3bdf41e35a168a119dd79271c5b3ce1a34b7e455881abdee",
+      "git_blob_sha1": "4b3e641189ed1da67778af4523a7dabc2381e309"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias.kicad_mod",
+      "bytes": 4896,
+      "sha256": "0d5a166b5ab6043c588808d3772587e36c2bf190a9d8b9e6e54a48368b556038",
+      "git_blob_sha1": "02d295b0851a7b64b09d00ce612cc43215153723"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Connector_Phoenix_MC_PhoenixContact_MC_1_5_2-G-3.81_1x02_P3.81mm_Horizontal.kicad_mod",
+      "bytes": 5232,
+      "sha256": "fb1f425062c251d0ab95f53b7e03b38d87d7a88c57295d71777ace8ca5d5564a",
+      "git_blob_sha1": "5fa969a59e6efe08cd7df706fb193c5c0136df51"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Connector_Phoenix_MC_PhoenixContact_MC_1_5_3-G-3.81_1x03_P3.81mm_Horizontal.kicad_mod",
+      "bytes": 5581,
+      "sha256": "d6ceca7c2c9fc15a67d30c0ae77cc70c324f7b1593a5735d7b55932eebfe04d0",
+      "git_blob_sha1": "bc1c6f8e03fb2341c8ae7a6866766fa67a37e207"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Connector_Phoenix_MC_PhoenixContact_MC_1_5_8-G-3.81_1x08_P3.81mm_Horizontal.kicad_mod",
+      "bytes": 7348,
+      "sha256": "f6344d5c4741aebeed9feaa455f53267e0a96620cff4885c17a67181f5c21794",
+      "git_blob_sha1": "73fe789a8e719245525057f867749fab66ee7f88"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Connector_PinHeader_2.54mm_PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+      "bytes": 4319,
+      "sha256": "9e60d9a6ba53574bef276dbfef887fe228602082be46825a98d533a6d44ac2e7",
+      "git_blob_sha1": "c38c2588f6603dd0bb4da8df1b10513f5a14a14e"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Diode_SMD_D_SOD-123F_alias.kicad_mod",
+      "bytes": 4593,
+      "sha256": "5d669dfd36e799c42b056b58a7a670bc8983acbe6b70c84693f00b204c4e6f5f",
+      "git_blob_sha1": "81dbb281b1ff232cfca92cc205a0528dbd76d374"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Diode_SMD_D_SOD-123_alias.kicad_mod",
+      "bytes": 4556,
+      "sha256": "5dcd518486acd689afa184bdec5d00500da2fd3ac423cb2a30f93945aa6518f2",
+      "git_blob_sha1": "96f8fbe600357615fd60986d0c399499dd852e36"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Diode_SMD_D_SOD-323.kicad_mod",
+      "bytes": 4409,
+      "sha256": "40937900796c7629178076cc2555c9c06385d48a87a40035565fc9c78bfb5e7f",
+      "git_blob_sha1": "367b7957ab5fbf8e42814021f476295e644b8fcc"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Filter_Filter_Bourns_SRF0905_6.0x9.2mm_alias.kicad_mod",
+      "bytes": 4773,
+      "sha256": "4b8066b661cd5b112812c1a1388533e9e0d4428f63eb748b3fb8783a69dcb2f2",
+      "git_blob_sha1": "a16beb83d6a986295a2e08713a58e69ea834cb58"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Inductor_SMD_L_0805_2012Metric.kicad_mod",
+      "bytes": 3551,
+      "sha256": "5f105d45e548f4757e3ab0c9f74777d649db7ad403f0e39b4a24d83f5d434418",
+      "git_blob_sha1": "5a01da2801223873d9ca495b86bcfd93255400d4"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Inductor_SMD_L_Bourns_SRP5030T.kicad_mod",
+      "bytes": 4135,
+      "sha256": "e8c8e842dd94aa125665ce8e87fa8652b77cfc0daaab8d84665d2b636d734526",
+      "git_blob_sha1": "bbc0f832c6098867942c379ee69f1d545a79d81b"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Button_Switch_SMD_SW_SPST_TL3342.kicad_mod",
+      "bytes": 9196,
+      "sha256": "a9a21d683ae8b46f54105bba13289f1ed619afc74c391933efa12d5793c9925b",
+      "git_blob_sha1": "e01df91bdaf4b868c8aeb9e2d22fcbf6e7d7b519"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Capacitor_SMD_CP_Elec_10x10.5.kicad_mod",
+      "bytes": 7256,
+      "sha256": "1dcce80a8b2b85823fd93d6fbb30c91cf0bb37659a144af3fd0be3ed3e17d91c",
+      "git_blob_sha1": "5a4c5e1fbd663ca101fc8bf04a4edfe7254d8faf"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Capacitor_SMD_CP_Elec_6.3x7.7_VIP1.kicad_mod",
+      "bytes": 7433,
+      "sha256": "470da53dcb397afe9b4546835359fda1d8c8025201bcee72c5409a46303914d1",
+      "git_blob_sha1": "2dbc276b5a9842be31bac438bb28c892a724387e"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Capacitor_SMD_C_0805_2012Metric.kicad_mod",
+      "bytes": 3644,
+      "sha256": "49fd678a7e9fe2ba29e85077f6c7f2a89226ef659b8b6a522859f2d5d6b982cf",
+      "git_blob_sha1": "725c964b614b13a0b98ec583ba8db2686a6fac3c"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Capacitor_SMD_C_0805_2012Metric_VIP1.kicad_mod",
+      "bytes": 3844,
+      "sha256": "be50fac2809fa6062ddad81b4be1f5cb0adfcafeb4c794bd1d0a259558c2a05c",
+      "git_blob_sha1": "867967117f708474fa17c1f2f79a40b005961d2f"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Capacitor_SMD_C_1206_3216Metric.kicad_mod",
+      "bytes": 3560,
+      "sha256": "5116dc5c6084728c7dec702dd297e7d43a78f17f17fd56823c2d6fb93b21da18",
+      "git_blob_sha1": "5e2cb8f3d946938a4ff7938f6b4c0525a1507167"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Capacitor_SMD_C_1206_3216Metric_VIP1.kicad_mod",
+      "bytes": 3754,
+      "sha256": "7b0039487169985efd3ef72b688e85b6c86d4e404d2263674a67728522639d6e",
+      "git_blob_sha1": "381542526aa7eaec2db9f1bf1053bf836c265001"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Capacitor_SMD_C_1210_3225Metric.kicad_mod",
+      "bytes": 3563,
+      "sha256": "101ae7f2773810838300d7c23dd7157d0d1196f329186a6574277892401cc03c",
+      "git_blob_sha1": "eb85a79f9845b40183e9930829c573d2cb274e82"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Connector_JST_JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal_V03alias.kicad_mod",
+      "bytes": 5245,
+      "sha256": "c2c1d09320125fb14cb138d7c558dabbecc8529f96299d054a925dfb9b97da2c",
+      "git_blob_sha1": "c4c669027ce244e2bc5fb43e72dbd190c642e10d"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Connector_USB_USB_C_Receptacle_HRO_TYPE-C-31-M-12.kicad_mod",
+      "bytes": 7160,
+      "sha256": "3f59558ba3da13f2a95c5e79c5a45476b1a4e25421e361122073416aeb9f9af4",
+      "git_blob_sha1": "d57926801ac977b68c82771fa0b98c666b07a0bc"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Converter_DCDC_Converter_DCDC_TRACO_THN30-xxxx_THT.kicad_mod",
+      "bytes": 5408,
+      "sha256": "eb7d6c6caed97f806a24161e546c30a308e1130cff88da34901371c70aaf28f7",
+      "git_blob_sha1": "822cf3e212d4b4f9bc283b6f4d131a9cc0305499"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Crystal_Crystal_SMD_5032-2Pin_5.0x3.2mm.kicad_mod",
+      "bytes": 2856,
+      "sha256": "c6a589b0de1600293fe3f6048af0c06e118c5de7063cc48af21f4a4c0ec073bf",
+      "git_blob_sha1": "2849ef48407f370ca91ebaf08d14b8e63f1b5cf8"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Diode_SMD_D_SOD-128.kicad_mod",
+      "bytes": 4686,
+      "sha256": "f49a65a53555c994b5ef68b513c3200f6e3dd99d08083d208004f03f81f2d78e",
+      "git_blob_sha1": "f2c4c1e71c02d69adc3a296adf9b8c81b6d39470"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Diode_SMD_Nexperia_CFP3_SOD-123W.kicad_mod",
+      "bytes": 4473,
+      "sha256": "479cb0df7b96133317f1a43b9634c568d1d4ee4963a0535be5b6b0612d524e94",
+      "git_blob_sha1": "65d108f1ac740c6cf7a97e73c46189d616c5fc13"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Inductor_SMD_L_0805_2012Metric.kicad_mod",
+      "bytes": 3558,
+      "sha256": "577b5564eb4cd3b5f22c8f0627474b7ef85cda5619ddfa29b003878837d89286",
+      "git_blob_sha1": "b2a72d3e23249e01c9c9b4896898670f942da3e0"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_NotrufV02_TDK_ICI70CGI_V03alias.kicad_mod",
+      "bytes": 2175,
+      "sha256": "8c3dde9f60d17ac277a10f718deac71af03baddb66ccd5d6e92ceb822278b82d",
+      "git_blob_sha1": "cd0d796384514bdb2129f9236598e136334470a9"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Package_DFN_QFN_DFN-12-1EP_3x4mm_P0.5mm_EP1.7x3.3mm.kicad_mod",
+      "bytes": 6370,
+      "sha256": "09e35a5abe8b920b6d30e0439e82440210836743a0325bd59dc2093b5ee9cdc0",
+      "git_blob_sha1": "00caa5be4b1290307180947cc31e4ea9722ed598"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Package_DFN_QFN_VQFN-40-1EP_6x6mm_P0.5mm_EP3.5x3.5mm_ThermalVias.kicad_mod",
+      "bytes": 18665,
+      "sha256": "7ea9d225ec6bee919a68f5889b33584f0ad1f8b2e4713314d2e32676a50bcf53",
+      "git_blob_sha1": "50ab6b1b890b1930e325deb4c69d13774600ba23"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias.kicad_mod",
+      "bytes": 7507,
+      "sha256": "33b3cec4857dfb1eeb78c71b0f9308f865a26c7a2e4b058b6fb1ce0110f5faee",
+      "git_blob_sha1": "85d64cdc2189447bd153d822e79243f09f2c9fac"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Package_TO_SOT_SMD_SOT-23-6.kicad_mod",
+      "bytes": 6173,
+      "sha256": "d3afec018c9c2d92e30aeca854a0ca822b59eab9fb3bd449048c2af99f7c8f70",
+      "git_blob_sha1": "c2230e9b46bc4e49e6cafb7ac52f4a736236a0d1"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Package_TO_SOT_SMD_SOT-23.kicad_mod",
+      "bytes": 5660,
+      "sha256": "9871badd75893974df6a591dd469c9844bc6957ab65cdf70200815d12c86bb00",
+      "git_blob_sha1": "cf8e1bc87fcf7fd417f1d570edce17d441c78d4d"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_RF_Module_ESP32-S3-WROOM-1U.kicad_mod",
+      "bytes": 14923,
+      "sha256": "b2400b6a70cd7319cc280c4dd27177b1c2af733094a715d4363b43fb85d15b4e",
+      "git_blob_sha1": "e8da37825c9718dd2fec5e0aed96255a5ff0d47d"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Resistor_SMD_R_0805_2012Metric.kicad_mod",
+      "bytes": 3565,
+      "sha256": "5bf16962458a3e3402d3bf31cd97290fd7ba4a30678a20928019c251d8c3c35a",
+      "git_blob_sha1": "ca5e70f59abc48574b85a3012dcbd00401237eef"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Resistor_SMD_R_0805_2012Metric_VIP12.kicad_mod",
+      "bytes": 3952,
+      "sha256": "f36de80a9ae5670041621994f56b8926f8ea143c73596ed66cb7ae5b28674d51",
+      "git_blob_sha1": "4120543296800fc46b6087969a814181b4529847"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufS_Resistor_SMD_R_1206_3216Metric.kicad_mod",
+      "bytes": 3570,
+      "sha256": "d6fcdc59a0b4ce66595f5b3788ff166e39e965b95843ec4d6a92ef9c7ca512df",
+      "git_blob_sha1": "a58e261b2abb7ed8bc04cc557aec324d36ab0565"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufV02_COP_Rail_Testpads_3.kicad_mod",
+      "bytes": 2003,
+      "sha256": "58dabb6e073f42778f8ce355f0ea0dda8aaca8ede5ae28114f4d9bb13433419a",
+      "git_blob_sha1": "ce63ff47077f989a08592340903dbd1858fdae7f"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufV02_Coilcraft_MSD1048H.kicad_mod",
+      "bytes": 2241,
+      "sha256": "d9a0ebfe72444c3166699cfed284b7c34dab9e4bc66ecbd40c845d306d38c48e",
+      "git_blob_sha1": "41446db3e21a6a5b1108d829994b5cb8f43226d9"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/NotrufV02_Vishay_VOS618A_SSOP4.kicad_mod",
+      "bytes": 2186,
+      "sha256": "78fd6ee2ee5dc56457007f7659b4ae65f9b8e47ab87e0504d3c3bba2cd2db360",
+      "git_blob_sha1": "d313bcaa51e13b6a29cd296ecfa060f6ffb0c537"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Package_DFN_QFN_Texas_RHB0032E_VQFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm.kicad_mod",
+      "bytes": 13945,
+      "sha256": "bdce78d20e18770d01b4f147b194b28b70b4d5cdc5bdbecdaf74855c840d0ccd",
+      "git_blob_sha1": "98e13cc3e43c7c68318a8d9b5d934a3786505371"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Package_SO_MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias.kicad_mod",
+      "bytes": 8374,
+      "sha256": "45533d712e308d266096f6c49b5cf36279359ab9771b2005dce67997dbd58fdb",
+      "git_blob_sha1": "e358443d057b3362f97bd1f477891db8b9c42030"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Package_TO_SOT_SMD_SOT-23-5.kicad_mod",
+      "bytes": 5995,
+      "sha256": "c6db506f4799c5546261c85c026d0b23f4e329b8c827a18e055a22743a1856bb",
+      "git_blob_sha1": "e784e5b2ab5921b2ee1a769bc2e9d1c66b203c9c"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Package_TO_SOT_SMD_SOT-23-6.kicad_mod",
+      "bytes": 6166,
+      "sha256": "248c4e5f73cb2c3036b45d88fba2ec8ba2eff5bc80a9d4c483f04de0628415a7",
+      "git_blob_sha1": "bfe16e00e2234c43031a1f9a282c82e1a47ca79b"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Package_TO_SOT_SMD_SOT-23.kicad_mod",
+      "bytes": 5652,
+      "sha256": "ff736206647fec889e07990e5e1888ee22961eb36879f728d713459279bdf7f9",
+      "git_blob_sha1": "a770ad095f12ee73570b9751adb985e70a0a568c"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Relay_SMD_Relay_DPDT_Omron_G6K-2F-Y.kicad_mod",
+      "bytes": 6325,
+      "sha256": "c040b3ec5d17acd48f8f1c414d75b1dad65da09af4e4bc2827fddf87003b5f71",
+      "git_blob_sha1": "39c1eb6d078734d90830b1e2bc8b846ad25c6a4b"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Resistor_SMD_R_0805_2012Metric.kicad_mod",
+      "bytes": 3562,
+      "sha256": "00d90aea876dfb70da8f8f92bac70e8e0520f1da1f104040dbf1381332b58fca",
+      "git_blob_sha1": "5b44e257abb6d9d80b3e0c5e2faa3c5a855f9331"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Resistor_SMD_R_1210_3225Metric.kicad_mod",
+      "bytes": 3585,
+      "sha256": "bcb703f00414dae358ff591b7a8a00391d4283f055f3a854d562ad7f539ab2d9",
+      "git_blob_sha1": "47d686452dfa326e5b0750fd9931d557bb8b33dc"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Resistor_SMD_R_2010_5025Metric.kicad_mod",
+      "bytes": 3568,
+      "sha256": "455e7ee1da749629785b2b199d5657968e0e73e5c939e54becf0f20082f4cedd",
+      "git_blob_sha1": "6ae7f77a1fe3fa7ae5dd7b8bfb5ecc9d0f3674d4"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/E/ELENA_COP_E_V01.kicad_dru",
+      "bytes": 1756,
+      "sha256": "1b64aaf3ee77cabc37455df538532f7be6f30d4fd2b5d10701e5964956ea4295",
+      "git_blob_sha1": "02f79d56cde1f71b4d7d34075779ccc1f395bdb4"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/E/ELENA_COP_E_V01.kicad_pcb",
+      "bytes": 3816931,
+      "sha256": "ea2f009357b92d6215ae3f67d034a6cc8d90c55acde81e42e215002f10182f75",
+      "git_blob_sha1": "ea3e078018071dfe2c16e7040e181f9db563b048"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/E/ELENA_COP_E_V01.kicad_pro",
+      "bytes": 13261,
+      "sha256": "cf017c83b729b6b89f7ff6d4c3efc2768e37a5b9808cdf60be0c76281617d142",
+      "git_blob_sha1": "4fc1376710b15064cece3ac0ba98f23ffca611d2"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/E/ELENA_COP_E_V01.kicad_sch",
+      "bytes": 783903,
+      "sha256": "9c01122eeeb0bdeb67f0f4407b84bcd50226b9463e78eb4805ee7142cc8d7640",
+      "git_blob_sha1": "43d53f95a225e8c969402bf0144de3399ef7e66e"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/E/ELENA_COP_E_V01_DRC.json",
+      "bytes": 265,
+      "sha256": "1afbc93c632b0780f75514d01d2af36d3f58e0d30d3708c56be78bb8db3cd4e4",
+      "git_blob_sha1": "6c11303cbb69cb413227a85c71e2da220c858515"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/E/ELENA_COP_E_V01_ERC.json",
+      "bytes": 325,
+      "sha256": "7ff445200376b2923319eadd230c4c767c74299094e2b0a98176621f2ace2a83",
+      "git_blob_sha1": "53e2138ea2330d643eab5e81ae5c5915fa17bb8c"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/E/NotrufV02.kicad_sym",
+      "bytes": 292235,
+      "sha256": "41c215abe56b4054c23d3024a1e6693ce0cc2546e0c977068c7e4aa8055d2346",
+      "git_blob_sha1": "f79045d6a9de64ad1b1015a362a6ce262ef10f0d"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/E/NotrufV03.kicad_sym",
+      "bytes": 292235,
+      "sha256": "41c215abe56b4054c23d3024a1e6693ce0cc2546e0c977068c7e4aa8055d2346",
+      "git_blob_sha1": "f79045d6a9de64ad1b1015a362a6ce262ef10f0d"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/E/fp-lib-table",
+      "bytes": 150,
+      "sha256": "d0c628cc59d1aacce0a883d12b52c79c9b43b767b4e75737e1b349d7b87a6b12",
+      "git_blob_sha1": "adf66905ddb0ec1c006623de33f43ac86fca1116"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/E/sym-lib-table",
+      "bytes": 288,
+      "sha256": "f66c687abc9eb4f7697b5e8d46f8f7e3b8bb63eca27f4606d13491e2e9cd64d7",
+      "git_blob_sha1": "bca7712f8a3e5211e4d1975404f04227ac21843f"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/XE/ELENA_COP_XE_V01.kicad_dru",
+      "bytes": 1756,
+      "sha256": "1b64aaf3ee77cabc37455df538532f7be6f30d4fd2b5d10701e5964956ea4295",
+      "git_blob_sha1": "02f79d56cde1f71b4d7d34075779ccc1f395bdb4"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/XE/ELENA_COP_XE_V01.kicad_pcb",
+      "bytes": 3816933,
+      "sha256": "84d9aa03d742e394aa9526744e803df617090a6f143585aa5fe77ea56e591ef8",
+      "git_blob_sha1": "99675a5854f3386b7df6b1e40b3631233daf304e"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/XE/ELENA_COP_XE_V01.kicad_pro",
+      "bytes": 13262,
+      "sha256": "5479ceb2f34bb76c19dbd17115cfc864ab3ec74d4b1de8497fcca3000b76b9bf",
+      "git_blob_sha1": "30543109071fdd13adaeb3dd342c579b525ef94d"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/XE/ELENA_COP_XE_V01.kicad_sch",
+      "bytes": 784347,
+      "sha256": "3936684ee568ab6109c8f8f2888e80f1d2b1cb944010f304d575754d1d75260f",
+      "git_blob_sha1": "31f861fff1ae977762bee2eca64f44990f2bf641"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/XE/ELENA_COP_XE_V01_DRC.json",
+      "bytes": 266,
+      "sha256": "9e36eb0f349e97b2ff627b7c924cf4e95a9f5ce1ccd1b2980189ba5f0017cb22",
+      "git_blob_sha1": "898c404034811ecaa2f477ec5595147d632e4586"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/XE/ELENA_COP_XE_V01_ERC.json",
+      "bytes": 326,
+      "sha256": "1d0a6cff298abb698025586d82039e395eba976870781c66887eb3de668ca1a2",
+      "git_blob_sha1": "24d752f15c4b04e8ab6088bb613468ce10c6c215"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/XE/NotrufV02.kicad_sym",
+      "bytes": 292235,
+      "sha256": "41c215abe56b4054c23d3024a1e6693ce0cc2546e0c977068c7e4aa8055d2346",
+      "git_blob_sha1": "f79045d6a9de64ad1b1015a362a6ce262ef10f0d"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/XE/NotrufV03.kicad_sym",
+      "bytes": 292235,
+      "sha256": "41c215abe56b4054c23d3024a1e6693ce0cc2546e0c977068c7e4aa8055d2346",
+      "git_blob_sha1": "f79045d6a9de64ad1b1015a362a6ce262ef10f0d"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/XE/fp-lib-table",
+      "bytes": 150,
+      "sha256": "d0c628cc59d1aacce0a883d12b52c79c9b43b767b4e75737e1b349d7b87a6b12",
+      "git_blob_sha1": "adf66905ddb0ec1c006623de33f43ac86fca1116"
+    },
+    {
+      "path": "hardware/elena_cop_v01/KiCad/XE/sym-lib-table",
+      "bytes": 288,
+      "sha256": "f66c687abc9eb4f7697b5e8d46f8f7e3b8bb63eca27f4606d13491e2e9cd64d7",
+      "git_blob_sha1": "bca7712f8a3e5211e4d1975404f04227ac21843f"
+    },
+    {
+      "path": "hardware/elena_cop_v01/README.md",
+      "bytes": 18599,
+      "sha256": "82182340cf551efcfdb2f7fe275436e06801c7eb8c1a0324193bd91dc93208e1",
+      "git_blob_sha1": "3e80a71aa854cdc9e0842a6789e24bcce7b43987"
+    },
+    {
+      "path": "hardware/elena_cop_v01/STATUS.json",
+      "bytes": 1608,
+      "sha256": "454a7fb8eca7235d21c101c599f4f435c380471d10c7bea302a2e7a859161a3e",
+      "git_blob_sha1": "cdd6041f38e38e4a7bfeb9092aa70cb58b10bc8e"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/Auslegungspruefung.json",
+      "bytes": 4527,
+      "sha256": "90592dd8cf78158aa93fb24a56ac8c5b026953e76bdf128a99ad5908841ab1c2",
+      "git_blob_sha1": "8c1f9103089e5325b7ba06a09aa9087202e2f464"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/Bestueckung.json",
+      "bytes": 167360,
+      "sha256": "7347efb590b00efafb3b7664abff53d87b5364d87a06650b4f08259d40d9faf7",
+      "git_blob_sha1": "ae8a0666fdd3e3ded217f63138de9eafc69c737e"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/Codec_Thermalvias.json",
+      "bytes": 344,
+      "sha256": "0bb3352ecadb49629fa570a816c7c37508dd4f85aa8a49c582e908e8199bedf4",
+      "git_blob_sha1": "1ac49e0eb61ab8bcfc37b77bdf2bb3351d16339e"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/Footprint_Lizenzen.json",
+      "bytes": 68111,
+      "sha256": "30b822d87cc29d1d6a643da26b4c6947010382575adcadd7f14551e40abaab32",
+      "git_blob_sha1": "a40b009f81da9982e8ce22208a82d52341b3b2c5"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/GPIO_Profil.json",
+      "bytes": 3588,
+      "sha256": "2ccf865a8f357418fd29a7a5d84f4ee2b0168d51b03c9073d8c92848c9b90c4d",
+      "git_blob_sha1": "4f859a77545d45ee4e5681d8d7fafae41022ce37"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/Geometrie.json",
+      "bytes": 4360,
+      "sha256": "74d46e9befa8f0020706dd13f22bef7355ed63a68b439208991611e16f084dcd",
+      "git_blob_sha1": "cb53bfa3f38d26e4c48a210eabed99ca852287de"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/HDI_Core_Transitions.json",
+      "bytes": 577,
+      "sha256": "9c349a457459e820aabe65570f86fbd271e3a662c423d74b9135186168748567",
+      "git_blob_sha1": "ae1c881a13c4aa38fbb11913a0f70dd1dc3eac69"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/HDI_Escapes.json",
+      "bytes": 1485,
+      "sha256": "feb4aa6add6a04951b5303079362f8daf3aade94fa676083beaa1a5f263bb637",
+      "git_blob_sha1": "0035b610365c4ac27c2dfcefbb3d2ac772677eb1"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/Mechanik.json",
+      "bytes": 3563,
+      "sha256": "a72105aae861dfdd4a900ad4a12f2ce6753e85fac8bfa0413f1be004ce0bf30c",
+      "git_blob_sha1": "9e0d994c2cdc9d88f32af7f1d5f63dd7b0d5a0b5"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/Netzabgleich.json",
+      "bytes": 144,
+      "sha256": "fbea0fe6b2feb1666068dcb430aa23e114fddec2ba3c8db0bf80e3793ed18a2b",
+      "git_blob_sha1": "56a6fad1d8f0574f46706180e0e977cec98f8383"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/PCB_Metriken.json",
+      "bytes": 413,
+      "sha256": "f3de4a3956b12f115857725bc57fc65bdf74ac0742500640332b3e4fa1975f56",
+      "git_blob_sha1": "0fd4fba89dda698c46bcb792493afb445c40870f"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/Padzuordnung.csv",
+      "bytes": 181249,
+      "sha256": "b8ce7442c5740349bf5469c1bdc8ec05cbc156047c7724c94ad9544fa89be7d3",
+      "git_blob_sha1": "1f585f41a621af1046ede7d915543b5e5af84a54"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/Pintypen.json",
+      "bytes": 54452,
+      "sha256": "894b5484acc6fe263465d97d63abee4fb3b7612218e4c52332d3da63bf3ae3fe",
+      "git_blob_sha1": "160973417f3831240a81b9225772e61a01e6fc71"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/Platzierungsnachweis.json",
+      "bytes": 27855,
+      "sha256": "7842421c7f67177fc450399131474517486f79af3f40b1e5c7e725232fbb13d9",
+      "git_blob_sha1": "2af64784049673186704f77d0abb653a20278358"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/Qualifiziertes_Modell.json",
+      "bytes": 316004,
+      "sha256": "9462ccf337940023b32d26ee0123b6fb340acb5f707c6cb780fed53c2714f902",
+      "git_blob_sha1": "2b83d94e85b87896e91b57ac3f7e36c2f21cdd20"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/Schaltungsmodell.json",
+      "bytes": 133552,
+      "sha256": "ecca41fe59d890565d78e49d1356721be712ee597fbc853e97fce9ea7cba5b01",
+      "git_blob_sha1": "24b7f34f6d00291f6cab188cb5a8ebc08e75d756"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/VIP_HDI_Bohrplan.csv",
+      "bytes": 43948,
+      "sha256": "337c8770888eb186aab76765ef58e735cdb7c531cf1524d195a08af7584a86b5",
+      "git_blob_sha1": "2f494cee8b83158b76e1ab2031f0a651112006ca"
+    },
+    {
+      "path": "hardware/elena_cop_v01/engineering/Varianten.json",
+      "bytes": 3085,
+      "sha256": "8f7d636fb317947b8cc50e2ee89ed34239f0e19c131975ce94f1610557afc785",
+      "git_blob_sha1": "7be404415d3341bdcee0d20f802d2055544d7e9b"
     },
     {
       "path": "hardware/elena_sprechstelle_v01/Fertigung/Hauptplatine/Bestueckung.csv",
@@ -11040,6 +11598,612 @@
       "git_blob_sha1": "d81c9731bf9f3be36066b845030d2d91349b163b"
     },
     {
+      "path": "output/elena_cop_v01/Bilder/E/Explosion.png",
+      "bytes": 106065,
+      "sha256": "3ce1f9980d617a4b9430394a302f0739f2293874a9d9219a07e7377e07de8ce2",
+      "git_blob_sha1": "beeaed063d785fa83e39f8843bdffd8a7dadc0df"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Hinten.png",
+      "bytes": 45640,
+      "sha256": "e10a5f102a11096674faa912ca9bf138135a5123b6c2ce50b66399787bb95fd3",
+      "git_blob_sha1": "3431cba1024d09da84e459e66d0b048e1c661e11"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Interaktiv.png",
+      "bytes": 96067,
+      "sha256": "f09ce7c0ee23175960b37891092335899a585541f4dbaca458f6e175a9347b88",
+      "git_blob_sha1": "8826324025a004cc10fd53b3537a864de58e752e"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Links.png",
+      "bytes": 37638,
+      "sha256": "2fef27e8af73fdf85ebfbefbea71056c73da704d8de55641ef401c2e122a6817",
+      "git_blob_sha1": "c4a9945ac5faf7ea3da02a80064de856d9878129"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Mobil.png",
+      "bytes": 38144,
+      "sha256": "989ecf057e999c3a604ec20b7db14b0e5c71f8cea6e318262bb5d498c2d50cb1",
+      "git_blob_sha1": "be4e8b954e3b32f85adbfa8c88d93c02e58038b2"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Oben.png",
+      "bytes": 39086,
+      "sha256": "0ff187ecfbc261a40a19dacc7b4b68946613592ce4dae316328e8420101fe0b9",
+      "git_blob_sha1": "463a43f5b1c02164d1cb3e35afb6ec5e14031661"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Produktbild.png",
+      "bytes": 63389,
+      "sha256": "889ed082165bc0738fdf39c7ea8bf65e9f746c97b7c62d059d699e2c9b53f115",
+      "git_blob_sha1": "fb73f456a3c00cd6b025214eaa60bdcd1aca677d"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Rechts.png",
+      "bytes": 39718,
+      "sha256": "26aef49e43acf65ce17885a0380937f5efd72b18b8ac150713233b5f8057f061",
+      "git_blob_sha1": "10e21433556dc209e249a76a44f07296758a5dbd"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Transparent.png",
+      "bytes": 68244,
+      "sha256": "d4fc39a000014769ea5c611dbde3cb69e3998d686454f7d7cf2c0764f6f66de4",
+      "git_blob_sha1": "7bdb8b4801fb2250c9aa94936063c88a8801ee3f"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Unten.png",
+      "bytes": 40867,
+      "sha256": "0de07e5b9ce8a695f4a2afe8924685b86f84fc4c0b98a4c389141bfc8445c047",
+      "git_blob_sha1": "683164e96e50d87280805b667a9b4215a6418240"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/E/Vorn.png",
+      "bytes": 54335,
+      "sha256": "571d594640937f6ba5d4141c5c7573a9464535451a934ea0bdb439fd5c103cc1",
+      "git_blob_sha1": "625d95dc5a710a8a34b6b7d85dab34f072ce70fa"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Explosion.png",
+      "bytes": 106191,
+      "sha256": "c0ee36785be2a8d94126806af81c3e6cdbaf8be7abc8f5cc1850f8810d14ef31",
+      "git_blob_sha1": "7965009197a270e28b13f201154fe2f98a336776"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Hinten.png",
+      "bytes": 110081,
+      "sha256": "a36c6eaf1a373acde388b9c2310d1ed8e098bc6d54ca9a479e65d85b98c796d7",
+      "git_blob_sha1": "f0bb566c6394d3808070e5e8da41bcab2a1d6d74"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Interaktiv.png",
+      "bytes": 153435,
+      "sha256": "a56535400600ac213e287b617281a8f42368546c1f3dba5f3b9a6b36f2bf8880",
+      "git_blob_sha1": "cf00effad21408d26dc196cfe65cc1b6f8694c4b"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Links.png",
+      "bytes": 49567,
+      "sha256": "980d04c5ada701a4ad948ac8980abf390969e410ed8dc2301af7dfb36e8ee2ce",
+      "git_blob_sha1": "0f668d22a99a0adf852b7ebc3684bd65a47b6764"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Mobil.png",
+      "bytes": 42226,
+      "sha256": "f2477b719713f8867ee331747830a6932cff32d64efeff1a7f7770bb9f709294",
+      "git_blob_sha1": "57bb50eceaac94c2abf66ccb357c4fc3ecda2f9c"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Oben.png",
+      "bytes": 40957,
+      "sha256": "fd240330aaf944ec1eeee6ac6036d96e0a2b31071cb5725d9a4f7b7cb3f33307",
+      "git_blob_sha1": "b212fc4c25a5256169356b40aa0c44d8bff09490"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Produktbild.png",
+      "bytes": 76089,
+      "sha256": "0ae361b60bd6c3f416f30ecece645cfc49d4432605f563e7fcbf6a49ea7bada3",
+      "git_blob_sha1": "9b175bc30d50987ebb02ac61d36976099d5bb675"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Rechts.png",
+      "bytes": 50611,
+      "sha256": "7c862ea111fbc4615b290f7ca9332de5a8302bc52f71b0a6f4539628b1d43bb4",
+      "git_blob_sha1": "8b775f8016f6db0438e0ff86498f9c3d4a9ef7b1"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Transparent.png",
+      "bytes": 146614,
+      "sha256": "b4c1722451053da70f7fa78493974d99f986336c90e76fc4378b2e60f09df195",
+      "git_blob_sha1": "f0b03dff044da8d1c19744a429002489a7dce4ae"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Unten.png",
+      "bytes": 45912,
+      "sha256": "4541c7d4d70b413df388ada038709fc99d371120f2b2755db9490aa58814bb80",
+      "git_blob_sha1": "747b5852757792264b6a9223847ad683691fb958"
+    },
+    {
+      "path": "output/elena_cop_v01/Bilder/XE/Vorn.png",
+      "bytes": 70508,
+      "sha256": "efadd1bad386d533bde2b4ac41efa7128d65a5903f52bd02bcf7563d5a6ccf7e",
+      "git_blob_sha1": "7ed02b922b8d87374c538456c20919724ae3a60c"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/COP_Bohrschablone_1zu1.dxf",
+      "bytes": 510,
+      "sha256": "d545db8aaedd7564c7e4d8f3ed00f0fbb07b980f601b666202d1d3a82410d0b6",
+      "git_blob_sha1": "f7e257b892e6c9f663979dadd13ac2b0c865d66e"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/COP_Bohrschablone_1zu1.svg",
+      "bytes": 525,
+      "sha256": "07d1935647252b0acbd6de8493f19545d17da03647e36f43d5ce01733fa1a6a6",
+      "git_blob_sha1": "d2b7e43870d1decd62a25acffbb2544dc590e64c"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/COP_E_Fronttraeger_65x130.dxf",
+      "bytes": 623,
+      "sha256": "0f79b23f4dd2f3fa9eed11816807c9dcba430d3e074f53299ecd0f680aaf1859",
+      "git_blob_sha1": "b9448772399916790e2b9ddfb29bcb698ca45fe5"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/COP_E_Fronttraeger_65x130.svg",
+      "bytes": 633,
+      "sha256": "6bb5e68563d9f981ce3d3bbb28b9f01ffd3e89cbcb46ef905db1d3489239a0a4",
+      "git_blob_sha1": "3618477990133d9a2b31c1f8cf88de58056c6b05"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/COP_E_Rueckdeckel_Druck.dxf",
+      "bytes": 225,
+      "sha256": "9b78c1c170de7f3ddea2ccf47b1655a7463c12caf2ce81aa8fbc7e7ee7f4904f",
+      "git_blob_sha1": "c7c11a48f0a3bf45a89fe18fa119058ae6679d96"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/COP_E_Rueckdeckel_Druck.svg",
+      "bytes": 650828,
+      "sha256": "745a1aadbaf23befb377b93ca6ef040ec864ab2d5326a6cd1aadd2a8b8a63e96",
+      "git_blob_sha1": "35807e96aea710cf1a58b983bd46cd97deb17003"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/COP_XE_Fronttraeger_65x130.dxf",
+      "bytes": 363,
+      "sha256": "57fd293ddd0e1bef21f8726dafb3002607c02fce85be5806b97337d7c34702ef",
+      "git_blob_sha1": "c711cc0b3271792bacdca7416778a8aab752fd5e"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/COP_XE_Fronttraeger_65x130.svg",
+      "bytes": 379,
+      "sha256": "f7c353f0820adaf1c8187dba46fd4ee43fcec6c9ca985b3837e660f2b165ad89",
+      "git_blob_sha1": "7e0225643dcefa4c05e2d83171053414301baaf7"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/COP_XE_Lautsprecherhalter_60x60.dxf",
+      "bytes": 486,
+      "sha256": "b8ffbe3f89c1c4c3fbd9c11a003b30cb2b82f340cd720b122c940fa05d2e30ce",
+      "git_blob_sha1": "2bfc595d283b2f44c0c5d0371c44a8856fd3a4ed"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/COP_XE_Lautsprecherhalter_60x60.svg",
+      "bytes": 500,
+      "sha256": "7ed479ce93e74e95bf577447028ae7950d5216feee3f01ab0d8f6a0d8400dc98",
+      "git_blob_sha1": "5cff2451d13a51e725cc7066f7f38a3fd5a9459d"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/COP_XE_Mikrofonhalter_25x25.dxf",
+      "bytes": 259,
+      "sha256": "6545231949f8b924bed7b5bcbe766dd04b732121f9c9a6160c8367537c77e7ee",
+      "git_blob_sha1": "c043abc970ba71f5b13abb7025cbe480c20104df"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/COP_XE_Mikrofonhalter_25x25.svg",
+      "bytes": 279,
+      "sha256": "fc3240fdd39e87bed0e9d343c6c250cdedee82128dea7dd37fcc8022510d3a59",
+      "git_blob_sha1": "373e9ef5a634364e87825349b486ada87421e2b2"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/COP_XE_Rueckdeckel_Druck.dxf",
+      "bytes": 225,
+      "sha256": "9b78c1c170de7f3ddea2ccf47b1655a7463c12caf2ce81aa8fbc7e7ee7f4904f",
+      "git_blob_sha1": "c7c11a48f0a3bf45a89fe18fa119058ae6679d96"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/COP_XE_Rueckdeckel_Druck.svg",
+      "bytes": 650829,
+      "sha256": "bd9e95c63844324c469438ffee5e674090094bf2bf1f6aa9cfd617abfa8a63e3",
+      "git_blob_sha1": "b002db0ecd8fc624bfe65bd22906a99b777c603a"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_Cliphuelse.json",
+      "bytes": 32719,
+      "sha256": "8468d008b5f28818b337c3e382d2ba472038f0fd9f4869359cbb81178d01660e",
+      "git_blob_sha1": "92ba36b8b0adcaa2d168e0d1f045eb0f8aa85dcd"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_Cliphuelse.stl",
+      "bytes": 228348,
+      "sha256": "1701db860154bcb49070d0e2e7fb4f97030461bc57f3dc4587cb84424fb94958",
+      "git_blob_sha1": "6500a5860c64a6e7963a804037b172304e85e157"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_E_Fronttraeger.json",
+      "bytes": 183135,
+      "sha256": "03aecc3274b2b90fe5b249e7bbc6ee805492e67f7132ec3d46d2764d177d3fd5",
+      "git_blob_sha1": "2bc6877b66997e13292c54c61fc67a8868fec5fe"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_E_Fronttraeger.stl",
+      "bytes": 1224296,
+      "sha256": "ed2321f4a9bbdc4bfc79f826c1af7c01245f98fe8c002b121809e18127919b5d",
+      "git_blob_sha1": "6a99fcd782b5100b3a85030a1926826a1ec09c51"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_M4_Distanzhuelse_12.json",
+      "bytes": 32742,
+      "sha256": "663b246d864c302904da4c8691db79e6ba218090f8afa43f2e879735b447cf1e",
+      "git_blob_sha1": "bd6b610a626b1119f6a630868ecd617e6729df17"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_M4_Distanzhuelse_12.stl",
+      "bytes": 227241,
+      "sha256": "7aabdae4f5935d155f943c9504c8764b6d5d1e0b712e9a81286e801f6cc2d6e2",
+      "git_blob_sha1": "87545e078c4c7ef3345782fc0ea3d1ac3c809bd5"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_Mikrofon_Dichtung.json",
+      "bytes": 32757,
+      "sha256": "0384a07bda74e1fdff3ee7816b063544f685b991944065947b94beca7087df21",
+      "git_blob_sha1": "f453f294b479ce6be3f8c951d00b947d94cf6438"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_Mikrofon_Dichtung.stl",
+      "bytes": 230075,
+      "sha256": "012ec4080d03cc3eaeda97c526f350b6d7571686c66e906df29045d43c4e6279",
+      "git_blob_sha1": "5a63938bfe3fb841a5c14bbd643015d6ab5d6272"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_Mikrofon_Haltering.json",
+      "bytes": 32553,
+      "sha256": "de318990fa8b178db1927172e73f9bafbe292d71c400148de66a742c5d7e1f29",
+      "git_blob_sha1": "933623ba39f44ebe2dd9c737167adeea0415aaae"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_Mikrofon_Haltering.stl",
+      "bytes": 222989,
+      "sha256": "e7c961cdf078859bb7084c55f4277e52e9e689b0d9ceaeee6a4bdb1fc457f94b",
+      "git_blob_sha1": "40bd37a37254575827790f7646f537898228156b"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_Rueckdeckel_PC.json",
+      "bytes": 617,
+      "sha256": "7118092dacbc0180cf22c63da71bec40a16244c59c72f41e204e925a7beaf786",
+      "git_blob_sha1": "2f9ef0433e53baaf6d0635f8fd93d9959aae1639"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_Rueckdeckel_PC.stl",
+      "bytes": 1185,
+      "sha256": "771e06057be86abd3a93c30b02561934fcd972d6e945d948a66c4c010a5d8568",
+      "git_blob_sha1": "1af35a55300621eae193dd1299ffba42d67c4ace"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_Speaker_Dichtung.json",
+      "bytes": 32606,
+      "sha256": "fc628a31b3bddcd87a4eb3805b05ff1c029b0b0ff68d0b827e9999fb73b30f0a",
+      "git_blob_sha1": "47ada2fb65daadbb58d67e4d9d75ccf4a1119d85"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_Speaker_Dichtung.stl",
+      "bytes": 227166,
+      "sha256": "c0e929efedcd9ca98b85d97c476e3e057d0aa12df2cdf26c2f66be8c28df442f",
+      "git_blob_sha1": "536499d12bab7702b6ad6a212707fba14e3ceb08"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_Speaker_Haltering.json",
+      "bytes": 166061,
+      "sha256": "ee9c1528f823e38f07399549f10c452ffcc5fc33a386a93bbe7530df862fafda",
+      "git_blob_sha1": "63dc66a70b41cbb7ca8b96d4d23b755f1cbfa6cc"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_Speaker_Haltering.stl",
+      "bytes": 926067,
+      "sha256": "e9f77f22615050f96fd7ed2e74c065cfb0076093bc13ce62896674c9b3819ced",
+      "git_blob_sha1": "4b7aa957a5ba139729ac9b4ce53e9e6fbc4f02da"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_XE_Fronttraeger.json",
+      "bytes": 66952,
+      "sha256": "a7e3ec75caab73c1b217e9301a9a73f6d5fdebe7a48c2e93b87e7c91850ae506",
+      "git_blob_sha1": "589420a8c04ac3b99fd0876267468cd10190b246"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_XE_Fronttraeger.stl",
+      "bytes": 442069,
+      "sha256": "d57b39520afc5ac56c0a51f00faa5946ccb6027dcea8f7a5f88bf42d2b881105",
+      "git_blob_sha1": "8edf6e4097bf803e9462a13081f7f80042d67cf6"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_XE_Mikrofonhalter.json",
+      "bytes": 17411,
+      "sha256": "880ebf9f1de9ff0f2b48b91daaba15bc477c4ee6c4bf662dbc741390a542af9e",
+      "git_blob_sha1": "2f8ec9227fab1caf458c9d4322ee05219c6071f9"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_XE_Mikrofonhalter.stl",
+      "bytes": 107401,
+      "sha256": "9936836851d8deee5cb2aed5083b38bc6f67ed5cce731813c9aee00990092b42",
+      "git_blob_sha1": "f38494ae69aa399fc26681ccf054e5c896f2ce20"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_XE_Speakerhalter.json",
+      "bytes": 133041,
+      "sha256": "70accd4905181b9b5d272c1216927b23fb815e38412485cb32750c05c1ce2840",
+      "git_blob_sha1": "40f0ec0c4760fb71805a7739f3b4152ec6ac65ec"
+    },
+    {
+      "path": "output/elena_cop_v01/CAD/Halter/COP_XE_Speakerhalter.stl",
+      "bytes": 884632,
+      "sha256": "d39898a23b4bf52ed9b7cef31c141e0f6b0f4a26644d458446a7f518169970ce",
+      "git_blob_sha1": "ef8420b7c27d27dfd2bcbd6bf680202a97569f04"
+    },
+    {
+      "path": "output/elena_cop_v01/ELENA_COP_E_Interaktiv.html",
+      "bytes": 1400865,
+      "sha256": "1c683a13bd4ba08e11427093f786e4fa312d26eb5451f2eb3efeb241e45d6be0",
+      "git_blob_sha1": "aa3d4e75869427a362051cf94fe387ed9248b4f1"
+    },
+    {
+      "path": "output/elena_cop_v01/ELENA_COP_E_Stueckliste.csv",
+      "bytes": 19560,
+      "sha256": "f576a0e5e594ef8ac9e7c9d73fe5a895b18d81eb5f4e232749faf73def6dced1",
+      "git_blob_sha1": "8c9d60940f5f1cc5b2785ee4640fc62a7a934208"
+    },
+    {
+      "path": "output/elena_cop_v01/ELENA_COP_XE_Interaktiv.html",
+      "bytes": 1400868,
+      "sha256": "6ed20f4bc519f7386d2feb979071508cf8014015f887be95cc4e1f9b84092d3b",
+      "git_blob_sha1": "cc1b466992756647f7c1df101a3e2ea035d4813d"
+    },
+    {
+      "path": "output/elena_cop_v01/ELENA_COP_XE_Stueckliste.csv",
+      "bytes": 19724,
+      "sha256": "32d9d42403df0202bd236f811815a6c56a5a1a038d27203c74c591526043c8df",
+      "git_blob_sha1": "066dc920cf4a87bd5147337900d043c29c750f27"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Bestueckungspositionen.csv",
+      "bytes": 20559,
+      "sha256": "341bd2d40c6f03198fc9dc88ba0c9f854a335fefcccfbde09aff6dedf88e97a3",
+      "git_blob_sha1": "90a254a13eb449b0bc1daa5b447154cb158553b8"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Bestueckungspositionen_KiCad_Roh.csv",
+      "bytes": 21987,
+      "sha256": "6600019a762ed0760748858725130a0340f22af5db1e414061f28caab3976e6f",
+      "git_blob_sha1": "d5134a5efa857226817690b1ea0992ba716e3601"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Bohrdaten/ELENA_COP_E_V01-NPTH-drl_map.svg",
+      "bytes": 43826,
+      "sha256": "f34dcfa7acbfae90a68149c82b7f6ee9d8336e467345d78aa0dcf4db3bae8425",
+      "git_blob_sha1": "dc5007c966d301d9584c920e38a26e93473a9cdb"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Bohrdaten/ELENA_COP_E_V01-NPTH.drl",
+      "bytes": 487,
+      "sha256": "8f118012c50b41565e20c8d65062eac5e39f0310074d9d49bcc0264703ae5526",
+      "git_blob_sha1": "dd0345b0dffd9357dd4ccae3bbc6a0551e0dd345"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Bohrdaten/ELENA_COP_E_V01-PTH-drl_map.svg",
+      "bytes": 177503,
+      "sha256": "c7916a8ea698ca7130aa758c73bc7a2fd085c3dfc894c73f0cc994a328bdf3d9",
+      "git_blob_sha1": "a6914323a4127176b70fa00a1e050f865bf04a4b"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Bohrdaten/ELENA_COP_E_V01-PTH.drl",
+      "bytes": 7065,
+      "sha256": "e9a90d21a0bf4dfabf7c9f714bba3168df6dc914ea464cdaafbd806897edd47d",
+      "git_blob_sha1": "1e0f85a941fc48996259a3bcccf68cdb30aac575"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Bohrdaten/ELENA_COP_E_V01-in1-in4-drl_map.svg",
+      "bytes": 20312,
+      "sha256": "327c869b851268af6a66cb1452c6549861d9313b934b27fbf0ccc6a4187ea4d6",
+      "git_blob_sha1": "30ced197bf3b975ef644783138b8f2d24a358913"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Bohrdaten/ELENA_COP_E_V01-in1-in4.drl",
+      "bytes": 372,
+      "sha256": "bff0d862fc309a7bd7f63dfa8d131c9f8d47ec6fdc24d39d7f06f15e4efc23ac",
+      "git_blob_sha1": "fc1e26a33144373adbd401b2ed62a756d1dd03f8"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Bohrdaten/ELENA_COP_E_V01-in4-back-drl_map.svg",
+      "bytes": 20465,
+      "sha256": "7e531b64ef8dfe88a5a59c5012fcdff66180663b663d15dc4d039c1e5205bacc",
+      "git_blob_sha1": "57a1c98aa39b402ffa7151e2052c0b168d01ebfc"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Bohrdaten/ELENA_COP_E_V01-in4-back.drl",
+      "bytes": 400,
+      "sha256": "b697db3b6cf401082e53633eb909285a1f5d5eecb3031fd0f4580846b288c940",
+      "git_blob_sha1": "e65c9db61fdd30af2bd48a71f3aa76603ccada11"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Gerber/ELENA_COP_E_V01-B_Cu.gbl",
+      "bytes": 514913,
+      "sha256": "74618c586969f026a22694c8b4240d1a2c9751e6ec01e5698927195d66750f10",
+      "git_blob_sha1": "24ae13564ea2e73613b009f6527bb9e63f09bb79"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Gerber/ELENA_COP_E_V01-B_Mask.gbs",
+      "bytes": 21435,
+      "sha256": "8a235bd1cdafb585d8824a10b0f79fe2488aa2caf16dc1bb03d7ce38d1e6a8c3",
+      "git_blob_sha1": "8cc3f3ddf52ffbf4f7ded5bddfe8fbc695471330"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Gerber/ELENA_COP_E_V01-B_Paste.gbp",
+      "bytes": 20490,
+      "sha256": "3517a0233509f2e7083f816ddf870e74cb1144c3af7d0218387dbe7886cd0ca4",
+      "git_blob_sha1": "a6ea770536b6cc899d3cd624acb7e4873ba60158"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Gerber/ELENA_COP_E_V01-B_Silkscreen.gbo",
+      "bytes": 24718,
+      "sha256": "99e251c70543ff1e61604a697359e1ef06bd97f0043bfa8170a0a00a4b14e26e",
+      "git_blob_sha1": "4ff2687d9d4d21ba3ddb16c921b98e06c7b9ecaa"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Gerber/ELENA_COP_E_V01-Edge_Cuts.gm1",
+      "bytes": 641,
+      "sha256": "95374f8e47dab311f614864c630008fa9fd042d1a760a156a0b8c0add84a8dbd",
+      "git_blob_sha1": "822e7382ce9732ca180131e4201a14071d60cdbf"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Gerber/ELENA_COP_E_V01-F_Cu.gtl",
+      "bytes": 545694,
+      "sha256": "bffa87615cf903e661e8b77203701e4e570db4db16edab6cc785a048a7866105",
+      "git_blob_sha1": "ec8f8aeedda7318eeab4eee75047909163a1ff16"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Gerber/ELENA_COP_E_V01-F_Mask.gts",
+      "bytes": 15785,
+      "sha256": "0262b299788f50c078c280c523661603330eb9b27c906fc3ea1a9675f66581c1",
+      "git_blob_sha1": "48f01a6ebd0548ae319eb3477b6a867eade65b37"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Gerber/ELENA_COP_E_V01-F_Paste.gtp",
+      "bytes": 13617,
+      "sha256": "b9d6e52d9962c000cc2b1097f5eddc4a144298844d57251dffb35d555210f4c9",
+      "git_blob_sha1": "0c3bc2314b31f3e263b0f1154f7d89c6ee1f0df2"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Gerber/ELENA_COP_E_V01-F_Silkscreen.gto",
+      "bytes": 17486,
+      "sha256": "c3207b880315a69c3430914b256307b28a2df1faee5887f4795a2fab83af0965",
+      "git_blob_sha1": "4256c184ae8c1859883b60f162edaeb88713d55f"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Gerber/ELENA_COP_E_V01-In1_Cu.g1",
+      "bytes": 414408,
+      "sha256": "6fe95c30c720f51b96820e3150bbb7f9b2a87ba9112b30e9f6d80414b327ad5d",
+      "git_blob_sha1": "a521e4462da9f7adca5a12de62091eaf11caa996"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Gerber/ELENA_COP_E_V01-In2_Cu.g2",
+      "bytes": 358555,
+      "sha256": "700b68bf9ec07380fe32eb7132c1b27d6a589a7a31249e06948b5bfec3c9264e",
+      "git_blob_sha1": "cd0e9e73f15129795b509e84561c4971902f489e"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Gerber/ELENA_COP_E_V01-In3_Cu.g3",
+      "bytes": 354453,
+      "sha256": "503f4de2d4749c5cd099dd0d7460ae04a2d7ddebd7af286c50035283708df926",
+      "git_blob_sha1": "ac07ee255c56db5fa5d90aa866153c13b097be82"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Gerber/ELENA_COP_E_V01-In4_Cu.g4",
+      "bytes": 353524,
+      "sha256": "76cebc7192c1f282f96e0b28223b2dcda607322347421ecea075eb6adac291bb",
+      "git_blob_sha1": "edfce9b8b1127434b8f97959ee05ded7300675b5"
+    },
+    {
+      "path": "output/elena_cop_v01/Fertigung/Gerber/ELENA_COP_E_V01-job.gbrjob",
+      "bytes": 4248,
+      "sha256": "8d08884cb7daf7086087ce74f254dff298aac2d3cbc857615bc2a23beafd69d1",
+      "git_blob_sha1": "4460b89ec7b636a93553e25fd05441342e4457cc"
+    },
+    {
+      "path": "output/elena_cop_v01/PDF/ELENA_COP_E_Explosion_A3_V01.pdf",
+      "bytes": 1689511,
+      "sha256": "833c414f57da927a0b1955907b77abb4581f192f889142679ba3648a4446540b",
+      "git_blob_sha1": "b6cb790ab2619ec35b5ba9bdcf5b39d0e5c394fc"
+    },
+    {
+      "path": "output/elena_cop_v01/PDF/ELENA_COP_E_Gesamt_A3_V01.pdf",
+      "bytes": 4990416,
+      "sha256": "4dcc3dd1ae9f7bfaa9e68c04fbd741058e1702e8ccd5115685c689b186ecee7b",
+      "git_blob_sha1": "77d14c256e9f2b6d7839b7814fe8bdbcc4f5b46a"
+    },
+    {
+      "path": "output/elena_cop_v01/PDF/ELENA_COP_E_Layout_A3_V01.pdf",
+      "bytes": 3007890,
+      "sha256": "f6d5b53816d574adefeedab8784a36ff4176994fb1de9e0097ee454128aa05ca",
+      "git_blob_sha1": "889dfd437251b9dcf73dce3633b14158f2ea145e"
+    },
+    {
+      "path": "output/elena_cop_v01/PDF/ELENA_COP_E_Mechanik_A3_V01.pdf",
+      "bytes": 2481967,
+      "sha256": "d7fb5d931cd4c42eb497c9893c2aeab7993820ad0c3ce2a18bf9da6abd6430c3",
+      "git_blob_sha1": "6ff37b3821f414bea0692101867307a6bc252c79"
+    },
+    {
+      "path": "output/elena_cop_v01/PDF/ELENA_COP_Stromlauf_A3_V01.pdf",
+      "bytes": 2494154,
+      "sha256": "71c4f7f713c30c97d0b6306f8088b098df14244fcadc00bc3e0a808f29209e38",
+      "git_blob_sha1": "52ab67129166b2afd9a80b8e0de47940a8f8d638"
+    },
+    {
+      "path": "output/elena_cop_v01/PDF/ELENA_COP_Technik_A3_V01.pdf",
+      "bytes": 670852,
+      "sha256": "37a0e715e4767877314d7cc041eda967d37b33964c2d7a7a69b149b92facd76f",
+      "git_blob_sha1": "9c12b6cb835860fd2e524a5bbe13e6cde7653330"
+    },
+    {
+      "path": "output/elena_cop_v01/PDF/ELENA_COP_XE_Explosion_A3_V01.pdf",
+      "bytes": 1689279,
+      "sha256": "25f87056210426a0183ac78d829b29fbe848b4315ceb8e21c06de7b66e53d5f4",
+      "git_blob_sha1": "98e290db9ab5192f1a88a9287b43565694482836"
+    },
+    {
+      "path": "output/elena_cop_v01/PDF/ELENA_COP_XE_Gesamt_A3_V01.pdf",
+      "bytes": 5091835,
+      "sha256": "d158946308a8eed35f8256a3549407ce0263e4aed5c0dcf31dfa03e500c116e0",
+      "git_blob_sha1": "0bc0092b8b72bfe83796775e593d5e4dd6d3c426"
+    },
+    {
+      "path": "output/elena_cop_v01/PDF/ELENA_COP_XE_Layout_A3_V01.pdf",
+      "bytes": 3007912,
+      "sha256": "d066876dcd6a309b16bb99d88701499336df26a8d0c9310f82876982ff151969",
+      "git_blob_sha1": "b3dd290060191e654d1809ccd76e1e793fdbf44b"
+    },
+    {
+      "path": "output/elena_cop_v01/PDF/ELENA_COP_XE_Mechanik_A3_V01.pdf",
+      "bytes": 2583365,
+      "sha256": "7c73eefdc86cbfb33b3e0768ed906e65b4bb2c739728035e38de22a9b0732517",
+      "git_blob_sha1": "73b7f832a9759e856140b1fd958b16e9aa2f1f93"
+    },
+    {
+      "path": "output/elena_cop_v01/PDF/Stromlauf_Exportpruefung.json",
+      "bytes": 4634,
+      "sha256": "78243a3a18c69102b70eed3b1dc30be82598676b94a2913eb8fb1fa33046cacc",
+      "git_blob_sha1": "68e0cdac451a44351c4377cb9beee87d842cd7a9"
+    },
+    {
+      "path": "output/elena_cop_v01/PDF_Exportpruefung.json",
+      "bytes": 3046,
+      "sha256": "4017535741068ed81e47ab8e2505a4b6b89a000d65293023b3b0343534dfc720",
+      "git_blob_sha1": "ff55f6656b56cdb35d492ec1b788baab3302501e"
+    },
+    {
+      "path": "output/elena_cop_v01/PDF_Paketabgleich.json",
+      "bytes": 249,
+      "sha256": "fed3cf1ed11c113c681bf28d7e9fe440064f26ac34562a50487d76e1fee55c04",
+      "git_blob_sha1": "f06f238c82e14fa430b79881ff2bb32d6da2e8d3"
+    },
+    {
+      "path": "output/elena_cop_v01/Paketindex.json",
+      "bytes": 18102,
+      "sha256": "33fe52939e4812908218707451501f247dfa3fcf4f717aee4c2472803c36165c",
+      "git_blob_sha1": "0e4fd15055d23eb0cc7cf1fa2af7aef2d2ef1095"
+    },
+    {
+      "path": "output/elena_cop_v01/Viewer_Pruefung.json",
+      "bytes": 7824,
+      "sha256": "5706861cb6b4acb94274f47a27e5d5f2aceac951ee872dd422b22b1652a714e7",
+      "git_blob_sha1": "6414705d5c6d7d5a2a76a89f8268a6bcfa2f51fb"
+    },
+    {
       "path": "output/elena_sprechstelle_v01/Bilder/Explosion.png",
       "bytes": 126749,
       "sha256": "1ba395e3f49a50fb9b9a370fb679f25271f1d1f076dc514746328d7851617bdb",
@@ -16368,10 +17532,28 @@
       "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
     },
     {
+      "path": "site/cop/e/index.html",
+      "bytes": 1400865,
+      "sha256": "1c683a13bd4ba08e11427093f786e4fa312d26eb5451f2eb3efeb241e45d6be0",
+      "git_blob_sha1": "aa3d4e75869427a362051cf94fe387ed9248b4f1"
+    },
+    {
+      "path": "site/cop/index.html",
+      "bytes": 2155,
+      "sha256": "9332519e65c54ba21d7207d68edb9f2135eebe92833395004eeaffba2cdb132c",
+      "git_blob_sha1": "4c6b56f5baa5417de11472ffebcc6786642312b7"
+    },
+    {
+      "path": "site/cop/xe/index.html",
+      "bytes": 1400868,
+      "sha256": "6ed20f4bc519f7386d2feb979071508cf8014015f887be95cc4e1f9b84092d3b",
+      "git_blob_sha1": "cc1b466992756647f7c1df101a3e2ea035d4813d"
+    },
+    {
       "path": "site/index.html",
-      "bytes": 1627587,
-      "sha256": "6379a0a655e3af51ad22b0a77a3df92a450a7b78db5596b905cb1d1a8daa1b6c",
-      "git_blob_sha1": "7272ef0f9bc0fc945379e6185188a1a0286f60ba"
+      "bytes": 1627701,
+      "sha256": "f04471fe10d6fff0a9c4d0e7335bae80bc3db511ca89d5cf290acf70a0967935",
+      "git_blob_sha1": "62f01efd753f42f7e8903abf3ab6402910929f76"
     },
     {
       "path": "site/sprechstelle/index.html",
@@ -16426,6 +17608,12 @@
       "bytes": 568,
       "sha256": "194e9d1696d015e2e1dd475c9817ee8e809a4c804921719949cb31f89f5b57fe",
       "git_blob_sha1": "0cf542e355961a18de7551020dcf8998b4aa5148"
+    },
+    {
+      "path": "tools/apply_cop_remote_eco_v01.py",
+      "bytes": 3892,
+      "sha256": "46860c0d83948962ea588744338ddd8c2b355230899962b78dbd07a0f85eb985",
+      "git_blob_sha1": "55291945dd7781d9b1b089b9d790ec45bdd16017"
     },
     {
       "path": "tools/audit_public_elena_v1.py",
@@ -16486,6 +17674,36 @@
       "bytes": 43892,
       "sha256": "e117267756a94c2e1564e27704252825f4bf7d14ba778c52b1957a0fcbeab192",
       "git_blob_sha1": "923f5b2cdf62f336576eb06042a46f50a6980e64"
+    },
+    {
+      "path": "tools/build_cop_mechanics_v01.py",
+      "bytes": 5647,
+      "sha256": "2d0d755e7e9d40d353908016c5ad7655befcbe563a29c1387c5228c93536ba48",
+      "git_blob_sha1": "75ededd6f5cd8e30f08c27089733156af24a4122"
+    },
+    {
+      "path": "tools/build_cop_model_v01.py",
+      "bytes": 12334,
+      "sha256": "269386e0fa6dc3d11d95336c37318b23b4d3dfd889ad596fd4ceeb4805cbf324",
+      "git_blob_sha1": "31fd35660888913cf7a465bcb217932be1de5d22"
+    },
+    {
+      "path": "tools/build_cop_pcb_v01.py",
+      "bytes": 15528,
+      "sha256": "559d0e0d9b93b7b38de6e37d83ce2d23e75ec3f7e575b40bc8f14b1813bae9b5",
+      "git_blob_sha1": "08fa9a908ff5353e30680cbcef64bfcfe8092c9f"
+    },
+    {
+      "path": "tools/build_cop_printparts_v01.py",
+      "bytes": 5840,
+      "sha256": "c054b16a286109309543628a8d37e8bf5bd4130548acf6b31fa85b85b07c9a6c",
+      "git_blob_sha1": "b16753b31cb2eece155735629860497aafff2640"
+    },
+    {
+      "path": "tools/build_cop_schematics_v01.py",
+      "bytes": 10224,
+      "sha256": "80aab28980b67c1e8f994d615274a8fdc6f32f79b333d372a289dd46cc43556f",
+      "git_blob_sha1": "0b3260235bffd02b21f506c488214c0c1fe40d2b"
     },
     {
       "path": "tools/build_customer_esp32.py",
@@ -16638,6 +17856,18 @@
       "git_blob_sha1": "08c630e3682c66cc714232a2bbeb611b62b644c3"
     },
     {
+      "path": "tools/check_cop_design_v01.py",
+      "bytes": 4394,
+      "sha256": "f8ed2f480f1ec1d235ade88e6018632f3d167a8a52803de3b410dd55fa803a3c",
+      "git_blob_sha1": "69481b28627c83d1a6ada1102ca0ac804a9973b3"
+    },
+    {
+      "path": "tools/check_cop_pdf_packages_v01.py",
+      "bytes": 1606,
+      "sha256": "71e3380e9fedcf290d8ee454a609d755fcee07b45fe66b0d17b087f453b0a019",
+      "git_blob_sha1": "4727813721376a234aa671aeeb16c24d99198da0"
+    },
+    {
       "path": "tools/check_elena_delivery_v03.cjs",
       "bytes": 3122,
       "sha256": "11e578277e7ea87bdbcd9ee13d7e1998fe1019143753c887597270995aad3c85",
@@ -16662,6 +17892,18 @@
       "git_blob_sha1": "9f8ce2da65a95647789afe1273e14eeae548a6f9"
     },
     {
+      "path": "tools/cleanup_cop_dangling_v01.py",
+      "bytes": 940,
+      "sha256": "1eed078cc85af69c1899bd7b314a701ed168e5265b840c74233a2afded678f60",
+      "git_blob_sha1": "529589d52416a6cdf0e1340bb0cb86287edc3748"
+    },
+    {
+      "path": "tools/collect_cop_placement_v01.py",
+      "bytes": 1550,
+      "sha256": "7898e787bb2e61d34f6145a1df7a6967c7644aba4491ad9fd97c144ef0a50348",
+      "git_blob_sha1": "d996349e70f26af99cce6f9cdd3919fc4d612c66"
+    },
+    {
       "path": "tools/collect_elena_native_v02.py",
       "bytes": 2695,
       "sha256": "ff77be08db3adb5eb085fd7ad688775a61a16c9c98b1d7ce4a1f27dd90c8d0d7",
@@ -16674,6 +17916,108 @@
       "git_blob_sha1": "1a8a2ecceffa2410e8756c3f50a4cf4a0cf7bcfc"
     },
     {
+      "path": "tools/cop_assembly_finish_v01.py",
+      "bytes": 1101,
+      "sha256": "73139ea3f89478cf6a20e733126f02acd1d374042d4f1d99d207e2c82b0a1c0c",
+      "git_blob_sha1": "3a41d3966211bb8e1d6c47065cb4d2200d90daaf"
+    },
+    {
+      "path": "tools/cop_assembly_qualification_v01.py",
+      "bytes": 995,
+      "sha256": "364ee92fc81239f3dceb0cc44d1400cc43d4690fbb8088729a4b41b8291a4c41",
+      "git_blob_sha1": "cae816e7fdbd18fb1edcdffbf61f724c8db61f6a"
+    },
+    {
+      "path": "tools/cop_codec_avss_bond_v01.py",
+      "bytes": 630,
+      "sha256": "630fea3fa90800d49dbb2dafae306d6d3370b2dd845a868147a5c4960e7fcb2f",
+      "git_blob_sha1": "1da1d59bb618b577af16105dbf63843ff6c6179e"
+    },
+    {
+      "path": "tools/cop_codec_thermal_v01.py",
+      "bytes": 1451,
+      "sha256": "6bb8eb010e97a183211d683780fcd604a05cd22675713692959e3f1cd742ba82",
+      "git_blob_sha1": "39c23eada1b88fef933dd8bd65163485cec08cdd"
+    },
+    {
+      "path": "tools/cop_connector_orientation_v01.py",
+      "bytes": 888,
+      "sha256": "e90697eaec43d6dbabb2d2e8c117da6ebc617c5c6bda71aab4444c0a3cb87408",
+      "git_blob_sha1": "966f0d362d6d4820fc326fe3468de20037f78a5b"
+    },
+    {
+      "path": "tools/cop_ground_stitch_v01.py",
+      "bytes": 3057,
+      "sha256": "1b227a2f581ba23bb64ac57b940263aa8ee9a98ff1e7997c37d0ee27ff0e5fcd",
+      "git_blob_sha1": "543cbcebc22fffa86b112aedfb2582a1f1d3a295"
+    },
+    {
+      "path": "tools/cop_hdi_core_transitions_v01.py",
+      "bytes": 1902,
+      "sha256": "f03c77b6b936409aa1d75c14971506c864493d0915d50728cf099ca57e2a43c2",
+      "git_blob_sha1": "b30857aa447ddd4af7649b67f43379781b75cb87"
+    },
+    {
+      "path": "tools/cop_hdi_escapes_v01.py",
+      "bytes": 1599,
+      "sha256": "75ed28aa7fa1ee6235ddd071e60e3bb61f8b87bb241eb3a91a38af47f56ca4c8",
+      "git_blob_sha1": "949777c6c97e5d1520f8d13cee2378941fad6e8a"
+    },
+    {
+      "path": "tools/cop_hdi_finish_v01.py",
+      "bytes": 1649,
+      "sha256": "845dc762333b814db046513ec6404a512f3d0fa05b96e801c90fc25f43566752",
+      "git_blob_sha1": "60ff9955026ebffec89f5342d9d524028dd171cf"
+    },
+    {
+      "path": "tools/cop_planes_v01.py",
+      "bytes": 2491,
+      "sha256": "c9e50e64cffd291bbc997fb22c53957aeed1a29874d37e86199c92674b7df89a",
+      "git_blob_sha1": "d541e0771e9ca4fa0236ff60c57a145c7bf32a38"
+    },
+    {
+      "path": "tools/cop_power_connectivity_v01.py",
+      "bytes": 2528,
+      "sha256": "9d7bae7435478b24969997105f68277aa293d3a3bad1931f2fc7b6ee9ae3251e",
+      "git_blob_sha1": "6a5b4bb1863a285db7ba9da6dca2cc728290f6e1"
+    },
+    {
+      "path": "tools/cop_reference_copper_v01.py",
+      "bytes": 1227,
+      "sha256": "365f4b647fbd1eac5a251eb34082412bec5ffafa15b055cf065401f0ce76c1a0",
+      "git_blob_sha1": "6398b0d906987382866b24de5f0913586e6785f7"
+    },
+    {
+      "path": "tools/cop_router_repair_v01.py",
+      "bytes": 777,
+      "sha256": "7457b91a716cdec68e0de7d26e1d9d2e8fdc853824c1475e2c77b697d507ecda",
+      "git_blob_sha1": "e99b34ea2c59e195d6055f64511f57c710978a9d"
+    },
+    {
+      "path": "tools/cop_shield_route_v01.py",
+      "bytes": 1446,
+      "sha256": "216f1d11fd0f38f0451386a7bc0a1fd4252e086edf00f97876ae50f1372563a5",
+      "git_blob_sha1": "56992bd0870e434dc22e87595935aee5ee98f371"
+    },
+    {
+      "path": "tools/cop_stackup_v01.py",
+      "bytes": 1488,
+      "sha256": "751bc4e3b6b2711a0adda31fe4d25a1c092a09e135351d63030a51157cf771d3",
+      "git_blob_sha1": "a819f68480a0acd296e6a77f2d2c08397b314f24"
+    },
+    {
+      "path": "tools/cop_testland_eco_v01.py",
+      "bytes": 1276,
+      "sha256": "060dbdf8d788dec5fa6911c97ceb54f39c6a53cfad958a10e75c0ef0d6207e09",
+      "git_blob_sha1": "a3da03eececf656d4174a284d5153e2b45a1b089"
+    },
+    {
+      "path": "tools/cop_viewer_v01.html",
+      "bytes": 13649,
+      "sha256": "2fc7905ac2e2ddcdd2e23003831af43458e0b52fb844bee4fe79bc495cf81527",
+      "git_blob_sha1": "59d0de0da5ed3bda781a3d43bc8021ba28286c17"
+    },
+    {
       "path": "tools/doc_graphics.py",
       "bytes": 3648,
       "sha256": "59f7527d34efd7f6083d3700b4dba09e1fc950957762584653e8d57b14efe135",
@@ -16684,6 +18028,12 @@
       "bytes": 24528,
       "sha256": "5612277b52cffcaa24ca88f2f55031cd74a86bb4baddbd533fbb6f3846382951",
       "git_blob_sha1": "ad1284108fcd232aec202d43ad8c960fdffa63cb"
+    },
+    {
+      "path": "tools/document_cop_v01.py",
+      "bytes": 11986,
+      "sha256": "b78187f0766ec69b6ca3a987e52cf9ae2b79e19d0ded90f1c251896212e41f78",
+      "git_blob_sha1": "3864d585ed49cb9435ac8862170995594d1e9877"
     },
     {
       "path": "tools/document_elena_branding_v02.py",
@@ -16720,6 +18070,24 @@
       "bytes": 12919,
       "sha256": "99890c5ab842d76b791ba648a51818b1ab759b1eca6f90ee7f598813f2fa1160",
       "git_blob_sha1": "31640d5387466ebdde9433277c7e35a5520b23e3"
+    },
+    {
+      "path": "tools/export_cop_bom_v01.py",
+      "bytes": 4007,
+      "sha256": "6ff6885022edae5783b78b701f499d3075e3afeda7ddde3cd891c96132e0fc52",
+      "git_blob_sha1": "d7c7bd728d976694bf9733b53a76b9df9af05f24"
+    },
+    {
+      "path": "tools/export_cop_layout_a3_v01.py",
+      "bytes": 4352,
+      "sha256": "7724613b4a5884f9ab578ecc66258ad6f0b2be0eee4eafa069378fdd794f41fd",
+      "git_blob_sha1": "cd1f23c0a6a0873c8ffa1abf482137fd1e0b0a87"
+    },
+    {
+      "path": "tools/export_cop_schematics_a3_v01.py",
+      "bytes": 4110,
+      "sha256": "0f90fb26737b4ed100d358334dac587969570c5ca702b8289d6fc517337e8813",
+      "git_blob_sha1": "d09b1c49fa6829fb4a00c21dbf58eda13cd6b5ac"
     },
     {
       "path": "tools/export_elena_layouts_a3_v02.py",
@@ -16776,16 +18144,46 @@
       "git_blob_sha1": "99a67600b40e9a26ab862f7ad5e4664cfee8677b"
     },
     {
+      "path": "tools/finalize_cop_release_v01.py",
+      "bytes": 3192,
+      "sha256": "e91ce5e16f6209361b91c6f2576a360de217b76471bd632b144b67567512eb65",
+      "git_blob_sha1": "b5566064ab97fa77ce8f3d2e062d56ca13ec0aab"
+    },
+    {
       "path": "tools/finalize_routing_v02.py",
       "bytes": 1362,
       "sha256": "dd961d37957a74396eff06e398f303de3d888e6bff27d70329f97fcccea89b1a",
       "git_blob_sha1": "c9d25d34cf7bfdf906bffe76910232e920edc099"
     },
     {
+      "path": "tools/finish_cop_projects_v01.py",
+      "bytes": 5020,
+      "sha256": "c57f4bee79ab06b6974f3933aca03c306949c4ce7dab1b1b35f2626c56a3cd22",
+      "git_blob_sha1": "cb5bba989f1b10a9ddaa10731dc48d75765a35ba"
+    },
+    {
       "path": "tools/finish_sprechstelle_projects_v01.py",
       "bytes": 2250,
       "sha256": "d41b4310b49766861eea320b55dd0769ef9e92ace9f59a94712b2d3698013ccb",
       "git_blob_sha1": "0e5a4488420673a5f9f2ac9a13968c0861d98cc9"
+    },
+    {
+      "path": "tools/index_cop_files_v01.py",
+      "bytes": 760,
+      "sha256": "3ed5bfcebaee676da6425064de8622eb1d4d21c85ba47bef99d640a21da3cd9d",
+      "git_blob_sha1": "25bccaabba47e236a534a82fb74b8c87ac8bfdab"
+    },
+    {
+      "path": "tools/inventory_cop_fabrication_v01.py",
+      "bytes": 3096,
+      "sha256": "2e82efa916460e01fb851e8a2c700b3842ac500f38218e2e65cc1e219d5b595e",
+      "git_blob_sha1": "054724b0ec06167cdd465ba5c53e9c24d4f8e9e8"
+    },
+    {
+      "path": "tools/legalize_cop_remote_eco_v01.py",
+      "bytes": 2161,
+      "sha256": "3808bdfb43bf97ef0095f46fad50ccac078df64f652905d222152dcae4d625ea",
+      "git_blob_sha1": "86ae9fd508e3f00061218a94defdc91e6907240f"
     },
     {
       "path": "tools/make_review_images.py",
@@ -16804,6 +18202,12 @@
       "bytes": 10542,
       "sha256": "76f9d351405da9b416174058a2c683f6f16d1f646ca602915131d95c7cc3db18",
       "git_blob_sha1": "74a10a9b92517fa904193604113601419100662c"
+    },
+    {
+      "path": "tools/package_cop_documents_v01.py",
+      "bytes": 1660,
+      "sha256": "f9e912a6109243fa781c496e1f75e494bda6c9c6ab0d447a7ff3df696d50ad0d",
+      "git_blob_sha1": "73c4f6835cb94bd22c1e5fdf3af005c288bfe2d0"
     },
     {
       "path": "tools/package_duplex_v09.py",
@@ -16834,6 +18238,18 @@
       "bytes": 7911,
       "sha256": "e342088172a1df35752dd6caa536299dc15904750ffbb8a2d2fe6b90026095af",
       "git_blob_sha1": "634eacff2715c4979652cb2e8c550e924fb7fc15"
+    },
+    {
+      "path": "tools/prepare_cop_layout_pdf_v01.py",
+      "bytes": 1820,
+      "sha256": "f1b4ffd0428cd426348fd511baa2654c9b6e9ff212f111ae7ee2e6b9ba35684c",
+      "git_blob_sha1": "7f989b17f107c8de12c6b4ab80e023bef4e57e17"
+    },
+    {
+      "path": "tools/prepare_cop_publication_v01.py",
+      "bytes": 6269,
+      "sha256": "4c75b89ff6a437a2243323fd0a3e781ddae357388739f7a02941363a0168be8f",
+      "git_blob_sha1": "5bb6889e8c9902d6a013896cb18e274831a898e2"
     },
     {
       "path": "tools/prepare_pcb_projects_v02.py",
@@ -16872,6 +18288,18 @@
       "git_blob_sha1": "571cb696a697d23e8529e0fd1e86bed6ab3b82af"
     },
     {
+      "path": "tools/qualify_cop_footprints_v01.py",
+      "bytes": 7923,
+      "sha256": "a97bf1d97e7357387577f203c5ae067a917d5de428d4879e993a3635b6cdd3ac",
+      "git_blob_sha1": "11923c6e7663364b4aa04e5b17031e2dec86b46c"
+    },
+    {
+      "path": "tools/qualify_cop_hdi_layers_v01.py",
+      "bytes": 1020,
+      "sha256": "3ab5a5695fbe0a154ae2e07e81c6067423744c16d32b81371786499af23917c4",
+      "git_blob_sha1": "178ad46a29aed90c5f88d8211171869d17baa432"
+    },
+    {
       "path": "tools/qualify_erc_v03.py",
       "bytes": 40800,
       "sha256": "10d4ad1f9c9954cda8334af81660b63dc140b63262fd8a9b1dd8ac1dfaea4049",
@@ -16890,10 +18318,22 @@
       "git_blob_sha1": "41e7c8598513c14d053ba1ca33ec281bf0744f05"
     },
     {
+      "path": "tools/release_cop_microvia_conflicts_v01.py",
+      "bytes": 942,
+      "sha256": "4437222790918d005ff16641e4fc28d1f2c342211dcd6c1d95fd083fbaa02c4a",
+      "git_blob_sha1": "7c6bd729c8fe092a7f2a9122bd6affd71da7a5fa"
+    },
+    {
       "path": "tools/render_bopla_views_v01.cjs",
       "bytes": 3963,
       "sha256": "0c376aea6aafba8b97417e13ebede241c6844b11fcbbc66c48f2dfe5bcf4ed6f",
       "git_blob_sha1": "d9de8a6e532b6d93d93fba2b372272328dc05346"
+    },
+    {
+      "path": "tools/render_cop_v01.cjs",
+      "bytes": 2499,
+      "sha256": "49bfa5fd6e4e7659a034956cfc60e187b24d0fd4a879ebd14efa70ba65fdf9f6",
+      "git_blob_sha1": "7dc43e4c8baee3ae46c1985685968934931e8735"
     },
     {
       "path": "tools/render_duplex_ui.py",
@@ -16936,6 +18376,12 @@
       "bytes": 142,
       "sha256": "62294a6874e912fd0b94c952800b87377e4fd3348ae7814ccf92db549da679be",
       "git_blob_sha1": "6abf4657a6942e87936129fb385712cbd6926108"
+    },
+    {
+      "path": "tools/route_cop_residual_v01.py",
+      "bytes": 18953,
+      "sha256": "b736fcfb7a8a33173713f2a26e911b8cac883c6f05ccda043f7cec46b6b3dc6a",
+      "git_blob_sha1": "9fdcbd9971f060b0795c9b5917388b4a0e9bc8f7"
     },
     {
       "path": "tools/routing_elena_v03/README.md",
@@ -17032,6 +18478,18 @@
       "bytes": 1557,
       "sha256": "70cf33347f7c5a7a9440f746279931828c52291d20d1ccaa10868fafbd3369e1",
       "git_blob_sha1": "f61f9911df89cc96a6f829bb776c2242a82b2a43"
+    },
+    {
+      "path": "tools/validate_cop_pdf_v01.py",
+      "bytes": 1570,
+      "sha256": "54c65b4ecf27c88c8246ee458bd64477bf5e99e81c69e18ff2c4b711a0a79d11",
+      "git_blob_sha1": "dc6f3dc18d37835eb2fe00f172148705ba70fcb6"
+    },
+    {
+      "path": "tools/verify_cop_netlist_v01.py",
+      "bytes": 1512,
+      "sha256": "b372bc344e7a898d73319b75953040ac9cec3ea0ac99f4928ce96f925bb9c0cb",
+      "git_blob_sha1": "b1bffbc6d7d016a12a334c62f8e0db90140742e6"
     },
     {
       "path": "tools/write_design_rules_v02.py",

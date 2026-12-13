@@ -1,0 +1,13 @@
+{
+  "pcb_sha256": "ea2f009357b92d6215ae3f67d034a6cc8d90c55acde81e42e215002f10182f75",
+  "footprints": 227,
+  "tracks": 1654,
+  "via_process_counts": {
+    "Through PCB via, resin-filled/capped": 260,
+    "Laser microvia, copper-filled/capped": 4,
+    "Buried core via, resin-filled/capped": 2,
+    "Footprint VIP / thermal via, resin-filled/capped": 117
+  },
+  "special_holes": 383,
+  "unique_board_uuids": true
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "uuid": "b3da7d36-6037-40e1-9bb2-9608ee9f4fd2",
+    "net": "/I2S_BCLK",
+    "x": 33.65,
+    "y": 62.825,
+    "layers": [
+      "In4.Cu",
+      "B.Cu"
+    ],
+    "land_mm": 0.25,
+    "drill_mm": 0.1,
+    "component_pads": [
+      {
+        "ref": "U10",
+        "pin": "4",
+        "side": "B.Cu"
+      }
+    ],
+    "process": "IPC4761typeVII filled/capped"
+  },
+  {
+    "uuid": "dd52913e-a8f3-4b58-a2e0-93cf32964488",
+    "net": "/I2S_BCLK",
+    "x": 31.5625,
+    "y": 109.75,
+    "layers": [
+      "In4.Cu",
+      "B.Cu"
+    ],
+    "land_mm": 0.25,
+    "drill_mm": 0.1,
+    "component_pads": [
+      {
+        "ref": "U700",
+        "pin": "7",
+        "side": "B.Cu"
+      }
+    ],
+    "process": "IPC4761typeVII filled/capped"
+  },
+  {
+    "uuid": "375fcacc-019e-4970-91d3-8eeaedf7b287",
+    "net": "/I2S_RX",
+    "x": 31.5625,
+    "y": 111.25,
+    "layers": [
+      "In4.Cu",
+      "B.Cu"
+    ],
+    "land_mm": 0.25,
+    "drill_mm": 0.1,
+    "component_pads": [
+      {
+        "ref": "U700",
+        "pin": "4",
+        "side": "B.Cu"
+      }
+    ],
+    "process": "IPC4761typeVII filled/capped"
+  },
+  {
+    "uuid": "606485a0-2643-42f8-a1fc-6e51bdd6abb7",
+    "net": "/I2S_RX",
+    "x": 33.65,
+    "y": 53.935,
+    "layers": [
+      "In4.Cu",
+      "B.Cu"
+    ],
+    "land_mm": 0.25,
+    "drill_mm": 0.1,
+    "component_pads": [
+      {
+        "ref": "U10",
+        "pin": "11",
+        "side": "B.Cu"
+      }
+    ],
+    "process": "IPC4761typeVII filled/capped"
+  }
+]

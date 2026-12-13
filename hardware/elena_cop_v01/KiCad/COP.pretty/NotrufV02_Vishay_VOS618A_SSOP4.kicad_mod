@@ -1,0 +1,113 @@
+(footprint "NotrufV02_Vishay_VOS618A_SSOP4"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Vishay83465 p7: land outside7.5, inside5.0, pitch1.2; pin1A2K3E4C; body max5.3x2.6.")
+	(property "Reference" "REF**"
+		(at 0 -2.3 0)
+		(layer "F.SilkS")
+		(uuid "cfdae130-7af9-49ba-a65e-05063c7f2ee1")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "VOS618A-3T"
+		(at 0 2.3 0)
+		(layer "F.Fab")
+		(uuid "9f64c3c3-3b43-4263-8251-8189eee7fc6b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "02fa3d3f-c558-4534-b2bb-4d92bc1dbd84")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2df9e510-f3bf-4dde-8684-8805db6113e5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -3.5 -1.3)
+		(end -2.5 -1.3)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d11d8c20-322e-4e67-88db-a0e7871f2ea5")
+	)
+	(fp_rect
+		(start -4 -1.8)
+		(end 4 1.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "145486a6-77a2-4d0b-ba17-52cc44687155")
+	)
+	(fp_rect
+		(start -2.65 -1.3)
+		(end 2.65 1.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "697572a5-066f-4dc3-824b-54a143fcc424")
+	)
+	(pad "1" smd rect
+		(at -3.125 -0.6)
+		(size 1.25 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "98b9b8f0-e6b6-4337-b140-c0cf57fa31b9")
+	)
+	(pad "2" smd roundrect
+		(at -3.125 0.6)
+		(size 1.25 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "9d42b420-1bd2-470b-98b0-fd20e7934dbf")
+	)
+	(pad "3" smd roundrect
+		(at 3.125 0.6)
+		(size 1.25 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "c6bf0ecf-0687-4ba0-809e-ad1bd1386a0d")
+	)
+	(pad "4" smd roundrect
+		(at 3.125 -0.6)
+		(size 1.25 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "2c0d47e1-964f-4238-b474-2b98384cbadc")
+	)
+	(embedded_fonts no)
+)

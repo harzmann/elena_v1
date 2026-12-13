@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "332c8cf4-8e00-4e87-8e82-067afabbf087",
+    "net": "/I2S_RX",
+    "x": 34.216,
+    "y": 54.501,
+    "layers": [
+      "In1.Cu",
+      "In4.Cu"
+    ],
+    "land_mm": 0.5,
+    "drill_mm": 0.2,
+    "component_pads": [],
+    "process": "IPC4761typeVII filled/capped"
+  },
+  {
+    "uuid": "9781bdcb-23f1-4f09-b1d1-e9027c88d600",
+    "net": "/I2S_RX",
+    "x": 31.244302,
+    "y": 111.568198,
+    "layers": [
+      "In1.Cu",
+      "In4.Cu"
+    ],
+    "land_mm": 0.5,
+    "drill_mm": 0.2,
+    "component_pads": [],
+    "process": "IPC4761typeVII filled/capped"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "variant": "E",
+    "aggregate_pages_identical_to_reviewed_sources": 92,
+    "explosion_page_identical": true
+  },
+  {
+    "variant": "XE",
+    "aggregate_pages_identical_to_reviewed_sources": 92,
+    "explosion_page_identical": true
+  }
+]

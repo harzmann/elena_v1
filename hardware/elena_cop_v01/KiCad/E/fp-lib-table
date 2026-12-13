@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "COP") (type "KiCad") (uri "${KIPRJMOD}/../COP.pretty") (options "") (descr "ELENA COP physical landpatterns")))

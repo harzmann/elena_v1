@@ -1,0 +1,238 @@
+{
+  "units": "mm",
+  "origin": "links oben, Blick von Kabine auf COP, z nach hinten",
+  "outer_mm": [
+    65,
+    130,
+    24
+  ],
+  "mounts": [
+    [
+      4,
+      4,
+      2.25
+    ],
+    [
+      61,
+      4,
+      2.25
+    ],
+    [
+      4,
+      126,
+      2.25
+    ],
+    [
+      61,
+      126,
+      2.25
+    ]
+  ],
+  "carrier": {
+    "thickness": 1.6,
+    "material": "FR4 / elektrisch isolierend",
+    "E_holes": [
+      [
+        4,
+        4,
+        2.25
+      ],
+      [
+        61,
+        4,
+        2.25
+      ],
+      [
+        4,
+        126,
+        2.25
+      ],
+      [
+        61,
+        126,
+        2.25
+      ],
+      [
+        32.5,
+        27.5,
+        23
+      ],
+      [
+        32.5,
+        123,
+        1.5
+      ],
+      [
+        22.5,
+        113,
+        2.6
+      ],
+      [
+        42.5,
+        113,
+        2.6
+      ],
+      [
+        4.5,
+        27.5,
+        0.9
+      ],
+      [
+        60.5,
+        27.5,
+        0.9
+      ],
+      [
+        32.5,
+        55.5,
+        0.9
+      ]
+    ],
+    "XE_holes": [
+      [
+        4,
+        4,
+        2.25
+      ],
+      [
+        61,
+        4,
+        2.25
+      ],
+      [
+        4,
+        126,
+        2.25
+      ],
+      [
+        61,
+        126,
+        2.25
+      ]
+    ]
+  },
+  "pcb": {
+    "width": 65,
+    "height": 130,
+    "thickness": 1.2,
+    "front_z": 13.6
+  },
+  "rear_lid": {
+    "thickness": 0.6,
+    "outer_z": 24,
+    "material": "PC / Prototyp druckbares PA12; Werkstoffprüfung erforderlich",
+    "attachment": "4 Clipaufnahmen auf runden M4-Distanzmuttern OD7x6; Passung am Muster abstimmen",
+    "clip_outer_radius": 3.9,
+    "clip_inner_radius": 3.4,
+    "clip_bottom_z": 20.2,
+    "inside_z": 23.4,
+    "logo_box": [
+      5,
+      2,
+      9.385049,
+      12
+    ]
+  },
+  "spacer": {
+    "bore": 4.5,
+    "od": 6.8,
+    "length": 12
+  },
+  "fastening": "Vorhandene vierM4-Stehbolzen; nutzbare Länge, Einschraubtiefe und Kollisionsfreiheit am Original prüfen. ELENA-Buchsen benötigen passende neue Gegenstecker.",
+  "external_mic_holder": {
+    "size": [
+      25,
+      25,
+      1.6
+    ],
+    "hole_dia": 3,
+    "adhesive": "umlaufendes geschlossenzelliges Dichtband; Öffnung des COP mindestensØ3"
+  },
+  "external_speaker_holder": {
+    "size": [
+      60,
+      60,
+      1.6
+    ],
+    "opening_dia": 46,
+    "holes": [
+      [
+        4,
+        4,
+        1.6
+      ],
+      [
+        56,
+        4,
+        1.6
+      ],
+      [
+        4,
+        56,
+        1.6
+      ],
+      [
+        56,
+        56,
+        1.6
+      ],
+      [
+        2,
+        30,
+        0.9
+      ],
+      [
+        58,
+        30,
+        0.9
+      ],
+      [
+        30,
+        58,
+        0.9
+      ]
+    ],
+    "status": "eigener Halter; kein nachgewiesener Ersatz der unbekannten OEM-Halterbohrungen"
+  },
+  "physical_verification": false,
+  "speaker_clamp": {
+    "outer_dia": 54,
+    "lower_inner_dia": 50.4,
+    "lip_inner_dia": 48.5,
+    "z": [
+      1.6,
+      3.3,
+      4.5
+    ],
+    "ears": [
+      [
+        -28,
+        0
+      ],
+      [
+        28,
+        0
+      ],
+      [
+        0,
+        28
+      ]
+    ],
+    "screws": "3x M1.6x6 countersunk / nuts; carrier only, no additional COP drilling",
+    "status": "prototype sample retention and diaphragm clearance check required"
+  },
+  "mic_retainer": {
+    "gasket": [
+      9.5,
+      3,
+      0.5
+    ],
+    "ring": [
+      12,
+      9.9,
+      4
+    ],
+    "sound_hole_dia": 3,
+    "method": "electronically compatible elastic adhesive; verify retention after cure"
+  }
+}

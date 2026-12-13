@@ -1,0 +1,2320 @@
+{
+  "pins": [
+    {
+      "ref": "J1",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "TP1",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C4",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C1",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C2",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C3",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "U10",
+      "source": "ESP",
+      "roles": {
+        "1": "power_in",
+        "2": "power_in",
+        "3": "input",
+        "4": "bidirectional",
+        "5": "bidirectional",
+        "6": "bidirectional",
+        "7": "bidirectional",
+        "8": "bidirectional",
+        "9": "bidirectional",
+        "10": "bidirectional",
+        "11": "bidirectional",
+        "12": "bidirectional",
+        "13": "bidirectional",
+        "14": "bidirectional",
+        "15": "bidirectional",
+        "16": "input",
+        "17": "bidirectional",
+        "18": "bidirectional",
+        "19": "bidirectional",
+        "20": "bidirectional",
+        "21": "bidirectional",
+        "22": "bidirectional",
+        "23": "bidirectional",
+        "24": "bidirectional",
+        "25": "bidirectional",
+        "26": "bidirectional",
+        "27": "bidirectional",
+        "28": "bidirectional",
+        "29": "bidirectional",
+        "30": "bidirectional",
+        "31": "bidirectional",
+        "32": "bidirectional",
+        "33": "bidirectional",
+        "34": "bidirectional",
+        "35": "bidirectional",
+        "36": "bidirectional",
+        "37": "bidirectional",
+        "38": "bidirectional",
+        "39": "bidirectional",
+        "40": "power_in",
+        "41": "power_in"
+      },
+      "note": "{\"28 29 30\": \"GPIO35/36/37 reserved for Octal PSRAM in N16R8; explicit NC retained.\"}"
+    },
+    {
+      "ref": "J100",
+      "source": "passive",
+      "roles": {
+        "A1": "passive",
+        "A4": "passive",
+        "A5": "passive",
+        "A6": "passive",
+        "A7": "passive",
+        "A8": "passive",
+        "A9": "passive",
+        "A12": "passive",
+        "B1": "passive",
+        "B4": "passive",
+        "B5": "passive",
+        "B6": "passive",
+        "B7": "passive",
+        "B8": "passive",
+        "B9": "passive",
+        "B12": "passive",
+        "S1": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R100",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R101",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R102",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R103",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "U100",
+      "source": "USBLC6",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive"
+      },
+      "note": "{\"all\": \"Passive diode steering array, including VBUS and GND terminals.\"}"
+    },
+    {
+      "ref": "C100",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R104",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R105",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R110",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C110",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "SW110",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R111",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "SW111",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R120",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R121",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "J10",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R122",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R123",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C111",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C112",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C113",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "U20",
+      "source": "ADIN1110",
+      "roles": {
+        "1": "input",
+        "2": "bidirectional",
+        "3": "output",
+        "4": "output",
+        "5": "input",
+        "6": "output",
+        "7": "output",
+        "8": "input",
+        "9": "output",
+        "10": "no_connect",
+        "11": "no_connect",
+        "12": "output",
+        "13": "input",
+        "14": "input",
+        "15": "output",
+        "16": "power_in",
+        "17": "power_in",
+        "18": "no_connect",
+        "19": "passive",
+        "20": "passive",
+        "21": "no_connect",
+        "22": "power_in",
+        "23": "power_out",
+        "24": "power_in",
+        "25": "open_collector",
+        "26": "input",
+        "27": "no_connect",
+        "28": "no_connect",
+        "29": "input",
+        "30": "bidirectional",
+        "31": "input",
+        "32": "no_connect",
+        "33": "input",
+        "34": "no_connect",
+        "35": "power_in",
+        "36": "no_connect",
+        "37": "input",
+        "38": "input",
+        "39": "no_connect",
+        "40": "input",
+        "41": "power_in"
+      },
+      "note": "{\"19 20\": \"Analog reference bypass terminals, passive; not external supply outputs.\", \"26\": \"TEST1 requires 1.5 kohm pull-up to VDDIO (R205 added in V03).\"}"
+    },
+    {
+      "ref": "Y20",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C200",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C201",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R200",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R201",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R202",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R203",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R204",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "FB20",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C210",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C211",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C212",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "FB21",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C213",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C214",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C215",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C220",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C221",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C222",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C223",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R205",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C224",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "L400",
+      "source": "discrete",
+      "roles": {
+        "A1": "passive",
+        "A2": "passive",
+        "B1": "passive",
+        "B2": "passive"
+      },
+      "note": "Discrete transistor / coupled winding: passive electrical terminals, no fictional logic driver."
+    },
+    {
+      "ref": "R400",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R401",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "L401",
+      "source": "discrete",
+      "roles": {
+        "1": "passive",
+        "3": "passive",
+        "2": "passive",
+        "4": "passive"
+      },
+      "note": "Discrete transistor / coupled winding: passive electrical terminals, no fictional logic driver."
+    },
+    {
+      "ref": "C400",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C401",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R402",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R403",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "T400",
+      "source": "discrete",
+      "roles": {
+        "P1": "passive",
+        "P2": "passive",
+        "S1": "passive",
+        "S2": "passive"
+      },
+      "note": "Discrete transistor / coupled winding: passive electrical terminals, no fictional logic driver."
+    },
+    {
+      "ref": "R410",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R411",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R412",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R413",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R414",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R415",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "U40",
+      "source": "LTC9111",
+      "roles": {
+        "1": "input",
+        "2": "input",
+        "3": "power_in",
+        "4": "power_out",
+        "5": "input",
+        "6": "output",
+        "7": "output",
+        "8": "output",
+        "9": "output",
+        "10": "input",
+        "11": "input",
+        "12": "output",
+        "13": "power_in"
+      },
+      "note": "{}"
+    },
+    {
+      "ref": "D41",
+      "source": "passive",
+      "roles": {
+        "2": "passive",
+        "1": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "Q41",
+      "source": "discrete",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "mb": "passive"
+      },
+      "note": "Discrete transistor / coupled winding: passive electrical terminals, no fictional logic driver."
+    },
+    {
+      "ref": "Q43",
+      "source": "discrete",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive"
+      },
+      "note": "Discrete transistor / coupled winding: passive electrical terminals, no fictional logic driver."
+    },
+    {
+      "ref": "R501",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D42",
+      "source": "passive",
+      "roles": {
+        "2": "passive",
+        "1": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "Q42",
+      "source": "discrete",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "mb": "passive"
+      },
+      "note": "Discrete transistor / coupled winding: passive electrical terminals, no fictional logic driver."
+    },
+    {
+      "ref": "Q44",
+      "source": "discrete",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive"
+      },
+      "note": "Discrete transistor / coupled winding: passive electrical terminals, no fictional logic driver."
+    },
+    {
+      "ref": "R502",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "Q45",
+      "source": "discrete",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "mb": "passive"
+      },
+      "note": "Discrete transistor / coupled winding: passive electrical terminals, no fictional logic driver."
+    },
+    {
+      "ref": "C500",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D43",
+      "source": "passive",
+      "roles": {
+        "2": "passive",
+        "1": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C501",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R503",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C502",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C503",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R504",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C504",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R505",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C505",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R506",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R507",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "Q46",
+      "source": "https://www.diodes.com/datasheet/download/DMN2056U.pdf",
+      "roles": {
+        "1": "input",
+        "2": "passive",
+        "3": "passive"
+      },
+      "note": "Explicit datasheet pin table"
+    },
+    {
+      "ref": "R508",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R509",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "Q47",
+      "source": "discrete",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive"
+      },
+      "note": "Discrete transistor / coupled winding: passive electrical terminals, no fictional logic driver."
+    },
+    {
+      "ref": "U41",
+      "source": "THN30WI",
+      "roles": {
+        "1": "power_in",
+        "2": "power_in",
+        "3": "power_out",
+        "4": "input",
+        "5": "power_out",
+        "6": "input"
+      },
+      "note": "{}"
+    },
+    {
+      "ref": "U600",
+      "source": "TPS54302",
+      "roles": {
+        "1": "power_in",
+        "2": "power_out",
+        "3": "power_in",
+        "4": "input",
+        "5": "input",
+        "6": "passive"
+      },
+      "note": "{\"6\": \"Analog bootstrap supply terminal; external BOOT-SW capacitor, not an external supply output.\"}"
+    },
+    {
+      "ref": "L600",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C600",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R600",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R601",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "U620",
+      "source": "TPS54302",
+      "roles": {
+        "1": "power_in",
+        "2": "power_out",
+        "3": "power_in",
+        "4": "input",
+        "5": "input",
+        "6": "passive"
+      },
+      "note": "{\"6\": \"Analog bootstrap supply terminal; external BOOT-SW capacitor, not an external supply output.\"}"
+    },
+    {
+      "ref": "L620",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C620",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R620",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R621",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "U640",
+      "source": "TPS3828",
+      "roles": {
+        "1": "open_collector",
+        "2": "power_in",
+        "3": "input",
+        "4": "input",
+        "5": "power_in"
+      },
+      "note": "{}"
+    },
+    {
+      "ref": "R640",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "JP640",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C601",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C622",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C623",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C640",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C602",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C603",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C621",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "U700",
+      "source": "https://www.ti.com/lit/ds/symlink/tlv320aic3100.pdf",
+      "roles": {
+        "1": "power_in",
+        "2": "power_in",
+        "3": "power_in",
+        "4": "output",
+        "5": "input",
+        "6": "input",
+        "7": "input",
+        "8": "input",
+        "9": "bidirectional",
+        "10": "input",
+        "11": "input",
+        "12": "output",
+        "13": "input",
+        "14": "input",
+        "15": "input",
+        "16": "power_in",
+        "17": "power_in",
+        "18": "power_in",
+        "19": "passive",
+        "20": "power_in",
+        "21": "power_in",
+        "22": "output",
+        "23": "output",
+        "24": "power_in",
+        "25": "power_in",
+        "26": "passive",
+        "27": "output",
+        "28": "power_in",
+        "29": "power_in",
+        "30": "output",
+        "31": "input",
+        "32": "bidirectional",
+        "33": "power_in"
+      },
+      "note": "Explicit datasheet pin table"
+    },
+    {
+      "ref": "U701",
+      "source": "https://www.ti.com/lit/ds/symlink/tlv700.pdf",
+      "roles": {
+        "1": "power_in",
+        "2": "power_in",
+        "3": "input",
+        "4": "no_connect",
+        "5": "power_out"
+      },
+      "note": "Explicit datasheet pin table"
+    },
+    {
+      "ref": "R700",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R701",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C708",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C709",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "J700",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "FB700",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R703",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "FB701",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R704",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C710",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C711",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "J30",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C700",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C703",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C701",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C702",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C707",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C712",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C713",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C704",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C705",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C706",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "J750",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R750",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R751",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C750",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D750",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "J760",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R760",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R761",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C760",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D760",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "J770",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R770",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R771",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C770",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D770",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "J800",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D800",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D801",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D802",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D803",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R800",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R801",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "U800",
+      "source": "https://www.vishay.com/docs/83465/vos618a.pdf",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "open_collector"
+      },
+      "note": "Explicit datasheet pin table"
+    },
+    {
+      "ref": "R802",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C800",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "J820",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D820",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D821",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D822",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D823",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R820",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R821",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "U820",
+      "source": "https://www.vishay.com/docs/83465/vos618a.pdf",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "open_collector"
+      },
+      "note": "Explicit datasheet pin table"
+    },
+    {
+      "ref": "R822",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C820",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "U850",
+      "source": "TPS1H200",
+      "roles": {
+        "1": "input",
+        "2": "input",
+        "3": "open_collector",
+        "4": "output",
+        "5": "bidirectional",
+        "6": "power_in",
+        "7": "power_out",
+        "8": "power_in",
+        "9": "power_in"
+      },
+      "note": "{\"4 5\": \"CL analog current source output; DELAY bidirectional timing/configuration node.\"}"
+    },
+    {
+      "ref": "R850",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R855",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "J850",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive",
+        "7": "passive",
+        "8": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "U860",
+      "source": "TPS1H200",
+      "roles": {
+        "1": "input",
+        "2": "input",
+        "3": "open_collector",
+        "4": "output",
+        "5": "bidirectional",
+        "6": "power_in",
+        "7": "power_out",
+        "8": "power_in",
+        "9": "power_in"
+      },
+      "note": "{\"4 5\": \"CL analog current source output; DELAY bidirectional timing/configuration node.\"}"
+    },
+    {
+      "ref": "R860",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R865",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "U870",
+      "source": "TPS1H200",
+      "roles": {
+        "1": "input",
+        "2": "input",
+        "3": "open_collector",
+        "4": "output",
+        "5": "bidirectional",
+        "6": "power_in",
+        "7": "power_out",
+        "8": "power_in",
+        "9": "power_in"
+      },
+      "note": "{\"4 5\": \"CL analog current source output; DELAY bidirectional timing/configuration node.\"}"
+    },
+    {
+      "ref": "R870",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R875",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "U880",
+      "source": "TPS1H200",
+      "roles": {
+        "1": "input",
+        "2": "input",
+        "3": "open_collector",
+        "4": "output",
+        "5": "bidirectional",
+        "6": "power_in",
+        "7": "power_out",
+        "8": "power_in",
+        "9": "power_in"
+      },
+      "note": "{\"4 5\": \"CL analog current source output; DELAY bidirectional timing/configuration node.\"}"
+    },
+    {
+      "ref": "R880",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R885",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R852",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R853",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R854",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C854",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C851",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C861",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C871",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C881",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "Q900",
+      "source": "https://www.diodes.com/datasheet/download/DMN2056U.pdf",
+      "roles": {
+        "1": "input",
+        "2": "passive",
+        "3": "passive"
+      },
+      "note": "Explicit datasheet pin table"
+    },
+    {
+      "ref": "R900",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R901",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "J900",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "Q910",
+      "source": "https://www.diodes.com/datasheet/download/DMN2056U.pdf",
+      "roles": {
+        "1": "input",
+        "2": "passive",
+        "3": "passive"
+      },
+      "note": "Explicit datasheet pin table"
+    },
+    {
+      "ref": "R910",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R911",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "J910",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "U930",
+      "source": "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf",
+      "roles": {
+        "1": "input",
+        "2": "input",
+        "3": "power_in",
+        "4": "output",
+        "5": "power_in"
+      },
+      "note": "Explicit datasheet pin table"
+    },
+    {
+      "ref": "R931",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "K1",
+      "source": "Omron G6K",
+      "roles": {
+        "1": "passive",
+        "8": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive",
+        "7": "passive"
+      },
+      "note": "Coil and isolated mechanical contacts"
+    },
+    {
+      "ref": "Q940",
+      "source": "https://www.diodes.com/datasheet/download/DMN2056U.pdf",
+      "roles": {
+        "1": "input",
+        "2": "passive",
+        "3": "passive"
+      },
+      "note": "Explicit datasheet pin table"
+    },
+    {
+      "ref": "R940",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D940",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "J940",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "K2",
+      "source": "Omron G6K",
+      "roles": {
+        "1": "passive",
+        "8": "passive",
+        "2": "passive",
+        "3": "passive",
+        "4": "passive",
+        "5": "passive",
+        "6": "passive",
+        "7": "passive"
+      },
+      "note": "Coil and isolated mechanical contacts"
+    },
+    {
+      "ref": "Q950",
+      "source": "https://www.diodes.com/datasheet/download/DMN2056U.pdf",
+      "roles": {
+        "1": "input",
+        "2": "passive",
+        "3": "passive"
+      },
+      "note": "Explicit datasheet pin table"
+    },
+    {
+      "ref": "R950",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D950",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "J950",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive",
+        "3": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C930",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "C970",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R970",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R971",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "J970",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "LS1",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "MIC1",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D980",
+      "source": "passive",
+      "roles": {
+        "2": "passive",
+        "1": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "D981",
+      "source": "passive",
+      "roles": {
+        "2": "passive",
+        "1": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R990",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R991",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "R992",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    },
+    {
+      "ref": "DZ508",
+      "source": "passive",
+      "roles": {
+        "1": "passive",
+        "2": "passive"
+      },
+      "note": "Passive component, switch, connector or magnetic winding."
+    }
+  ],
+  "physical_power_feeds": {
+    "CHASSIS": [
+      "J1",
+      "3"
+    ],
+    "PD_IN": [
+      "D41",
+      "1"
+    ],
+    "PD_GND": [
+      "Q41",
+      "1"
+    ],
+    "PD_OUT": [
+      "Q45",
+      "1"
+    ],
+    "PHY_AH": [
+      "FB20",
+      "2"
+    ],
+    "PHY_AL": [
+      "FB21",
+      "2"
+    ],
+    "+5V": [
+      "L600",
+      "2"
+    ],
+    "+3V3": [
+      "L620",
+      "2"
+    ]
+  }
+}

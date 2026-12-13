@@ -1,0 +1,20 @@
+"""Export assembly/cable BOM and COP hardware interface directly from source."""
+from pathlib import Path
+import json,csv
+R=Path(__file__).resolve().parents[1];H=R/'hardware/elena_cop_v01';E=H/'engineering';O=R/'output/elena_cop_v01';m=json.loads((E/'Schaltungsmodell.json').read_text(encoding='utf-8'));qpath=E/'Qualifiziertes_Modell.json';q=json.loads(qpath.read_text(encoding='utf-8')) if qpath.exists() else m;pd={p['ref']:p for s in q['sheets'] for p in s['parts']}
+for v in ['E','XE']:
+ with (O/('ELENA_COP_'+v+'_Stueckliste.csv')).open('w',encoding='utf-8-sig',newline='') as f:
+  w=csv.writer(f,delimiter=';');w.writerow(['Ref','Anzahl','Bauteil/Spezifikation','Footprint','Montage','Hinweis'])
+  for sh in m['sheets']:
+   for p in sh['parts']:w.writerow([p['ref'],1,p['value'],pd.get(p['ref'],{}).get('footprint','extern'),('Front integriert' if v=='E' else 'Extern / Kabelsatz1m') if p.get('off_board') else 'Hauptplatine',p.get('source','')])
+  for ref,n,val,note in [('M1',1,'Fronttraeger FR4 65x130x1.6','CAD-Variante beachten'),('M2-5',4,'Isolierhuelse OD6.8 ID4.5 x12mm','M4-Bolzen pruefen'),('M6',1,'Rueckdeckel PC65x130x0.6','Logo COP-'+v),('NUT4',4,'Runde M4-Distanzmutter OD7 x6mm','Bolzengewinde / Clipkraft am Muster'),('CLIP4',4,'Deckelclip OD7.8 ID6.8 x3.2mm','Prototyp, Passung abstimmen'),('M9',1,'Schaum OD50.0 ID46, komprimiert0.5mm','geschlossenporig, akustisch dicht'),('M8',1,'COP_Speaker_Haltering','3xM1.6x6 Senkschrauben + Muttern; eigene Traegerbohrungen'),('M10a',1,'COP_Mikrofon_Haltering','Elastischer elektroniktauglicher Klebstoff; Retention pruefen'),('M10b',1,'Schaum OD9.5 ID3 x0.5mm','Schalloeffnung frei halten'),('KABEL_MIC',1,'Geschirmtes Mikrofonpaar','kurz intern' if v=='E' else '1m'),('KABEL_LS',1,'2x0.25mm2 verdrillt','kurz intern' if v=='E' else '1m'),('KABEL_LED',2,'2x0.14mm2','kurz intern' if v=='E' else 'je1m'),('GH2',5,'JST GHR-02V-S + passende Kontakte','fuer J30,J700,J900,J910,J970; Kabelquerschnitte mit Kontakten abstimmen'),('MC2',5,'MC1.5/2-ST-3.81 passender Phoenix-Gegenstecker','3Kontakt- und2Spannungseingaenge'),('MC3',3,'MC1.5/3-ST-3.81 passender Phoenix-Gegenstecker','SPE sowie2Relais'),('MC8',1,'MC1.5/8-ST-3.81 passender Phoenix-Gegenstecker','J850 Leistung'),('JP640_SHUNT',1,'2.54mm-Kurzschlussbruecke','RUN: gesteckt')]:w.writerow([ref,n,val,'Mechanik/Kabel','Montage',note])
+  if v=='XE':
+   for name in ['COP_XE_Mikrofonhalter','COP_XE_Speakerhalter']:w.writerow(['M7' if 'Mikrofon' in name else 'M11',1,name,'CAD/Halter','Extern','Eigener Halter, OEM-Musterabgleich offen'])
+  w.writerow(['HINWEIS','','Generische R/C/L-Spezifikationen vor Einkauf in konkrete freigegebene Bestelltypen umsetzen.','','','C501:47uF/100V, D10/H<=10.5mm, ESR/Ripple passend zum DC/DC. Alle Teile Temperatur/Derating prüfen.'])
+u=next(p for s in m['sheets'] for p in s['parts'] if p['ref']=='U10');gpio=[]
+for p in u['pins']:
+ if p['name'].startswith(('GPIO','IO')) or p['net']=='ESP_EN':gpio.append(p)
+assert len(gpio)>=30
+assert all(p['net'] is None for p in u['pins'] if p['num'] in ['28','29','30'])
+(E/'GPIO_Profil.json').write_text(json.dumps({'module':u['value'],'hardware':'COP-V01','pins':gpio,'watchdog':'TPS3828: WDI nur aus ueberwachtem gesunden Hauptablauf bedienen; JP640 RUN geschlossen, SERVICE offen','analog':{'ADC12V_divider':[100000,22000],'factor':122000/22000,'gpio':14,'adc':'ADC2_CH3; RF/WLAN deaktiviert'},'codec':{'type':'TLV320AIC3100','i2c_7bit':0x18,'sample_rate_hz':16000,'speaker_max_w':1,'initial_speaker_gain_db':-3,'reset_default':'LOW via R700; zuerst sichere Codec-Register und Gain konfigurieren, danach Ausgang freigeben','micbias':'AVDD3V3; Kapselbias und Pegel messen'},'transport':'10BASE-T1L ADIN1110 ueber SPI; bestehende Labor-WLAN-Firmware ist kein passender unveraenderter COP-Treiber','status':'Integrationsprofil, nicht kompilierte/abgenommene COP-Geraetefirmware'},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+print('Two variant BOMs and explicit GPIO/audio integration profile exported')

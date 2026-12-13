@@ -1,0 +1,18 @@
+[
+  {
+    "x": 35,
+    "y": 110,
+    "net": "GND",
+    "land_mm": 0.5,
+    "drill_mm": 0.2,
+    "process": "IPC4761typeVII filled/capped thermal via under U700 EP33"
+  },
+  {
+    "x": 34.5,
+    "y": 111.0,
+    "net": "GND",
+    "land_mm": 0.5,
+    "drill_mm": 0.2,
+    "process": "IPC4761typeVII filled/capped thermal via under U700 EP33"
+  }
+]

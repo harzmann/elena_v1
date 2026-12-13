@@ -1,0 +1,384 @@
+﻿Ref;Pin/UUID;Prozess IPC4761VII;Netz;X_mm;Y_mm;Bohrung_mm;Land_mm;Lagen
+PCB;3f3ee1bb-b438-4ed2-a16c-8eb00b8b2817;Through PCB via, resin-filled/capped;+1V8;28.5116;110.9234;0.3;0.6;F.Cu--B.Cu
+PCB;0dd80b74-2266-465b-b218-333cc85555cc;Through PCB via, resin-filled/capped;+3V3;37.2233;104.4987;0.3;0.6;F.Cu--B.Cu
+PCB;15f610fe-2e6f-415f-bf4e-3c12f002f29d;Through PCB via, resin-filled/capped;+3V3;46.5905;35.9495;0.3;0.6;F.Cu--B.Cu
+PCB;2b43382e-fd8e-490a-b5f7-35bd07620759;Through PCB via, resin-filled/capped;+3V3;12.2915;105.3156;0.3;0.6;F.Cu--B.Cu
+PCB;2e1d8a31-e385-4179-a66f-6933d32bbe86;Through PCB via, resin-filled/capped;+3V3;45.3194;92.5766;0.3;0.6;F.Cu--B.Cu
+PCB;2e38805f-4f47-4faf-b356-3791c258140b;Through PCB via, resin-filled/capped;+3V3;35.3875;46.0529;0.3;0.6;F.Cu--B.Cu
+PCB;32095649-c540-471c-8f9d-76843b869f8f;Through PCB via, resin-filled/capped;+3V3;24.554;96.9998;0.3;0.6;F.Cu--B.Cu
+PCB;4e367bf8-fb3c-4d76-b305-713c196c42dc;Through PCB via, resin-filled/capped;+3V3;44.246;63.525;0.3;0.6;F.Cu--B.Cu
+PCB;511755e9-a856-4584-a5a4-530c5d8b5461;Through PCB via, resin-filled/capped;+3V3;53.0765;63.7;0.3;0.6;F.Cu--B.Cu
+PCB;52bf08e2-43fd-4416-8960-f3f090b02099;Through PCB via, resin-filled/capped;+3V3;6.5175;99.3428;0.3;0.6;F.Cu--B.Cu
+PCB;5bcc0d47-db8f-4743-87f9-54ded07cf93c;Through PCB via, resin-filled/capped;+3V3;38.2965;72.4652;0.3;0.6;F.Cu--B.Cu
+PCB;70e5f808-6c9e-4cdf-9510-9f8f093b2dff;Through PCB via, resin-filled/capped;+3V3;47.618;57.53;0.2;0.5;F.Cu--B.Cu
+PCB;8ba193f6-408e-4eb3-9db4-ac997a7eb1b0;Through PCB via, resin-filled/capped;+3V3;44.2645;107.8419;0.3;0.6;F.Cu--B.Cu
+PCB;94007c3f-0f37-4d1b-8a39-171e5a47ca19;Through PCB via, resin-filled/capped;+3V3;37.369;107.581;0.2;0.5;F.Cu--B.Cu
+PCB;9ac00bd6-cf6b-4015-8f1c-81e3c0064ce9;Through PCB via, resin-filled/capped;+3V3;35.025;115.8907;0.3;0.6;F.Cu--B.Cu
+PCB;b4efe3cd-fb65-4b98-aee9-cbff7062c6bb;Through PCB via, resin-filled/capped;+3V3;20.8045;117.134;0.3;0.6;F.Cu--B.Cu
+PCB;e41dc740-c79f-497d-815e-3f342ff50936;Through PCB via, resin-filled/capped;+3V3;35.4634;75.8974;0.3;0.6;F.Cu--B.Cu
+PCB;e7de368b-c30a-43c1-bd7b-9a52771401cf;Through PCB via, resin-filled/capped;+3V3;43.1525;101.4201;0.3;0.6;F.Cu--B.Cu
+PCB;f0dd9680-59cd-4374-9071-4dc028c607f0;Through PCB via, resin-filled/capped;+3V3;54.038;63.05;0.2;0.5;F.Cu--B.Cu
+PCB;f42885d6-4a3b-4009-97fd-85520d3b30e7;Through PCB via, resin-filled/capped;+3V3;40.6415;47.2168;0.3;0.6;F.Cu--B.Cu
+PCB;f9cf33e7-ee88-47fa-b29b-c7f950d13d9b;Through PCB via, resin-filled/capped;+3V3;35.0263;72.2126;0.3;0.6;F.Cu--B.Cu
+PCB;fa8db8ca-eb91-4170-b7e0-7c625ff6306d;Through PCB via, resin-filled/capped;+3V3;46.1835;75.4;0.3;0.6;F.Cu--B.Cu
+PCB;0b2bb402-1acc-40b6-8cea-aa500fb4adf4;Through PCB via, resin-filled/capped;+5V;44.9085;73.0563;0.3;0.6;F.Cu--B.Cu
+PCB;202b8ba5-3cc8-4673-ba9f-734fd4cae8cb;Through PCB via, resin-filled/capped;+5V;16.8485;103.3112;0.3;0.6;F.Cu--B.Cu
+PCB;4bd90a2b-e080-435f-8043-437d945f4f1e;Through PCB via, resin-filled/capped;+5V;44.9955;81.4244;0.3;0.6;F.Cu--B.Cu
+PCB;770a4508-35bc-44dd-8531-c74a91ff6c19;Through PCB via, resin-filled/capped;+5V;20.9525;105.2612;0.3;0.6;F.Cu--B.Cu
+PCB;89725466-695a-4340-b3e0-94d0d2fccea0;Through PCB via, resin-filled/capped;+5V;36.5161;105.1098;0.3;0.6;F.Cu--B.Cu
+PCB;96adb096-0822-44ba-8d32-302f877e353d;Through PCB via, resin-filled/capped;+5V;27.235;120.415;0.3;0.6;F.Cu--B.Cu
+PCB;99b8293c-b703-48e5-af53-376b4b808174;Through PCB via, resin-filled/capped;+5V;34.244;83.625;0.3;0.6;F.Cu--B.Cu
+PCB;a1a5cd30-35c1-40a6-8924-dc12d3ff5135;Through PCB via, resin-filled/capped;+5V;40.747;111.803;0.2;0.5;F.Cu--B.Cu
+PCB;e55b8346-63bf-415a-b921-19d5be2120bb;Through PCB via, resin-filled/capped;+5V;18.292;117.134;0.3;0.6;F.Cu--B.Cu
+PCB;053f359b-0a04-49a9-9ac0-0a8e23478106;Through PCB via, resin-filled/capped;+12V_ISO;32.5005;93.1634;0.3;0.6;F.Cu--B.Cu
+PCB;0e2f6118-42a8-4ac1-98b5-d178a2b7dcd7;Through PCB via, resin-filled/capped;+12V_ISO;31.9;50.3711;0.3;0.6;F.Cu--B.Cu
+PCB;2e17e8be-5254-4736-9c7a-78c9734a81a3;Through PCB via, resin-filled/capped;+12V_ISO;47.571;92.628;0.3;0.6;F.Cu--B.Cu
+PCB;a1ae881a-76a1-4cf3-9e02-b1e75994cf2f;Through PCB via, resin-filled/capped;+12V_ISO;55.5965;81.4244;0.3;0.6;F.Cu--B.Cu
+PCB;a7c89e86-24a5-416f-a4fc-48d2f592701f;Through PCB via, resin-filled/capped;+12V_ISO;44.0485;111.0;0.3;0.6;F.Cu--B.Cu
+PCB;c915e399-bb01-48b2-8c57-c4b2329b1586;Through PCB via, resin-filled/capped;+12V_ISO;44.6981;88.4577;0.3;0.6;F.Cu--B.Cu
+PCB;0ebc597b-d427-4af9-ba81-315373c7ba45;Through PCB via, resin-filled/capped;/ADC12V;36.0076;58.1216;0.3;0.6;F.Cu--B.Cu
+PCB;a3b84894-a40a-4a84-a5c2-e993c929fefb;Through PCB via, resin-filled/capped;/ADC12V;36.4487;51.6373;0.3;0.6;F.Cu--B.Cu
+PCB;e022d174-783a-4042-bb0f-e1993bd733a7;Through PCB via, resin-filled/capped;/ADC12V;42.0;50.8315;0.3;0.6;F.Cu--B.Cu
+PCB;155037c7-fc8d-4082-ac42-39dfb919f6be;Through PCB via, resin-filled/capped;/ALARM1_V_N;35.3875;30.0687;0.3;0.6;F.Cu--B.Cu
+PCB;2b947f8c-52e1-44a7-aad5-67358d997d08;Through PCB via, resin-filled/capped;/ALARM1_V_N;48.6395;60.9025;0.3;0.6;F.Cu--B.Cu
+PCB;95f4ed5d-6ba4-4a39-982b-c5b06f777d75;Through PCB via, resin-filled/capped;/ALARM1_V_N;39.0619;42.25;0.3;0.6;F.Cu--B.Cu
+PCB;589de883-2849-41bf-a983-d1453e75bfac;Through PCB via, resin-filled/capped;/ALARM2_N;38.6611;52.416;0.3;0.6;F.Cu--B.Cu
+PCB;98aed11e-3e1d-4564-ae30-0cd80297d61c;Through PCB via, resin-filled/capped;/ALARM2_N;49.4859;54.3284;0.3;0.6;F.Cu--B.Cu
+PCB;35841a1f-b604-4aae-8646-61bac4d441f5;Through PCB via, resin-filled/capped;/AUDIO_MCLK;52.5454;58.7457;0.3;0.6;F.Cu--B.Cu
+PCB;72bd78f7-3e77-4c82-a7f4-f1a1a0fe90d1;Through PCB via, resin-filled/capped;/AUDIO_MCLK;29.7076;105.3397;0.3;0.6;F.Cu--B.Cu
+PCB;190ddcb6-fc9e-48b5-9a8a-c153dff50b28;Through PCB via, resin-filled/capped;/BTN_CALL;36.1959;55.1085;0.3;0.6;F.Cu--B.Cu
+PCB;64bb10af-9336-4f37-a55c-115bc6f16669;Through PCB via, resin-filled/capped;/BTN_CALL;42.0065;52.3897;0.3;0.6;F.Cu--B.Cu
+PCB;2f5f3885-5e9b-4930-9e7d-1ad1ad948922;Through PCB via, resin-filled/capped;/CANCEL_DRY_N;49.6698;61.8839;0.3;0.6;F.Cu--B.Cu
+PCB;4824c8ab-b680-4e64-a691-2ab649ca20f8;Through PCB via, resin-filled/capped;/CANCEL_DRY_N;46.9125;51.7375;0.3;0.6;F.Cu--B.Cu
+PCB;1486980e-f7cf-42c8-9f8f-af8fe56fa777;Through PCB via, resin-filled/capped;/CANCEL_V_N;49.106;46.0615;0.3;0.6;F.Cu--B.Cu
+PCB;82788afb-c5c7-437e-b464-ab25e998b654;Through PCB via, resin-filled/capped;/CANCEL_V_N;55.7059;36.4942;0.3;0.6;F.Cu--B.Cu
+PCB;ab0e2f2c-2b37-4ab3-97bf-c35342c09ff5;Through PCB via, resin-filled/capped;/CODEC_RST_N;31.3006;114.3106;0.3;0.6;F.Cu--B.Cu
+PCB;c5577ea1-3a14-4883-b60f-c14fb95c1078;Through PCB via, resin-filled/capped;/CODEC_RST_N;53.4188;56.6164;0.3;0.6;F.Cu--B.Cu
+PCB;d2e42b5d-2193-4191-9207-9781f9de77c8;Through PCB via, resin-filled/capped;/CODEC_RST_N;34.472;86.288;0.3;0.6;F.Cu--B.Cu
+PCB;01e26c57-3cc8-4017-8d8d-d614bf6ed628;Through PCB via, resin-filled/capped;/ESP_EN;38.0007;60.6139;0.3;0.6;F.Cu--B.Cu
+PCB;1dc06a8d-1cd1-4360-8330-e1d419c11405;Through PCB via, resin-filled/capped;/ESP_EN;35.15;65.6475;0.3;0.6;F.Cu--B.Cu
+PCB;31ba71ca-68fc-483e-8d65-ed33f9b9d712;Through PCB via, resin-filled/capped;/ESP_EN;31.95;62.3444;0.3;0.6;F.Cu--B.Cu
+PCB;85b00f14-0f87-407c-808e-3f03df419175;Through PCB via, resin-filled/capped;/ESP_EN;46.8512;65.4372;0.3;0.6;F.Cu--B.Cu
+PCB;daf94225-ec15-4651-a2b6-ba2a4891228c;Through PCB via, resin-filled/capped;/GELB_A;12.2915;95.7566;0.3;0.6;F.Cu--B.Cu
+PCB;25749be9-8971-49af-aa87-b018cb94c4f6;Through PCB via, resin-filled/capped;/GELB_K;13.3237;95.6998;0.3;0.6;F.Cu--B.Cu
+PCB;39c2d886-8439-4141-b88d-7a4ddf94f478;Through PCB via, resin-filled/capped;/GELB_K;12.93;100.025;0.3;0.6;F.Cu--B.Cu
+PCB;abe4f81f-2488-4a1c-a72d-ede6ef80aabc;Through PCB via, resin-filled/capped;/GRUEN_A;12.2915;110.7226;0.3;0.6;F.Cu--B.Cu
+PCB;aaf87729-5e4e-4447-af52-f82f7a4bf984;Through PCB via, resin-filled/capped;/GRUEN_K;17.561;111.3408;0.3;0.6;F.Cu--B.Cu
+PCB;bbbc6420-6459-4891-a495-861a2d352de2;Through PCB via, resin-filled/capped;/GRUEN_K;13.3237;111.0137;0.3;0.6;F.Cu--B.Cu
+PCB;1984854e-4be9-4ce1-99fe-c8bad74d8c92;Through PCB via, resin-filled/capped;/I2C_SCL;31.6283;104.9873;0.3;0.6;F.Cu--B.Cu
+PCB;1deb32ce-aed8-46e6-822c-83d75464e663;Through PCB via, resin-filled/capped;/I2C_SCL;45.4835;74.9228;0.3;0.6;F.Cu--B.Cu
+PCB;2930ec38-6758-4579-93d9-cc9d32f99497;Through PCB via, resin-filled/capped;/I2C_SCL;46.596;63.6746;0.3;0.6;F.Cu--B.Cu
+PCB;08fadfc9-5036-4acc-943c-442f84d92a75;Through PCB via, resin-filled/capped;/I2C_SDA;49.3395;67.2553;0.3;0.6;F.Cu--B.Cu
+PCB;236f3752-7356-430e-956b-3df71320bebf;Through PCB via, resin-filled/capped;/I2C_SDA;38.359;78.7406;0.3;0.6;F.Cu--B.Cu
+PCB;5013587b-99e5-4372-9450-5401cdf1c86b;Through PCB via, resin-filled/capped;/I2C_SDA;33.076;81.3543;0.3;0.6;F.Cu--B.Cu
+PCB;708677be-56da-45be-896b-bb0d633f575e;Through PCB via, resin-filled/capped;/I2C_SDA;30.6635;107.9727;0.3;0.6;F.Cu--B.Cu
+PCB;8e0e72ed-b670-41ad-85c2-19c488639d42;Through PCB via, resin-filled/capped;/I2C_SDA;34.5037;76.3797;0.3;0.6;F.Cu--B.Cu
+PCB;b3da7d36-6037-40e1-9bb2-9608ee9f4fd2;Laser microvia, copper-filled/capped;/I2S_BCLK;33.65;62.825;0.1;0.25;In4.Cu--B.Cu
+PCB;dd52913e-a8f3-4b58-a2e0-93cf32964488;Laser microvia, copper-filled/capped;/I2S_BCLK;31.5625;109.75;0.1;0.25;In4.Cu--B.Cu
+PCB;332c8cf4-8e00-4e87-8e82-067afabbf087;Buried core via, resin-filled/capped;/I2S_RX;34.216;54.501;0.2;0.5;In1.Cu--In4.Cu
+PCB;9781bdcb-23f1-4f09-b1d1-e9027c88d600;Buried core via, resin-filled/capped;/I2S_RX;31.244302;111.568198;0.2;0.5;In1.Cu--In4.Cu
+PCB;375fcacc-019e-4970-91d3-8eeaedf7b287;Laser microvia, copper-filled/capped;/I2S_RX;31.5625;111.25;0.1;0.25;In4.Cu--B.Cu
+PCB;606485a0-2643-42f8-a1fc-6e51bdd6abb7;Laser microvia, copper-filled/capped;/I2S_RX;33.65;53.935;0.1;0.25;In4.Cu--B.Cu
+PCB;3a004115-1dbb-4a91-8caf-f6f87c332a2c;Through PCB via, resin-filled/capped;/I2S_TX;34.15;60.035;0.2;0.5;F.Cu--B.Cu
+PCB;6c729e22-6635-4538-83cd-c8695b82a919;Through PCB via, resin-filled/capped;/I2S_TX;30.8125;110.75;0.2;0.5;F.Cu--B.Cu
+PCB;8a9e002c-2f04-46ad-aa15-dc5f2b6508b6;Through PCB via, resin-filled/capped;/I2S_WS;29.3204;107.9;0.3;0.6;F.Cu--B.Cu
+PCB;e72607b7-473f-4649-aa50-ccd614b15e56;Through PCB via, resin-filled/capped;/I2S_WS;32.0118;59.6191;0.3;0.6;F.Cu--B.Cu
+PCB;70f4b7a4-4601-40c8-be22-1a282542c7cd;Through PCB via, resin-filled/capped;/LED_CALL;13.9188;96.9113;0.3;0.6;F.Cu--B.Cu
+PCB;cd247574-ec47-48c0-aeb9-fd22841c356f;Through PCB via, resin-filled/capped;/LED_CALL;37.4155;55.72;0.3;0.6;F.Cu--B.Cu
+PCB;e3f2c7c3-11fd-4771-8d30-2a61fbd9b863;Through PCB via, resin-filled/capped;/LED_CALL;43.2291;96.5359;0.3;0.6;F.Cu--B.Cu
+PCB;5447781b-bc8b-4566-bfc0-f16b7b4bae8e;Through PCB via, resin-filled/capped;/LED_READY;11.9115;113.0072;0.3;0.6;F.Cu--B.Cu
+PCB;83c81761-7841-4be4-8d8c-61d0723ce362;Through PCB via, resin-filled/capped;/LED_READY;46.0812;51.4509;0.3;0.6;F.Cu--B.Cu
+PCB;f980bdaa-a7a0-42a9-893c-152004183f0b;Through PCB via, resin-filled/capped;/LED_READY;44.3085;105.3156;0.3;0.6;F.Cu--B.Cu
+PCB;098cf395-e6c2-4e0e-a456-9c8784f9cfa2;Through PCB via, resin-filled/capped;/LINK_HEALTHY;43.85;55.8596;0.3;0.6;F.Cu--B.Cu
+PCB;1e54321e-d415-404b-88ff-bc988991ff1f;Through PCB via, resin-filled/capped;/LINK_HEALTHY;37.8405;58.1632;0.3;0.6;F.Cu--B.Cu
+PCB;9dbb6951-1b39-4362-a75a-b6001b3665ed;Through PCB via, resin-filled/capped;/LOOP_LINE;44.2982;91.0384;0.3;0.6;F.Cu--B.Cu
+PCB;a8b8d9d2-fc90-42fb-ae89-00adfa93bc41;Through PCB via, resin-filled/capped;/LOOP_LINE;37.2954;114.8072;0.3;0.6;F.Cu--B.Cu
+PCB;193a3bc0-6058-4190-9fab-b11247e64811;Through PCB via, resin-filled/capped;/MIC_RAW;33.4827;116.675;0.3;0.6;F.Cu--B.Cu
+PCB;ac84dc30-e6c3-45c9-9e2c-a1939b09309c;Through PCB via, resin-filled/capped;/MIC_RAW;37.8155;103.0612;0.3;0.6;F.Cu--B.Cu
+PCB;18f71b50-7e5b-48e9-bb53-0c18cb3de095;Through PCB via, resin-filled/capped;/PD_INV;10.9365;62.15;0.3;0.6;F.Cu--B.Cu
+PCB;3730dd71-4b23-443f-8a04-fd0a8845fb22;Through PCB via, resin-filled/capped;/PD_INV;15.3702;48.7543;0.3;0.6;F.Cu--B.Cu
+PCB;6d7fcfe7-4c16-44f9-b306-643854e3ca1f;Through PCB via, resin-filled/capped;/PD_INV;18.3842;50.0936;0.3;0.6;F.Cu--B.Cu
+PCB;2ae28e4a-183f-4914-938e-502d5d16fafd;Through PCB via, resin-filled/capped;/PD_OUT;9.057;66.4924;0.3;0.6;F.Cu--B.Cu
+PCB;64ce9703-d078-4c1a-9e55-c38a582864a6;Through PCB via, resin-filled/capped;/PD_OUT;19.6483;58.5862;0.3;0.6;F.Cu--B.Cu
+PCB;9fdb8f2d-93ca-46fa-b2fb-b4cc16aff5fa;Through PCB via, resin-filled/capped;/PD_OUT;7.7576;55.4184;0.3;0.6;F.Cu--B.Cu
+PCB;5f4e5fa7-9252-46f4-9930-8656de8dc801;Through PCB via, resin-filled/capped;/PD_SNS1;8.3948;52.9961;0.3;0.6;F.Cu--B.Cu
+PCB;675888a1-c559-4d59-bb49-332096b3b16e;Through PCB via, resin-filled/capped;/PD_SNS1;14.025;40.4052;0.3;0.6;F.Cu--B.Cu
+PCB;d2b852f8-847d-4ad3-a85c-80b272135010;Through PCB via, resin-filled/capped;/PD_SNS1;13.5;61.1162;0.3;0.6;F.Cu--B.Cu
+PCB;1582740d-5269-4fe0-bc61-c877937efc3c;Through PCB via, resin-filled/capped;/PD_SNS2;12.394;57.5163;0.3;0.6;F.Cu--B.Cu
+PCB;700f8b4c-404c-4a57-aa87-7db9fa589668;Through PCB via, resin-filled/capped;/PD_SNS2;14.025;32.6327;0.3;0.6;F.Cu--B.Cu
+PCB;c0fcc4a4-01f6-413e-9ca8-50d05d20438b;Through PCB via, resin-filled/capped;/PD_SNS2;13.7232;51.8473;0.3;0.6;F.Cu--B.Cu
+PCB;ee765c77-0b52-42ef-ba44-4766b01e4beb;Through PCB via, resin-filled/capped;/PD_SNS2;7.0874;56.1748;0.3;0.6;F.Cu--B.Cu
+PCB;7029c4d6-f8a4-4bbc-8874-a8f81e5b42ca;Through PCB via, resin-filled/capped;/PHY_CS_N;43.67;47.5529;0.3;0.6;F.Cu--B.Cu
+PCB;7bce2c8f-cee9-485e-b724-d948f3c54111;Through PCB via, resin-filled/capped;/PHY_CS_N;48.8536;43.2984;0.3;0.6;F.Cu--B.Cu
+PCB;225d1a69-fc95-49dc-b371-1ba3787dac35;Through PCB via, resin-filled/capped;/PHY_IRQ_N;50.9689;39.489;0.3;0.6;F.Cu--B.Cu
+PCB;300fcee8-3120-476b-a217-d73f1fea5ff7;Through PCB via, resin-filled/capped;/PHY_IRQ_N;41.3408;46.2141;0.3;0.6;F.Cu--B.Cu
+PCB;bdbcc010-7ff7-4ba2-b566-521af044ca75;Through PCB via, resin-filled/capped;/PHY_RST_N;35.8664;50.7711;0.3;0.6;F.Cu--B.Cu
+PCB;e15872c2-b4e2-4913-a551-85f279524965;Through PCB via, resin-filled/capped;/PHY_RXN;41.9563;33.0766;0.3;0.6;F.Cu--B.Cu
+PCB;f2ed2f55-b14d-46fd-8400-e99b4c545069;Through PCB via, resin-filled/capped;/PHY_TXN;39.1609;34.3359;0.3;0.6;F.Cu--B.Cu
+PCB;c862e7df-7e35-42ca-bb23-25881768c2d5;Through PCB via, resin-filled/capped;/PHY_TXP;44.2735;30.2912;0.3;0.6;F.Cu--B.Cu
+PCB;54b4f422-9887-44d8-a40b-9f76653dc48b;Through PCB via, resin-filled/capped;/PWR_FAULT_N;45.8024;86.2584;0.3;0.6;F.Cu--B.Cu
+PCB;5ae23120-ba70-4351-8b3e-43b1356669c1;Through PCB via, resin-filled/capped;/PWR_FAULT_N;47.4299;60.9451;0.3;0.6;F.Cu--B.Cu
+PCB;ae84b6c2-c103-4091-9a53-bc15c04caf8f;Through PCB via, resin-filled/capped;/PWR_FAULT_N;49.8993;78.0736;0.3;0.6;F.Cu--B.Cu
+PCB;55368ba8-364c-4227-83b2-ba72d2f7050b;Through PCB via, resin-filled/capped;/RELAY_REMOTE;26.4715;119.7585;0.3;0.6;F.Cu--B.Cu
+PCB;5d52a8bc-8b8a-428f-9dd9-068433b0ca56;Through PCB via, resin-filled/capped;/RELAY_REMOTE;46.8898;59.3931;0.3;0.6;F.Cu--B.Cu
+PCB;b396d9fe-2359-498e-96f5-15cc507d8355;Through PCB via, resin-filled/capped;/RELAY_REMOTE;26.6973;110.5;0.3;0.6;F.Cu--B.Cu
+PCB;79f84065-6948-4236-9ae3-988432956ed8;Through PCB via, resin-filled/capped;/SPE_A;10.5517;24.5142;0.3;0.6;F.Cu--B.Cu
+PCB;d8643eac-f022-4416-93de-a7f998aea0ab;Through PCB via, resin-filled/capped;/SPE_B;10.5517;19.73;0.3;0.6;F.Cu--B.Cu
+PCB;b57d4c58-20db-4ff1-b483-b89363e73941;Through PCB via, resin-filled/capped;/SPI_MISO;37.775;39.5;0.3;0.6;F.Cu--B.Cu
+PCB;e61c6f9f-d894-4e34-8062-8ea8e64d2d43;Through PCB via, resin-filled/capped;/SPI_MISO;41.0079;52.2375;0.3;0.6;F.Cu--B.Cu
+PCB;37bafe68-87c4-45ab-a2f7-46820d0090ca;Through PCB via, resin-filled/capped;/SPI_MOSI;35.8355;41.2493;0.3;0.6;F.Cu--B.Cu
+PCB;80abd55a-a0e0-4cb9-b1ed-f680b35fd9a9;Through PCB via, resin-filled/capped;/SPI_MOSI;37.3337;50.5191;0.3;0.6;F.Cu--B.Cu
+PCB;186bb12d-bd43-4294-b4e9-aebe6c3ccf69;Through PCB via, resin-filled/capped;/SPI_SCK;41.4831;43.3293;0.3;0.6;F.Cu--B.Cu
+PCB;6b61957a-dd84-4dbf-bd93-ac0b4074417a;Through PCB via, resin-filled/capped;/SPI_SCK;37.653;51.3711;0.3;0.6;F.Cu--B.Cu
+PCB;18121a0b-c2f2-4467-a040-17d22c2094ca;Through PCB via, resin-filled/capped;/SPK_N;41.3759;120.2266;0.3;0.6;F.Cu--B.Cu
+PCB;75ceb23e-5e34-404f-b27a-c2f73023ca3f;Through PCB via, resin-filled/capped;/SPK_N;27.6337;110.6242;0.3;0.6;F.Cu--B.Cu
+PCB;a60c04c3-b7b4-4d50-b2d8-b1bab3a4ffe5;Through PCB via, resin-filled/capped;/SPK_N;43.5918;106.17;0.3;0.6;F.Cu--B.Cu
+PCB;1a1f6bff-74bc-4a51-ba8d-86a8c68a5581;Through PCB via, resin-filled/capped;/SPK_P;42.4375;113.4229;0.3;0.6;F.Cu--B.Cu
+PCB;6c716a88-fdd6-4f41-8a2e-b4168567f903;Through PCB via, resin-filled/capped;/SPK_P;23.8395;105.3156;0.3;0.6;F.Cu--B.Cu
+PCB;6ef7ef92-88e0-4720-af3e-9de1b49c68a9;Through PCB via, resin-filled/capped;/SPK_P;41.8125;108.5;0.3;0.6;F.Cu--B.Cu
+PCB;5a53334a-0098-4b97-a150-3a96ea4bb6d7;Through PCB via, resin-filled/capped;/WDI;47.5954;62.8873;0.3;0.6;F.Cu--B.Cu
+PCB;5af8ec1c-9a80-4453-9a27-469685383a63;Through PCB via, resin-filled/capped;/WDI;47.6645;71.686;0.3;0.6;F.Cu--B.Cu
+PCB;1d532ea9-1924-4319-b5f4-5883c67e8806;Through PCB via, resin-filled/capped;GND;35.082;125.5686;0.3;0.6;F.Cu--B.Cu
+PCB;2922a632-077b-4093-868d-98bdc25c7824;Through PCB via, resin-filled/capped;GND;31.541;113.3792;0.3;0.6;F.Cu--B.Cu
+PCB;2d74a521-7516-4b8b-9766-f360130979e6;Through PCB via, resin-filled/capped;GND;39.3838;110.4726;0.3;0.6;F.Cu--B.Cu
+PCB;3f05fa01-3101-4b4b-9379-36d304e884f9;Through PCB via, resin-filled/capped;GND;34.5;111.0;0.2;0.5;F.Cu--B.Cu
+PCB;4215d47b-6ccb-49a0-947f-0fd5759ffe21;Through PCB via, resin-filled/capped;GND;35.0;110.0;0.2;0.5;F.Cu--B.Cu
+PCB;46b44f1b-94c9-4c83-a3ea-a491d3bd9cfb;Through PCB via, resin-filled/capped;GND;53.589;60.4103;0.3;0.6;F.Cu--B.Cu
+PCB;81110702-8fb4-43f0-aa87-db031ce00458;Through PCB via, resin-filled/capped;GND;31.9179;106.0;0.3;0.6;F.Cu--B.Cu
+PCB;96e21fea-e1ef-4cc6-a99e-65f0effe9e22;Through PCB via, resin-filled/capped;GND;36.7728;120.5077;0.3;0.6;F.Cu--B.Cu
+PCB;9d4c53a4-0fab-4e39-b608-74b627521d81;Through PCB via, resin-filled/capped;GND;55.5965;61.1814;0.3;0.6;F.Cu--B.Cu
+PCB;a527d8c3-74fb-4119-83fe-09cb482d1615;Through PCB via, resin-filled/capped;GND;54.6748;61.5143;0.3;0.6;F.Cu--B.Cu
+PCB;b9ad3ed6-cfd7-458e-8f35-58ce655ab7ea;Through PCB via, resin-filled/capped;GND;29.01;119.7222;0.3;0.6;F.Cu--B.Cu
+PCB;c0eea5ff-2833-4920-97a4-add6965a73ee;Through PCB via, resin-filled/capped;GND;37.8793;109.7916;0.3;0.6;F.Cu--B.Cu
+PCB;d0e691a3-8263-453e-b70c-9219a7f5e22f;Through PCB via, resin-filled/capped;GND;36.2024;113.4971;0.3;0.6;F.Cu--B.Cu
+PCB;e8e9547c-60e6-4082-abc2-50d70ce5a767;Through PCB via, resin-filled/capped;GND;36.0146;125.2307;0.3;0.6;F.Cu--B.Cu
+PCB;03a9cc97-bfb4-4c2c-adfa-c521db6f7707;Through PCB via, resin-filled/capped;Net-(C504-Pad1);17.0;66.7693;0.3;0.6;F.Cu--B.Cu
+PCB;d7927e00-74c8-4da4-9a1c-3bf23a8417ae;Through PCB via, resin-filled/capped;Net-(C504-Pad1);9.5;63.8496;0.3;0.6;F.Cu--B.Cu
+PCB;ac46ed56-3c71-47ef-9090-33a5a67fc06a;Through PCB via, resin-filled/capped;Net-(C505-Pad1);7.9914;58.4023;0.3;0.6;F.Cu--B.Cu
+PCB;bb0fb288-9457-4b44-84a6-e6ce72f6cb65;Through PCB via, resin-filled/capped;Net-(C505-Pad1);23.3966;58.2906;0.3;0.6;F.Cu--B.Cu
+PCB;5d8180fa-2fbb-443a-b46a-e6baa5a615e6;Through PCB via, resin-filled/capped;Net-(C970-Pad2);46.1583;88.4784;0.3;0.6;F.Cu--B.Cu
+PCB;c3558e71-8b88-4360-8fde-91abd3028cf7;Through PCB via, resin-filled/capped;Net-(C970-Pad2);41.9741;94.1795;0.3;0.6;F.Cu--B.Cu
+PCB;373bcd58-7457-4274-ac8d-dd4d7edacfc5;Through PCB via, resin-filled/capped;Net-(D800-Pad2);32.6;17.1471;0.3;0.6;F.Cu--B.Cu
+PCB;945ad350-59a5-41cc-8de7-4b9a87ab0920;Through PCB via, resin-filled/capped;Net-(D800-Pad2);37.3041;18.0959;0.3;0.6;F.Cu--B.Cu
+PCB;05b55b66-1b89-4a8f-9d93-ca1998475abd;Through PCB via, resin-filled/capped;Net-(D820-Pad2);45.5375;17.1421;0.3;0.6;F.Cu--B.Cu
+PCB;513c3460-581e-4961-aa2d-630eec6daa84;Through PCB via, resin-filled/capped;Net-(D820-Pad2);46.2978;5.8022;0.3;0.6;F.Cu--B.Cu
+PCB;14fe7f3d-a6e0-48ea-8961-80975785b23b;Through PCB via, resin-filled/capped;Net-(FB700-Pad1);37.677;114.0395;0.3;0.6;F.Cu--B.Cu
+PCB;deb21378-aeb7-4d3f-9d97-93b18ca07b3c;Through PCB via, resin-filled/capped;Net-(FB700-Pad1);30.3071;116.6054;0.3;0.6;F.Cu--B.Cu
+PCB;29c24efa-f934-42ed-be99-254235db9b05;Through PCB via, resin-filled/capped;Net-(FB700-Pad2);38.5767;110.5726;0.3;0.6;F.Cu--B.Cu
+PCB;72a7a2c4-5fc2-42cc-8125-9d686dfe189c;Through PCB via, resin-filled/capped;Net-(FB700-Pad2);29.1161;116.2281;0.3;0.6;F.Cu--B.Cu
+PCB;44e2e75c-2528-41ba-9e73-c689be684835;Through PCB via, resin-filled/capped;Net-(FB701-Pad1);37.5;108.6354;0.3;0.6;F.Cu--B.Cu
+PCB;55d9d839-132a-415b-acac-6797a16a1d3b;Through PCB via, resin-filled/capped;Net-(FB701-Pad1);37.5124;112.5403;0.3;0.6;F.Cu--B.Cu
+PCB;fca5529a-bb53-499e-91b9-8d600d2d48bd;Through PCB via, resin-filled/capped;Net-(FB701-Pad1);41.8484;117.3266;0.3;0.6;F.Cu--B.Cu
+PCB;78c69d6c-1d6d-483e-89b9-19c169a25ed2;Through PCB via, resin-filled/capped;Net-(J100-CC1);34.4778;124.0328;0.3;0.6;F.Cu--B.Cu
+PCB;e0bda565-2968-4e9c-9d34-7af3623521b3;Through PCB via, resin-filled/capped;Net-(J100-CC2);29.9185;125.5686;0.3;0.6;F.Cu--B.Cu
+PCB;b9e2ea13-4f8c-4425-910b-d7e57cea9fac;Through PCB via, resin-filled/capped;Net-(J100-D+-PadA6);31.9979;122.77;0.3;0.6;F.Cu--B.Cu
+PCB;22bc83e5-4f82-45b9-9cb1-c9938ccbc995;Through PCB via, resin-filled/capped;Net-(J100-D--PadA7);35.0647;117.3516;0.3;0.6;F.Cu--B.Cu
+PCB;811a2643-c808-406a-b356-88382e0678bb;Through PCB via, resin-filled/capped;Net-(J100-D--PadA7);34.5354;120.27;0.3;0.6;F.Cu--B.Cu
+PCB;c233bdb5-2262-483b-88f5-5458afce0877;Through PCB via, resin-filled/capped;Net-(J750-PIN2);48.8601;46.8474;0.3;0.6;F.Cu--B.Cu
+PCB;63d8ee99-01b2-4eda-8f2c-2897690bdc9c;Through PCB via, resin-filled/capped;Net-(J770-PIN2);47.8754;68.4194;0.3;0.6;F.Cu--B.Cu
+PCB;c00b41e4-6413-4011-9f69-51a7a6ffd97a;Through PCB via, resin-filled/capped;Net-(J800-PIN1);38.3629;13.7371;0.3;0.6;F.Cu--B.Cu
+PCB;17bd51fd-b2a1-41eb-bde6-cd089b688706;Through PCB via, resin-filled/capped;Net-(J820-PIN2);51.69;16.21;0.3;0.6;F.Cu--B.Cu
+PCB;0770eca4-3520-4c18-ad0f-d527814c1cf1;Through PCB via, resin-filled/capped;Net-(J940-PIN1);21.5;99.4034;0.3;0.6;F.Cu--B.Cu
+PCB;10b7a8b0-1f7b-4d37-86b9-c2333a66bbf7;Through PCB via, resin-filled/capped;Net-(J940-PIN2);17.561;97.3748;0.3;0.6;F.Cu--B.Cu
+PCB;05a6b8c4-2863-41e6-b246-963da6546671;Through PCB via, resin-filled/capped;Net-(J940-PIN3);16.9984;98.9766;0.3;0.6;F.Cu--B.Cu
+PCB;0b59c683-b8db-4a79-a740-2f7f556b5277;Through PCB via, resin-filled/capped;Net-(J950-PIN1);21.448;111.1226;0.3;0.6;F.Cu--B.Cu
+PCB;b15a5515-fe03-4ef1-a139-4e7801fcb2da;Through PCB via, resin-filled/capped;Net-(J950-PIN2);21.448;109.3476;0.3;0.6;F.Cu--B.Cu
+PCB;5c3da31f-2f5a-4ee8-80b0-458bd7adb6e0;Through PCB via, resin-filled/capped;Net-(J950-PIN3);20.9141;114.0766;0.3;0.6;F.Cu--B.Cu
+PCB;9306614e-c3e5-48b5-ab98-c8cb0e32fd43;Through PCB via, resin-filled/capped;Net-(J970-PIN1);41.8783;92.8281;0.3;0.6;F.Cu--B.Cu
+PCB;a896ef70-d5c1-4c52-bb8a-c93a27ec7722;Through PCB via, resin-filled/capped;Net-(J970-PIN1);49.4084;96.4311;0.3;0.6;F.Cu--B.Cu
+PCB;e5e85c62-50dd-4352-81d4-6e0d8f9cb640;Through PCB via, resin-filled/capped;Net-(J970-PIN1);48.9234;87.9516;0.3;0.6;F.Cu--B.Cu
+PCB;bc4507d3-fe48-4100-b80a-8d8acf5cbc50;Through PCB via, resin-filled/capped;Net-(JP640-WD_PIN);55.5965;65.5746;0.3;0.6;F.Cu--B.Cu
+PCB;7c3277e5-e82b-40bd-934f-3b7f035f7a52;Through PCB via, resin-filled/capped;Net-(K1-COIL-);24.15;100.918;0.3;0.6;F.Cu--B.Cu
+PCB;35e1cc7e-7d28-4de7-a8c4-fa9c6f359eb0;Through PCB via, resin-filled/capped;Net-(K2-COIL-);23.7799;113.9451;0.3;0.6;F.Cu--B.Cu
+PCB;8e602754-d1db-43d6-b209-59806297fad2;Through PCB via, resin-filled/capped;Net-(L400-A_END);17.4062;30.6556;0.3;0.6;F.Cu--B.Cu
+PCB;ce9beff1-19be-41c7-9e46-ec665c3126fb;Through PCB via, resin-filled/capped;Net-(L400-A_END);19.3138;33.9961;0.3;0.6;F.Cu--B.Cu
+PCB;38d78353-ffa9-4621-9fe1-c51ddd0223a5;Through PCB via, resin-filled/capped;Net-(L400-B_END);18.0517;19.73;0.3;0.6;F.Cu--B.Cu
+PCB;8a93e1bf-c361-4f03-9d51-b68caefd225a;Through PCB via, resin-filled/capped;Net-(L400-B_END);11.975;37.3766;0.3;0.6;F.Cu--B.Cu
+PCB;143d0577-2b3c-499f-af7c-e305ccee087b;Through PCB via, resin-filled/capped;Net-(Q41-G);8.6816;58.8142;0.3;0.6;F.Cu--B.Cu
+PCB;29ab9b4d-25fe-4db1-94a0-73ad2ed1c386;Through PCB via, resin-filled/capped;Net-(Q41-G);18.0708;55.1143;0.3;0.6;F.Cu--B.Cu
+PCB;83a4203c-2d81-4590-a840-402ae586575b;Through PCB via, resin-filled/capped;Net-(Q42-G);16.2687;53.142;0.3;0.6;F.Cu--B.Cu
+PCB;a089354e-ceb6-49af-a040-2b7f128b4302;Through PCB via, resin-filled/capped;Net-(Q42-G);14.2991;57.3435;0.3;0.6;F.Cu--B.Cu
+PCB;3440351f-86be-4e5e-a8e7-21c6256231a6;Through PCB via, resin-filled/capped;Net-(Q43-G);15.1678;50.2178;0.3;0.6;F.Cu--B.Cu
+PCB;5472bcdd-bcf2-42a8-b177-e5ffca2b9df8;Through PCB via, resin-filled/capped;Net-(Q43-G);15.0523;60.5398;0.3;0.6;F.Cu--B.Cu
+PCB;be623c21-80b5-4fa8-a888-f59cc425a016;Through PCB via, resin-filled/capped;Net-(Q43-S);22.9358;59.6159;0.3;0.6;F.Cu--B.Cu
+PCB;dd2b9ea7-fd55-43a9-b58c-c7e36982b6f5;Through PCB via, resin-filled/capped;Net-(Q43-S);12.079;58.9078;0.3;0.6;F.Cu--B.Cu
+PCB;20c499c8-d8f4-4355-9f1f-49e1ebcb7f5c;Through PCB via, resin-filled/capped;Net-(Q45-D);11.4494;48.539;0.3;0.6;F.Cu--B.Cu
+PCB;7e8e8b73-4a4f-4e38-bf97-c1117c969303;Through PCB via, resin-filled/capped;Net-(Q45-D);12.4875;63.9858;0.3;0.6;F.Cu--B.Cu
+PCB;b1647443-a729-40b1-99eb-3991bdb9e10b;Through PCB via, resin-filled/capped;Net-(Q45-D);7.8723;60.4098;0.3;0.6;F.Cu--B.Cu
+PCB;2688aef4-035b-4f7f-a0db-90a1503f59b4;Through PCB via, resin-filled/capped;Net-(Q45-G);16.1473;57.3592;0.3;0.6;F.Cu--B.Cu
+PCB;607fcd09-c871-441f-985f-ed19c3a24d84;Through PCB via, resin-filled/capped;Net-(Q45-G);18.9268;56.1437;0.3;0.6;F.Cu--B.Cu
+PCB;bce92223-ccf8-4149-954d-d107a6f27de4;Through PCB via, resin-filled/capped;Net-(Q45-G);10.0107;49.0211;0.3;0.6;F.Cu--B.Cu
+PCB;183940c5-2068-49de-a594-a3079b1d3820;Through PCB via, resin-filled/capped;Net-(Q46-G);23.3769;55.6094;0.3;0.6;F.Cu--B.Cu
+PCB;6b274a88-84d2-4088-8f14-c918be740695;Through PCB via, resin-filled/capped;Net-(Q46-G);7.327;46.1192;0.3;0.6;F.Cu--B.Cu
+PCB;2d287185-3b63-47ab-8b45-ea5e8f0a30e2;Through PCB via, resin-filled/capped;Net-(Q47-B);15.7548;45.5;0.3;0.6;F.Cu--B.Cu
+PCB;2edaec42-2ef3-47c4-8d3f-a8d00b246670;Through PCB via, resin-filled/capped;Net-(Q47-B);20.7453;55.4602;0.3;0.6;F.Cu--B.Cu
+PCB;2cac7200-d46e-4dc3-a313-1831d58755fb;Through PCB via, resin-filled/capped;Net-(Q47-C);14.651;51.8149;0.3;0.6;F.Cu--B.Cu
+PCB;6a4385e7-e1e8-43ad-a6cf-21bcb1b09089;Through PCB via, resin-filled/capped;Net-(Q940-G);31.616;102.6833;0.3;0.6;F.Cu--B.Cu
+PCB;96196771-6177-43f2-8e85-f9983551c92f;Through PCB via, resin-filled/capped;Net-(Q940-G);45.9584;64.4397;0.3;0.6;F.Cu--B.Cu
+PCB;48c35404-e2ea-40f6-abf0-4414b34ce356;Through PCB via, resin-filled/capped;Net-(R800-Pad2);32.5375;8.6441;0.3;0.6;F.Cu--B.Cu
+PCB;ade9a490-95f6-4c3a-86bd-1b7aa6dd254a;Through PCB via, resin-filled/capped;Net-(R800-Pad2);34.3397;14.3209;0.3;0.6;F.Cu--B.Cu
+PCB;0173a588-91da-42dd-81d0-e0e101a1d70c;Through PCB via, resin-filled/capped;Net-(R820-Pad2);46.6115;16.074;0.3;0.6;F.Cu--B.Cu
+PCB;8b02a0dd-0a02-4c78-8d26-4b554128c7f2;Through PCB via, resin-filled/capped;Net-(R990-Pad2);9.2285;52.6643;0.3;0.6;F.Cu--B.Cu
+PCB;b825d9c3-f548-4af9-9ec7-2e43374b347a;Through PCB via, resin-filled/capped;Net-(R990-Pad2);21.098;58.5862;0.3;0.6;F.Cu--B.Cu
+PCB;b5c9f106-9d6b-4644-93ad-e08514211ece;Through PCB via, resin-filled/capped;Net-(R991-Pad2);18.0891;47.717;0.3;0.6;F.Cu--B.Cu
+PCB;769fbd43-e841-449f-9d99-89ca963ab48e;Through PCB via, resin-filled/capped;Net-(T400-P_DOT);34.7516;35.7442;0.3;0.6;F.Cu--B.Cu
+PCB;7c9062bd-f2e1-4de4-a685-68c8cc618a52;Through PCB via, resin-filled/capped;Net-(T400-P_END);35.5875;40.029;0.3;0.6;F.Cu--B.Cu
+PCB;6ac03218-ab98-485f-a359-c9f4dbaef7ee;Through PCB via, resin-filled/capped;Net-(T400-S_DOT);25.189;39.386;0.2;0.5;F.Cu--B.Cu
+PCB;d626d1f5-336c-43fa-b660-76b649922e7c;Through PCB via, resin-filled/capped;Net-(T400-S_DOT);21.8924;31.4174;0.3;0.6;F.Cu--B.Cu
+PCB;20f598fe-a481-4fd2-83e3-c5fe7525dee2;Through PCB via, resin-filled/capped;Net-(T400-S_END);20.362;28.0;0.2;0.5;F.Cu--B.Cu
+PCB;cfaa93f4-fee6-4251-acb8-21dfdd1463c4;Through PCB via, resin-filled/capped;Net-(T400-S_END);25.189;41.886;0.2;0.5;F.Cu--B.Cu
+PCB;ec5a62e1-7357-4ab6-885f-b13421a267f8;Through PCB via, resin-filled/capped;Net-(T400-S_END);20.8698;27.7519;0.3;0.6;F.Cu--B.Cu
+PCB;c664bac0-8d7f-4ed3-a4fa-b2ecbbc1b9f9;Through PCB via, resin-filled/capped;Net-(U10-IO0);50.233;46.2029;0.3;0.6;F.Cu--B.Cu
+PCB;dc949920-f422-4d95-afd0-c32e1e68b5d2;Through PCB via, resin-filled/capped;Net-(U10-IO0);42.1025;68.3428;0.3;0.6;F.Cu--B.Cu
+PCB;1dc819b8-0002-409b-85d6-642c881d4ebd;Through PCB via, resin-filled/capped;Net-(U10-IO15);37.7524;120.7515;0.3;0.6;F.Cu--B.Cu
+PCB;d324e67f-cfc2-47af-ae0b-067b58bda031;Through PCB via, resin-filled/capped;Net-(U10-IO15);31.9;55.2825;0.3;0.6;F.Cu--B.Cu
+PCB;77a72cd2-e8d9-4d58-9e2b-15dbb880fd27;Through PCB via, resin-filled/capped;Net-(U20-DLDO_1P1);48.9234;38.4749;0.3;0.6;F.Cu--B.Cu
+PCB;e155f1c6-da1e-40d6-89d8-526efbcb2a3f;Through PCB via, resin-filled/capped;Net-(U20-SWPD_EN);44.396;45.725;0.3;0.6;F.Cu--B.Cu
+PCB;1c8d62d9-7bc1-44aa-a10c-ee160abe8265;Through PCB via, resin-filled/capped;Net-(U20-TEST1);52.133;41.5269;0.3;0.6;F.Cu--B.Cu
+PCB;9aff1165-0d31-4603-858e-55d026351981;Through PCB via, resin-filled/capped;Net-(U20-XTAL_I);35.9664;39.2145;0.3;0.6;F.Cu--B.Cu
+PCB;ac394263-2745-4bca-ab55-1d2e6d836820;Through PCB via, resin-filled/capped;Net-(U20-XTAL_O);36.4889;32.5766;0.3;0.6;F.Cu--B.Cu
+PCB;52c5d20a-00ca-45f3-b4c1-1461d7481b46;Through PCB via, resin-filled/capped;Net-(U40-CLASSV);14.0941;44.5343;0.3;0.6;F.Cu--B.Cu
+PCB;c8a1f75b-5b93-4fbb-96a0-a8c8fcf39cea;Through PCB via, resin-filled/capped;Net-(U40-CLASSV);10.8959;52.7616;0.3;0.6;F.Cu--B.Cu
+PCB;b3ab38b0-089a-4335-bb9a-48bd0e8c0744;Through PCB via, resin-filled/capped;Net-(U40-EN);11.324;44.9946;0.3;0.6;F.Cu--B.Cu
+PCB;cb1362c3-c1eb-45b7-9db0-55ad91d3c4ed;Through PCB via, resin-filled/capped;Net-(U40-EN);11.8983;52.4706;0.3;0.6;F.Cu--B.Cu
+PCB;bc43228b-a3ab-4de6-90f1-6dcd67c88b3b;Through PCB via, resin-filled/capped;Net-(U100-VBUS);30.005;119.3907;0.3;0.6;F.Cu--B.Cu
+PCB;61d1d292-a754-45fa-ba9f-a4dabc797da3;Through PCB via, resin-filled/capped;Net-(U600-SW);34.5952;93.95;0.3;0.6;F.Cu--B.Cu
+PCB;89de0174-6b9d-49f7-bfbe-29e12a0c1f54;Through PCB via, resin-filled/capped;Net-(U600-SW);35.828;95.9479;0.3;0.6;F.Cu--B.Cu
+PCB;24a50044-0f9d-43b4-a45f-6e28986f94a0;Through PCB via, resin-filled/capped;Net-(U620-FB);36.3155;103.1633;0.3;0.6;F.Cu--B.Cu
+PCB;188a504e-345d-485a-a016-6edf2deb9a0f;Through PCB via, resin-filled/capped;Net-(U700-MIC1LP);36.5343;107.2419;0.3;0.6;F.Cu--B.Cu
+PCB;8e6fc5a9-161e-44aa-8656-ad7083ce5c00;Through PCB via, resin-filled/capped;Net-(U800-A);37.4;20.9386;0.3;0.6;F.Cu--B.Cu
+PCB;c85cce65-a974-4d68-aa6d-052a2cf8556d;Through PCB via, resin-filled/capped;Net-(U800-A);35.4625;5.3282;0.3;0.6;F.Cu--B.Cu
+PCB;d96c9219-78e9-4b5a-9fcc-02825dd050b9;Through PCB via, resin-filled/capped;Net-(U800-K);40.4;20.5296;0.3;0.6;F.Cu--B.Cu
+PCB;bad5ae1e-b0df-4c67-ac23-e0c656310b71;Through PCB via, resin-filled/capped;Net-(U820-A);48.4;20.9185;0.3;0.6;F.Cu--B.Cu
+PCB;504531f9-b9ac-409c-b61a-8ee2b2eca30b;Through PCB via, resin-filled/capped;Net-(U820-K);50.3587;21.5516;0.3;0.6;F.Cu--B.Cu
+PCB;fab0277b-1d1b-4ed9-bbcc-fe2c2f18c8ab;Through PCB via, resin-filled/capped;Net-(U820-K);50.7022;5.8022;0.3;0.6;F.Cu--B.Cu
+PCB;3dba40a1-4379-44b0-b068-eb60766e94ef;Through PCB via, resin-filled/capped;Net-(U860-DELAY);52.4125;89.9723;0.3;0.6;F.Cu--B.Cu
+PCB;924e57f0-76b9-42e1-a42c-13c37645121d;Through PCB via, resin-filled/capped;Net-(U870-DELAY);52.275;98.2655;0.3;0.6;F.Cu--B.Cu
+PCB;f38cb703-cfd9-4cbd-80a0-f69d513bf797;Through PCB via, resin-filled/capped;Net-(U870-DELAY);53.8694;99.993;0.3;0.6;F.Cu--B.Cu
+PCB;a4ca07e4-e21a-45a1-a13f-ddb7cd243186;Through PCB via, resin-filled/capped;Net-(U880-DELAY);49.277;106.4315;0.3;0.6;F.Cu--B.Cu
+PCB;ff555808-1642-4834-852a-f1995c325780;Through PCB via, resin-filled/capped;Net-(U880-DELAY);52.4125;106.4315;0.3;0.6;F.Cu--B.Cu
+PCB;34fbd140-eeb1-4ce2-be31-68c07761edcd;Through PCB via, resin-filled/capped;PD_GND;14.9877;58.4501;0.3;0.6;F.Cu--B.Cu
+PCB;5b36841a-fa93-425d-a2ce-f5148c32d874;Through PCB via, resin-filled/capped;PD_GND;18.8242;58.5862;0.3;0.6;F.Cu--B.Cu
+PCB;69c296e3-0b87-4ea6-9ab9-e6aa389bae11;Through PCB via, resin-filled/capped;PD_GND;16.1132;46.382;0.3;0.6;F.Cu--B.Cu
+PCB;802e3767-c29a-4b93-baf0-77e95b7298ad;Through PCB via, resin-filled/capped;PD_GND;14.7969;56.364;0.3;0.6;F.Cu--B.Cu
+PCB;83c5293f-7acf-444c-8d88-acc71126f90a;Through PCB via, resin-filled/capped;PD_GND;18.5708;54.3203;0.3;0.6;F.Cu--B.Cu
+PCB;b2d99940-7854-4c5a-8d82-21e4c9997a5f;Through PCB via, resin-filled/capped;PD_GND;19.8491;52.5248;0.3;0.6;F.Cu--B.Cu
+PCB;d0237157-1e44-4f3a-94d3-85be805169d7;Through PCB via, resin-filled/capped;PD_GND;9.5602;60.3132;0.3;0.6;F.Cu--B.Cu
+PCB;f1dcc09d-bd6d-4415-87f0-f6b2c0baf3d5;Through PCB via, resin-filled/capped;PD_GND;6.9516;49.0235;0.3;0.6;F.Cu--B.Cu
+R102;1;Footprint VIP / thermal via, resin-filled/capped;Net-(J100-D+-PadA6);33.5;48.0875;0.2;0.5;F.Cu--B.Cu
+R102;2;Footprint VIP / thermal via, resin-filled/capped;Net-(U10-IO20);33.5;49.9125;0.2;0.5;F.Cu--B.Cu
+R103;1;Footprint VIP / thermal via, resin-filled/capped;Net-(J100-D--PadA7);35.0;53.9125;0.2;0.5;F.Cu--B.Cu
+R103;2;Footprint VIP / thermal via, resin-filled/capped;Net-(U10-IO19);35.0;52.0875;0.2;0.5;F.Cu--B.Cu
+C1;1;Footprint VIP / thermal via, resin-filled/capped;+5V;40.5;95.8;0.2;0.5;F.Cu--B.Cu
+R414;1;Footprint VIP / thermal via, resin-filled/capped;/PHY_RXP;33.0;31.5875;0.2;0.5;F.Cu--B.Cu
+R414;2;Footprint VIP / thermal via, resin-filled/capped;/PHY_TXN;33.0;33.4125;0.2;0.5;F.Cu--B.Cu
+C212;1;Footprint VIP / thermal via, resin-filled/capped;Net-(C210-Pad1);40.5;33.95;0.2;0.5;F.Cu--B.Cu
+C215;1;Footprint VIP / thermal via, resin-filled/capped;Net-(U20-AVDD_L);48.05;34.5;0.2;0.5;F.Cu--B.Cu
+C712;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;39.05;116.0;0.2;0.5;F.Cu--B.Cu
+C214;1;Footprint VIP / thermal via, resin-filled/capped;Net-(U20-AVDD_L);48.05;39.5;0.2;0.5;F.Cu--B.Cu
+C930;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;48.0;57.95;0.2;0.5;F.Cu--B.Cu
+C224;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;43.0;42.95;0.2;0.5;F.Cu--B.Cu
+C622;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;22.975;100.0;0.2;0.5;F.Cu--B.Cu
+R202;1;Footprint VIP / thermal via, resin-filled/capped;Net-(U20-SPI_CFG1);42.5;45.0875;0.2;0.5;F.Cu--B.Cu
+R202;2;Footprint VIP / thermal via, resin-filled/capped;GND;42.5;46.9125;0.2;0.5;F.Cu--B.Cu
+C705;1;Footprint VIP / thermal via, resin-filled/capped;+5V;39.05;113.5;0.2;0.5;F.Cu--B.Cu
+R201;1;Footprint VIP / thermal via, resin-filled/capped;/SPI_MISO;39.9125;43.5;0.2;0.5;F.Cu--B.Cu
+R201;2;Footprint VIP / thermal via, resin-filled/capped;GND;38.0875;43.5;0.2;0.5;F.Cu--B.Cu
+C222;1;Footprint VIP / thermal via, resin-filled/capped;Net-(U20-DLDO_1P1);46.0;42.05;0.2;0.5;F.Cu--B.Cu
+C621;1;Footprint VIP / thermal via, resin-filled/capped;+5V;33.0;103.05;0.2;0.5;F.Cu--B.Cu
+C704;1;Footprint VIP / thermal via, resin-filled/capped;+5V;37.45;111.0;0.2;0.5;F.Cu--B.Cu
+C113;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;33.525;65.5;0.2;0.5;F.Cu--B.Cu
+C700;1;Footprint VIP / thermal via, resin-filled/capped;+1V8;27.5;117.05;0.2;0.5;F.Cu--B.Cu
+C713;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;38.55;108.5;0.2;0.5;F.Cu--B.Cu
+C210;1;Footprint VIP / thermal via, resin-filled/capped;Net-(C210-Pad1);43.0;33.95;0.2;0.5;F.Cu--B.Cu
+R120;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;50.4125;44.5;0.2;0.5;F.Cu--B.Cu
+R120;2;Footprint VIP / thermal via, resin-filled/capped;/PHY_CS_N;48.5875;44.5;0.2;0.5;F.Cu--B.Cu
+C701;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;22.0;114.95;0.2;0.5;F.Cu--B.Cu
+C223;1;Footprint VIP / thermal via, resin-filled/capped;Net-(U20-DLDO_1P1);48.55;42.0;0.2;0.5;F.Cu--B.Cu
+C220;1;Footprint VIP / thermal via, resin-filled/capped;Net-(U20-CEXT2);48.05;32.0;0.2;0.5;F.Cu--B.Cu
+R121;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;37.0875;41.0;0.2;0.5;F.Cu--B.Cu
+R121;2;Footprint VIP / thermal via, resin-filled/capped;/PHY_RST_N;38.9125;41.0;0.2;0.5;F.Cu--B.Cu
+R200;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;53.9125;38.5;0.2;0.5;F.Cu--B.Cu
+R200;2;Footprint VIP / thermal via, resin-filled/capped;/PHY_IRQ_N;52.0875;38.5;0.2;0.5;F.Cu--B.Cu
+R413;1;Footprint VIP / thermal via, resin-filled/capped;/PHY_RXN;33.5;35.5875;0.2;0.5;F.Cu--B.Cu
+R413;2;Footprint VIP / thermal via, resin-filled/capped;Net-(T400-P_END);33.5;37.4125;0.2;0.5;F.Cu--B.Cu
+R410;1;Footprint VIP / thermal via, resin-filled/capped;/PHY_TXP;38.0;33.4125;0.2;0.5;F.Cu--B.Cu
+R410;2;Footprint VIP / thermal via, resin-filled/capped;Net-(T400-P_DOT);38.0;31.5875;0.2;0.5;F.Cu--B.Cu
+C213;1;Footprint VIP / thermal via, resin-filled/capped;Net-(U20-AVDD_L);48.05;37.0;0.2;0.5;F.Cu--B.Cu
+C703;1;Footprint VIP / thermal via, resin-filled/capped;+1V8;32.0;107.55;0.2;0.5;F.Cu--B.Cu
+C112;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;38.55;65.5;0.2;0.5;F.Cu--B.Cu
+R204;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;46.9125;47.0;0.2;0.5;F.Cu--B.Cu
+R204;2;Footprint VIP / thermal via, resin-filled/capped;Net-(U20-SWPD_EN);45.0875;47.0;0.2;0.5;F.Cu--B.Cu
+R411;1;Footprint VIP / thermal via, resin-filled/capped;/PHY_TXN;35.5;33.4125;0.2;0.5;F.Cu--B.Cu
+R411;2;Footprint VIP / thermal via, resin-filled/capped;Net-(T400-P_END);35.5;31.5875;0.2;0.5;F.Cu--B.Cu
+C707;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;36.45;108.5;0.2;0.5;F.Cu--B.Cu
+C702;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;29.5;113.05;0.2;0.5;F.Cu--B.Cu
+C111;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;36.0;62.95;0.2;0.5;F.Cu--B.Cu
+C211;1;Footprint VIP / thermal via, resin-filled/capped;Net-(C210-Pad1);45.5;33.95;0.2;0.5;F.Cu--B.Cu
+C3;1;Footprint VIP / thermal via, resin-filled/capped;+5V;23.0;97.45;0.2;0.5;F.Cu--B.Cu
+U870;9;Footprint VIP / thermal via, resin-filled/capped;GND;48.45;100.85;0.3;0.6;F.Cu--B.Cu
+U870;9;Footprint VIP / thermal via, resin-filled/capped;GND;48.45;102.15;0.3;0.6;F.Cu--B.Cu
+U870;9;Footprint VIP / thermal via, resin-filled/capped;GND;49.55;100.85;0.3;0.6;F.Cu--B.Cu
+U870;9;Footprint VIP / thermal via, resin-filled/capped;GND;49.55;102.15;0.3;0.6;F.Cu--B.Cu
+C851;1;Footprint VIP / thermal via, resin-filled/capped;+12V_ISO;51.0;89.55;0.2;0.5;F.Cu--B.Cu
+C603;1;Footprint VIP / thermal via, resin-filled/capped;+5V;33.0;82.975;0.2;0.5;F.Cu--B.Cu
+U850;9;Footprint VIP / thermal via, resin-filled/capped;GND;48.45;85.85;0.3;0.6;F.Cu--B.Cu
+U850;9;Footprint VIP / thermal via, resin-filled/capped;GND;48.45;87.15;0.3;0.6;F.Cu--B.Cu
+U850;9;Footprint VIP / thermal via, resin-filled/capped;GND;49.55;85.85;0.3;0.6;F.Cu--B.Cu
+U850;9;Footprint VIP / thermal via, resin-filled/capped;GND;49.55;87.15;0.3;0.6;F.Cu--B.Cu
+C640;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;53.55;62.5;0.2;0.5;F.Cu--B.Cu
+C221;1;Footprint VIP / thermal via, resin-filled/capped;Net-(U20-CEXT3);46.95;32.5;0.2;0.5;F.Cu--B.Cu
+U10;41;Footprint VIP / thermal via, resin-filled/capped;GND;39.5;58.215;0.3;0.6;F.Cu--B.Cu
+U10;41;Footprint VIP / thermal via, resin-filled/capped;GND;39.5;59.615;0.3;0.6;F.Cu--B.Cu
+U10;41;Footprint VIP / thermal via, resin-filled/capped;GND;40.2;57.515;0.3;0.6;F.Cu--B.Cu
+U10;41;Footprint VIP / thermal via, resin-filled/capped;GND;40.2;58.915;0.3;0.6;F.Cu--B.Cu
+U10;41;Footprint VIP / thermal via, resin-filled/capped;GND;40.2;60.315;0.3;0.6;F.Cu--B.Cu
+U10;41;Footprint VIP / thermal via, resin-filled/capped;GND;40.9;58.215;0.3;0.6;F.Cu--B.Cu
+U10;41;Footprint VIP / thermal via, resin-filled/capped;GND;40.9;59.615;0.3;0.6;F.Cu--B.Cu
+U10;41;Footprint VIP / thermal via, resin-filled/capped;GND;41.6;57.515;0.3;0.6;F.Cu--B.Cu
+U10;41;Footprint VIP / thermal via, resin-filled/capped;GND;41.6;58.915;0.3;0.6;F.Cu--B.Cu
+U10;41;Footprint VIP / thermal via, resin-filled/capped;GND;41.6;60.315;0.3;0.6;F.Cu--B.Cu
+U10;41;Footprint VIP / thermal via, resin-filled/capped;GND;42.3;58.215;0.3;0.6;F.Cu--B.Cu
+U10;41;Footprint VIP / thermal via, resin-filled/capped;GND;42.3;59.615;0.3;0.6;F.Cu--B.Cu
+C861;1;Footprint VIP / thermal via, resin-filled/capped;+12V_ISO;50.95;98.0;0.2;0.5;F.Cu--B.Cu
+C602;1;Footprint VIP / thermal via, resin-filled/capped;+5V;36.0;82.975;0.2;0.5;F.Cu--B.Cu
+C4;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;29.025;98.5;0.2;0.5;F.Cu--B.Cu
+C623;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;29.025;95.5;0.2;0.5;F.Cu--B.Cu
+C601;1;Footprint VIP / thermal via, resin-filled/capped;+12V_ISO;35.5;97.05;0.2;0.5;F.Cu--B.Cu
+C2;1;Footprint VIP / thermal via, resin-filled/capped;+5V;38.55;83.0;0.2;0.5;F.Cu--B.Cu
+R412;1;Footprint VIP / thermal via, resin-filled/capped;/PHY_RXP;42.4125;31.0;0.2;0.5;F.Cu--B.Cu
+R412;2;Footprint VIP / thermal via, resin-filled/capped;Net-(T400-P_DOT);40.5875;31.0;0.2;0.5;F.Cu--B.Cu
+R415;1;Footprint VIP / thermal via, resin-filled/capped;/PHY_RXN;36.5;42.5875;0.2;0.5;F.Cu--B.Cu
+R415;2;Footprint VIP / thermal via, resin-filled/capped;/PHY_TXP;36.5;44.4125;0.2;0.5;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;41.5;37.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;41.5;38.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;41.5;39.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;41.5;40.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;42.5;37.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;42.5;38.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;42.5;39.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;42.5;40.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;43.5;37.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;43.5;38.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;43.5;39.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;43.5;40.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;44.5;37.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;44.5;38.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;44.5;39.5;0.3;0.6;F.Cu--B.Cu
+U20;41;Footprint VIP / thermal via, resin-filled/capped;GND;44.5;40.5;0.3;0.6;F.Cu--B.Cu
+C871;1;Footprint VIP / thermal via, resin-filled/capped;+12V_ISO;51.0;104.55;0.2;0.5;F.Cu--B.Cu
+U880;9;Footprint VIP / thermal via, resin-filled/capped;GND;48.45;108.85;0.3;0.6;F.Cu--B.Cu
+U880;9;Footprint VIP / thermal via, resin-filled/capped;GND;48.45;110.15;0.3;0.6;F.Cu--B.Cu
+U880;9;Footprint VIP / thermal via, resin-filled/capped;GND;49.55;108.85;0.3;0.6;F.Cu--B.Cu
+U880;9;Footprint VIP / thermal via, resin-filled/capped;GND;49.55;110.15;0.3;0.6;F.Cu--B.Cu
+U860;9;Footprint VIP / thermal via, resin-filled/capped;GND;48.45;93.85;0.3;0.6;F.Cu--B.Cu
+U860;9;Footprint VIP / thermal via, resin-filled/capped;GND;48.45;95.15;0.3;0.6;F.Cu--B.Cu
+U860;9;Footprint VIP / thermal via, resin-filled/capped;GND;49.55;93.85;0.3;0.6;F.Cu--B.Cu
+U860;9;Footprint VIP / thermal via, resin-filled/capped;GND;49.55;95.15;0.3;0.6;F.Cu--B.Cu
+R203;1;Footprint VIP / thermal via, resin-filled/capped;Net-(U20-TX2P4_EN);44.5875;44.0;0.2;0.5;F.Cu--B.Cu
+R203;2;Footprint VIP / thermal via, resin-filled/capped;GND;46.4125;44.0;0.2;0.5;F.Cu--B.Cu
+R205;1;Footprint VIP / thermal via, resin-filled/capped;+3V3;51.0;35.5875;0.2;0.5;F.Cu--B.Cu
+R205;2;Footprint VIP / thermal via, resin-filled/capped;Net-(U20-TEST1);51.0;37.4125;0.2;0.5;F.Cu--B.Cu
+C706;1;Footprint VIP / thermal via, resin-filled/capped;+5V;41.5;111.2;0.2;0.5;F.Cu--B.Cu
+C100;1;Footprint VIP / thermal via, resin-filled/capped;Net-(U100-VBUS);37.95;118.5;0.2;0.5;F.Cu--B.Cu
+C881;1;Footprint VIP / thermal via, resin-filled/capped;+12V_ISO;51.0;112.55;0.2;0.5;F.Cu--B.Cu

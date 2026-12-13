@@ -1,0 +1,563 @@
+{
+  "packages": [
+    {
+      "variant": "E",
+      "pages": 92,
+      "all_a3": true,
+      "toc": [
+        [
+          1,
+          "Mechanik und Montage",
+          1
+        ],
+        [
+          1,
+          "Vollständiger Stromlauf und Details",
+          9
+        ],
+        [
+          1,
+          "Native Platinenlayouts",
+          77
+        ],
+        [
+          1,
+          "Technik und Funktionsmatrix",
+          90
+        ]
+      ]
+    },
+    {
+      "variant": "XE",
+      "pages": 92,
+      "all_a3": true,
+      "toc": [
+        [
+          1,
+          "Mechanik und Montage",
+          1
+        ],
+        [
+          1,
+          "Vollständiger Stromlauf und Details",
+          9
+        ],
+        [
+          1,
+          "Native Platinenlayouts",
+          77
+        ],
+        [
+          1,
+          "Technik und Funktionsmatrix",
+          90
+        ]
+      ]
+    }
+  ],
+  "copyright": "©2026 Jörg Harzmann",
+  "license": "LicenseRef-ELENA-NC-1.0",
+  "files": [
+    {
+      "file": "Bilder/E/Explosion.png",
+      "bytes": 106065,
+      "sha256": "3ce1f9980d617a4b9430394a302f0739f2293874a9d9219a07e7377e07de8ce2"
+    },
+    {
+      "file": "Bilder/E/Hinten.png",
+      "bytes": 45640,
+      "sha256": "e10a5f102a11096674faa912ca9bf138135a5123b6c2ce50b66399787bb95fd3"
+    },
+    {
+      "file": "Bilder/E/Interaktiv.png",
+      "bytes": 96067,
+      "sha256": "f09ce7c0ee23175960b37891092335899a585541f4dbaca458f6e175a9347b88"
+    },
+    {
+      "file": "Bilder/E/Links.png",
+      "bytes": 37638,
+      "sha256": "2fef27e8af73fdf85ebfbefbea71056c73da704d8de55641ef401c2e122a6817"
+    },
+    {
+      "file": "Bilder/E/Mobil.png",
+      "bytes": 38144,
+      "sha256": "989ecf057e999c3a604ec20b7db14b0e5c71f8cea6e318262bb5d498c2d50cb1"
+    },
+    {
+      "file": "Bilder/E/Oben.png",
+      "bytes": 39086,
+      "sha256": "0ff187ecfbc261a40a19dacc7b4b68946613592ce4dae316328e8420101fe0b9"
+    },
+    {
+      "file": "Bilder/E/Produktbild.png",
+      "bytes": 63389,
+      "sha256": "889ed082165bc0738fdf39c7ea8bf65e9f746c97b7c62d059d699e2c9b53f115"
+    },
+    {
+      "file": "Bilder/E/Rechts.png",
+      "bytes": 39718,
+      "sha256": "26aef49e43acf65ce17885a0380937f5efd72b18b8ac150713233b5f8057f061"
+    },
+    {
+      "file": "Bilder/E/Transparent.png",
+      "bytes": 68244,
+      "sha256": "d4fc39a000014769ea5c611dbde3cb69e3998d686454f7d7cf2c0764f6f66de4"
+    },
+    {
+      "file": "Bilder/E/Unten.png",
+      "bytes": 40867,
+      "sha256": "0de07e5b9ce8a695f4a2afe8924685b86f84fc4c0b98a4c389141bfc8445c047"
+    },
+    {
+      "file": "Bilder/E/Vorn.png",
+      "bytes": 54335,
+      "sha256": "571d594640937f6ba5d4141c5c7573a9464535451a934ea0bdb439fd5c103cc1"
+    },
+    {
+      "file": "Bilder/XE/Explosion.png",
+      "bytes": 106191,
+      "sha256": "c0ee36785be2a8d94126806af81c3e6cdbaf8be7abc8f5cc1850f8810d14ef31"
+    },
+    {
+      "file": "Bilder/XE/Hinten.png",
+      "bytes": 110081,
+      "sha256": "a36c6eaf1a373acde388b9c2310d1ed8e098bc6d54ca9a479e65d85b98c796d7"
+    },
+    {
+      "file": "Bilder/XE/Interaktiv.png",
+      "bytes": 153435,
+      "sha256": "a56535400600ac213e287b617281a8f42368546c1f3dba5f3b9a6b36f2bf8880"
+    },
+    {
+      "file": "Bilder/XE/Links.png",
+      "bytes": 49567,
+      "sha256": "980d04c5ada701a4ad948ac8980abf390969e410ed8dc2301af7dfb36e8ee2ce"
+    },
+    {
+      "file": "Bilder/XE/Mobil.png",
+      "bytes": 42226,
+      "sha256": "f2477b719713f8867ee331747830a6932cff32d64efeff1a7f7770bb9f709294"
+    },
+    {
+      "file": "Bilder/XE/Oben.png",
+      "bytes": 40957,
+      "sha256": "fd240330aaf944ec1eeee6ac6036d96e0a2b31071cb5725d9a4f7b7cb3f33307"
+    },
+    {
+      "file": "Bilder/XE/Produktbild.png",
+      "bytes": 76089,
+      "sha256": "0ae361b60bd6c3f416f30ecece645cfc49d4432605f563e7fcbf6a49ea7bada3"
+    },
+    {
+      "file": "Bilder/XE/Rechts.png",
+      "bytes": 50611,
+      "sha256": "7c862ea111fbc4615b290f7ca9332de5a8302bc52f71b0a6f4539628b1d43bb4"
+    },
+    {
+      "file": "Bilder/XE/Transparent.png",
+      "bytes": 146614,
+      "sha256": "b4c1722451053da70f7fa78493974d99f986336c90e76fc4378b2e60f09df195"
+    },
+    {
+      "file": "Bilder/XE/Unten.png",
+      "bytes": 45912,
+      "sha256": "4541c7d4d70b413df388ada038709fc99d371120f2b2755db9490aa58814bb80"
+    },
+    {
+      "file": "Bilder/XE/Vorn.png",
+      "bytes": 70508,
+      "sha256": "efadd1bad386d533bde2b4ac41efa7128d65a5903f52bd02bcf7563d5a6ccf7e"
+    },
+    {
+      "file": "CAD/COP_Bohrschablone_1zu1.dxf",
+      "bytes": 656,
+      "sha256": "9e319bdaa31e36cf4412bd841a0e558882532bd0edd4f8bb81b1b3319151ae14"
+    },
+    {
+      "file": "CAD/COP_Bohrschablone_1zu1.svg",
+      "bytes": 525,
+      "sha256": "07d1935647252b0acbd6de8493f19545d17da03647e36f43d5ce01733fa1a6a6"
+    },
+    {
+      "file": "CAD/COP_E_Fronttraeger_65x130.dxf",
+      "bytes": 799,
+      "sha256": "e449889c3395521f994b3724556330f4f4ec6690acd1ff753d60157477bfbe7f"
+    },
+    {
+      "file": "CAD/COP_E_Fronttraeger_65x130.svg",
+      "bytes": 633,
+      "sha256": "6bb5e68563d9f981ce3d3bbb28b9f01ffd3e89cbcb46ef905db1d3489239a0a4"
+    },
+    {
+      "file": "CAD/COP_E_Rueckdeckel_Druck.dxf",
+      "bytes": 291,
+      "sha256": "c5994db0d1b6131be31e750ef112c11b0b62613645f1d1b30986c232b17e9216"
+    },
+    {
+      "file": "CAD/COP_E_Rueckdeckel_Druck.svg",
+      "bytes": 650828,
+      "sha256": "745a1aadbaf23befb377b93ca6ef040ec864ab2d5326a6cd1aadd2a8b8a63e96"
+    },
+    {
+      "file": "CAD/COP_XE_Fronttraeger_65x130.dxf",
+      "bytes": 469,
+      "sha256": "6a6c98e8ec003d1b9a4c4a42379a721058e4f524864db94b3aca869d05128964"
+    },
+    {
+      "file": "CAD/COP_XE_Fronttraeger_65x130.svg",
+      "bytes": 379,
+      "sha256": "f7c353f0820adaf1c8187dba46fd4ee43fcec6c9ca985b3837e660f2b165ad89"
+    },
+    {
+      "file": "CAD/COP_XE_Lautsprecherhalter_60x60.dxf",
+      "bytes": 632,
+      "sha256": "7d94742c12139df9e486e8e5c0eb3a6c6a1e10c22abe7488db5bc12a11e38705"
+    },
+    {
+      "file": "CAD/COP_XE_Lautsprecherhalter_60x60.svg",
+      "bytes": 500,
+      "sha256": "7ed479ce93e74e95bf577447028ae7950d5216feee3f01ab0d8f6a0d8400dc98"
+    },
+    {
+      "file": "CAD/COP_XE_Mikrofonhalter_25x25.dxf",
+      "bytes": 335,
+      "sha256": "3f16e4973b63c203727896f447c7d671f2cc3b7da882f44557e3049ba12e7ba3"
+    },
+    {
+      "file": "CAD/COP_XE_Mikrofonhalter_25x25.svg",
+      "bytes": 279,
+      "sha256": "fc3240fdd39e87bed0e9d343c6c250cdedee82128dea7dd37fcc8022510d3a59"
+    },
+    {
+      "file": "CAD/COP_XE_Rueckdeckel_Druck.dxf",
+      "bytes": 291,
+      "sha256": "c5994db0d1b6131be31e750ef112c11b0b62613645f1d1b30986c232b17e9216"
+    },
+    {
+      "file": "CAD/COP_XE_Rueckdeckel_Druck.svg",
+      "bytes": 650829,
+      "sha256": "bd9e95c63844324c469438ffee5e674090094bf2bf1f6aa9cfd617abfa8a63e3"
+    },
+    {
+      "file": "CAD/Halter/COP_Cliphuelse.json",
+      "bytes": 32719,
+      "sha256": "8468d008b5f28818b337c3e382d2ba472038f0fd9f4869359cbb81178d01660e"
+    },
+    {
+      "file": "CAD/Halter/COP_Cliphuelse.stl",
+      "bytes": 228348,
+      "sha256": "1701db860154bcb49070d0e2e7fb4f97030461bc57f3dc4587cb84424fb94958"
+    },
+    {
+      "file": "CAD/Halter/COP_E_Fronttraeger.json",
+      "bytes": 183135,
+      "sha256": "03aecc3274b2b90fe5b249e7bbc6ee805492e67f7132ec3d46d2764d177d3fd5"
+    },
+    {
+      "file": "CAD/Halter/COP_E_Fronttraeger.stl",
+      "bytes": 1224296,
+      "sha256": "ed2321f4a9bbdc4bfc79f826c1af7c01245f98fe8c002b121809e18127919b5d"
+    },
+    {
+      "file": "CAD/Halter/COP_M4_Distanzhuelse_12.json",
+      "bytes": 32742,
+      "sha256": "663b246d864c302904da4c8691db79e6ba218090f8afa43f2e879735b447cf1e"
+    },
+    {
+      "file": "CAD/Halter/COP_M4_Distanzhuelse_12.stl",
+      "bytes": 227241,
+      "sha256": "7aabdae4f5935d155f943c9504c8764b6d5d1e0b712e9a81286e801f6cc2d6e2"
+    },
+    {
+      "file": "CAD/Halter/COP_Mikrofon_Dichtung.json",
+      "bytes": 32757,
+      "sha256": "0384a07bda74e1fdff3ee7816b063544f685b991944065947b94beca7087df21"
+    },
+    {
+      "file": "CAD/Halter/COP_Mikrofon_Dichtung.stl",
+      "bytes": 230075,
+      "sha256": "012ec4080d03cc3eaeda97c526f350b6d7571686c66e906df29045d43c4e6279"
+    },
+    {
+      "file": "CAD/Halter/COP_Mikrofon_Haltering.json",
+      "bytes": 32553,
+      "sha256": "de318990fa8b178db1927172e73f9bafbe292d71c400148de66a742c5d7e1f29"
+    },
+    {
+      "file": "CAD/Halter/COP_Mikrofon_Haltering.stl",
+      "bytes": 222989,
+      "sha256": "e7c961cdf078859bb7084c55f4277e52e9e689b0d9ceaeee6a4bdb1fc457f94b"
+    },
+    {
+      "file": "CAD/Halter/COP_Rueckdeckel_PC.json",
+      "bytes": 617,
+      "sha256": "7118092dacbc0180cf22c63da71bec40a16244c59c72f41e204e925a7beaf786"
+    },
+    {
+      "file": "CAD/Halter/COP_Rueckdeckel_PC.stl",
+      "bytes": 1185,
+      "sha256": "771e06057be86abd3a93c30b02561934fcd972d6e945d948a66c4c010a5d8568"
+    },
+    {
+      "file": "CAD/Halter/COP_Speaker_Dichtung.json",
+      "bytes": 32606,
+      "sha256": "fc628a31b3bddcd87a4eb3805b05ff1c029b0b0ff68d0b827e9999fb73b30f0a"
+    },
+    {
+      "file": "CAD/Halter/COP_Speaker_Dichtung.stl",
+      "bytes": 227166,
+      "sha256": "c0e929efedcd9ca98b85d97c476e3e057d0aa12df2cdf26c2f66be8c28df442f"
+    },
+    {
+      "file": "CAD/Halter/COP_Speaker_Haltering.json",
+      "bytes": 166061,
+      "sha256": "ee9c1528f823e38f07399549f10c452ffcc5fc33a386a93bbe7530df862fafda"
+    },
+    {
+      "file": "CAD/Halter/COP_Speaker_Haltering.stl",
+      "bytes": 926067,
+      "sha256": "e9f77f22615050f96fd7ed2e74c065cfb0076093bc13ce62896674c9b3819ced"
+    },
+    {
+      "file": "CAD/Halter/COP_XE_Fronttraeger.json",
+      "bytes": 66952,
+      "sha256": "a7e3ec75caab73c1b217e9301a9a73f6d5fdebe7a48c2e93b87e7c91850ae506"
+    },
+    {
+      "file": "CAD/Halter/COP_XE_Fronttraeger.stl",
+      "bytes": 442069,
+      "sha256": "d57b39520afc5ac56c0a51f00faa5946ccb6027dcea8f7a5f88bf42d2b881105"
+    },
+    {
+      "file": "CAD/Halter/COP_XE_Mikrofonhalter.json",
+      "bytes": 17411,
+      "sha256": "880ebf9f1de9ff0f2b48b91daaba15bc477c4ee6c4bf662dbc741390a542af9e"
+    },
+    {
+      "file": "CAD/Halter/COP_XE_Mikrofonhalter.stl",
+      "bytes": 107401,
+      "sha256": "9936836851d8deee5cb2aed5083b38bc6f67ed5cce731813c9aee00990092b42"
+    },
+    {
+      "file": "CAD/Halter/COP_XE_Speakerhalter.json",
+      "bytes": 133041,
+      "sha256": "70accd4905181b9b5d272c1216927b23fb815e38412485cb32750c05c1ce2840"
+    },
+    {
+      "file": "CAD/Halter/COP_XE_Speakerhalter.stl",
+      "bytes": 884632,
+      "sha256": "d39898a23b4bf52ed9b7cef31c141e0f6b0f4a26644d458446a7f518169970ce"
+    },
+    {
+      "file": "ELENA_COP_E_Interaktiv.html",
+      "bytes": 1401962,
+      "sha256": "1653b3d99d4458326aecea7cfbb29f5cfa9ffe013953938afd894d9ca0cb844a"
+    },
+    {
+      "file": "ELENA_COP_E_Stueckliste.csv",
+      "bytes": 19806,
+      "sha256": "a30a07d53bf8aa53aa4933621857e3103de5b806ed911f909992ca6422bb20da"
+    },
+    {
+      "file": "ELENA_COP_XE_Interaktiv.html",
+      "bytes": 1401965,
+      "sha256": "1de0aabf348b7497e6ce0d3ebe0318e04d8b85125a04a2900bb12d4ce609f56d"
+    },
+    {
+      "file": "ELENA_COP_XE_Stueckliste.csv",
+      "bytes": 19972,
+      "sha256": "1df0dfc847f33f3725b2febdbffa1be694e5f056679150a4e598c3dbef591d69"
+    },
+    {
+      "file": "Fertigung/Bestueckungspositionen.csv",
+      "bytes": 20782,
+      "sha256": "bec367bcea5cfab1bf40cc97b85c5195117c9624507d66cc823163f882229294"
+    },
+    {
+      "file": "Fertigung/Bestueckungspositionen_KiCad_Roh.csv",
+      "bytes": 21987,
+      "sha256": "6600019a762ed0760748858725130a0340f22af5db1e414061f28caab3976e6f"
+    },
+    {
+      "file": "Fertigung/Bohrdaten/ELENA_COP_E_V01-in1-in4-drl_map.svg",
+      "bytes": 20312,
+      "sha256": "327c869b851268af6a66cb1452c6549861d9313b934b27fbf0ccc6a4187ea4d6"
+    },
+    {
+      "file": "Fertigung/Bohrdaten/ELENA_COP_E_V01-in1-in4.drl",
+      "bytes": 372,
+      "sha256": "bff0d862fc309a7bd7f63dfa8d131c9f8d47ec6fdc24d39d7f06f15e4efc23ac"
+    },
+    {
+      "file": "Fertigung/Bohrdaten/ELENA_COP_E_V01-in4-back-drl_map.svg",
+      "bytes": 20465,
+      "sha256": "7e531b64ef8dfe88a5a59c5012fcdff66180663b663d15dc4d039c1e5205bacc"
+    },
+    {
+      "file": "Fertigung/Bohrdaten/ELENA_COP_E_V01-in4-back.drl",
+      "bytes": 400,
+      "sha256": "b697db3b6cf401082e53633eb909285a1f5d5eecb3031fd0f4580846b288c940"
+    },
+    {
+      "file": "Fertigung/Bohrdaten/ELENA_COP_E_V01-NPTH-drl_map.svg",
+      "bytes": 43826,
+      "sha256": "f34dcfa7acbfae90a68149c82b7f6ee9d8336e467345d78aa0dcf4db3bae8425"
+    },
+    {
+      "file": "Fertigung/Bohrdaten/ELENA_COP_E_V01-NPTH.drl",
+      "bytes": 487,
+      "sha256": "8f118012c50b41565e20c8d65062eac5e39f0310074d9d49bcc0264703ae5526"
+    },
+    {
+      "file": "Fertigung/Bohrdaten/ELENA_COP_E_V01-PTH-drl_map.svg",
+      "bytes": 177503,
+      "sha256": "c7916a8ea698ca7130aa758c73bc7a2fd085c3dfc894c73f0cc994a328bdf3d9"
+    },
+    {
+      "file": "Fertigung/Bohrdaten/ELENA_COP_E_V01-PTH.drl",
+      "bytes": 7065,
+      "sha256": "e9a90d21a0bf4dfabf7c9f714bba3168df6dc914ea464cdaafbd806897edd47d"
+    },
+    {
+      "file": "Fertigung/Gerber/ELENA_COP_E_V01-B_Cu.gbl",
+      "bytes": 514913,
+      "sha256": "74618c586969f026a22694c8b4240d1a2c9751e6ec01e5698927195d66750f10"
+    },
+    {
+      "file": "Fertigung/Gerber/ELENA_COP_E_V01-B_Mask.gbs",
+      "bytes": 21435,
+      "sha256": "8a235bd1cdafb585d8824a10b0f79fe2488aa2caf16dc1bb03d7ce38d1e6a8c3"
+    },
+    {
+      "file": "Fertigung/Gerber/ELENA_COP_E_V01-B_Paste.gbp",
+      "bytes": 20490,
+      "sha256": "3517a0233509f2e7083f816ddf870e74cb1144c3af7d0218387dbe7886cd0ca4"
+    },
+    {
+      "file": "Fertigung/Gerber/ELENA_COP_E_V01-B_Silkscreen.gbo",
+      "bytes": 24718,
+      "sha256": "99e251c70543ff1e61604a697359e1ef06bd97f0043bfa8170a0a00a4b14e26e"
+    },
+    {
+      "file": "Fertigung/Gerber/ELENA_COP_E_V01-Edge_Cuts.gm1",
+      "bytes": 641,
+      "sha256": "95374f8e47dab311f614864c630008fa9fd042d1a760a156a0b8c0add84a8dbd"
+    },
+    {
+      "file": "Fertigung/Gerber/ELENA_COP_E_V01-F_Cu.gtl",
+      "bytes": 545694,
+      "sha256": "bffa87615cf903e661e8b77203701e4e570db4db16edab6cc785a048a7866105"
+    },
+    {
+      "file": "Fertigung/Gerber/ELENA_COP_E_V01-F_Mask.gts",
+      "bytes": 15785,
+      "sha256": "0262b299788f50c078c280c523661603330eb9b27c906fc3ea1a9675f66581c1"
+    },
+    {
+      "file": "Fertigung/Gerber/ELENA_COP_E_V01-F_Paste.gtp",
+      "bytes": 13617,
+      "sha256": "b9d6e52d9962c000cc2b1097f5eddc4a144298844d57251dffb35d555210f4c9"
+    },
+    {
+      "file": "Fertigung/Gerber/ELENA_COP_E_V01-F_Silkscreen.gto",
+      "bytes": 17486,
+      "sha256": "c3207b880315a69c3430914b256307b28a2df1faee5887f4795a2fab83af0965"
+    },
+    {
+      "file": "Fertigung/Gerber/ELENA_COP_E_V01-In1_Cu.g1",
+      "bytes": 414408,
+      "sha256": "6fe95c30c720f51b96820e3150bbb7f9b2a87ba9112b30e9f6d80414b327ad5d"
+    },
+    {
+      "file": "Fertigung/Gerber/ELENA_COP_E_V01-In2_Cu.g2",
+      "bytes": 358555,
+      "sha256": "700b68bf9ec07380fe32eb7132c1b27d6a589a7a31249e06948b5bfec3c9264e"
+    },
+    {
+      "file": "Fertigung/Gerber/ELENA_COP_E_V01-In3_Cu.g3",
+      "bytes": 354453,
+      "sha256": "503f4de2d4749c5cd099dd0d7460ae04a2d7ddebd7af286c50035283708df926"
+    },
+    {
+      "file": "Fertigung/Gerber/ELENA_COP_E_V01-In4_Cu.g4",
+      "bytes": 353524,
+      "sha256": "76cebc7192c1f282f96e0b28223b2dcda607322347421ecea075eb6adac291bb"
+    },
+    {
+      "file": "Fertigung/Gerber/ELENA_COP_E_V01-job.gbrjob",
+      "bytes": 4248,
+      "sha256": "8d08884cb7daf7086087ce74f254dff298aac2d3cbc857615bc2a23beafd69d1"
+    },
+    {
+      "file": "PDF/ELENA_COP_E_Explosion_A3_V01.pdf",
+      "bytes": 1689511,
+      "sha256": "833c414f57da927a0b1955907b77abb4581f192f889142679ba3648a4446540b"
+    },
+    {
+      "file": "PDF/ELENA_COP_E_Gesamt_A3_V01.pdf",
+      "bytes": 4990416,
+      "sha256": "4dcc3dd1ae9f7bfaa9e68c04fbd741058e1702e8ccd5115685c689b186ecee7b"
+    },
+    {
+      "file": "PDF/ELENA_COP_E_Layout_A3_V01.pdf",
+      "bytes": 3007890,
+      "sha256": "f6d5b53816d574adefeedab8784a36ff4176994fb1de9e0097ee454128aa05ca"
+    },
+    {
+      "file": "PDF/ELENA_COP_E_Mechanik_A3_V01.pdf",
+      "bytes": 2481967,
+      "sha256": "d7fb5d931cd4c42eb497c9893c2aeab7993820ad0c3ce2a18bf9da6abd6430c3"
+    },
+    {
+      "file": "PDF/ELENA_COP_Stromlauf_A3_V01.pdf",
+      "bytes": 2494154,
+      "sha256": "71c4f7f713c30c97d0b6306f8088b098df14244fcadc00bc3e0a808f29209e38"
+    },
+    {
+      "file": "PDF/ELENA_COP_Technik_A3_V01.pdf",
+      "bytes": 670852,
+      "sha256": "37a0e715e4767877314d7cc041eda967d37b33964c2d7a7a69b149b92facd76f"
+    },
+    {
+      "file": "PDF/ELENA_COP_XE_Explosion_A3_V01.pdf",
+      "bytes": 1689279,
+      "sha256": "25f87056210426a0183ac78d829b29fbe848b4315ceb8e21c06de7b66e53d5f4"
+    },
+    {
+      "file": "PDF/ELENA_COP_XE_Gesamt_A3_V01.pdf",
+      "bytes": 5091835,
+      "sha256": "d158946308a8eed35f8256a3549407ce0263e4aed5c0dcf31dfa03e500c116e0"
+    },
+    {
+      "file": "PDF/ELENA_COP_XE_Layout_A3_V01.pdf",
+      "bytes": 3007912,
+      "sha256": "d066876dcd6a309b16bb99d88701499336df26a8d0c9310f82876982ff151969"
+    },
+    {
+      "file": "PDF/ELENA_COP_XE_Mechanik_A3_V01.pdf",
+      "bytes": 2583365,
+      "sha256": "7c73eefdc86cbfb33b3e0768ed906e65b4bb2c739728035e38de22a9b0732517"
+    },
+    {
+      "file": "PDF/Stromlauf_Exportpruefung.json",
+      "bytes": 4873,
+      "sha256": "8be9f8ce82964389b60fcb135a6aae4e9eff27f629fa8b1c1cd1731b9ebdc558"
+    },
+    {
+      "file": "PDF_Exportpruefung.json",
+      "bytes": 3117,
+      "sha256": "e95734bfca180c3d10291e4a4daaf25c693ae6cc26f9c7f42f027a8ad96760f2"
+    },
+    {
+      "file": "PDF_Paketabgleich.json",
+      "bytes": 260,
+      "sha256": "66e500c13073bca17cf290aabd7f5e5eeffb5e74c5d8f8683f0e9176bb6a1e65"
+    },
+    {
+      "file": "Viewer_Pruefung.json",
+      "bytes": 7824,
+      "sha256": "5706861cb6b4acb94274f47a27e5d5f2aceac951ee872dd422b22b1652a714e7"
+    }
+  ],
+  "hash_scope": "Arbeitsdateien vor eventueller Git-Textnormalisierung; kanonische Repository-Hashes siehe PUBLICATION_MANIFEST.json im Repository."
+}

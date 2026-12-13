@@ -25,6 +25,18 @@ Beide Platinen sind vollständig geroutet und bestehen die native KiCad-DRC eins
 
 Die neue Sprechstelle verwendet BOPLA 78010505.S2 mit physischem Notruftaster und kleinem OLED-Statusdisplay. Haupt- und Mikrofonplatine sind vollständig geroutet und bestehen jeweils ERC sowie DRC mit 0 Fehlern, 0 Warnungen, 0 offenen Verbindungen und 0 Schaltplanabweichungen. Stückliste, Padzuordnung, Gerber-/Bohrdaten, Bearbeitungs-DXF und STL-Halter sind enthalten. Der Stand ist ein Hardware-Prototyp; Muster-, Akustik-, Firmware- und Systemprüfung stehen aus.
 
+## Zusätzliche COP-Sprechstellen E / XE
+
+[**COP-E und COP-XE interaktiv öffnen**](https://harzmann.github.io/elena_v1/cop/) · [KiCad-Quellen, Funktionen und Grenzen](hardware/elena_cop_v01/) · [Prüfstatus mit Dateihashes](hardware/elena_cop_v01/STATUS.json) · [Fertigungsvorgaben](hardware/elena_cop_v01/FERTIGUNG.md)
+
+[**COP-E: vollständige A3-Unterlagen**](output/elena_cop_v01/PDF/ELENA_COP_E_Gesamt_A3_V01.pdf) · [**COP-XE: vollständige A3-Unterlagen**](output/elena_cop_v01/PDF/ELENA_COP_XE_Gesamt_A3_V01.pdf) · [Einzel-PDFs / druckbare Explosionen](output/elena_cop_v01/PDF/)
+
+COP-E ist für den Einbau anstelle einer 2N919640E vorgesehen, COP-XE anstelle einer919640XE. Beide verwenden dasselbe65×130×24-mm-Modul, vierM4 im Raster57×122mm und eine vollständig geroutete gemeinsame Hauptplatine. E integriert Lautsprecher/Mikrofon/LEDs, XE verwendet abgesetzte Audioteile und1-m-Kabel. Zwei Adern übertragen SPE-Daten, Sprache und zentrale Versorgung einschließlich Notlicht, vorläufig12V/max3W. Die analoge Telefonleitung wird ersetzt.
+
+Beide native KiCad-Projekte bestehen ERC sowie DRC mit jeweils **0 Fehlern, 0 Warnungen, 0 offenen Verbindungen und 0 Schaltplanabweichungen**. Enthalten sind Stromlaufpläne, Layouts, Stücklisten/Padzuordnung, Gerber/Bohrdaten, Halter-STLs, DXF/SVG, Produktansichten und Offline-Viewer. Fertigung: sechslagiges1+4+1-HDI mit gefüllten/überkupferten VIP- und Laservias.
+
+**Hardware-Prototyp ohne bestätigte1:1-Austauschfreigabe:** Originalmuster und OEM-Toleranzen, COP-Treiber/Firmware, Akustik, Thermik, EMV und vollständiger Notrufablauf sind noch zu qualifizieren. Die Zentrale benötigt ECO COP-PSE14; ihr bisheriger Class13-Stand ist für den Vollausbau nicht geeignet. Kein unveränderter Anschluss an Telefonnetz oder proprietäres2N-Servicezubehör.
+
 ## Zielarchitektur und Baugruppen
 
 | Baugruppe | Aufgabe |

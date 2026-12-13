@@ -1,0 +1,36 @@
+{
+  "part": "COP_Rueckdeckel_PC",
+  "units": "mm",
+  "notes": "PC0.6mm flach, Klebe-/Clipaufnahmen getrennt; Schutzwirkung, Befestigung und Werkstoff am Muster prüfen.",
+  "copyright": "© 2026 Jörg Harzmann",
+  "license": "LicenseRef-ELENA-NC-1.0",
+  "layers": [
+    {
+      "z0": 0,
+      "z1": 0.6,
+      "outline": [
+        [
+          65.0,
+          0.0
+        ],
+        [
+          65.0,
+          130.0
+        ],
+        [
+          0.0,
+          130.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          65.0,
+          0.0
+        ]
+      ],
+      "holes": []
+    }
+  ]
+}

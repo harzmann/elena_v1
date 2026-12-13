@@ -1,0 +1,1340 @@
+[
+  {
+    "ref": "J1",
+    "source": "Connector_Phoenix_MC:PhoenixContact_MC_1,5_3-G-3.81_1x03_P3.81mm_Horizontal",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Phoenix MC1.5/G3.81 horizontal mating; use matching plugs, original2N plugs not assumed compatible"
+  },
+  {
+    "ref": "C1",
+    "source": "NotrufS:Capacitor_SMD_CP_Elec_6.3x7.7",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Polarized aluminium capacitor: source1 plus,2 minus; voltage and capacitance per source; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C2",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C3",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C4",
+    "source": "NotrufS:Capacitor_SMD_C_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "TP1",
+    "source": "NotrufV02:COP_Rail_Testpads_3",
+    "license": "LicenseRef-ELENA-NC-1.0 (own service test-land geometry)",
+    "note": "Own unpopulated service measurement pads1..3,0.9x1.4mm pitch1.5; no connector lead"
+  },
+  {
+    "ref": "U10",
+    "source": "NotrufS:RF_Module_ESP32-S3-WROOM-1U",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Espressif ESP32-S3-WROOM-1U, pin compatible wired SPE module; RF disabled, no antenna fitted"
+  },
+  {
+    "ref": "J100",
+    "source": "NotrufS:Connector_USB_USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "HRO TYPE-C-31-M-12; shared A/B power pads and S1 shield aliases retained"
+  },
+  {
+    "ref": "R100",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R101",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R102",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R103",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "U100",
+    "source": "NotrufS:Package_TO_SOT_SMD_SOT-23-6",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": ""
+  },
+  {
+    "ref": "C100",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R104",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R105",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R110",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C110",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "SW110",
+    "source": "NotrufS:Button_Switch_SMD_SW_SPST_TL3342",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "E-Switch TL3342, duplicate same-number switch terminals retained"
+  },
+  {
+    "ref": "R111",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "SW111",
+    "source": "NotrufS:Button_Switch_SMD_SW_SPST_TL3342",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "E-Switch TL3342, duplicate same-number switch terminals retained"
+  },
+  {
+    "ref": "C111",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C112",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C113",
+    "source": "NotrufS:Capacitor_SMD_C_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R120",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R121",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "J10",
+    "source": "NotrufS:Connector_JST_JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal_V03alias",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "JST GH4; power crossing to STEMMA QT documented in harness"
+  },
+  {
+    "ref": "R122",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R123",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "U20",
+    "source": "NotrufS:Package_DFN_QFN_VQFN-40-1EP_6x6mm_P0.5mm_EP3.5x3.5mm_ThermalVias",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "ADI CP-40-29, Rev C p108: EP3.5 square, pitch0.5; identity1..40/EP41"
+  },
+  {
+    "ref": "Y20",
+    "source": "NotrufS:Crystal_Crystal_SMD_5032-2Pin_5.0x3.2mm",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "25MHz two-terminal 5032 crystal, CL10pF"
+  },
+  {
+    "ref": "C200",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "C201",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "R200",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R201",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R202",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R203",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R204",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "FB20",
+    "source": "NotrufS:Inductor_SMD_L_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "SRP6060FA-4R7M Isat>=5A; ferrites0805 per rail current"
+  },
+  {
+    "ref": "C210",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C211",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C212",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "FB21",
+    "source": "NotrufS:Inductor_SMD_L_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "SRP6060FA-4R7M Isat>=5A; ferrites0805 per rail current"
+  },
+  {
+    "ref": "C213",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C214",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C215",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C220",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C221",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C222",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C223",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C224",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R205",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "L400",
+    "source": "Filter:Filter_Bourns_SRF0905_6.0x9.2mm",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "BournsSRF0905A: windings1-4 /2-3, dots1/2; Class14 recommendation ADI9111 Table3"
+  },
+  {
+    "ref": "R400",
+    "source": "NotrufS:Resistor_SMD_R_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R401",
+    "source": "NotrufS:Resistor_SMD_R_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "L401",
+    "source": "NotrufV02:Coilcraft_MSD1048H",
+    "license": "LicenseRef-ELENA-NC-1.0 (own manufacturer-dimensional reconstruction)",
+    "note": "Coilcraft1582-1/2:68uH, both winding Irms0.71A; Class14 reference"
+  },
+  {
+    "ref": "C400",
+    "source": "NotrufS:Capacitor_SMD_C_1210_3225Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "C401",
+    "source": "NotrufS:Capacitor_SMD_C_1210_3225Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "R402",
+    "source": "NotrufS:Resistor_SMD_R_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R403",
+    "source": "NotrufS:Resistor_SMD_R_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "T400",
+    "source": "NotrufS:NotrufV02_TDK_ICI70CGI_V03alias",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "TDK IND0163-B, winding1-4 and2-3"
+  },
+  {
+    "ref": "R410",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R411",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R412",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R413",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R414",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R415",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM; PCB via-in-pad 1,20.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "U40",
+    "source": "NotrufS:Package_DFN_QFN_DFN-12-1EP_3x4mm_P0.5mm_EP1.7x3.3mm",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "ADI DE12 05-08-1733; EP13 PD_GND"
+  },
+  {
+    "ref": "D41",
+    "source": "NotrufS:Diode_SMD_Nexperia_CFP3_SOD-123W",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Nexperia CFP3/SOD123W, cathode1 anode2"
+  },
+  {
+    "ref": "Q41",
+    "source": "NotrufS:Package_TO_SOT_SMD_LFPAK33_V03alias",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Nexperia LFPAK33: S1/2/3,G4,D5→mb"
+  },
+  {
+    "ref": "Q43",
+    "source": "NotrufS:Package_TO_SOT_SMD_SOT-23",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Concrete SOT23 pinout checked: B/G1,E/S2,C/D3"
+  },
+  {
+    "ref": "R501",
+    "source": "NotrufS:Resistor_SMD_R_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "D42",
+    "source": "NotrufS:Diode_SMD_Nexperia_CFP3_SOD-123W",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Nexperia CFP3/SOD123W, cathode1 anode2"
+  },
+  {
+    "ref": "Q42",
+    "source": "NotrufS:Package_TO_SOT_SMD_LFPAK33_V03alias",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Nexperia LFPAK33: S1/2/3,G4,D5→mb"
+  },
+  {
+    "ref": "Q44",
+    "source": "NotrufS:Package_TO_SOT_SMD_SOT-23",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Concrete SOT23 pinout checked: B/G1,E/S2,C/D3"
+  },
+  {
+    "ref": "R502",
+    "source": "NotrufS:Resistor_SMD_R_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "Q45",
+    "source": "NotrufS:Package_TO_SOT_SMD_LFPAK33_V03alias",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "LFPAK33 physical drain5 maps to V03 mb; S1/2/3,G4"
+  },
+  {
+    "ref": "C500",
+    "source": "NotrufS:Capacitor_SMD_C_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "D43",
+    "source": "NotrufS:Diode_SMD_D_SOD-128",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Nexperia CFP5/SOD128, cathode1 anode2"
+  },
+  {
+    "ref": "C501",
+    "source": "NotrufS:Capacitor_SMD_CP_Elec_10x10.5",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Polarized aluminium capacitor: source1 plus,2 minus; voltage and capacitance per source"
+  },
+  {
+    "ref": "R503",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C502",
+    "source": "NotrufS:Capacitor_SMD_C_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "C503",
+    "source": "NotrufS:Capacitor_SMD_C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "R504",
+    "source": "NotrufS:Resistor_SMD_R_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C504",
+    "source": "NotrufS:Capacitor_SMD_C_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "R505",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C505",
+    "source": "NotrufS:Capacitor_SMD_C_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "R506",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R507",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "Q46",
+    "source": "NotrufS:Package_TO_SOT_SMD_SOT-23",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Concrete SOT23 pinout checked: B/G1,E/S2,C/D3"
+  },
+  {
+    "ref": "R508",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R509",
+    "source": "NotrufS:Resistor_SMD_R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "Q47",
+    "source": "NotrufS:Package_TO_SOT_SMD_SOT-23",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Concrete SOT23 pinout checked: B/G1,E/S2,C/D3"
+  },
+  {
+    "ref": "U41",
+    "source": "NotrufS:Converter_DCDC_Converter_DCDC_TRACO_THN30-xxxx_THT",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "THN30WI 2026-04-15 p5; +VIN1,-VIN2,+OUT3,TRIM4,-OUT5,REMOTE6"
+  },
+  {
+    "ref": "U600",
+    "source": "Package_TO_SOT_SMD:SOT-23-6",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "TI DDC6:1GND,2SW,3VIN,4FB,5EN,6BOOT"
+  },
+  {
+    "ref": "L600",
+    "source": "Inductor_SMD:L_Bourns_SRP5030T",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": ""
+  },
+  {
+    "ref": "C600",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "C601",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C602",
+    "source": "Capacitor_SMD:C_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C603",
+    "source": "Capacitor_SMD:C_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R600",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R601",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "U620",
+    "source": "Package_TO_SOT_SMD:SOT-23-6",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "TI DDC6:1GND,2SW,3VIN,4FB,5EN,6BOOT"
+  },
+  {
+    "ref": "L620",
+    "source": "Inductor_SMD:L_Bourns_SRP5030T",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": ""
+  },
+  {
+    "ref": "C620",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "C621",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C622",
+    "source": "Capacitor_SMD:C_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C623",
+    "source": "Capacitor_SMD:C_1206_3216Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R620",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R621",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "U640",
+    "source": "Package_TO_SOT_SMD:SOT-23-5",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": ""
+  },
+  {
+    "ref": "R640",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C640",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "JP640",
+    "source": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": ""
+  },
+  {
+    "ref": "U700",
+    "source": "Package_DFN_QFN:Texas_RHB0032E_VQFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "https://www.ti.com/lit/ds/symlink/tlv320aic3100.pdf"
+  },
+  {
+    "ref": "U701",
+    "source": "Package_TO_SOT_SMD:SOT-23-5",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "https://www.ti.com/lit/ds/symlink/tlv700.pdf"
+  },
+  {
+    "ref": "C700",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C701",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C702",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C703",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C704",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C705",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C706",
+    "source": "Capacitor_SMD:CP_Elec_6.3x7.7",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Polarized aluminium capacitor: source1 plus,2 minus; voltage and capacitance per source; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C707",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C712",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "C713",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R700",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R701",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C708",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "C709",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "J700",
+    "source": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "JST GH2 horizontal,1A; pin1/2 as labelled; metal fixing pads unnumbered"
+  },
+  {
+    "ref": "FB700",
+    "source": "Inductor_SMD:L_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "SRP6060FA-4R7M Isat>=5A; ferrites0805 per rail current"
+  },
+  {
+    "ref": "R703",
+    "source": "Resistor_SMD:R_1210_3225Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "1210>=0.5W; two1k1 series resistors for6-30V input"
+  },
+  {
+    "ref": "FB701",
+    "source": "Inductor_SMD:L_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "SRP6060FA-4R7M Isat>=5A; ferrites0805 per rail current"
+  },
+  {
+    "ref": "R704",
+    "source": "Resistor_SMD:R_1210_3225Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "1210>=0.5W; two1k1 series resistors for6-30V input"
+  },
+  {
+    "ref": "C710",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "C711",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "J30",
+    "source": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "JST GH2 horizontal,1A; pin1/2 as labelled; metal fixing pads unnumbered"
+  },
+  {
+    "ref": "J750",
+    "source": "Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.81_1x02_P3.81mm_Horizontal",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Phoenix MC1.5/G3.81 horizontal mating; use matching plugs, original2N plugs not assumed compatible"
+  },
+  {
+    "ref": "R750",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R751",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C750",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "D750",
+    "source": "Diode_SMD:D_SOD-323",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "1 cathode,2 anode; SS5100 package SMC selected as SS5100-C"
+  },
+  {
+    "ref": "J760",
+    "source": "Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.81_1x02_P3.81mm_Horizontal",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Phoenix MC1.5/G3.81 horizontal mating; use matching plugs, original2N plugs not assumed compatible"
+  },
+  {
+    "ref": "R760",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R761",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C760",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "D760",
+    "source": "Diode_SMD:D_SOD-323",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "1 cathode,2 anode; SS5100 package SMC selected as SS5100-C"
+  },
+  {
+    "ref": "J770",
+    "source": "Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.81_1x02_P3.81mm_Horizontal",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Phoenix MC1.5/G3.81 horizontal mating; use matching plugs, original2N plugs not assumed compatible"
+  },
+  {
+    "ref": "R770",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R771",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C770",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "D770",
+    "source": "Diode_SMD:D_SOD-323",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "1 cathode,2 anode; SS5100 package SMC selected as SS5100-C"
+  },
+  {
+    "ref": "J800",
+    "source": "Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.81_1x02_P3.81mm_Horizontal",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Phoenix MC1.5/G3.81 horizontal mating; use matching plugs, original2N plugs not assumed compatible"
+  },
+  {
+    "ref": "D800",
+    "source": "Diode_SMD:D_SOD-123F",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Physical1 cathode to logical2(K), physical2 anode to logical1(A)"
+  },
+  {
+    "ref": "D801",
+    "source": "Diode_SMD:D_SOD-123F",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Physical1 cathode to logical2(K), physical2 anode to logical1(A)"
+  },
+  {
+    "ref": "D802",
+    "source": "Diode_SMD:D_SOD-123F",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Physical1 cathode to logical2(K), physical2 anode to logical1(A)"
+  },
+  {
+    "ref": "D803",
+    "source": "Diode_SMD:D_SOD-123F",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Physical1 cathode to logical2(K), physical2 anode to logical1(A)"
+  },
+  {
+    "ref": "R800",
+    "source": "Resistor_SMD:R_1210_3225Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "1210>=0.5W; two1k1 series resistors for6-30V input"
+  },
+  {
+    "ref": "R801",
+    "source": "Resistor_SMD:R_1210_3225Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "1210>=0.5W; two1k1 series resistors for6-30V input"
+  },
+  {
+    "ref": "U800",
+    "source": "NotrufV02:Vishay_VOS618A_SSOP4",
+    "license": "LicenseRef-ELENA-NC-1.0 (own manufacturer-dimensional reconstruction)",
+    "note": "Vishay83465 p1,p7; CTR100..200% at1mA for -3T; A1,K2,E3,C4"
+  },
+  {
+    "ref": "R802",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C800",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "J820",
+    "source": "Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.81_1x02_P3.81mm_Horizontal",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Phoenix MC1.5/G3.81 horizontal mating; use matching plugs, original2N plugs not assumed compatible"
+  },
+  {
+    "ref": "D820",
+    "source": "Diode_SMD:D_SOD-123F",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Physical1 cathode to logical2(K), physical2 anode to logical1(A)"
+  },
+  {
+    "ref": "D821",
+    "source": "Diode_SMD:D_SOD-123F",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Physical1 cathode to logical2(K), physical2 anode to logical1(A)"
+  },
+  {
+    "ref": "D822",
+    "source": "Diode_SMD:D_SOD-123F",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Physical1 cathode to logical2(K), physical2 anode to logical1(A)"
+  },
+  {
+    "ref": "D823",
+    "source": "Diode_SMD:D_SOD-123F",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Physical1 cathode to logical2(K), physical2 anode to logical1(A)"
+  },
+  {
+    "ref": "R820",
+    "source": "Resistor_SMD:R_1210_3225Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "1210>=0.5W; two1k1 series resistors for6-30V input"
+  },
+  {
+    "ref": "R821",
+    "source": "Resistor_SMD:R_1210_3225Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "1210>=0.5W; two1k1 series resistors for6-30V input"
+  },
+  {
+    "ref": "U820",
+    "source": "NotrufV02:Vishay_VOS618A_SSOP4",
+    "license": "LicenseRef-ELENA-NC-1.0 (own manufacturer-dimensional reconstruction)",
+    "note": "Vishay83465 p1,p7; CTR100..200% at1mA for -3T; A1,K2,E3,C4"
+  },
+  {
+    "ref": "R822",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C820",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "U850",
+    "source": "Package_SO:MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "TI DGN8 PowerPAD; EP9 GND"
+  },
+  {
+    "ref": "R850",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R855",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C851",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "J850",
+    "source": "Connector_Phoenix_MC:PhoenixContact_MC_1,5_8-G-3.81_1x08_P3.81mm_Horizontal",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Phoenix MC1.5/G3.81 horizontal mating; use matching plugs, original2N plugs not assumed compatible"
+  },
+  {
+    "ref": "U860",
+    "source": "Package_SO:MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "TI DGN8 PowerPAD; EP9 GND"
+  },
+  {
+    "ref": "R860",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R865",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C861",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "U870",
+    "source": "Package_SO:MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "TI DGN8 PowerPAD; EP9 GND"
+  },
+  {
+    "ref": "R870",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R875",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C871",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "U880",
+    "source": "Package_SO:MSOP-8-1EP_3x3mm_P0.65mm_EP1.73x1.85mm_ThermalVias",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "TI DGN8 PowerPAD; EP9 GND"
+  },
+  {
+    "ref": "R880",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R885",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C881",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R852",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R853",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R854",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "C854",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "Q900",
+    "source": "Package_TO_SOT_SMD:SOT-23",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "2N7002:gate1,source2,drain3"
+  },
+  {
+    "ref": "R900",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R901",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "J900",
+    "source": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "JST GH2 horizontal,1A; pin1/2 as labelled; metal fixing pads unnumbered"
+  },
+  {
+    "ref": "Q910",
+    "source": "Package_TO_SOT_SMD:SOT-23",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "2N7002:gate1,source2,drain3"
+  },
+  {
+    "ref": "R910",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R911",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "J910",
+    "source": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "JST GH2 horizontal,1A; pin1/2 as labelled; metal fixing pads unnumbered"
+  },
+  {
+    "ref": "U930",
+    "source": "Package_TO_SOT_SMD:SOT-23-5",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
+  },
+  {
+    "ref": "C930",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required; PCB via-in-pad 10.50/0.20mm, resin-filled/copper-capped IPC4761 typeVII, not a component lead"
+  },
+  {
+    "ref": "R931",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "K1",
+    "source": "Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": ""
+  },
+  {
+    "ref": "Q940",
+    "source": "Package_TO_SOT_SMD:SOT-23",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "2N7002:gate1,source2,drain3"
+  },
+  {
+    "ref": "R940",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "D940",
+    "source": "Diode_SMD:D_SOD-123",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Physical1 cathode to logical2(K), physical2 anode to logical1(A)"
+  },
+  {
+    "ref": "J940",
+    "source": "Connector_Phoenix_MC:PhoenixContact_MC_1,5_3-G-3.81_1x03_P3.81mm_Horizontal",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Phoenix MC1.5/G3.81 horizontal mating; use matching plugs, original2N plugs not assumed compatible"
+  },
+  {
+    "ref": "K2",
+    "source": "Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": ""
+  },
+  {
+    "ref": "Q950",
+    "source": "Package_TO_SOT_SMD:SOT-23",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "2N7002:gate1,source2,drain3"
+  },
+  {
+    "ref": "R950",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "D950",
+    "source": "Diode_SMD:D_SOD-123",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Physical1 cathode to logical2(K), physical2 anode to logical1(A)"
+  },
+  {
+    "ref": "J950",
+    "source": "Connector_Phoenix_MC:PhoenixContact_MC_1,5_3-G-3.81_1x03_P3.81mm_Horizontal",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Phoenix MC1.5/G3.81 horizontal mating; use matching plugs, original2N plugs not assumed compatible"
+  },
+  {
+    "ref": "C970",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  {
+    "ref": "R970",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "R971",
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  {
+    "ref": "J970",
+    "source": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "JST GH2 horizontal,1A; pin1/2 as labelled; metal fixing pads unnumbered"
+  },
+  {
+    "ref": "R990",
+    "source": "Resistor_SMD:R_2010_5025Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "2010 >=1W, >=100V; MFVS three953R in series; max0.41W each at58V"
+  },
+  {
+    "ref": "R991",
+    "source": "Resistor_SMD:R_2010_5025Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "2010 >=1W, >=100V; MFVS three953R in series; max0.41W each at58V"
+  },
+  {
+    "ref": "R992",
+    "source": "Resistor_SMD:R_2010_5025Metric",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "2010 >=1W, >=100V; MFVS three953R in series; max0.41W each at58V"
+  },
+  {
+    "ref": "DZ508",
+    "source": "Diode_SMD:D_SOD-123",
+    "license": "KiCad CC-BY-SA-4.0 with library exception; inherited own footprints retain ELENA terms",
+    "note": "BZT52C12: logical1 anode PD_GND, logical2 cathode PD_INV; physical pad1 cathode -> logical2"
+  }
+]

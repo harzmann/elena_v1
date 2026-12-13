@@ -14,3 +14,7 @@ Die kommerziellen Beschränkungen der ELENA-Lizenz gelten ausschließlich im Umf
 ## BoTouch-Sprechstelle S-V01
 
 Die zusätzlichen KiCad-Landpatterns sind in hardware/elena_sprechstelle_v01/engineering/Footprint_Lizenzen.json einzeln zugeordnet. KiCad-Ableitungen behalten CC-BY-SA-4.0 mit KiCad-Bibliotheksausnahme. Die Mikrofon-Ringgeometrie, Halter, Bearbeitungszeichnungen und Gehäuserekonstruktion sind eigene ELENA-Entwürfe. Originale BOPLA-/Bauteil-Datenblätter werden verlinkt; ihre Rechte bleiben beim jeweiligen Hersteller. Der eigenständige Sprechstellen-Viewer enthält Three.js/OrbitControls unter MIT; der vollständige Lizenztext ist im HTML und unter LICENSES/ThreeJS_MIT.txt enthalten.
+
+## COP-Sprechstellen COP-V01
+
+Die Landmusterherkunft wird in hardware/elena_cop_v01/engineering/Footprint_Lizenzen.json und Padzuordnung.csv zugeordnet. Ableitungen aus KiCad behalten CC-BY-SA-4.0 mit KiCad-Bibliotheksausnahme. Die rekonstruierten VOS618A-/MSD1048H-Landmuster, Testflächen, mechanischen Halter, Geometrien und Modelle sind eigene Entwürfe. Hersteller-PDFs/CAD werden nicht mitveröffentlicht. 2N und Modellbezeichnungen dienen nur zur Beschreibung des angestrebten Einbaus; proprietäre Firmware, Ansagen und Servicetools wurden nicht übernommen. Die Viewer enthalten Three.js/OrbitControls unter MIT mit vollständigem Text im HTML und LICENSES/ThreeJS_MIT.txt. Das Verbot kommerzieller Nutzung eigener ELENA-Bestandteile beschränkt keine gesonderten Rechte an diesen Drittbestandteilen.

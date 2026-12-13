@@ -1,0 +1,186 @@
+{
+  "status": "Rechnerische Auslegung, keine Hardwaremessung",
+  "loads_secondary_w": {
+    "Notbeleuchtung": 3.0,
+    "Piktogramm_gelb": 2.4,
+    "Piktogramm_gruen": 2.4,
+    "Optionaler_Schleifenverstaerker": 3.0,
+    "Logik_Audio_Relais": 3.0
+  },
+  "isolated_efficiency_assumption": 0.83,
+  "pd_planning_total_w": 17.875,
+  "pd_design_w": 18,
+  "class14_limit_w": 20,
+  "mfvs": {
+    "circuit": "3x953R/1%/1W/2010 in Serie PD_OUT -> PD_GND",
+    "minimum_a_35v_minus_1_4v_bridge": 0.011636000955814364,
+    "maximum_total_w_58v": 1.188520391038754,
+    "maximum_each_w": 0.39617346367958467,
+    "timing": "kontinuierlich; unabhängig von MCU, Lampe und SCCP/STBY",
+    "thermal": "Je Widerstand >=1W mit geeignetem Derating; Bauteil-/Kupfertemperaturen am Muster prüfen"
+  },
+  "line_table": [
+    {
+      "source_v": 50,
+      "loop_ohm": 0,
+      "pd_w": 18.0,
+      "pd_v": 50,
+      "current_a": 0.36,
+      "source_w": 18.0
+    },
+    {
+      "source_v": 50,
+      "loop_ohm": 10,
+      "pd_w": 18.0,
+      "pd_v": 46.095,
+      "current_a": 0.3905,
+      "source_w": 19.525
+    },
+    {
+      "source_v": 50,
+      "loop_ohm": 20,
+      "pd_w": 18.0,
+      "pd_v": 41.279,
+      "current_a": 0.4361,
+      "source_w": 21.803
+    },
+    {
+      "source_v": 50,
+      "loop_ohm": 25,
+      "pd_w": 18.0,
+      "pd_v": 38.229,
+      "current_a": 0.4708,
+      "source_w": 23.542
+    },
+    {
+      "source_v": 55,
+      "loop_ohm": 0,
+      "pd_w": 18.0,
+      "pd_v": 55,
+      "current_a": 0.3273,
+      "source_w": 18.0
+    },
+    {
+      "source_v": 55,
+      "loop_ohm": 10,
+      "pd_w": 18.0,
+      "pd_v": 51.505,
+      "current_a": 0.3495,
+      "source_w": 19.221
+    },
+    {
+      "source_v": 55,
+      "loop_ohm": 20,
+      "pd_w": 18.0,
+      "pd_v": 47.406,
+      "current_a": 0.3797,
+      "source_w": 20.883
+    },
+    {
+      "source_v": 55,
+      "loop_ohm": 25,
+      "pd_w": 18.0,
+      "pd_v": 45.0,
+      "current_a": 0.4,
+      "source_w": 22.0
+    },
+    {
+      "source_v": 58,
+      "loop_ohm": 0,
+      "pd_w": 18.0,
+      "pd_v": 58,
+      "current_a": 0.3103,
+      "source_w": 18.0
+    },
+    {
+      "source_v": 58,
+      "loop_ohm": 10,
+      "pd_w": 18.0,
+      "pd_v": 54.71,
+      "current_a": 0.329,
+      "source_w": 19.082
+    },
+    {
+      "source_v": 58,
+      "loop_ohm": 20,
+      "pd_w": 18.0,
+      "pd_v": 50.932,
+      "current_a": 0.3534,
+      "source_w": 20.498
+    },
+    {
+      "source_v": 58,
+      "loop_ohm": 25,
+      "pd_w": 18.0,
+      "pd_v": 48.774,
+      "current_a": 0.3691,
+      "source_w": 21.405
+    }
+  ],
+  "cable_example": {
+    "cross_section_mm2": 0.5,
+    "copper_c": 70,
+    "connector_reserve_ohm": 2,
+    "loop_limit_ohm": 25,
+    "calculated_one_way_m": 274.6,
+    "note": "Nur DC-Leistungsgrenze, keine Daten-/EMV- oder allgemeine Reichweitenfreigabe"
+  },
+  "central_requirement": {
+    "pse_v": 55,
+    "two_ports_pd_w": 36,
+    "two_ports_pse_budget_w": 50,
+    "converter": "DDR-120B-48, auf55V eingestellt; eigener abgesicherter24V-USV-Zweig",
+    "input_branch_min_continuous_a": 3.0,
+    "suggested_branch_fuse": "T4A passend zu Leitung/Netzteil; Einschaltstrom messtechnisch prüfen",
+    "pse_common_fuse": "T1.6A >=80VDC stattT1A, Leiter-/Steckerstrom prüfen",
+    "magnetics_each_port": [
+      "SRF0905A-471Y",
+      "MSD1048H-683MED"
+    ],
+    "native_old_central_approved": false
+  },
+  "mechanics": {
+    "outline_mm": [
+      65,
+      130,
+      24
+    ],
+    "mount_pitch_mm": [
+      57,
+      122
+    ],
+    "speaker_mic_distance_mm": 95.5,
+    "speaker_rear_z_mm": 10.2,
+    "pcb_front_z_mm": 13.6,
+    "speaker_to_pcb_gap_mm": 3.4,
+    "rear_wall_inner_z_mm": 23.4,
+    "back_terminal_max_z_mm": 22.9,
+    "terminal_rear_margin_mm": 0.5,
+    "converter_front_z_mm": 3.4,
+    "front_carrier_rear_z_mm": 1.6,
+    "converter_carrier_gap_mm": 1.8
+  },
+  "checks": {
+    "mfvs_current": true,
+    "pd_budget": true,
+    "dc_line_grid": true,
+    "speaker_mic_min90mm": true,
+    "stby_no_external_classification_load": true,
+    "remote_enabled_from_switched_output": true,
+    "codec_reset_pulldown": true,
+    "gpio7_link_gpio14_adc_gpio40_alarm2": true
+  },
+  "not_validated": [
+    "Originalmuster-Passung und OEM-Toleranzen",
+    "Akustik/Echo/Schleifenverstärker",
+    "Thermik/EMV/Leitung/USV-Laufzeit",
+    "SCCP und Lastsprung/Inrush",
+    "Firmwaretreiber und Gesamtnotrufablauf",
+    "Normkonformität/Austauschfreigabe"
+  ],
+  "source_counts": {
+    "parts": 227,
+    "pins": 693,
+    "on_board": 223
+  }
+}

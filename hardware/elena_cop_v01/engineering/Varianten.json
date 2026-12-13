@@ -1,0 +1,118 @@
+{
+  "product": "ELENA COP",
+  "revision": "COP-V01",
+  "copyright": "© 2026 Jörg Harzmann",
+  "license": "LicenseRef-ELENA-NC-1.0",
+  "sources": {
+    "mounting": {
+      "url": "https://wiki.2n.com/download/attachments/123495923/2N_LIFT1_Uzivatelsky_manual_CZ_2.2.0.pdf",
+      "version": "2.2.0",
+      "pages": [
+        27,
+        28,
+        29,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "note": "Montageblatt Seite27 visuell geprüft: 130 mm, nicht die irrtümlich als150mm extrahierte Suchmaschinenangabe."
+    },
+    "product": "https://www.2n.com/de-DE/produkte/aufzugssysteme/2n-lift-1/",
+    "pd": "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc9111.pdf",
+    "codec": "https://www.ti.com/lit/ds/symlink/tlv320aic3100.pdf"
+  },
+  "variants": {
+    "E": {
+      "name": "ELENA COP-E",
+      "reference_model": "2N 919640E",
+      "speaker": "integrated 50mm /8Ohm",
+      "microphone": "integrated analog electret",
+      "indicators": "integrated yellow/green 5mm"
+    },
+    "XE": {
+      "name": "ELENA COP-XE",
+      "reference_model": "2N 919640XE",
+      "speaker": "external 50mm /8Ohm,1m cable",
+      "microphone": "external analog electret on25x25mm holder,1m shielded cable",
+      "indicators": "external yellow/green 5mm,1m cables"
+    }
+  },
+  "mechanics": {
+    "envelope_mm": [
+      65,
+      130,
+      24
+    ],
+    "mount_pitch_mm": [
+      57,
+      122
+    ],
+    "mount_centres_mm": [
+      [
+        4,
+        4
+      ],
+      [
+        61,
+        4
+      ],
+      [
+        4,
+        126
+      ],
+      [
+        61,
+        126
+      ]
+    ],
+    "mount_hole_mm": 4.5,
+    "speaker_centre_mm": [
+      32.5,
+      27.5
+    ],
+    "speaker_perforation_mm": 45,
+    "led_centres_mm": [
+      [
+        22.5,
+        113
+      ],
+      [
+        42.5,
+        113
+      ]
+    ],
+    "microphone_centre_mm": [
+      32.5,
+      123
+    ],
+    "front_carrier_mm": 1.6,
+    "main_pcb_front_z_mm": 13.6,
+    "main_pcb_thickness_mm": 1.2,
+    "pcb_to_front_clearance_mm": 12.0,
+    "speaker_microphone_distance_mm": 95.5,
+    "coordinate_datum": "links oben, Blick von Kabine auf vorhandenes COP; z nach hinten",
+    "status": "Herstellerzeichnung abgeleitet; Originalmuster und Toleranzabgleich vor Austauschfreigabe erforderlich"
+  },
+  "power": {
+    "source": "Zentrale -> 2-Draht 10BASE-T1L/SPoE -> isolierter12V-DC/DC",
+    "pd_class": 14,
+    "pd_max_w": 20,
+    "light_voltage_v": 12,
+    "light_rated_w": 3,
+    "light_status": "vorläufig bis Nutzerrückmeldung",
+    "pictograms_v": 12,
+    "pictogram_max_a_each": 0.2,
+    "no_local_battery": true,
+    "backup": "55V-PSE-Versorgung und24V-Zentrale gemeinsam aus zentraler USV; Daten- und Leistungspfad getrennt überwachen",
+    "light_default": "Hardwareseitig EIN bei vorhandener12V-Versorgung, unabhängig vom Netzwerk oder MCU-Boot",
+    "central_eco_required": true
+  },
+  "status": "Entwicklung; keine freigegebene Austausch- oder Funktionsgleichheitsbehauptung"
+}

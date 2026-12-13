@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-13",
+  "kicad": "9.0.2",
+  "variants": {
+    "E": {
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "drc_errors": 0,
+      "drc_warnings": 0,
+      "unconnected": 0,
+      "schematic_parity": 0,
+      "sha256": {
+        "kicad_pcb": "ea2f009357b92d6215ae3f67d034a6cc8d90c55acde81e42e215002f10182f75",
+        "kicad_sch": "9c01122eeeb0bdeb67f0f4407b84bcd50226b9463e78eb4805ee7142cc8d7640",
+        "kicad_pro": "cf017c83b729b6b89f7ff6d4c3efc2768e37a5b9808cdf60be0c76281617d142",
+        "kicad_dru": "1b64aaf3ee77cabc37455df538532f7be6f30d4fd2b5d10701e5964956ea4295"
+      }
+    },
+    "XE": {
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "drc_errors": 0,
+      "drc_warnings": 0,
+      "unconnected": 0,
+      "schematic_parity": 0,
+      "sha256": {
+        "kicad_pcb": "84d9aa03d742e394aa9526744e803df617090a6f143585aa5fe77ea56e591ef8",
+        "kicad_sch": "3936684ee568ab6109c8f8f2888e80f1d2b1cb944010f304d575754d1d75260f",
+        "kicad_pro": "5479ceb2f34bb76c19dbd17115cfc864ab3ec74d4b1de8497fcca3000b76b9bf",
+        "kicad_dru": "1b64aaf3ee77cabc37455df538532f7be6f30d4fd2b5d10701e5964956ea4295"
+      }
+    }
+  },
+  "mechanical_fit_verified": false,
+  "device_firmware": "COP driver/integration and end-to-end validation required",
+  "central": "ECO COP-PSE14 required; old Class13 central not approved for full load",
+  "emergency_light": "provisional12V/max3W; central UPS supply required",
+  "copyright": "©2026 Jörg Harzmann",
+  "license": "LicenseRef-ELENA-NC-1.0",
+  "assembly_testlands_excluded": [
+    "TP1"
+  ],
+  "qualified_footprint_files": 52
+}

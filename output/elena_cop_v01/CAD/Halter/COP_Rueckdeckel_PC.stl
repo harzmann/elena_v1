@@ -1,0 +1,86 @@
+solid COP_Rueckdeckel_PC
+facet normal 0 0 -1
+outer loop
+vertex 0 0 0
+vertex 0 130 0
+vertex 65 0 0
+endloop
+endfacet
+facet normal -0 -0 -1
+outer loop
+vertex 65 130 0
+vertex 65 0 0
+vertex 0 130 0
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 65 0 0.6
+vertex 0 130 0.6
+vertex 0 0 0.6
+endloop
+endfacet
+facet normal -0 0 1
+outer loop
+vertex 0 130 0.6
+vertex 65 0 0.6
+vertex 65 130 0.6
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 65 0 0
+vertex 65 130 0
+vertex 65 130 0.6
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 65 0 0
+vertex 65 130 0.6
+vertex 65 0 0.6
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 65 130 0
+vertex 0 130 0
+vertex 0 130 0.6
+endloop
+endfacet
+facet normal 0 1 -0
+outer loop
+vertex 65 130 0
+vertex 0 130 0.6
+vertex 65 130 0.6
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 0 130 0
+vertex 0 0 0
+vertex 0 0 0.6
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 0 130 0
+vertex 0 0 0.6
+vertex 0 130 0.6
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 0 0 0
+vertex 65 0 0
+vertex 65 0 0.6
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 0 0 0
+vertex 65 0 0.6
+vertex 0 0 0.6
+endloop
+endfacet
+endsolid COP_Rueckdeckel_PC

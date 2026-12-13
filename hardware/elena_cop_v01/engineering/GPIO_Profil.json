@@ -1,0 +1,202 @@
+{
+  "module": "ESP32-S3-WROOM-1U-N16R8",
+  "hardware": "COP-V01",
+  "pins": [
+    {
+      "num": "3",
+      "name": "EN",
+      "net": "ESP_EN"
+    },
+    {
+      "num": "4",
+      "name": "IO4",
+      "net": "I2S_BCLK"
+    },
+    {
+      "num": "5",
+      "name": "IO5",
+      "net": "I2S_WS"
+    },
+    {
+      "num": "6",
+      "name": "IO6",
+      "net": "I2S_TX"
+    },
+    {
+      "num": "7",
+      "name": "IO7",
+      "net": "LINK_HEALTHY"
+    },
+    {
+      "num": "8",
+      "name": "IO15",
+      "net": "USB_DET"
+    },
+    {
+      "num": "9",
+      "name": "IO16",
+      "net": "BTN_CALL"
+    },
+    {
+      "num": "10",
+      "name": "IO17",
+      "net": "LED_CALL"
+    },
+    {
+      "num": "11",
+      "name": "IO18",
+      "net": "I2S_RX"
+    },
+    {
+      "num": "12",
+      "name": "IO8",
+      "net": "PHY_RST_N"
+    },
+    {
+      "num": "13",
+      "name": "IO19",
+      "net": "ESP_DM"
+    },
+    {
+      "num": "14",
+      "name": "IO20",
+      "net": "ESP_DP"
+    },
+    {
+      "num": "15",
+      "name": "IO3",
+      "net": null
+    },
+    {
+      "num": "16",
+      "name": "IO46",
+      "net": null
+    },
+    {
+      "num": "17",
+      "name": "IO9",
+      "net": "PHY_IRQ_N"
+    },
+    {
+      "num": "18",
+      "name": "IO10",
+      "net": "PHY_CS_N"
+    },
+    {
+      "num": "19",
+      "name": "IO11",
+      "net": "SPI_MOSI"
+    },
+    {
+      "num": "20",
+      "name": "IO12",
+      "net": "SPI_SCK"
+    },
+    {
+      "num": "21",
+      "name": "IO13",
+      "net": "SPI_MISO"
+    },
+    {
+      "num": "22",
+      "name": "IO14",
+      "net": "ADC12V"
+    },
+    {
+      "num": "23",
+      "name": "IO21",
+      "net": "LED_READY"
+    },
+    {
+      "num": "24",
+      "name": "IO47",
+      "net": "CANCEL_DRY_N"
+    },
+    {
+      "num": "25",
+      "name": "IO48",
+      "net": "CANCEL_V_N"
+    },
+    {
+      "num": "26",
+      "name": "IO45",
+      "net": null
+    },
+    {
+      "num": "27",
+      "name": "IO0",
+      "net": "ESP_BOOT"
+    },
+    {
+      "num": "28",
+      "name": "IO35",
+      "net": null
+    },
+    {
+      "num": "29",
+      "name": "IO36",
+      "net": null
+    },
+    {
+      "num": "30",
+      "name": "IO37",
+      "net": null
+    },
+    {
+      "num": "31",
+      "name": "IO38",
+      "net": "CODEC_RST_N"
+    },
+    {
+      "num": "32",
+      "name": "IO39",
+      "net": "AUDIO_MCLK"
+    },
+    {
+      "num": "33",
+      "name": "IO40",
+      "net": "ALARM2_N"
+    },
+    {
+      "num": "34",
+      "name": "IO41",
+      "net": "RELAY_REMOTE"
+    },
+    {
+      "num": "35",
+      "name": "IO42",
+      "net": "ALARM1_V_N"
+    },
+    {
+      "num": "38",
+      "name": "IO2",
+      "net": "I2C_SCL"
+    },
+    {
+      "num": "39",
+      "name": "IO1",
+      "net": "I2C_SDA"
+    }
+  ],
+  "watchdog": "TPS3828: WDI nur aus ueberwachtem gesunden Hauptablauf bedienen; JP640 RUN geschlossen, SERVICE offen",
+  "analog": {
+    "ADC12V_divider": [
+      100000,
+      22000
+    ],
+    "factor": 5.545454545454546,
+    "gpio": 14,
+    "adc": "ADC2_CH3; RF/WLAN deaktiviert"
+  },
+  "codec": {
+    "type": "TLV320AIC3100",
+    "i2c_7bit": 24,
+    "sample_rate_hz": 16000,
+    "speaker_max_w": 1,
+    "initial_speaker_gain_db": -3,
+    "reset_default": "LOW via R700; zuerst sichere Codec-Register und Gain konfigurieren, danach Ausgang freigeben",
+    "micbias": "AVDD3V3; Kapselbias und Pegel messen"
+  },
+  "transport": "10BASE-T1L ADIN1110 ueber SPI; bestehende Labor-WLAN-Firmware ist kein passender unveraenderter COP-Treiber",
+  "status": "Integrationsprofil, nicht kompilierte/abgenommene COP-Geraetefirmware"
+}
