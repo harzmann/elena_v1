@@ -3,3 +3,5 @@
 (rule "Manufacturer U40 landpattern" (condition "A.intersectsCourtyard('U40') && B.intersectsCourtyard('U40')") (constraint clearance (min 0.25mm)))
 (rule "Manufacturer Q41 landpattern" (condition "A.intersectsCourtyard('Q41') && B.intersectsCourtyard('Q41')") (constraint clearance (min 0.25mm)))
 (rule "Manufacturer Q42 landpattern" (condition "A.intersectsCourtyard('Q42') && B.intersectsCourtyard('Q42')") (constraint clearance (min 0.25mm)))
+
+(rule "HDI laser microvia annular ring 0.075mm" (condition "A.Via_Type == 'Micro'") (constraint annular_width (min 0.075mm)) (constraint via_diameter (min 0.25mm)))

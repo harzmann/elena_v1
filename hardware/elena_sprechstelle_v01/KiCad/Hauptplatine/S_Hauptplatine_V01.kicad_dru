@@ -1,0 +1,2 @@
+(version 1)
+(rule "Isolated PD domain" (condition "A.NetName == 'PD_GND' && (B.NetName == 'GND' || B.NetName == '+5V' || B.NetName == '+3V3')") (constraint clearance (min 3mm)))

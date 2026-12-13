@@ -1,0 +1,167 @@
+{
+  "NotrufS:TerminalBlock_Phoenix_TerminalBlock_Phoenix_MKDS-1_5-3-5.08_1x03_P5.08mm_Horizontal": {
+    "source": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "Phoenix MKDS1.5 pitch5.08; case terminal cover adaptation required"
+  },
+  "NotrufS:Capacitor_SMD_CP_Elec_6.3x7.7": {
+    "source": "Capacitor_SMD:CP_Elec_6.3x7.7",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "Polarized aluminium capacitor: source1 plus,2 minus; voltage and capacitance per source"
+  },
+  "NotrufS:Capacitor_SMD_C_0805_2012Metric": {
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  "NotrufS:Package_TO_SOT_SMD_SOT-223-3_TabPin2": {
+    "source": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "ST SOT223:1GND2OUT/TAB3IN"
+  },
+  "NotrufS:Capacitor_SMD_C_1206_3216Metric": {
+    "source": "Capacitor_SMD:C_1206_3216Metric",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  "NotrufS:Connector_PinHeader_2.54mm_PinHeader_1x03_P2.54mm_Vertical": {
+    "source": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": ""
+  },
+  "NotrufS:RF_Module_ESP32-S3-WROOM-1U": {
+    "source": "RF_Module:ESP32-S3-WROOM-1U",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "Espressif ESP32-S3-WROOM-1U, pin compatible wired SPE module; RF disabled, no antenna fitted"
+  },
+  "NotrufS:Connector_USB_USB_C_Receptacle_HRO_TYPE-C-31-M-12": {
+    "source": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "HRO TYPE-C-31-M-12; shared A/B power pads and S1 shield aliases retained"
+  },
+  "NotrufS:Resistor_SMD_R_0805_2012Metric": {
+    "source": "Resistor_SMD:R_0805_2012Metric",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  "NotrufS:Package_TO_SOT_SMD_SOT-23-6": {
+    "source": "Package_TO_SOT_SMD:SOT-23-6",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": ""
+  },
+  "NotrufS:Button_Switch_SMD_SW_SPST_TL3342": {
+    "source": "Button_Switch_SMD:SW_SPST_TL3342",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "E-Switch TL3342, duplicate same-number switch terminals retained"
+  },
+  "NotrufS:Connector_JST_JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal_V03alias": {
+    "source": "Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "JST GH4; power crossing to STEMMA QT documented in harness"
+  },
+  "NotrufS:Package_DFN_QFN_VQFN-40-1EP_6x6mm_P0.5mm_EP3.5x3.5mm_ThermalVias": {
+    "source": "Package_DFN_QFN:VQFN-40-1EP_6x6mm_P0.5mm_EP3.5x3.5mm_ThermalVias",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "ADI CP-40-29, Rev C p108: EP3.5 square, pitch0.5; identity1..40/EP41"
+  },
+  "NotrufS:Crystal_Crystal_SMD_5032-2Pin_5.0x3.2mm": {
+    "source": "Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "25MHz two-terminal 5032 crystal, CL10pF"
+  },
+  "NotrufS:Inductor_SMD_L_0805_2012Metric": {
+    "source": "Inductor_SMD:L_0805_2012Metric",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "SRP6060FA-4R7M Isat>=5A; ferrites0805 per rail current"
+  },
+  "NotrufS:NotrufV02_INMP441_BottomPort": {
+    "source": "NotrufV02:INMP441_BottomPort",
+    "license": "LicenseRef-ELENA-NC-1.0",
+    "note": "TDK INMP441 pp17/19; TOP-view mirrored bottom, port pad5 annulus"
+  },
+  "NotrufS:Package_DFN_QFN_TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm_ThermalVias": {
+    "source": "Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm_ThermalVias",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "MAX98357A ETE, T1633+2; EP17 GND"
+  },
+  "NotrufS:TerminalBlock_Phoenix_TerminalBlock_Phoenix_MKDS-1_5-2-5.08_1x02_P5.08mm_Horizontal": {
+    "source": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "Phoenix MKDS1.5 pitch5.08; case terminal cover adaptation required"
+  },
+  "NotrufS:Diode_SMD_D_SOD-323": {
+    "source": "Diode_SMD:D_SOD-323",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "1 cathode,2 anode; SS5100 package SMC selected as SS5100-C"
+  },
+  "NotrufS:LED_THT_LED_D5.0mm": {
+    "source": "LED_THT:LED_D5.0mm",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "Kingbright low-current 5mm, 25mm minimum untrimmed leads; cathode1 anode2"
+  },
+  "NotrufS:NotrufV02_Bourns_DR334A_V03alias": {
+    "source": "NotrufV02:Bourns_DR334A",
+    "license": "LicenseRef-ELENA-NC-1.0",
+    "note": "Bourns DR334A: dots1/2; logical A1/A2=1/4, B1/B2=2/3"
+  },
+  "NotrufS:Resistor_SMD_R_1206_3216Metric": {
+    "source": "Resistor_SMD:R_1206_3216Metric",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "Resistance/tolerance per source; 2512>=1W,1210>=0.5W,1206>=0.25W; voltage rating separately in BOM"
+  },
+  "NotrufS:NotrufV02_Coilcraft_MSD7342": {
+    "source": "NotrufV02:Coilcraft_MSD7342",
+    "license": "LicenseRef-ELENA-NC-1.0",
+    "note": "Coilcraft621-1, dots1/2 and winding1-3/2-4"
+  },
+  "NotrufS:Capacitor_SMD_C_1210_3225Metric": {
+    "source": "Capacitor_SMD:C_1210_3225Metric",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "Unpolarized MLCC; rating per source, default16V, C0G for pF; DC-bias qualification required"
+  },
+  "NotrufS:NotrufV02_TDK_ICI70CGI_V03alias": {
+    "source": "NotrufV02:TDK_ICI70CGI",
+    "license": "LicenseRef-ELENA-NC-1.0",
+    "note": "TDK IND0163-B, winding1-4 and2-3"
+  },
+  "NotrufS:Package_DFN_QFN_DFN-12-1EP_3x4mm_P0.5mm_EP1.7x3.3mm": {
+    "source": "Package_DFN_QFN:DFN-12-1EP_3x4mm_P0.5mm_EP1.7x3.3mm",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "ADI DE12 05-08-1733; EP13 PD_GND"
+  },
+  "NotrufS:Diode_SMD_Nexperia_CFP3_SOD-123W": {
+    "source": "Diode_SMD:Nexperia_CFP3_SOD-123W",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "Nexperia CFP3/SOD123W, cathode1 anode2"
+  },
+  "NotrufS:Package_TO_SOT_SMD_LFPAK33_V03alias": {
+    "source": "Package_TO_SOT_SMD:LFPAK33",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "LFPAK33 physical drain5 maps to V03 mb; S1/2/3,G4"
+  },
+  "NotrufS:Package_TO_SOT_SMD_SOT-23": {
+    "source": "Package_TO_SOT_SMD:SOT-23",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "Concrete SOT23 pinout checked: B/G1,E/S2,C/D3"
+  },
+  "NotrufS:Diode_SMD_D_SOD-128": {
+    "source": "Diode_SMD:D_SOD-128",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "Nexperia CFP5/SOD128, cathode1 anode2"
+  },
+  "NotrufS:Capacitor_SMD_CP_Elec_10x10.5": {
+    "source": "Capacitor_SMD:CP_Elec_10x10.5",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "Polarized aluminium capacitor: source1 plus,2 minus; voltage and capacitance per source"
+  },
+  "NotrufS:Converter_DCDC_Converter_DCDC_TRACO_THN30-xxxx_THT": {
+    "source": "Converter_DCDC:Converter_DCDC_TRACO_THN30-xxxx_THT",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "THN30WI 2026-04-15 p5; +VIN1,-VIN2,+OUT3,TRIM4,-OUT5,REMOTE6"
+  },
+  "NotrufS:Connector_JST_JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal_V03alias": {
+    "source": "Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal",
+    "license": "CC-BY-SA-4.0 WITH KiCad-Libraries-exception",
+    "note": "JST GH6: pin1=3V3,2/4=GND,3=BCLK,5=WS,6=SD; MP mechanical"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pages": 16,
+  "boards": [
+    {
+      "board": "Hauptplatine",
+      "pcb": "S_Hauptplatine_V01.kicad_pcb",
+      "sha256": "a6f38c19376215e1127d5592989cc145a84a094dcdec7bdbd0841c18a3a01304",
+      "drc_violations": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "erc_errors": 0,
+      "erc_warnings": 0
+    },
+    {
+      "board": "Mikrofon",
+      "pcb": "S_Mikrofon_V01.kicad_pcb",
+      "sha256": "232621477993acafb487fa5644e5f025e28ec3fc4317c2be9da7d51d776bcecf",
+      "drc_violations": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "erc_errors": 0,
+      "erc_warnings": 0
+    }
+  ]
+}

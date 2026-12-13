@@ -43,6 +43,8 @@ s=s.replace('<button data-cam="iso">Isometrie</button>','<button data-cam="iso">
 s=s.replace('window.viewer={setModule', "function connectorView(front=false){setModule('Z');setExplode(0);const m=moduleGroups.Z;const t=new THREE.Vector3(m.root.position.x-49.1,-43,18.3),v=new THREE.Vector3(front?0:-.12,-1,front?.01:.38).normalize().multiplyScalar(180);controls.target.copy(t);camera.position.copy(t).add(v);camera.up.set(0,0,1);const hh=18,ar=view.clientWidth/view.clientHeight;camera.left=-hh*ar;camera.right=hh*ar;camera.top=hh;camera.bottom=-hh;camera.zoom=1;camera.updateProjectionMatrix();controls.update();render()}document.getElementById('ports').onclick=()=>connectorView();window.viewer={connectorView,setModule")
 s=s.replace("window.VIEWER_READY=true;render();", "if(params.get('cam')==='ports'||params.get('cam')==='ports-front')connectorView(params.get('cam')==='ports-front');window.VIEWER_READY=true;render();")
 
+s=s.replace("</header>",'<a href="https://harzmann.github.io/elena_v1/sprechstelle/" style="color:#dceeff;margin-left:18px">ELENA Sprechstelle · BoTouch</a></header>')
+s=s.replace("</style>",'@media(max-width:850px){header{flex-wrap:wrap}header>a{flex-basis:100%;margin-left:0!important;font-size:13px}}</style>',1)
 s=s.replace("m.s.name==='IO Board'","m.s.name==='ELENA IO Board'");(O/'Interaktiv/ELENA_Explosionszeichnung.html').write_text(s,encoding='utf-8')
 # Self-contained offline deliverable.
 stand=s

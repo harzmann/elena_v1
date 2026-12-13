@@ -13,6 +13,18 @@ Copyright © 2026 Jörg Harzmann.
 
 Die Ansicht lässt Baugruppen getrennt auswählen, zerlegen, drehen und transparent darstellen. Eine Detailansicht zeigt die USB-C- und RJ45-Anschlüsse. Das Logo ist einfarbig und transparent; Größe und Abstand zur linken/oberen Deckelkante sind für alle Module gleich. Rechts daneben steht nur „Zentrale“, „8/8 DI/DO“ bzw. „4G/LTE“.
 
+## Geroutete Zentrale und I/O – Revision V03
+
+[Zentrale: A3-Layout](output/elena_v02/PDF/ELENA_Zentrale_Layout_A3_V02.pdf) · [I/O: A3-Layout](output/elena_v02/PDF/ELENA_IO_Board_Layout_A3_V02.pdf) · [Prüfstand und Fertigungsvorgaben](hardware/elena_v02/STATUS.md)
+
+Beide Platinen sind vollständig geroutet und bestehen die native KiCad-DRC einschließlich Warnungen und Schaltplanparität mit jeweils **0 / 0 / 0**. Die Dateinamen bleiben V02, die Routingrevision ist V03. **Die Zentrale benötigt sechs Lagen mit Laser-VIPPO und vergrabenen Kernvias; I/O nutzt einen konventionellen Sechslagenaufbau.** Die native Prüfung bestätigt Regel- und Netzkonformität; Muster-, Stromtragfähigkeits-, Signalintegritäts- und Funktionsprüfungen stehen aus.
+
+## Sprechstelle im BOPLA BoTouch
+
+[**Sprechstelle interaktiv öffnen**](https://harzmann.github.io/elena_v1/sprechstelle/) · [KiCad-Quellen und Prüfstand](hardware/elena_sprechstelle_v01/) · [A3-Stromlaufplan](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Stromlauf_A3_V01.pdf) · [A3-Layouts](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Layout_A3_V01.pdf) · [Mechanik und Montage](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Mechanik_A3_V01.pdf) · [Druckbare Explosion](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Explosion_A3_V01.pdf)
+
+Die neue Sprechstelle verwendet BOPLA 78010505.S2 mit physischem Notruftaster und kleinem OLED-Statusdisplay. Haupt- und Mikrofonplatine sind vollständig geroutet und bestehen jeweils ERC sowie DRC mit 0 Fehlern, 0 Warnungen, 0 offenen Verbindungen und 0 Schaltplanabweichungen. Stückliste, Padzuordnung, Gerber-/Bohrdaten, Bearbeitungs-DXF und STL-Halter sind enthalten. Der Stand ist ein Hardware-Prototyp; Muster-, Akustik-, Firmware- und Systemprüfung stehen aus.
+
 ## Zielarchitektur und Baugruppen
 
 | Baugruppe | Aufgabe |

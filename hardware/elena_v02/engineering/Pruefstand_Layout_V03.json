@@ -1,0 +1,46 @@
+{
+  "revision": "Routing V03",
+  "date": "2026-12-13",
+  "copyright": "© 2026 Jörg Harzmann",
+  "license": "LicenseRef-ELENA-NC-1.0",
+  "boards": [
+    {
+      "board": "Z",
+      "sha256": "bdb6d14ffa3278791e9a7c06dcd2d3ae8c586112626fccc87399c1b085c08929",
+      "footprints": 191,
+      "tracks": 2011,
+      "vias": 670,
+      "via_types": {
+        "through": 570,
+        "laser_L1_L2": 74,
+        "buried_L2_L5": 26
+      },
+      "copper_layers": 6,
+      "thickness_mm": 1.6,
+      "pcb": "KiCad/Z/Z_Layout_V02.kicad_pcb",
+      "drc_violations": 0,
+      "unconnected": 0,
+      "schematic_parity": 0,
+      "drc_report": "KiCad/Z/Z_DRC_V03.json",
+      "fabrication": "6-layer HDI; filled/capped laser L1-L2 0.25/0.10 mm and buried core L2-L5 0.60/0.30 mm"
+    },
+    {
+      "board": "I",
+      "sha256": "88ad8de4b695961cea5779c50887022303eb428632f52d2037cdc1216f37250e",
+      "footprints": 277,
+      "tracks": 1901,
+      "vias": 540,
+      "via_types": {
+        "through": 540
+      },
+      "copper_layers": 6,
+      "thickness_mm": 1.6,
+      "pcb": "KiCad/I/I_Layout_V02.kicad_pcb",
+      "drc_violations": 0,
+      "unconnected": 0,
+      "schematic_parity": 0,
+      "drc_report": "KiCad/I/I_DRC_V03.json",
+      "fabrication": "Conventional 6-layer; through vias 0.60/0.30 mm"
+    }
+  ]
+}

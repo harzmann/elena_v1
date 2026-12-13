@@ -1,0 +1,5 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"C300","100n / 16V","Capacitor_SMD_C_0805_2012Metric",9.500000,-11.800000,90.000000,top
+"J41","JST-GH 6 / Mikrofonplatine","Connector_JST_JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal_V03alias",15.600000,-3.800000,180.000000,top
+"R300","100k","Resistor_SMD_R_0805_2012Metric",5.500000,-2.000000,0.000000,top
+"U30","INMP441ACEZ","NotrufV02_INMP441_BottomPort",5.575000,-7.000000,0.000000,top

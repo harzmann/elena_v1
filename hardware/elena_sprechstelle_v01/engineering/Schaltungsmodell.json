@@ -1,0 +1,3394 @@
+{
+  "title": "Sprechstelle / 2x identisch, Rolle per USB",
+  "sheets": [
+    {
+      "board": "S",
+      "id": "S01",
+      "title": "SPE-Eingang und isolierte Versorgung",
+      "notes": "SPE-Datenpfad auf S05, LTC9111 und isolierter 5V-DC/DC auf S06. Primärmasse PD_GND bleibt von GND getrennt. 5V-Last in Firmware auf ca.5W begrenzen; PD-Eingang <=7.7W einschliesslich aller Verluste.",
+      "parts": [
+        {
+          "ref": "J1",
+          "value": "2-Draht SPE + SPoE",
+          "pins": [
+            {
+              "num": "1",
+              "name": "PIN1",
+              "net": "SPE_A"
+            },
+            {
+              "num": "2",
+              "name": "PIN2",
+              "net": "SPE_B"
+            },
+            {
+              "num": "3",
+              "name": "PIN3",
+              "net": "CHASSIS"
+            }
+          ],
+          "kind": "J",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C1",
+          "value": "220u / 10V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+5V"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C2",
+          "value": "1u / 10V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+5V"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "U1",
+          "value": "LDL1117S33R",
+          "pins": [
+            {
+              "num": "1",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "2",
+              "name": "OUT/TAB",
+              "net": "+3V3"
+            },
+            {
+              "num": "3",
+              "name": "IN",
+              "net": "+5V"
+            }
+          ],
+          "kind": "IC",
+          "source": "LDO",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C3",
+          "value": "10u / 10V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+5V"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C4",
+          "value": "22u / 6V3",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "TP1",
+          "value": "Sekundaere Messpunkte",
+          "pins": [
+            {
+              "num": "1",
+              "name": "PIN1",
+              "net": "+5V"
+            },
+            {
+              "num": "2",
+              "name": "PIN2",
+              "net": "+3V3"
+            },
+            {
+              "num": "3",
+              "name": "PIN3",
+              "net": "GND"
+            }
+          ],
+          "kind": "J",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        }
+      ]
+    },
+    {
+      "board": "S",
+      "id": "S02",
+      "title": "ESP32-S3 und USB-C",
+      "notes": "GPIO4/5: I2S-Takt; IO6: DAC-Daten; IO18: Mikrofon. AEC bleibt an der Sprechstelle. USB-C nur mit betriebsbereiter SPoE-/Laborversorgung. Stationsrolle Fahrkorb/Maschinenraum in NVS speichern.",
+      "parts": [
+        {
+          "ref": "U10",
+          "value": "ESP32-S3-WROOM-1U-N16R8",
+          "pins": [
+            {
+              "num": "1",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "2",
+              "name": "3V3",
+              "net": "+3V3"
+            },
+            {
+              "num": "3",
+              "name": "EN",
+              "net": "ESP_EN"
+            },
+            {
+              "num": "4",
+              "name": "IO4",
+              "net": "I2S_BCLK"
+            },
+            {
+              "num": "5",
+              "name": "IO5",
+              "net": "I2S_WS"
+            },
+            {
+              "num": "6",
+              "name": "IO6",
+              "net": "I2S_TX"
+            },
+            {
+              "num": "7",
+              "name": "IO7",
+              "net": "AMP_ENABLE"
+            },
+            {
+              "num": "8",
+              "name": "IO15",
+              "net": "USB_DET"
+            },
+            {
+              "num": "9",
+              "name": "IO16",
+              "net": "BTN_CALL"
+            },
+            {
+              "num": "10",
+              "name": "IO17",
+              "net": "LED_CALL"
+            },
+            {
+              "num": "11",
+              "name": "IO18",
+              "net": "I2S_RX"
+            },
+            {
+              "num": "12",
+              "name": "IO8",
+              "net": "PHY_RST_N"
+            },
+            {
+              "num": "13",
+              "name": "IO19",
+              "net": "ESP_DM"
+            },
+            {
+              "num": "14",
+              "name": "IO20",
+              "net": "ESP_DP"
+            },
+            {
+              "num": "15",
+              "name": "IO3",
+              "net": null
+            },
+            {
+              "num": "16",
+              "name": "IO46",
+              "net": null
+            },
+            {
+              "num": "17",
+              "name": "IO9",
+              "net": "PHY_IRQ_N"
+            },
+            {
+              "num": "18",
+              "name": "IO10",
+              "net": "PHY_CS_N"
+            },
+            {
+              "num": "19",
+              "name": "IO11",
+              "net": "SPI_MOSI"
+            },
+            {
+              "num": "20",
+              "name": "IO12",
+              "net": "SPI_SCK"
+            },
+            {
+              "num": "21",
+              "name": "IO13",
+              "net": "SPI_MISO"
+            },
+            {
+              "num": "22",
+              "name": "IO14",
+              "net": null
+            },
+            {
+              "num": "23",
+              "name": "IO21",
+              "net": "LED_READY"
+            },
+            {
+              "num": "24",
+              "name": "IO47",
+              "net": null
+            },
+            {
+              "num": "25",
+              "name": "IO48",
+              "net": null
+            },
+            {
+              "num": "26",
+              "name": "IO45",
+              "net": null
+            },
+            {
+              "num": "27",
+              "name": "IO0",
+              "net": "ESP_BOOT"
+            },
+            {
+              "num": "28",
+              "name": "IO35",
+              "net": null
+            },
+            {
+              "num": "29",
+              "name": "IO36",
+              "net": null
+            },
+            {
+              "num": "30",
+              "name": "IO37",
+              "net": null
+            },
+            {
+              "num": "31",
+              "name": "IO38",
+              "net": null
+            },
+            {
+              "num": "32",
+              "name": "IO39",
+              "net": null
+            },
+            {
+              "num": "33",
+              "name": "IO40",
+              "net": null
+            },
+            {
+              "num": "34",
+              "name": "IO41",
+              "net": null
+            },
+            {
+              "num": "35",
+              "name": "IO42",
+              "net": null
+            },
+            {
+              "num": "36",
+              "name": "RXD0/IO44",
+              "net": null
+            },
+            {
+              "num": "37",
+              "name": "TXD0/IO43",
+              "net": null
+            },
+            {
+              "num": "38",
+              "name": "IO2",
+              "net": "I2C_SCL"
+            },
+            {
+              "num": "39",
+              "name": "IO1",
+              "net": "I2C_SDA"
+            },
+            {
+              "num": "40",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "41",
+              "name": "EP/GND",
+              "net": "GND"
+            }
+          ],
+          "kind": "IC",
+          "source": "ESP",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "J100",
+          "value": "USB-C USB2 / Konfiguration",
+          "pins": [
+            {
+              "num": "A1",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "A4",
+              "name": "VBUS",
+              "net": "USB_5V"
+            },
+            {
+              "num": "A5",
+              "name": "CC1",
+              "net": "USB_CC1"
+            },
+            {
+              "num": "A6",
+              "name": "D+",
+              "net": "USB_DP"
+            },
+            {
+              "num": "A7",
+              "name": "D-",
+              "net": "USB_DM"
+            },
+            {
+              "num": "A8",
+              "name": "SBU1",
+              "net": null
+            },
+            {
+              "num": "A9",
+              "name": "VBUS",
+              "net": "USB_5V"
+            },
+            {
+              "num": "A12",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "B1",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "B4",
+              "name": "VBUS",
+              "net": "USB_5V"
+            },
+            {
+              "num": "B5",
+              "name": "CC2",
+              "net": "USB_CC2"
+            },
+            {
+              "num": "B6",
+              "name": "D+",
+              "net": "USB_DP"
+            },
+            {
+              "num": "B7",
+              "name": "D-",
+              "net": "USB_DM"
+            },
+            {
+              "num": "B8",
+              "name": "SBU2",
+              "net": null
+            },
+            {
+              "num": "B9",
+              "name": "VBUS",
+              "net": "USB_5V"
+            },
+            {
+              "num": "B12",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "S1",
+              "name": "SHIELD",
+              "net": "CHASSIS"
+            }
+          ],
+          "kind": "J",
+          "source": "USB",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R100",
+          "value": "5k1",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "USB_CC1"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R101",
+          "value": "5k1",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "USB_CC2"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R102",
+          "value": "22R",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "USB_DP"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "ESP_DP"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R103",
+          "value": "22R",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "USB_DM"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "ESP_DM"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "U100",
+          "value": "USBLC6-2SC6",
+          "pins": [
+            {
+              "num": "1",
+              "name": "IO1",
+              "net": "USB_DP"
+            },
+            {
+              "num": "2",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "3",
+              "name": "IO2",
+              "net": "USB_DM"
+            },
+            {
+              "num": "4",
+              "name": "IO2",
+              "net": "USB_DM"
+            },
+            {
+              "num": "5",
+              "name": "VBUS",
+              "net": "USB_5V"
+            },
+            {
+              "num": "6",
+              "name": "IO1",
+              "net": "USB_DP"
+            }
+          ],
+          "kind": "IC",
+          "source": "USB",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C100",
+          "value": "1u / 10V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "USB_5V"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R104",
+          "value": "100k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "USB_5V"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "USB_DET"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R105",
+          "value": "150k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "USB_DET"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R110",
+          "value": "10k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "ESP_EN"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C110",
+          "value": "1u",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "ESP_EN"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "SW110",
+          "value": "RESET (NO)",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "ESP_EN"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "SW",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R111",
+          "value": "10k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "ESP_BOOT"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "SW111",
+          "value": "BOOT (NO)",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "ESP_BOOT"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "SW",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C111",
+          "value": "100n / 16V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C112",
+          "value": "100n / 16V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C113",
+          "value": "22u / 6V3",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R120",
+          "value": "10k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PHY_CS_N"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R121",
+          "value": "10k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PHY_RST_N"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "J10",
+          "value": "JST-GH 4 / OLED Status",
+          "pins": [
+            {
+              "num": "1",
+              "name": "PIN1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "PIN2",
+              "net": "GND"
+            },
+            {
+              "num": "3",
+              "name": "PIN3",
+              "net": "I2C_SDA"
+            },
+            {
+              "num": "4",
+              "name": "PIN4",
+              "net": "I2C_SCL"
+            }
+          ],
+          "kind": "J",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R122",
+          "value": "2k2",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "I2C_SDA"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R123",
+          "value": "2k2",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "I2C_SCL"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        }
+      ]
+    },
+    {
+      "board": "S",
+      "id": "S03",
+      "title": "ADIN1110 MAC-PHY",
+      "notes": "ADIN1110 mit externem Hybridnetzwerk auf S05. OPEN-Alliance-SPI mit CRC; Strom/Reset/25MHz nach Datenblatt. Rollen und bevorzugte Master/Slave-Zuordnung in Firmware setzen.",
+      "parts": [
+        {
+          "ref": "U20",
+          "value": "ADIN1110BCPZ",
+          "pins": [
+            {
+              "num": "1",
+              "name": "SDI",
+              "net": "SPI_MOSI"
+            },
+            {
+              "num": "2",
+              "name": "SDO/CFG0",
+              "net": "SPI_MISO"
+            },
+            {
+              "num": "3",
+              "name": "LED0",
+              "net": null
+            },
+            {
+              "num": "4",
+              "name": "LINK_ST",
+              "net": null
+            },
+            {
+              "num": "5",
+              "name": "RESET_N",
+              "net": "PHY_RST_N"
+            },
+            {
+              "num": "6",
+              "name": "LED1",
+              "net": null
+            },
+            {
+              "num": "7",
+              "name": "CLK25_REF",
+              "net": null
+            },
+            {
+              "num": "8",
+              "name": "XTAL_I",
+              "net": "PHY_XI"
+            },
+            {
+              "num": "9",
+              "name": "XTAL_O",
+              "net": "PHY_XO"
+            },
+            {
+              "num": "10",
+              "name": "DNC",
+              "net": null
+            },
+            {
+              "num": "11",
+              "name": "DNC",
+              "net": null
+            },
+            {
+              "num": "12",
+              "name": "TXN",
+              "net": "PHY_TXN"
+            },
+            {
+              "num": "13",
+              "name": "RXN",
+              "net": "PHY_RXN"
+            },
+            {
+              "num": "14",
+              "name": "RXP",
+              "net": "PHY_RXP"
+            },
+            {
+              "num": "15",
+              "name": "TXP",
+              "net": "PHY_TXP"
+            },
+            {
+              "num": "16",
+              "name": "AVDD_H",
+              "net": "PHY_AH"
+            },
+            {
+              "num": "17",
+              "name": "AVDD_H",
+              "net": "PHY_AH"
+            },
+            {
+              "num": "18",
+              "name": "DNC",
+              "net": null
+            },
+            {
+              "num": "19",
+              "name": "CEXT2",
+              "net": "PHY_C2"
+            },
+            {
+              "num": "20",
+              "name": "CEXT3",
+              "net": "PHY_C3"
+            },
+            {
+              "num": "21",
+              "name": "DNC",
+              "net": null
+            },
+            {
+              "num": "22",
+              "name": "AVDD_L",
+              "net": "PHY_AL"
+            },
+            {
+              "num": "23",
+              "name": "DLDO_1P1",
+              "net": "PHY_1V1"
+            },
+            {
+              "num": "24",
+              "name": "DVDD_1P1",
+              "net": "PHY_1V1"
+            },
+            {
+              "num": "25",
+              "name": "INT_N",
+              "net": "PHY_IRQ_N"
+            },
+            {
+              "num": "26",
+              "name": "TEST1",
+              "net": "PHY_TEST1"
+            },
+            {
+              "num": "27",
+              "name": "TEST2",
+              "net": null
+            },
+            {
+              "num": "28",
+              "name": "DNC",
+              "net": null
+            },
+            {
+              "num": "29",
+              "name": "CS_N",
+              "net": "PHY_CS_N"
+            },
+            {
+              "num": "30",
+              "name": "TS_TIMER/MS",
+              "net": null
+            },
+            {
+              "num": "31",
+              "name": "TX2P4_EN",
+              "net": "PHY_TXLEV"
+            },
+            {
+              "num": "32",
+              "name": "DNC",
+              "net": null
+            },
+            {
+              "num": "33",
+              "name": "SWPD_EN",
+              "net": "PHY_RUN"
+            },
+            {
+              "num": "34",
+              "name": "DNC",
+              "net": null
+            },
+            {
+              "num": "35",
+              "name": "VDDIO",
+              "net": "+3V3"
+            },
+            {
+              "num": "36",
+              "name": "DNC",
+              "net": null
+            },
+            {
+              "num": "37",
+              "name": "SPI_CFG1",
+              "net": "PHY_CFG1"
+            },
+            {
+              "num": "38",
+              "name": "SCLK",
+              "net": "SPI_SCK"
+            },
+            {
+              "num": "39",
+              "name": "DNC",
+              "net": null
+            },
+            {
+              "num": "40",
+              "name": "TS_CAPT",
+              "net": null
+            },
+            {
+              "num": "41",
+              "name": "EP/GND",
+              "net": "GND"
+            }
+          ],
+          "kind": "IC",
+          "source": "ADIN1110",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "Y20",
+          "value": "25MHz / CL=10pF",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_XI"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PHY_XO"
+            }
+          ],
+          "kind": "Y",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C200",
+          "value": "15p / C0G (CL pruefen)",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_XI"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C201",
+          "value": "15p / C0G (CL pruefen)",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_XO"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R200",
+          "value": "1k5",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PHY_IRQ_N"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R201",
+          "value": "4k7",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "SPI_MISO"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R202",
+          "value": "4k7",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_CFG1"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R203",
+          "value": "4k7",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_TXLEV"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R204",
+          "value": "4k7",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PHY_RUN"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "FB20",
+          "value": "Ferrit / ADI-BOM",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PHY_AH"
+            }
+          ],
+          "kind": "L",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C210",
+          "value": "1u",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_AH"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C211",
+          "value": "100n",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_AH"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C212",
+          "value": "10n",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_AH"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "FB21",
+          "value": "Ferrit / ADI-BOM",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PHY_AL"
+            }
+          ],
+          "kind": "L",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C213",
+          "value": "1u",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_AL"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C214",
+          "value": "100n",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_AL"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C215",
+          "value": "10n",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_AL"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C220",
+          "value": "100n",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_C2"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C221",
+          "value": "1u",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_C3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C222",
+          "value": "680n",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_1V1"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C223",
+          "value": "100n",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_1V1"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C224",
+          "value": "100n / 16V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R205",
+          "value": "1k5 / TEST1 Pflicht-Pull-up",
+          "kind": "R",
+          "source": "ADIN1110",
+          "status": "V03 Datenblattkorrektur",
+          "footprint": "",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PHY_TEST1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "board": "S",
+      "id": "S04",
+      "title": "Mikrofon, Lautsprecher und Notruftaster",
+      "notes": "BTL-Lautsprecher: keine Seite an GND. Zwei I2S-Datenrichtungen mit gleichem Takt. Max. 1W/8Ohm als Startziel; Leistungsbudget/AEC mechanisch pruefen. Kontaktentprellung und Leitungsfehlererkennung sind Firmware-/Erweiterungsaufgaben.",
+      "parts": [
+        {
+          "ref": "U30",
+          "value": "INMP441ACEZ",
+          "pins": [
+            {
+              "num": "1",
+              "name": "SCK",
+              "net": "I2S_BCLK"
+            },
+            {
+              "num": "2",
+              "name": "SD",
+              "net": "I2S_RX"
+            },
+            {
+              "num": "3",
+              "name": "WS",
+              "net": "I2S_WS"
+            },
+            {
+              "num": "4",
+              "name": "L/R",
+              "net": "GND"
+            },
+            {
+              "num": "5",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "6",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "7",
+              "name": "VDD",
+              "net": "+3V3"
+            },
+            {
+              "num": "8",
+              "name": "CHIPEN",
+              "net": "+3V3"
+            },
+            {
+              "num": "9",
+              "name": "GND",
+              "net": "GND"
+            }
+          ],
+          "kind": "IC",
+          "source": "MIC",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C300",
+          "value": "100n / 16V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R300",
+          "value": "100k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "I2S_RX"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "U31",
+          "value": "MAX98357AETE+ / TQFN16",
+          "pins": [
+            {
+              "num": "1",
+              "name": "DIN",
+              "net": "I2S_TX"
+            },
+            {
+              "num": "2",
+              "name": "GAIN_SLOT",
+              "net": null
+            },
+            {
+              "num": "3",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "4",
+              "name": "SD_MODE",
+              "net": "AMP_SD"
+            },
+            {
+              "num": "5",
+              "name": "NC",
+              "net": null
+            },
+            {
+              "num": "6",
+              "name": "NC",
+              "net": null
+            },
+            {
+              "num": "7",
+              "name": "VDD",
+              "net": "+5V"
+            },
+            {
+              "num": "8",
+              "name": "VDD",
+              "net": "+5V"
+            },
+            {
+              "num": "9",
+              "name": "OUTP",
+              "net": "SPK_P"
+            },
+            {
+              "num": "10",
+              "name": "OUTN",
+              "net": "SPK_N"
+            },
+            {
+              "num": "11",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "12",
+              "name": "NC",
+              "net": null
+            },
+            {
+              "num": "13",
+              "name": "NC",
+              "net": null
+            },
+            {
+              "num": "14",
+              "name": "LRCLK",
+              "net": "I2S_WS"
+            },
+            {
+              "num": "15",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "16",
+              "name": "BCLK",
+              "net": "I2S_BCLK"
+            },
+            {
+              "num": "17",
+              "name": "EP/GND",
+              "net": "GND"
+            }
+          ],
+          "kind": "IC",
+          "source": "AMP",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R301",
+          "value": "100k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "AMP_SD"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R302",
+          "value": "0R",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "AMP_ENABLE"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "AMP_SD"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C301",
+          "value": "100n / 16V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+5V"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C302",
+          "value": "10u / 10V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+5V"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C303",
+          "value": "220u / 10V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+5V"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "J30",
+          "value": "Lautsprecher 8 Ohm / >=1W",
+          "pins": [
+            {
+              "num": "1",
+              "name": "PIN1",
+              "net": "SPK_P"
+            },
+            {
+              "num": "2",
+              "name": "PIN2",
+              "net": "SPK_N"
+            }
+          ],
+          "kind": "J",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "J31",
+          "value": "Notruftaster Schliesser",
+          "pins": [
+            {
+              "num": "1",
+              "name": "PIN1",
+              "net": "BTN_EXT"
+            },
+            {
+              "num": "2",
+              "name": "PIN2",
+              "net": "GND"
+            }
+          ],
+          "kind": "J",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R303",
+          "value": "1k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "BTN_EXT"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "BTN_CALL"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R304",
+          "value": "10k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "BTN_CALL"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C304",
+          "value": "100n",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "BTN_CALL"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "D300",
+          "value": "PESD3V3S1BA",
+          "pins": [
+            {
+              "num": "2",
+              "name": "A",
+              "net": "GND"
+            },
+            {
+              "num": "1",
+              "name": "K",
+              "net": "BTN_EXT"
+            }
+          ],
+          "kind": "TVS",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R310",
+          "value": "1k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "LED310_A"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "D310",
+          "value": "L-53LYD / Ruf gelb",
+          "pins": [
+            {
+              "num": "2",
+              "name": "A",
+              "net": "LED310_A"
+            },
+            {
+              "num": "1",
+              "name": "K",
+              "net": "LED_CALL"
+            }
+          ],
+          "kind": "LED",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R311",
+          "value": "1k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "LED311_A"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "D311",
+          "value": "L-53LGD / Verbindung grün",
+          "pins": [
+            {
+              "num": "2",
+              "name": "A",
+              "net": "LED311_A"
+            },
+            {
+              "num": "1",
+              "name": "K",
+              "net": "LED_READY"
+            }
+          ],
+          "kind": "LED",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        }
+      ]
+    },
+    {
+      "board": "S",
+      "id": "S05",
+      "title": "SPE-MDI und ADIN1110-Hybridnetz",
+      "notes": "Elektrische Hybridwerte nach ADIN1110-Referenz: 49R9,5k1,10k2; Kreuzkopplung beachten. Magnetics-Padzuordnung vor Layout pruefen. Kein primaerer GND-Anschluss auf der isolierten PHY-Seite des Uebertragers.",
+      "parts": [
+        {
+          "ref": "L400",
+          "value": "DR334A-474BE / CMC",
+          "pins": [
+            {
+              "num": "A1",
+              "name": "A_DOT",
+              "net": "SPE_A"
+            },
+            {
+              "num": "A2",
+              "name": "A_END",
+              "net": "SP_A"
+            },
+            {
+              "num": "B1",
+              "name": "B_DOT",
+              "net": "SPE_B"
+            },
+            {
+              "num": "B2",
+              "name": "B_END",
+              "net": "SP_B"
+            }
+          ],
+          "kind": "IC",
+          "source": "PSE",
+          "status": "Wicklungsanschluesse funktional; physische Pads vor Layout zuordnen",
+          "footprint": ""
+        },
+        {
+          "ref": "R400",
+          "value": "10k / 1206",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "SPE_A"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "SP_A"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R401",
+          "value": "10k / 1206",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "SPE_B"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "SP_B"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "L401",
+          "value": "MSD7342-683MLC / DMI",
+          "pins": [
+            {
+              "num": "1",
+              "name": "W1_DOT",
+              "net": "PD_SNS1"
+            },
+            {
+              "num": "3",
+              "name": "W1_END",
+              "net": "SP_A"
+            },
+            {
+              "num": "2",
+              "name": "W2_DOT",
+              "net": "SP_B"
+            },
+            {
+              "num": "4",
+              "name": "W2_END",
+              "net": "PD_SNS2"
+            }
+          ],
+          "kind": "IC",
+          "source": "DMI",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C400",
+          "value": "220n / 100V X7R",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "SP_A"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "SP_AC_A"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C401",
+          "value": "220n / 100V X7R",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "SP_B"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "SP_AC_B"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R402",
+          "value": "1M / 1206",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "SP_A"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "SP_AC_A"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R403",
+          "value": "1M / 1206",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "SP_B"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "SP_AC_B"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "T400",
+          "value": "ICI70CGI-222N / 1:1",
+          "pins": [
+            {
+              "num": "P1",
+              "name": "P_DOT",
+              "net": "HYB_P"
+            },
+            {
+              "num": "P2",
+              "name": "P_END",
+              "net": "HYB_N"
+            },
+            {
+              "num": "S1",
+              "name": "S_DOT",
+              "net": "SP_AC_A"
+            },
+            {
+              "num": "S2",
+              "name": "S_END",
+              "net": "SP_AC_B"
+            }
+          ],
+          "kind": "IC",
+          "source": "PSE",
+          "status": "Wicklungsanschluesse funktional; physische Pads vor Layout zuordnen",
+          "footprint": ""
+        },
+        {
+          "ref": "R410",
+          "value": "49R9 / 1%",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_TXP"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "HYB_P"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R411",
+          "value": "49R9 / 1%",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_TXN"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "HYB_N"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R412",
+          "value": "5k1 / 1%",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_RXP"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "HYB_P"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R413",
+          "value": "5k1 / 1%",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_RXN"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "HYB_N"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R414",
+          "value": "10k2 / 1%",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_RXP"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PHY_TXN"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R415",
+          "value": "10k2 / 1%",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PHY_RXN"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PHY_TXP"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        }
+      ]
+    },
+    {
+      "board": "S",
+      "id": "S06",
+      "title": "LTC9111, Gleichrichter, Hot-Swap und isolierter DC/DC",
+      "notes": "Klasse13: CLASSV=STBY, CLASSC=PD_GND. Lastbudget <=7.7W am PD, Ziel5V/<=1A. THN30-4811WI wird fuer V01 als fertiger isolierter Wandler eingesetzt. Seine30W-Typenleistung darf hier nicht ausgenutzt werden. C501 100V.",
+      "parts": [
+        {
+          "ref": "U40",
+          "value": "LTC9111RDE#PBF",
+          "pins": [
+            {
+              "num": "1",
+              "name": "SNS1",
+              "net": "PD_SNS1"
+            },
+            {
+              "num": "2",
+              "name": "SNS2",
+              "net": "PD_SNS2"
+            },
+            {
+              "num": "3",
+              "name": "IN",
+              "net": "PD_IN"
+            },
+            {
+              "num": "4",
+              "name": "STBY",
+              "net": "PD_STBY"
+            },
+            {
+              "num": "5",
+              "name": "CLASSV",
+              "net": "PD_STBY"
+            },
+            {
+              "num": "6",
+              "name": "EN",
+              "net": "PD_EN"
+            },
+            {
+              "num": "7",
+              "name": "SCCP",
+              "net": "PD_SCCP"
+            },
+            {
+              "num": "8",
+              "name": "LGATE2",
+              "net": "PD_LG2"
+            },
+            {
+              "num": "9",
+              "name": "LGATE1",
+              "net": "PD_LG1"
+            },
+            {
+              "num": "10",
+              "name": "CLASSC",
+              "net": "PD_GND"
+            },
+            {
+              "num": "11",
+              "name": "OUT",
+              "net": "PD_OUT"
+            },
+            {
+              "num": "12",
+              "name": "GATE",
+              "net": "PD_GATE"
+            },
+            {
+              "num": "13",
+              "name": "EP/GND",
+              "net": "PD_GND"
+            }
+          ],
+          "kind": "IC",
+          "source": "PD_IC",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "D41",
+          "value": "PMEG10020AELRX",
+          "pins": [
+            {
+              "num": "2",
+              "name": "A",
+              "net": "PD_SNS1"
+            },
+            {
+              "num": "1",
+              "name": "K",
+              "net": "PD_IN"
+            }
+          ],
+          "kind": "D",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "Q41",
+          "value": "BUK9M120-100E / Gleichrichter",
+          "pins": [
+            {
+              "num": "1",
+              "name": "S",
+              "net": "PD_GND"
+            },
+            {
+              "num": "2",
+              "name": "S",
+              "net": "PD_GND"
+            },
+            {
+              "num": "3",
+              "name": "S",
+              "net": "PD_GND"
+            },
+            {
+              "num": "4",
+              "name": "G",
+              "net": "PD_LG1"
+            },
+            {
+              "num": "mb",
+              "name": "D",
+              "net": "PD_SNS1"
+            }
+          ],
+          "kind": "IC",
+          "source": "PD_BRIDGE",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "Q43",
+          "value": "BSS123LT1G",
+          "pins": [
+            {
+              "num": "1",
+              "name": "G",
+              "net": "PD_SCCP"
+            },
+            {
+              "num": "2",
+              "name": "S",
+              "net": "PD_CLS_S1"
+            },
+            {
+              "num": "3",
+              "name": "D",
+              "net": "PD_SNS1"
+            }
+          ],
+          "kind": "IC",
+          "source": "PD_IC",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R501",
+          "value": "3R3 / 0.25W",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_CLS_S1"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_GND"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "D42",
+          "value": "PMEG10020AELRX",
+          "pins": [
+            {
+              "num": "2",
+              "name": "A",
+              "net": "PD_SNS2"
+            },
+            {
+              "num": "1",
+              "name": "K",
+              "net": "PD_IN"
+            }
+          ],
+          "kind": "D",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "Q42",
+          "value": "BUK9M120-100E / Gleichrichter",
+          "pins": [
+            {
+              "num": "1",
+              "name": "S",
+              "net": "PD_GND"
+            },
+            {
+              "num": "2",
+              "name": "S",
+              "net": "PD_GND"
+            },
+            {
+              "num": "3",
+              "name": "S",
+              "net": "PD_GND"
+            },
+            {
+              "num": "4",
+              "name": "G",
+              "net": "PD_LG2"
+            },
+            {
+              "num": "mb",
+              "name": "D",
+              "net": "PD_SNS2"
+            }
+          ],
+          "kind": "IC",
+          "source": "PD_BRIDGE",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "Q44",
+          "value": "BSS123LT1G",
+          "pins": [
+            {
+              "num": "1",
+              "name": "G",
+              "net": "PD_SCCP"
+            },
+            {
+              "num": "2",
+              "name": "S",
+              "net": "PD_CLS_S2"
+            },
+            {
+              "num": "3",
+              "name": "D",
+              "net": "PD_SNS2"
+            }
+          ],
+          "kind": "IC",
+          "source": "PD_IC",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R502",
+          "value": "3R3 / 0.25W",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_CLS_S2"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_GND"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "Q45",
+          "value": "PSMN075-100MSE / Hot-Swap",
+          "pins": [
+            {
+              "num": "1",
+              "name": "S",
+              "net": "PD_OUT"
+            },
+            {
+              "num": "2",
+              "name": "S",
+              "net": "PD_OUT"
+            },
+            {
+              "num": "3",
+              "name": "S",
+              "net": "PD_OUT"
+            },
+            {
+              "num": "4",
+              "name": "G",
+              "net": "PD_GATE"
+            },
+            {
+              "num": "mb",
+              "name": "D",
+              "net": "PD_IN"
+            }
+          ],
+          "kind": "IC",
+          "source": "PSE_MOS",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C500",
+          "value": "47n / 100V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_IN"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "D43",
+          "value": "PTVS58VP1UTP",
+          "pins": [
+            {
+              "num": "2",
+              "name": "A",
+              "net": "PD_GND"
+            },
+            {
+              "num": "1",
+              "name": "K",
+              "net": "PD_IN"
+            }
+          ],
+          "kind": "TVS",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C501",
+          "value": "47u / 100V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_OUT"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R503",
+          "value": "10k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_GATE"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_GC"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C502",
+          "value": "22n / 100V C0G",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_GC"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C503",
+          "value": "2u2 / 10V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_STBY"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R504",
+          "value": "40R / 0.25W",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_IN"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_SNUB"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C504",
+          "value": "150n / 100V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_SNUB"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_GND"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R505",
+          "value": "100R",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_SNS1"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_DAMP"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "C505",
+          "value": "47n / 100V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_DAMP"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_SNS2"
+            }
+          ],
+          "kind": "C",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R506",
+          "value": "47k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_EN"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_EN_B"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R507",
+          "value": "10k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_STBY"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_INV"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "Q46",
+          "value": "BC847B",
+          "pins": [
+            {
+              "num": "1",
+              "name": "B",
+              "net": "PD_EN_B"
+            },
+            {
+              "num": "2",
+              "name": "E",
+              "net": "PD_GND"
+            },
+            {
+              "num": "3",
+              "name": "C",
+              "net": "PD_INV"
+            }
+          ],
+          "kind": "IC",
+          "source": "TRACO",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R508",
+          "value": "22k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_INV"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_KILL_B"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "R509",
+          "value": "100k",
+          "pins": [
+            {
+              "num": "1",
+              "name": "1",
+              "net": "PD_KILL_B"
+            },
+            {
+              "num": "2",
+              "name": "2",
+              "net": "PD_GND"
+            }
+          ],
+          "kind": "R",
+          "source": "",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "Q47",
+          "value": "BC847B",
+          "pins": [
+            {
+              "num": "1",
+              "name": "B",
+              "net": "PD_KILL_B"
+            },
+            {
+              "num": "2",
+              "name": "E",
+              "net": "PD_GND"
+            },
+            {
+              "num": "3",
+              "name": "C",
+              "net": "PD_REMOTE"
+            }
+          ],
+          "kind": "IC",
+          "source": "TRACO",
+          "status": "Entwurf",
+          "footprint": ""
+        },
+        {
+          "ref": "U41",
+          "value": "THN30-4811WI / isoliert5V",
+          "pins": [
+            {
+              "num": "1",
+              "name": "VIN+",
+              "net": "PD_OUT"
+            },
+            {
+              "num": "2",
+              "name": "VIN-",
+              "net": "PD_GND"
+            },
+            {
+              "num": "3",
+              "name": "VOUT+",
+              "net": "+5V"
+            },
+            {
+              "num": "4",
+              "name": "TRIM",
+              "net": null
+            },
+            {
+              "num": "5",
+              "name": "VOUT-",
+              "net": "GND"
+            },
+            {
+              "num": "6",
+              "name": "REMOTE",
+              "net": "PD_REMOTE"
+            }
+          ],
+          "kind": "IC",
+          "source": "TRACO",
+          "status": "Entwurf",
+          "footprint": ""
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "Frontplatte und Mikrofon-Kabelbaum",
+      "parts": [
+        {
+          "ref": "J40",
+          "value": "JST-GH 6 / Hauptplatine",
+          "kind": "J",
+          "source": "BoTouch assembly V01",
+          "status": "Entwicklungsstand",
+          "footprint": "",
+          "pins": [
+            {
+              "num": "1",
+              "name": "3V3",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "3",
+              "name": "BCLK",
+              "net": "I2S_BCLK"
+            },
+            {
+              "num": "4",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "5",
+              "name": "WS",
+              "net": "I2S_WS"
+            },
+            {
+              "num": "6",
+              "name": "SD",
+              "net": "I2S_RX"
+            }
+          ]
+        },
+        {
+          "ref": "J41",
+          "value": "JST-GH 6 / Mikrofonplatine",
+          "kind": "J",
+          "source": "BoTouch assembly V01",
+          "status": "Entwicklungsstand",
+          "footprint": "",
+          "pins": [
+            {
+              "num": "1",
+              "name": "3V3",
+              "net": "+3V3"
+            },
+            {
+              "num": "2",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "3",
+              "name": "BCLK",
+              "net": "I2S_BCLK"
+            },
+            {
+              "num": "4",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "5",
+              "name": "WS",
+              "net": "I2S_WS"
+            },
+            {
+              "num": "6",
+              "name": "SD",
+              "net": "I2S_RX"
+            }
+          ]
+        },
+        {
+          "ref": "A1",
+          "value": "Adafruit 326 / 128×32 OLED",
+          "kind": "IC",
+          "source": "BoTouch assembly V01",
+          "status": "Entwicklungsstand",
+          "footprint": "",
+          "pins": [
+            {
+              "num": "1",
+              "name": "GND",
+              "net": "GND"
+            },
+            {
+              "num": "2",
+              "name": "VIN",
+              "net": "+3V3"
+            },
+            {
+              "num": "3",
+              "name": "SDA",
+              "net": "I2C_SDA"
+            },
+            {
+              "num": "4",
+              "name": "SCL",
+              "net": "I2C_SCL"
+            }
+          ]
+        },
+        {
+          "ref": "LS1",
+          "value": "VISATON K 50 WP / 8 Ω",
+          "kind": "LS",
+          "source": "BoTouch assembly V01",
+          "status": "Entwicklungsstand",
+          "footprint": "",
+          "pins": [
+            {
+              "num": "1",
+              "name": "+",
+              "net": "SPK_P"
+            },
+            {
+              "num": "2",
+              "name": "−",
+              "net": "SPK_N"
+            }
+          ]
+        },
+        {
+          "ref": "SW1",
+          "value": "APEM AV09C703D240K / Notruf NO",
+          "kind": "SW",
+          "source": "BoTouch assembly V01",
+          "status": "Entwicklungsstand",
+          "footprint": "",
+          "pins": [
+            {
+              "num": "1",
+              "name": "NO",
+              "net": "BTN_EXT"
+            },
+            {
+              "num": "2",
+              "name": "COM",
+              "net": "GND"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "refs": [
+    "C1",
+    "C100",
+    "C110",
+    "C111",
+    "C112",
+    "C113",
+    "C2",
+    "C200",
+    "C201",
+    "C210",
+    "C211",
+    "C212",
+    "C213",
+    "C214",
+    "C215",
+    "C220",
+    "C221",
+    "C222",
+    "C223",
+    "C224",
+    "C3",
+    "C300",
+    "C301",
+    "C302",
+    "C303",
+    "C304",
+    "C4",
+    "C400",
+    "C401",
+    "C500",
+    "C501",
+    "C502",
+    "C503",
+    "C504",
+    "C505",
+    "D300",
+    "D310",
+    "D311",
+    "D41",
+    "D42",
+    "D43",
+    "FB20",
+    "FB21",
+    "J1",
+    "J10",
+    "J100",
+    "J30",
+    "J31",
+    "L400",
+    "L401",
+    "Q41",
+    "Q42",
+    "Q43",
+    "Q44",
+    "Q45",
+    "Q46",
+    "Q47",
+    "R100",
+    "R101",
+    "R102",
+    "R103",
+    "R104",
+    "R105",
+    "R110",
+    "R111",
+    "R120",
+    "R121",
+    "R122",
+    "R123",
+    "R200",
+    "R201",
+    "R202",
+    "R203",
+    "R204",
+    "R300",
+    "R301",
+    "R302",
+    "R303",
+    "R304",
+    "R310",
+    "R311",
+    "R400",
+    "R401",
+    "R402",
+    "R403",
+    "R410",
+    "R411",
+    "R412",
+    "R413",
+    "R414",
+    "R415",
+    "R501",
+    "R502",
+    "R503",
+    "R504",
+    "R505",
+    "R506",
+    "R507",
+    "R508",
+    "R509",
+    "SW110",
+    "SW111",
+    "T400",
+    "TP1",
+    "U1",
+    "U10",
+    "U100",
+    "U20",
+    "U30",
+    "U31",
+    "U40",
+    "U41",
+    "Y20"
+  ]
+}

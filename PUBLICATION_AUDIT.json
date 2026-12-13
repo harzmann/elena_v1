@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "file_count_before_manifest": 2686,
-  "bytes": 534573418,
+  "file_count_before_manifest": 2839,
+  "bytes": 549753066,
   "max_file_bytes": 20536492,
   "credential_candidates": [
     {
@@ -26,11 +26,74 @@
   ],
   "unresolved_credential_candidates": [],
   "flash_images_excluded": true,
-  "staged_files_before_manifest": 2673,
-  "staged_bytes": 520064703,
-  "current_a3_pdf_pages": 63,
+  "staged_files_before_manifest": 2839,
+  "staged_bytes": 549753066,
+  "current_a3_pdf_pages": 133,
   "branded_previous_document_pages": 660,
   "current_pdf_visual_review": "All 63 pages rendered with Poppler; inspected. Label enlargement overlap and selector value text corrected; changed final views re-rendered.",
   "legacy_pdf_visual_review": "660 pages rendered; all added ELENA/copyright headers reviewed in contact sheets.",
-  "offline_viewer": "Desktop/mobile/explosion/transparency/ports/keyboard; no external requests or JS errors; see Viewer_Abschlusspruefung.json"
+  "offline_viewer": "Desktop/mobile/explosion/transparency/ports/keyboard; no external requests or JS errors; see Viewer_Abschlusspruefung.json",
+  "routing_v03_a3_layout_pages": 22,
+  "sprechstelle_s_v01_a3_pages": 66,
+  "new_credential_candidates": [],
+  "new_source_python_syntax": "passed",
+  "routing_v03_native_drc": {
+    "Z": [
+      0,
+      0,
+      0
+    ],
+    "I": [
+      0,
+      0,
+      0
+    ]
+  },
+  "sprechstelle_s_v01_native_checks": {
+    "main_erc": [
+      0,
+      0
+    ],
+    "mic_erc": [
+      0,
+      0
+    ],
+    "main_drc": [
+      0,
+      0,
+      0
+    ],
+    "mic_drc": [
+      0,
+      0,
+      0
+    ]
+  },
+  "new_current_pdf_visual_review": "All 22 Z/I V03 layout pages and all 66 S-V01 pages rendered; inspected contact sheets and details. A3 dimensions and copyright checked. Final routing PDF footers include native PCB SHA-256.",
+  "new_viewer_offline_check": {
+    "online": false,
+    "checked_at": "2026-12-13T13:04:49.670Z",
+    "pages": [
+      {
+        "url": "file:///C:/Users/harzmann.EH-SYSTEMHAUS/Documents/GitHub/elena_v1/site/index.html",
+        "ready": true,
+        "explosion": true,
+        "transparency": true,
+        "camera": true,
+        "keyboard": true,
+        "mobile": true
+      },
+      {
+        "url": "file:///C:/Users/harzmann.EH-SYSTEMHAUS/Documents/GitHub/elena_v1/site/sprechstelle/index.html",
+        "ready": true,
+        "explosion": true,
+        "transparency": true,
+        "camera": true,
+        "keyboard": true,
+        "mobile": true
+      }
+    ],
+    "js_errors": [],
+    "requests": []
+  }
 }

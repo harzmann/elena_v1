@@ -1,0 +1,67 @@
+{
+  "offline": true,
+  "explosion": true,
+  "transparency": true,
+  "camera": true,
+  "keyboard": true,
+  "mobile": true,
+  "js_errors": [],
+  "parts": [
+    {
+      "name": "01 · BOPLA Front-Rahmen",
+      "detail": "Stockgehäuse 78010505.S2, schwarzes PC-V0. 166 × 116 mm, Frontrahmen 6,5 mm."
+    },
+    {
+      "name": "02 · Einbauplatte",
+      "detail": "Beispiel 3 mm. Ausschnitt 148 × 98 mm, R2; zulässige Plattenstärke 1–8 mm."
+    },
+    {
+      "name": "03 · Bearbeitete Aluminiumfront",
+      "detail": "160,5 × 110,5 × 2 mm. Bohrungen und Beschriftung aus eigener CAD-Zeichnung. Vor Verklebung bearbeiten."
+    },
+    {
+      "name": "04 · Statusdisplay",
+      "detail": "Adafruit 326, aktuelle STEMMA-QT-Version mit Auto-Reset, 128 × 32 OLED, 3,3 V I²C. GH4↔SH4-Kabel mit gekreuzten Versorgungspins."
+    },
+    {
+      "name": "05 · Lautsprecher",
+      "detail": "VISATON K 50 WP, Art.2915, 8 Ω, 2 W; Ø50 × 18 mm. Ringhalter und 1-mm-Dichtung, BTL-Kabel J30."
+    },
+    {
+      "name": "06 · Physischer Notruftaster",
+      "detail": "APEM AV09C703D240K, Ø19,2-mm-Bohrung, Ø22-mm-Flansch, vergoldeter SPST-NO. J31, zwei Adern."
+    },
+    {
+      "name": "07 · Mikrofon-Frontplatine",
+      "detail": "22 × 14 × 0,8 mm, INMP441 bottom port. Schallweg mit isolierender Dichtung; JST-GH6-Kabel 50 mm."
+    },
+    {
+      "name": "08 · Ruf- und Verbindungsanzeigen",
+      "detail": "D310 gelb L-53LYD, D311 grün L-53LGD, 1-kΩ-Vorwiderstände. B-Seite, isolierte lange Anschlüsse und 20,5-mm-Abstandshülsen."
+    },
+    {
+      "name": "09 · Isolierende Halteplatte",
+      "detail": "Eigene kupferfreie FR4-Platte 136 × 84 × 2 mm. Stock-Befestigung 130 × 50 mm; Lautsprecher-, Taster- und Kabel-Freistellungen."
+    },
+    {
+      "name": "10 · Hauptplatine",
+      "detail": "122 × 80 × 1,6 mm, lokaler USB-C-Vorsprung; PoDL-Primärseite und isolierte Sekundärseite. Vereinfachte 3D-Körper aus KiCad-Platzierung."
+    },
+    {
+      "name": "11 · Isolierende Abstandshalter",
+      "detail": "Fünf M2,5-Nylon-Distanzhalter 8 mm zwischen Halteplatte und Hauptplatine; keine leitende Überbrückung der Isolation."
+    },
+    {
+      "name": "12 · Stahl-Rückhaube",
+      "detail": "BOPLA Standard-Rückhaube, galvanisierter Stahl 1 mm. Eigene Ausschnitte für USB-C und SPE-Klemme; Montage von hinten."
+    },
+    {
+      "name": "13 · Klemmen und Gehäuseschrauben",
+      "detail": "Vier Original-BOPLA-Klemmelemente PA6 GF30, KA35×20; Rückhaubenschrauben KA30×8. Einbauplatte 1–8 mm."
+    },
+    {
+      "name": "14 · Kabelbaum und Schirmbond",
+      "detail": "W1 MIC 50 mm; W2 OLED mit Versorgungskreuzung; W3 Lautsprecher BTL; W4 Taster. CHASSIS an Front und Haube, getrennt von Sekundär-GND."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "product": "ELENA Sprechstelle",
+  "revision": "S-V01",
+  "date": "2026-12-13",
+  "copyright": "© 2026 Jörg Harzmann",
+  "license": "LicenseRef-ELENA-NC-1.0",
+  "boards": [
+    {
+      "board": "Hauptplatine",
+      "parts": 112,
+      "pcb": "KiCad/Hauptplatine/S_Hauptplatine_V01.kicad_pcb",
+      "sha256": "a6f38c19376215e1127d5592989cc145a84a094dcdec7bdbd0841c18a3a01304",
+      "drc_violations": 0,
+      "unconnected": 0,
+      "schematic_parity": 0,
+      "erc_errors": 0,
+      "erc_warnings": 0
+    },
+    {
+      "board": "Mikrofon",
+      "parts": 4,
+      "pcb": "KiCad/Mikrofon/S_Mikrofon_V01.kicad_pcb",
+      "sha256": "232621477993acafb487fa5644e5f025e28ec3fc4317c2be9da7d51d776bcecf",
+      "drc_violations": 0,
+      "unconnected": 0,
+      "schematic_parity": 0,
+      "erc_errors": 0,
+      "erc_warnings": 0
+    }
+  ],
+  "assembly_parts": 119,
+  "status": "Elektrisch gerouteter und DRC-geprüfter Hardware-Prototyp; Muster- und Funktionserprobung ausstehend"
+}

@@ -10,3 +10,7 @@ Die eigenen ELENA-Materialien unterliegen [LICENSE](LICENSE). Bereits vorhandene
 - **ELENA-Logo:** Vom Auftraggeber benanntes Logo; Herkunft und Freistellungs-/Druckvarianten sind unter `output/elena_v02/Logo` dokumentiert. Das fremde Gestaltungselement wird nicht als eigener Bibliothekscode ausgegeben.
 
 Die kommerziellen Beschränkungen der ELENA-Lizenz gelten ausschließlich im Umfang der Rechte an den eigenen ELENA-Materialien. Sie verändern keine MIT-, BSD-, Apache- oder sonstigen Drittlizenzen.
+
+## BoTouch-Sprechstelle S-V01
+
+Die zusätzlichen KiCad-Landpatterns sind in hardware/elena_sprechstelle_v01/engineering/Footprint_Lizenzen.json einzeln zugeordnet. KiCad-Ableitungen behalten CC-BY-SA-4.0 mit KiCad-Bibliotheksausnahme. Die Mikrofon-Ringgeometrie, Halter, Bearbeitungszeichnungen und Gehäuserekonstruktion sind eigene ELENA-Entwürfe. Originale BOPLA-/Bauteil-Datenblätter werden verlinkt; ihre Rechte bleiben beim jeweiligen Hersteller. Der eigenständige Sprechstellen-Viewer enthält Three.js/OrbitControls unter MIT; der vollständige Lizenztext ist im HTML und unter LICENSES/ThreeJS_MIT.txt enthalten.

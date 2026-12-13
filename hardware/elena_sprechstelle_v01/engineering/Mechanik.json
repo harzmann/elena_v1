@@ -1,0 +1,315 @@
+{
+  "product": "ELENA Sprechstelle",
+  "copyright": "© 2026 Jörg Harzmann",
+  "license": "LicenseRef-ELENA-NC-1.0",
+  "status": "BoTouch-Konstruktion V01; Gehäuse aus Herstellerzeichnung rekonstruiert, Musterabgleich offen",
+  "enclosure": {
+    "manufacturer": "BOPLA",
+    "model": "BTK 5.0-9005 FP Set",
+    "order_number": "78010505.S2",
+    "outer_mm": [
+      166,
+      116,
+      52.5
+    ],
+    "frame_front_mm": 6.5,
+    "rear_depth_mm": 46,
+    "front_panel_mm": [
+      160.5,
+      110.5,
+      2
+    ],
+    "front_panel_corner_radius_mm": 7.25,
+    "frame_corner_radius_mm": 10,
+    "panel_cutout_mm": [
+      148,
+      98
+    ],
+    "panel_cutout_corner_radius_mm": 2,
+    "clamping_panel_thickness_mm": [
+      1,
+      8
+    ],
+    "mounting_boss_pitch_mm": [
+      130,
+      50
+    ],
+    "sources": [
+      "https://www.bopla.de/fileadmin/product_data/Alle_BoTouch/78010505.S2_BTK-5.0-9005-FP.pdf",
+      "https://www.bopla.de/en/enclosure-technology/botouch/plastic"
+    ]
+  },
+  "main_pcb_target": {
+    "size_mm": [
+      122,
+      80,
+      1.6
+    ],
+    "copper_layers": 6,
+    "hole_diameter_mm": 2.7,
+    "mounting_holes_mm": [
+      [
+        3,
+        5
+      ],
+      [
+        119,
+        5
+      ],
+      [
+        55,
+        67
+      ],
+      [
+        119,
+        67
+      ],
+      [
+        3,
+        76
+      ]
+    ],
+    "spacer_height_mm": 8,
+    "front_plane_z_target_mm": -25,
+    "note": "Eigene Hauptplatine 122×80 mm mit lokalem USB-C-Vorsprung; auf kupferfreier FR4-Halteplatte 136×84×2 mm. Fünf isolierende M2,5-Distanzhalter 8 mm. Standard-Gehäusebefestigung 130×50 mm; zusätzliche Kabel-/LED-Freistellungen in Halteplatte.",
+    "usb_tongue_mm": [
+      85,
+      80,
+      18,
+      3
+    ],
+    "cable_slot": {
+      "center_mm": [
+        66.75,
+        74.75
+      ],
+      "size_mm": [
+        11,
+        4
+      ]
+    }
+  },
+  "front_panel": {
+    "coordinate_origin": "Linke obere Ecke der Aluminium-Frontplatte; Maße in mm",
+    "logo_box_mm": [
+      5,
+      2,
+      9.3850493653,
+      12
+    ],
+    "suffix": "Sprechstelle",
+    "display_center_mm": [
+      112,
+      28
+    ],
+    "speaker_center_mm": [
+      42,
+      65
+    ],
+    "alarm_button_center_mm": [
+      116,
+      65
+    ],
+    "microphone_port_center_mm": [
+      73,
+      90
+    ],
+    "led_centers_mm": [
+      [
+        96,
+        90
+      ],
+      [
+        135,
+        90
+      ]
+    ]
+  },
+  "user_interface": {
+    "confirmed_by_user": "Physischer Notruftaster und kleines Statusdisplay gemäß vorhandenem Schema; kein 5-Zoll-Touchdisplay.",
+    "display_target": "Adafruit 326, aktuelle STEMMA-QT-Version mit Auto-Reset; I²C bei 3,3 V; verpolsicherer Adapterkabelbaum von J10.",
+    "microphone_target": "INMP441 auf kleiner Frontplatine für kurzen, abgedichteten Schallweg; I²S-Verbindung zur Hauptplatine.",
+    "speaker": "VISATON K 50 WP – 8 Ohm, Art. 2915, 2 W, Ø50 × 18 mm, Schallwandöffnung Ø46 mm",
+    "speaker_source": "https://www.visaton.de/sites/default/files/dd_product/K%2050%20WP_0.pdf",
+    "display": {
+      "size_mm": [
+        29.2,
+        26.7,
+        6.2
+      ],
+      "mount_pitch_mm": 24,
+      "supply_v": 3.3,
+      "manufacturer": "Adafruit",
+      "source": "https://www.adafruit.com/product/326",
+      "order_number": "326",
+      "i2c_address": "0x3C oder 0x3D",
+      "cable_map": {
+        "J10_4": "STEMMA QT Pin 4 / SCL",
+        "J10_2": "STEMMA QT Pin 1 / GND",
+        "J10_1": "STEMMA QT Pin 2 / V+",
+        "J10_3": "STEMMA QT Pin 3 / SDA"
+      },
+      "revision": "STEMMA QT, Auto-Reset, ab 2020"
+    },
+    "indicators": [
+      {
+        "meaning": "Ruf ausgelöst",
+        "color": "gelb",
+        "ref": "D310",
+        "package": "5-mm-THT, lange Anschlüsse, Frontmontage"
+      },
+      {
+        "meaning": "Sprechverbindung",
+        "color": "grün",
+        "ref": "D311",
+        "package": "5-mm-THT, lange Anschlüsse, Frontmontage"
+      }
+    ],
+    "button": {
+      "order_number": "AV09C703D240K",
+      "manufacturer": "APEM",
+      "panel_hole_mm": 19.2,
+      "bezel_diameter_mm": 22,
+      "back_depth_mm": 13.5,
+      "type": "SPST-NO, nicht beleuchtet, vergoldete Kontakte",
+      "source": "https://www.apem.com/panel-switches/pushbutton-switches/av-19-tactile/av09c703d240k"
+    },
+    "leds": {
+      "yellow": "Kingbright L-53LYD",
+      "green": "Kingbright L-53LGD",
+      "lead_length_min_mm": 25,
+      "series_resistance_ohm": 1000,
+      "note": "Montage auf B-Seite, isolierende Abstandshülsen; Leuchtdichte am Muster prüfen."
+    }
+  },
+  "microphone_pcb_target": {
+    "front_to_plate_mm": 1.5,
+    "sound_port_mm": [
+      4,
+      7
+    ],
+    "connector": "JST-GH 6 / 1,25 mm / +3V3,GND,BCLK,GND,WS,SD",
+    "cable_length_mm": 50,
+    "sound_hole_diameter_mm": 0.5,
+    "microphone": "INMP441ACEZ",
+    "gnd_ring_contact": 5,
+    "size_mm": [
+      22,
+      14,
+      0.8
+    ],
+    "mounting_holes_mm": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        12
+      ]
+    ]
+  },
+  "adapter_plate": {
+    "main_pcb_mount_holes_mm": [
+      [
+        10,
+        7
+      ],
+      [
+        126,
+        7
+      ],
+      [
+        62,
+        69
+      ],
+      [
+        126,
+        69
+      ],
+      [
+        10,
+        78
+      ]
+    ],
+    "material": "FR4 ohne Kupfer",
+    "case_mount_holes_mm": [
+      [
+        3,
+        17
+      ],
+      [
+        133,
+        17
+      ],
+      [
+        3,
+        67
+      ],
+      [
+        133,
+        67
+      ]
+    ],
+    "size_mm": [
+      136,
+      84,
+      2
+    ],
+    "speaker_clearance": {
+      "diameter_mm": 52,
+      "center_mm": [
+        29.75,
+        51.75
+      ]
+    },
+    "button_clearance": {
+      "diameter_mm": 28,
+      "center_mm": [
+        103.75,
+        51.75
+      ]
+    },
+    "microphone_cable_slot": {
+      "center_mm": [
+        73.75,
+        69.75
+      ],
+      "size_mm": [
+        12,
+        4
+      ]
+    },
+    "led_holes": {
+      "diameter_mm": 6,
+      "centers_mm": [
+        [
+          83.75,
+          76.75
+        ],
+        [
+          122.75,
+          76.75
+        ]
+      ]
+    }
+  },
+  "coordinates": {
+    "front_plate_origin_outer_mm": [
+      2.75,
+      2.75
+    ],
+    "main_origin_outer_mm": [
+      22,
+      18
+    ],
+    "carrier_origin_outer_mm": [
+      15,
+      16
+    ],
+    "front_plate_z_mm": 0,
+    "carrier_front_z_mm": -15,
+    "main_pcb_front_z_mm": -25,
+    "positive_z": "nach vorn"
+  }
+}
