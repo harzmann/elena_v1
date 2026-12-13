@@ -373,9 +373,9 @@
     },
     {
       "path": "hardware/elena_cop_v01/FERTIGUNG.md",
-      "bytes": 4305,
-      "sha256": "e84dd24582801fd7e3fd3ac4ac460cebdacc424cccafa4edc92765eed3b390e7",
-      "git_blob_sha1": "cb383617847dfca20b251f15eb3a54f862981352"
+      "bytes": 4885,
+      "sha256": "5d5dd214978a3fde7908fea1faca0b9e522662a39d805d58acac60a3e1f439d8",
+      "git_blob_sha1": "3ade97a44f52d16c7ca3ab4d97f6e67dd055d33b"
     },
     {
       "path": "hardware/elena_cop_v01/KiCad/COP.pretty/Capacitor_SMD_CP_Elec_6.3x7.7_VIP1.kicad_mod",
@@ -811,9 +811,9 @@
     },
     {
       "path": "hardware/elena_cop_v01/README.md",
-      "bytes": 18599,
-      "sha256": "82182340cf551efcfdb2f7fe275436e06801c7eb8c1a0324193bd91dc93208e1",
-      "git_blob_sha1": "3e80a71aa854cdc9e0842a6789e24bcce7b43987"
+      "bytes": 18837,
+      "sha256": "66d0d2ff9e46a5c84364a029ebaec2dced4d5828e35c4d3f7607ff93e4a2bedf",
+      "git_blob_sha1": "9ab0daea3af050b3a138db1897e84a8df405827d"
     },
     {
       "path": "hardware/elena_cop_v01/STATUS.json",
@@ -11953,9 +11953,9 @@
     },
     {
       "path": "output/elena_cop_v01/ELENA_COP_E_Stueckliste.csv",
-      "bytes": 19560,
-      "sha256": "f576a0e5e594ef8ac9e7c9d73fe5a895b18d81eb5f4e232749faf73def6dced1",
-      "git_blob_sha1": "8c9d60940f5f1cc5b2785ee4640fc62a7a934208"
+      "bytes": 19615,
+      "sha256": "276169f6b6944e1d173c2abd6fc82f12d5b8a2be0021ceef875e2c9400e4e8bc",
+      "git_blob_sha1": "8a548db90e075b0bc591465abf2d5501e3430b2c"
     },
     {
       "path": "output/elena_cop_v01/ELENA_COP_XE_Interaktiv.html",
@@ -11965,9 +11965,9 @@
     },
     {
       "path": "output/elena_cop_v01/ELENA_COP_XE_Stueckliste.csv",
-      "bytes": 19724,
-      "sha256": "32d9d42403df0202bd236f811815a6c56a5a1a038d27203c74c591526043c8df",
-      "git_blob_sha1": "066dc920cf4a87bd5147337900d043c29c750f27"
+      "bytes": 19779,
+      "sha256": "97d09ea8ab336bc8955e92149cf70bde6d5d75d84ef4ca422db040e074d7f03a",
+      "git_blob_sha1": "f21ed7f1e1cfe8f9c18c6167aca8492e3b31b92c"
     },
     {
       "path": "output/elena_cop_v01/Fertigung/Bestueckungspositionen.csv",
@@ -12116,14 +12116,14 @@
     {
       "path": "output/elena_cop_v01/PDF/ELENA_COP_E_Explosion_A3_V01.pdf",
       "bytes": 1689511,
-      "sha256": "833c414f57da927a0b1955907b77abb4581f192f889142679ba3648a4446540b",
-      "git_blob_sha1": "b6cb790ab2619ec35b5ba9bdcf5b39d0e5c394fc"
+      "sha256": "cdc4f99210d3ee1d80722e8d7606ec7551141c45f935bef96667b5c6654f0686",
+      "git_blob_sha1": "f99e59f31440efc596b6b6b418f2955ff409f673"
     },
     {
       "path": "output/elena_cop_v01/PDF/ELENA_COP_E_Gesamt_A3_V01.pdf",
-      "bytes": 4990416,
-      "sha256": "4dcc3dd1ae9f7bfaa9e68c04fbd741058e1702e8ccd5115685c689b186ecee7b",
-      "git_blob_sha1": "77d14c256e9f2b6d7839b7814fe8bdbcc4f5b46a"
+      "bytes": 4990763,
+      "sha256": "e1191b7cccac520b1ca5997e1c2ba76be6bc7fcbec38e46ac570ab1ffed69e4b",
+      "git_blob_sha1": "33a29247376e51599d4486ab1f69e8902927eef8"
     },
     {
       "path": "output/elena_cop_v01/PDF/ELENA_COP_E_Layout_A3_V01.pdf",
@@ -12133,9 +12133,9 @@
     },
     {
       "path": "output/elena_cop_v01/PDF/ELENA_COP_E_Mechanik_A3_V01.pdf",
-      "bytes": 2481967,
-      "sha256": "d7fb5d931cd4c42eb497c9893c2aeab7993820ad0c3ce2a18bf9da6abd6430c3",
-      "git_blob_sha1": "6ff37b3821f414bea0692101867307a6bc252c79"
+      "bytes": 2482001,
+      "sha256": "04e82575dea58769fc690112830b4d09f1cecb430f1b39f635eae16202da13b0",
+      "git_blob_sha1": "09ba8339669dffc9434c497340f05762f2c7f210"
     },
     {
       "path": "output/elena_cop_v01/PDF/ELENA_COP_Stromlauf_A3_V01.pdf",
@@ -12145,21 +12145,21 @@
     },
     {
       "path": "output/elena_cop_v01/PDF/ELENA_COP_Technik_A3_V01.pdf",
-      "bytes": 670852,
-      "sha256": "37a0e715e4767877314d7cc041eda967d37b33964c2d7a7a69b149b92facd76f",
-      "git_blob_sha1": "9c12b6cb835860fd2e524a5bbe13e6cde7653330"
+      "bytes": 671213,
+      "sha256": "38969bf1d79ff857da89d33ff5dc91a78e993bc2ee38163e8fca41d9256c7bd4",
+      "git_blob_sha1": "2db2993aba65a09988fd46152f1acdf92df5bc9a"
     },
     {
       "path": "output/elena_cop_v01/PDF/ELENA_COP_XE_Explosion_A3_V01.pdf",
       "bytes": 1689279,
-      "sha256": "25f87056210426a0183ac78d829b29fbe848b4315ceb8e21c06de7b66e53d5f4",
-      "git_blob_sha1": "98e290db9ab5192f1a88a9287b43565694482836"
+      "sha256": "6325460652a34086127c14d5dff68ddf7d02cc3b2e3098ede72f8ff13067587b",
+      "git_blob_sha1": "37b289f287b659539ec3a33b77030a10adb9d9af"
     },
     {
       "path": "output/elena_cop_v01/PDF/ELENA_COP_XE_Gesamt_A3_V01.pdf",
-      "bytes": 5091835,
-      "sha256": "d158946308a8eed35f8256a3549407ce0263e4aed5c0dcf31dfa03e500c116e0",
-      "git_blob_sha1": "0bc0092b8b72bfe83796775e593d5e4dd6d3c426"
+      "bytes": 5092182,
+      "sha256": "44886bcf5650cf1a6dc8004212c0bd51468f5cd7f7f2fd069615c62084e3c575",
+      "git_blob_sha1": "f6ce9f67adc537456b9b8606c03c16d008f1de97"
     },
     {
       "path": "output/elena_cop_v01/PDF/ELENA_COP_XE_Layout_A3_V01.pdf",
@@ -12169,9 +12169,9 @@
     },
     {
       "path": "output/elena_cop_v01/PDF/ELENA_COP_XE_Mechanik_A3_V01.pdf",
-      "bytes": 2583365,
-      "sha256": "7c73eefdc86cbfb33b3e0768ed906e65b4bb2c739728035e38de22a9b0732517",
-      "git_blob_sha1": "73b7f832a9759e856140b1fd958b16e9aa2f1f93"
+      "bytes": 2583399,
+      "sha256": "cad7ba956679069f67da25b2ab7b7175c387b461352dc97c8838cccca4627a4b",
+      "git_blob_sha1": "073cbcbc75cbf0cdc8634333f0a79398480f2494"
     },
     {
       "path": "output/elena_cop_v01/PDF/Stromlauf_Exportpruefung.json",
@@ -12194,8 +12194,8 @@
     {
       "path": "output/elena_cop_v01/Paketindex.json",
       "bytes": 18102,
-      "sha256": "33fe52939e4812908218707451501f247dfa3fcf4f717aee4c2472803c36165c",
-      "git_blob_sha1": "0e4fd15055d23eb0cc7cf1fa2af7aef2d2ef1095"
+      "sha256": "d4294758f5437ef082b9fe14ef62f29ab8cb5af63fd6d4d999d44e3b67de140d",
+      "git_blob_sha1": "59bc78a79460d02b9de742d4a79597f3acd48235"
     },
     {
       "path": "output/elena_cop_v01/Viewer_Pruefung.json",
@@ -18031,9 +18031,9 @@
     },
     {
       "path": "tools/document_cop_v01.py",
-      "bytes": 11986,
-      "sha256": "b78187f0766ec69b6ca3a987e52cf9ae2b79e19d0ded90f1c251896212e41f78",
-      "git_blob_sha1": "3864d585ed49cb9435ac8862170995594d1e9877"
+      "bytes": 12008,
+      "sha256": "422b800841f99f3a258e19c2b6621bb5359e95c5e0def9f7784688b2736e05cf",
+      "git_blob_sha1": "a9db4c1020af231441fb0c781dc780be309d551a"
     },
     {
       "path": "tools/document_elena_branding_v02.py",
@@ -18073,9 +18073,9 @@
     },
     {
       "path": "tools/export_cop_bom_v01.py",
-      "bytes": 4007,
-      "sha256": "6ff6885022edae5783b78b701f499d3075e3afeda7ddde3cd891c96132e0fc52",
-      "git_blob_sha1": "d7c7bd728d976694bf9733b53a76b9df9af05f24"
+      "bytes": 4062,
+      "sha256": "ee2f281681a9a029b65f96296ab224466048543cebdf0ec67bd4444b45633b84",
+      "git_blob_sha1": "79cb59928c94f95b9cd191fed7fcf1e876be4b15"
     },
     {
       "path": "tools/export_cop_layout_a3_v01.py",

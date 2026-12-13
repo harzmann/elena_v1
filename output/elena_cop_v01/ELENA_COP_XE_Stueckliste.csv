@@ -235,10 +235,10 @@ M9;1;Schaum OD50.0 ID46, komprimiert0.5mm;Mechanik/Kabel;Montage;geschlossenpori
 M8;1;COP_Speaker_Haltering;Mechanik/Kabel;Montage;"3xM1.6x6 Senkschrauben + Muttern; eigene Traegerbohrungen"
 M10a;1;COP_Mikrofon_Haltering;Mechanik/Kabel;Montage;"Elastischer elektroniktauglicher Klebstoff; Retention pruefen"
 M10b;1;Schaum OD9.5 ID3 x0.5mm;Mechanik/Kabel;Montage;Schalloeffnung frei halten
-KABEL_MIC;1;Geschirmtes Mikrofonpaar;Mechanik/Kabel;Montage;1m
-KABEL_LS;1;2x0.25mm2 verdrillt;Mechanik/Kabel;Montage;1m
-KABEL_LED;2;2x0.14mm2;Mechanik/Kabel;Montage;je1m
-GH2;5;JST GHR-02V-S + passende Kontakte;Mechanik/Kabel;Montage;"fuer J30,J700,J900,J910,J970; Kabelquerschnitte mit Kontakten abstimmen"
+KABEL_MIC;1;Geschirmtes Mikrofonpaar, AWG28 /0.08mm2 je Innenader;Mechanik/Kabel;Montage;1m
+KABEL_LS;1;2xAWG26 /0.13mm2 verdrillt;Mechanik/Kabel;Montage;1m
+KABEL_LED;2;2xAWG28 /0.08mm2;Mechanik/Kabel;Montage;je1m
+GH2;5;JST GHR-02V-S + SSHL-002T-P0.2;Mechanik/Kabel;Montage;"fuer J30,J700,J900,J910,J970; Kontakte AWG30-26 /0.05-0.13mm2, Isolations-OD0.76-1.0mm"
 MC2;5;MC1.5/2-ST-3.81 passender Phoenix-Gegenstecker;Mechanik/Kabel;Montage;3Kontakt- und2Spannungseingaenge
 MC3;3;MC1.5/3-ST-3.81 passender Phoenix-Gegenstecker;Mechanik/Kabel;Montage;SPE sowie2Relais
 MC8;1;MC1.5/8-ST-3.81 passender Phoenix-Gegenstecker;Mechanik/Kabel;Montage;J850 Leistung

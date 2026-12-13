@@ -32,3 +32,7 @@ Die beiden Hauptplatinen sind elektrisch gleich. Die Varianten E/XE unterscheide
 - JP640 für normalen Betrieb auf RUN stecken. GPIO-Zuordnung, Reset-Pulldown des Codecs und Watchdog-Hauptablauf beachten. Die vorhandene Labor-WLAN-Firmware ist kein unverändert geeigneter COP-Treiber.
 - Vor Systembetrieb zentrale ECO COP-PSE14 umsetzen. Notlicht vorläufig12V/max3W; Piktogramme und AUX nur innerhalb des gemeinsamen Leistungsbudgets anschließen.
 - Nach Bestückung: strombegrenzte Erstinbetriebnahme, SCCP/MFVS, alle Versorgungsschienen und Kurzschlussfälle prüfen; danach Akustik, Firmware, Thermik, EMV, USV und den vollständigen Notrufablauf. Originalmusterpassung und Austauschfreigabe sind offen.
+
+## Kabelsatz / JST-GH-Kontakte
+
+GHR-02V-S mit SSHL-002T-P0.2 verwenden. Diese Kontakte sind für AWG30–26 (0,05–0,13mm²) und Isolationsdurchmesser0,76–1,0mm vorgesehen. Lautsprecher: zwei verdrillte AWG26-Adern (0,13mm²), Mikrofon: geschirmtes AWG28-Paar, LEDs: je zwei AWG28-Adern (0,08mm²). Länge XE je1m. Crimpwerkzeug, Zugentlastung und Auszugskraft qualifizieren. Bei1m Lautsprecherkabel beträgt der berechnete Kupfer-Schleifenwiderstand bei20°C etwa0,27Ohm; Lautstärke am Muster abstimmen. [JST-GH-Datenblatt](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf).

@@ -355,8 +355,8 @@
     },
     {
       "file": "ELENA_COP_E_Stueckliste.csv",
-      "bytes": 19806,
-      "sha256": "a30a07d53bf8aa53aa4933621857e3103de5b806ed911f909992ca6422bb20da"
+      "bytes": 19861,
+      "sha256": "c2fdb743b0a02e1a42730ec1726e14be20e44c44165408aa8d39e80132e0bdac"
     },
     {
       "file": "ELENA_COP_XE_Interaktiv.html",
@@ -365,8 +365,8 @@
     },
     {
       "file": "ELENA_COP_XE_Stueckliste.csv",
-      "bytes": 19972,
-      "sha256": "1df0dfc847f33f3725b2febdbffa1be694e5f056679150a4e598c3dbef591d69"
+      "bytes": 20027,
+      "sha256": "23517c8de4ff7223f16dc18bc32a8015e2cdcf222d56a823f6abf327059dbbef"
     },
     {
       "file": "Fertigung/Bestueckungspositionen.csv",
@@ -491,12 +491,12 @@
     {
       "file": "PDF/ELENA_COP_E_Explosion_A3_V01.pdf",
       "bytes": 1689511,
-      "sha256": "833c414f57da927a0b1955907b77abb4581f192f889142679ba3648a4446540b"
+      "sha256": "cdc4f99210d3ee1d80722e8d7606ec7551141c45f935bef96667b5c6654f0686"
     },
     {
       "file": "PDF/ELENA_COP_E_Gesamt_A3_V01.pdf",
-      "bytes": 4990416,
-      "sha256": "4dcc3dd1ae9f7bfaa9e68c04fbd741058e1702e8ccd5115685c689b186ecee7b"
+      "bytes": 4990763,
+      "sha256": "e1191b7cccac520b1ca5997e1c2ba76be6bc7fcbec38e46ac570ab1ffed69e4b"
     },
     {
       "file": "PDF/ELENA_COP_E_Layout_A3_V01.pdf",
@@ -505,8 +505,8 @@
     },
     {
       "file": "PDF/ELENA_COP_E_Mechanik_A3_V01.pdf",
-      "bytes": 2481967,
-      "sha256": "d7fb5d931cd4c42eb497c9893c2aeab7993820ad0c3ce2a18bf9da6abd6430c3"
+      "bytes": 2482001,
+      "sha256": "04e82575dea58769fc690112830b4d09f1cecb430f1b39f635eae16202da13b0"
     },
     {
       "file": "PDF/ELENA_COP_Stromlauf_A3_V01.pdf",
@@ -515,18 +515,18 @@
     },
     {
       "file": "PDF/ELENA_COP_Technik_A3_V01.pdf",
-      "bytes": 670852,
-      "sha256": "37a0e715e4767877314d7cc041eda967d37b33964c2d7a7a69b149b92facd76f"
+      "bytes": 671213,
+      "sha256": "38969bf1d79ff857da89d33ff5dc91a78e993bc2ee38163e8fca41d9256c7bd4"
     },
     {
       "file": "PDF/ELENA_COP_XE_Explosion_A3_V01.pdf",
       "bytes": 1689279,
-      "sha256": "25f87056210426a0183ac78d829b29fbe848b4315ceb8e21c06de7b66e53d5f4"
+      "sha256": "6325460652a34086127c14d5dff68ddf7d02cc3b2e3098ede72f8ff13067587b"
     },
     {
       "file": "PDF/ELENA_COP_XE_Gesamt_A3_V01.pdf",
-      "bytes": 5091835,
-      "sha256": "d158946308a8eed35f8256a3549407ce0263e4aed5c0dcf31dfa03e500c116e0"
+      "bytes": 5092182,
+      "sha256": "44886bcf5650cf1a6dc8004212c0bd51468f5cd7f7f2fd069615c62084e3c575"
     },
     {
       "file": "PDF/ELENA_COP_XE_Layout_A3_V01.pdf",
@@ -535,8 +535,8 @@
     },
     {
       "file": "PDF/ELENA_COP_XE_Mechanik_A3_V01.pdf",
-      "bytes": 2583365,
-      "sha256": "7c73eefdc86cbfb33b3e0768ed906e65b4bb2c739728035e38de22a9b0732517"
+      "bytes": 2583399,
+      "sha256": "cad7ba956679069f67da25b2ab7b7175c387b461352dc97c8838cccca4627a4b"
     },
     {
       "file": "PDF/Stromlauf_Exportpruefung.json",
