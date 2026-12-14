@@ -4,6 +4,7 @@ Die Baugruppen haben eigene Revisionsnummern. Dieses Protokoll beschreibt den ge
 
 ## 2026-12-15 – Gemeinsamer Veröffentlichungs- und Auslieferungsstand
 
+- Webzentrale: Browser-Icon aus dem gelieferten Iconpaket V3 übernommen; ICO mit 16/32/64 Pixeln, neues Webimage und bytegleiche öffentliche Datei geprüft.
 - Aktuelle Firmware-, Windows-, Pico- und Webzentralenquellen einschließlich Build-/Prüfwerkzeugen und versionierten Anleitungen zusammengeführt.
 - Fertige Firmware für alle drei Rollen, vollständiges Windows-Paket und Webbundle erneut gegen den aktuellen Quellstand und vollständige Prüfsummen geprüft.
 - Aktuelles [Windows-/Firmwarepaket](output/ELENA_Aktuell_20261215.zip) ergänzt. Ältere Unterlagen bleiben als technische Historie erhalten.

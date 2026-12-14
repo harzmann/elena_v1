@@ -3,7 +3,7 @@
   "date": "2026-12-15",
   "copyright": "© 2026 Jörg Harzmann",
   "hash_basis": "Canonical Git index blob bytes, after text line-ending normalization. This manifest excludes itself.",
-  "file_count_excluding_manifest": 3993,
+  "file_count_excluding_manifest": 3995,
   "files": [
     {
       "path": ".dockerignore",
@@ -31,9 +31,9 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 10297,
-      "sha256": "8ebd271ff08e8051f6326d78abe12d6d9d6e33d8ace3868ca2a473ef9e238c49",
-      "git_blob_sha1": "cc2db56fc8f0c9a32ab79c981b5adb563ddfc941"
+      "bytes": 10456,
+      "sha256": "c25e0086f6c1c5a4e9187bb586c66411a094435eadaf762bd524f114f9b962c9",
+      "git_blob_sha1": "45e22907145b4eb7f13e59f72844a4fd27c892ff"
     },
     {
       "path": "COPYRIGHT.md",
@@ -304,6 +304,12 @@
       "bytes": 5122,
       "sha256": "d882a4407c15dcc117c51c2313c46a6bd6fa92c0b6c7dc1a5b4f2bdfdcf6e108",
       "git_blob_sha1": "33c6026a09f9407cfe2c431d1143ae6b3cd7ac27"
+    },
+    {
+      "path": "docs/WEBSITE_ICON_V3.json",
+      "bytes": 474,
+      "sha256": "ac5935bc94eebf495053fc1f9a7d2cd9092092867f8754ec6acf68ba60916b62",
+      "git_blob_sha1": "4be9482859dbe8991995175bcfe29caad9c0ac3a"
     },
     {
       "path": "docs/licenses/ES8311_APACHE_2.txt",
@@ -23659,9 +23665,9 @@
     },
     {
       "path": "webzentrale/docs/DEPLOYMENT_STATUS.md",
-      "bytes": 2149,
-      "sha256": "b71bc212488000f0cb02f1b4c7b00759ca79f2b95afabaaa73eea30fe95cdfce",
-      "git_blob_sha1": "9b61d12cc35266d41cdae080dfdc5b556b8fdc5f"
+      "bytes": 2365,
+      "sha256": "3eb5e82fa752f41d69d24ca5102f66840c8cd57f10544314f5904fcf19445903",
+      "git_blob_sha1": "af8bb67401386d7df911a8278f5c8ea073c60805"
     },
     {
       "path": "webzentrale/docs/INTERNET_TELEFONIE_V11.md",
@@ -23695,9 +23701,9 @@
     },
     {
       "path": "webzentrale/frontend/index.html",
-      "bytes": 369,
-      "sha256": "1c3e55d6342b33743c71cdb9aad1a3376e31af75193c6a16beb9d11fef5816c2",
-      "git_blob_sha1": "cc78553b49577b6f5dfcd8c7895954aa828d3d3f"
+      "bytes": 375,
+      "sha256": "c08aafdb6fb08138b9c5f8688003eace7120dfe99c62e1647ec55081d978d300",
+      "git_blob_sha1": "c15a939c92489f795a406344285a2f9f389ee2a4"
     },
     {
       "path": "webzentrale/frontend/package-lock.json",
@@ -23716,6 +23722,12 @@
       "bytes": 393,
       "sha256": "57465f9e3d0d90bb8918b156b6de96d71f53225e286f312a0f674f790a781442",
       "git_blob_sha1": "06d3c0925f17f0906645f2b4383b3b6fb08c9939"
+    },
+    {
+      "path": "webzentrale/frontend/public/elena-icon-v3.ico",
+      "bytes": 5304,
+      "sha256": "31b254b200b4960fd3cbebb4936e4fa3190150ea81e7e1f65c0fd14e5426e963",
+      "git_blob_sha1": "e9e696b552749c2577074180fd4739ee940d28c2"
     },
     {
       "path": "webzentrale/frontend/public/elena-logo.png",

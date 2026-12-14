@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-15",
+  "source_archive": "elena-icons-v3.zip",
+  "source_entry": "elena-icon-white.ico",
+  "public_icon": "https://elena.fleeton.info/elena-icon-v3.ico",
+  "sha256": "31b254b200b4960fd3cbebb4936e4fa3190150ea81e7e1f65c0fd14e5426e963",
+  "byte_identical_to_zip": true,
+  "sizes": [
+    16,
+    32,
+    64
+  ],
+  "content_type": "image/vnd.microsoft.icon",
+  "web_image": "elena-web:icon-v3",
+  "verified_public_web_files": 9,
+  "public_health": "ready"
+}
