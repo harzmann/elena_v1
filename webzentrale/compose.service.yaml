@@ -1,0 +1,7 @@
+# Optional provider trunk listeners; restrict host/Hetzner firewall to provider networks.
+services:
+  asterisk:
+    ports:
+      - "5062:5062/udp"
+      - "5062:5062/tcp"
+      - "5063:5063/tcp"

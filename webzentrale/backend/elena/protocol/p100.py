@@ -10,6 +10,11 @@ def encode(kind, data):
     return DIGITS[kind] + DIGITS[len(data)] + data + DIGITS[total >> 4] + DIGITS[total & 15]
 
 
+# Envelope checks precede the elevator identity check.
+# Length and checksum must agree with the whole received frame.
+# Even checksum-valid tone symbols cannot become a decimal lift identity.
+# No alarm or check call borrows the fault frame's extra three digits.
+# Accepted identities retain their leading zeroes.
 def decode(raw):
     if len(raw) < 4 or any(c not in DIGITS for c in raw):
         raise ValueError("Ungültige P100-Zeichen")

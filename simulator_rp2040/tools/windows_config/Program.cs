@@ -31,14 +31,12 @@ namespace LiftConfig {
    input.Dock=DockStyle.Top;input.Margin=new Padding(3,4,3,6);page.Controls.Add(input,1,row);
   }
   public Window(bool demo=false,int tab=0) {
-   preview=demo;Text="ELENA · Pico-Simulator konfigurieren";using(var stream=Assembly.GetExecutingAssembly().GetManifestResourceStream("ElenaIcon"))using(var source=new Icon(stream))Icon=(Icon)source.Clone();ClientSize=new Size(840,700);MinimumSize=new Size(780,680);StartPosition=FormStartPosition.CenterScreen;
+   AutoScaleDimensions=new SizeF(96,96);AutoScaleMode=AutoScaleMode.Dpi;
+   preview=demo;Text="ELENA · Pico-Simulator konfigurieren";Icon=Elena.Branding.AppIcon();ClientSize=new Size(840,760);MinimumSize=new Size(780,720);StartPosition=FormStartPosition.CenterScreen;
    Font=new Font("Segoe UI",10);BackColor=Color.FromArgb(245,248,249);
    var root=new TableLayoutPanel{Dock=DockStyle.Fill,RowCount=5,ColumnCount=1,Padding=new Padding(18)};
-   root.RowStyles.Add(new RowStyle(SizeType.Absolute,88));root.RowStyles.Add(new RowStyle(SizeType.Absolute,48));root.RowStyles.Add(new RowStyle(SizeType.Percent,100));root.RowStyles.Add(new RowStyle(SizeType.Absolute,56));root.RowStyles.Add(new RowStyle(SizeType.Absolute,54));Controls.Add(root);
-   var branding=new TableLayoutPanel{Dock=DockStyle.Fill,ColumnCount=2};branding.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,88));branding.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));
-   var logo=new PictureBox{Dock=DockStyle.Fill,SizeMode=PictureBoxSizeMode.Zoom,Margin=new Padding(0,0,14,8)};
-   using(var stream=Assembly.GetExecutingAssembly().GetManifestResourceStream("ElenaLogo"))using(var image=Image.FromStream(stream))logo.Image=new Bitmap(image);
-   branding.Controls.Add(logo,0,0);branding.Controls.Add(new Label{Text="PICO-SIMULATOR  |  KONFIGURATION 1.5\nSimulator, WLAN und Gerätezugang lokal einrichten",Dock=DockStyle.Fill,TextAlign=ContentAlignment.MiddleLeft,Font=new Font("Segoe UI",13,FontStyle.Bold),ForeColor=Color.FromArgb(0,35,59)},1,0);root.Controls.Add(branding,0,0);
+   root.RowStyles.Add(new RowStyle(SizeType.Absolute,144));root.RowStyles.Add(new RowStyle(SizeType.Absolute,48));root.RowStyles.Add(new RowStyle(SizeType.Percent,100));root.RowStyles.Add(new RowStyle(SizeType.Absolute,56));root.RowStyles.Add(new RowStyle(SizeType.Absolute,54));Controls.Add(root);
+   root.Controls.Add(Elena.Branding.Header("PICO-SIMULATOR  |  KONFIGURATION 1.5","Simulator, WLAN und Gerätezugang lokal einrichten"),0,0);
    var driveRow=new FlowLayoutPanel{Dock=DockStyle.Fill};driveRow.Controls.Add(new Label{Text="Pico-Datenträger",AutoSize=true,Margin=new Padding(3,10,10,3)});
    drives.Width=375;drives.DropDownStyle=ComboBoxStyle.DropDownList;drives.SelectedIndexChanged+=(s,e)=>LoadDrive();driveRow.Controls.Add(drives);driveRow.Controls.Add(Button("Neu suchen",(s,e)=>Discover()));root.Controls.Add(driveRow,0,1);
    tabs.Dock=DockStyle.Fill;root.Controls.Add(tabs,0,2);

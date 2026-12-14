@@ -70,5 +70,24 @@ public:
   const char*body=strstr(data,"\r\n\r\n")+4;
   return JsonReceipt(body,used-size_t(body-data)).accepted();
  }
+ bool can_reuse()const{
+  if(!complete()||strncmp(data,"HTTP/1.1 ",9))return false;
+  const char*end=strstr(data,"\r\n\r\n");
+  for(const char*p=strstr(data,"\r\n");p&&p<end;){
+   p+=2;const char*line_end=strstr(p,"\r\n");if(!line_end)break;
+   if(line_end-p>=11&&lower_equal(p,"Connection:",11)){
+    const char*token=p+11;
+    while(token<line_end){
+     const char*finish=token;while(finish<line_end&&*finish!=',')++finish;
+     const char*start=token;while(start<finish&&(*start==' '||*start=='\t'))++start;
+     const char*trimmed=finish;while(trimmed>start&&(trimmed[-1]==' '||trimmed[-1]=='\t'))--trimmed;
+     if(trimmed-start==5&&lower_equal(start,"close",5))return false;
+     token=finish<line_end?finish+1:line_end;
+    }
+   }
+   p=line_end;
+  }
+  return true;
+ }
 };
 }

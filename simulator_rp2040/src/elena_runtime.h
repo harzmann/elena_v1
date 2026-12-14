@@ -1,6 +1,7 @@
 #pragma once
 #include "sim.h"
-struct ElenaView {unsigned state=0;int http=0;uint32_t pending=0,lost=0,confirmed=0,last_success=0;};
+enum class WifiStatus : uint8_t {Off,Connecting,Connected,Disconnected};
+struct ElenaView {unsigned state=0;int http=0;uint32_t pending=0,lost=0,confirmed=0,last_success=0;WifiStatus wifi=WifiStatus::Off;};
 inline const char*elena_state_name(unsigned state){
  static const char*names[]={"NICHT EINGERICHTET","AUS","RTC ZEIT PRUEFEN","WLAN VERBINDEN","BEREIT","HTTPS SENDEN","SERVER FEHLER","TLS / NETZ FEHLER","SD PUFFER FEHLER","USB PC-MODUS","KONFIG FEHLER","BESTAETIGT"};
  return state<sizeof(names)/sizeof(*names)?names[state]:"FEHLER";

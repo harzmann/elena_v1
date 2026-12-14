@@ -284,6 +284,10 @@ def initialize(args):
     ):
         with (runtime / "turnserver.conf").open("a") as handle:
             handle.write(f"denied-peer-ip={subnet}\n")
+    from cloud_voice import install as install_cloud_voice
+    install_cloud_voice(output)
+    from sip_management import install as install_sip_management
+    install_sip_management(output, args.public_ip)
     print(
         f"Private Konfiguration erzeugt: {output / '.env'} und runtime/. CA-Schlüssel offline aufbewahren."
     )

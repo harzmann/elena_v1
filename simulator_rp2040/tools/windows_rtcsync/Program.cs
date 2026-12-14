@@ -15,8 +15,8 @@ using System.Reflection;
 [assembly: AssemblyTitle("Aufzug-RTCSync")]
 [assembly: AssemblyProduct("Aufzug-RTCSync")]
 [assembly: AssemblyCompany("eh-systemhaus e.K.")]
-[assembly: AssemblyVersion("1.4.0.0")]
-[assembly: AssemblyFileVersion("1.4.0.0")]
+[assembly: AssemblyVersion("1.5.0.0")]
+[assembly: AssemblyFileVersion("1.5.0.0")]
 namespace LiftTime {
 static class L { public static string T(string s) { return s; } }
     public sealed class Device {

@@ -1,60 +1,172 @@
+﻿ELENA Zentrale V0.11.8 / Sprechstellen V0.11.7
+Paket: output/ELENA_Labor_V011_8_RTC_Sprechstellen.zip
+Programm: output/software_v11_rtc_station/ELENA-Konfiguration/ELENA-Konfiguration.exe
+Bedienung: docs/SOFTWARE_V11_8.md
+NTP/RTC-Abgleich, Simulator-/Telemetrie-Zeitsperre, ELENA-Hinweise und SD-Diagnose.
+Zentrale und Fahrkorb aktualisiert; Maschinenraum gebaut, nicht physisch geprueft.
+Windows-Tool unveraendert V0.11.5 mit aktualisierten Firmwaredateien.
+Langlauf: ueber 12 Minuten ohne Neustart, Anzeige ruhig bestaetigt.
+
+ELENA Zentralen-Firmware V0.11.6: Statussymbole und Simulatorstatus
+Paket: output/ELENA_Labor_V011_6_Statusanzeige.zip
+Programm: output/software_v11_statusanzeige/ELENA-Konfiguration/ELENA-Konfiguration.exe
+Bedienung: output/software_v11_statusanzeige/NEU_V011_6.md
+WLAN, Telemetrie und Notruf oben rechts; SIM-Status neben Datum und Uhrzeit.
+Zentrale bereits aktualisiert. Windows-Tool unveraendert V0.11.5; Sprechstellen V0.11.4.
+Fuer spaeteres Flashen dieses Paket mit den aktualisierten Firmwaredateien verwenden.
+
+ELENA-Konfiguration V0.11.5: Gemeinsame Speicherleiste und ruhige RGB-Anzeige
+output/software_v11_speichern/ELENA-Konfiguration/ELENA-Konfiguration.exe
+Paket: output/ELENA_Labor_V011_5_Speicherleiste_Display.zip
+Bedienung: output/software_v11_speichern/NEU_V011_5.md
+Windows und Zentrale V0.11.5; Sprechstellen unveraendert V0.11.4.
+Speichern + Neustart jetzt oben rechts neben Trennen fuer alle Einstellungs-Tabs.
+Zentrale bereits aktualisiert; Simulator und ELENA-Telemetrie unter Last geprueft.
+
+ELENA-Konfiguration und Firmware V0.11.4: WLAN-Diagnose
+output/software_v11_wlan_diagnose/ELENA-Konfiguration/ELENA-Konfiguration.exe
+Paket: output/ELENA_Labor_V011_4_WLANDiagnose.zip
+Bedienung: output/software_v11_wlan_diagnose/NEU_V011_4.md
+Zentralendisplay: Diagnose -> WLAN Diagnose. Fehlender Verbundschluessel blockiert WLAN nicht mehr.
+
+ELENA-Konfiguration V0.11.3: ELENA-Symbol in der Taskleiste
+output/software_v11_taskbar/ELENA-Konfiguration/ELENA-Konfiguration.exe
+Paket: output/ELENA_Labor_V011_3_Taskleiste.zip
+Nur Windows-Update; Firmware bleibt V0.11.2. Kein Flashen erforderlich.
+
+ELENA V0.11.2: WLAN-Symbol und Zentralen-IP-Vorschlag
+output/software_v11_wlan/ELENA-Konfiguration/ELENA-Konfiguration.exe
+Paket: output/ELENA_Labor_V011_2_WLAN.zip
+Bedienung: output/software_v11_wlan/NEU_V011_2.md
+
+ELENA-Konfiguration und Firmware V0.11.1: Bootfix und gepufferte Anzeige
+output/software_v11_bootfix/ELENA-Konfiguration/ELENA-Konfiguration.exe
+Paket: output/ELENA_Labor_V011_1_Bootfix.zip
+Hinweis: Aeltere Flashprogramme erzwingen einen falschen QIO-Bootheader. Fuer kuenftige Flashvorgaenge V0.11.1 verwenden.
+
+ELENA-Konfiguration V0.11: Icons V3 und Original-Logo
+output/software_v11_branding/ELENA-Konfiguration/ELENA-Konfiguration.exe
+Paket: output/ELENA_Labor_V011_Icons_V3.zip
+Gesamten Programmordner einschliesslich _internal verwenden. Kein Firmware-Flash fuer diese UI-Korrektur erforderlich.
+
+AKTUELL 14.12.2026: ELENA Labor V0.10
+output/START_SOFTWARE_V10.html
+Windows-Tool, Firmware, grafischer Simulator, DHCP/Fest-IP und ELENA-HTTPS.
+Schritt-fuer-Schritt: output/inbetriebnahme_waveshare_v10/Installation_Waveshare_ELENA_V010.pdf
+Pruefprotokoll: output/inbetriebnahme_waveshare_v10/Pruefprotokoll_V010.csv
+
 ELENA – Elevator Network Assistent
 
 Produktunterlagen und Gehäusebeschriftung: output/elena_v02/START_ELENA.html
 © 2026 Jörg Harzmann
 
-Aktueller Stand 12.12.2026 - Notruf-Labor V0.7
-
-AKTUELL TOUCH V0.8.2: output/START_SOFTWARE_V08.html
-Windows: output/software_v08/NotrufLabor/NotrufLabor.exe
-Ganzes Paket inklusive _internal verwenden.
-Zentrale 4.3B / 16 MB; zwei AMOLED-1.32-Sprechstellen / 8 MB.
-Zwei Taster und zwei LEDs direkt an der Zentrale.
-Maschinenraum = lokaler Servicekanal zum Fahrkorb; Fahrkorb = P100-Notruf.
-Vollduplex-Konferenz ist noch nicht implementiert.
-Aufbau: output/aufbau_touch_v08/Aufbauanleitung_Touch_NotrufLabor_V08.pdf
-Handbuch: output/software_handbuch_v08/Benutzerhandbuch_NotrufLabor_Touch_V08.pdf
-Zeit: RTC nur an Zentrale per USB setzen, Stationen synchronisieren ueber WLAN.
-40 Hosttests bestanden; physische Inbetriebnahme bleibt erforderlich.
-
-HISTORISCHER EINZELMODULAUFBAU - NICHT FUER TOUCHBOARDS:
-START: output/START_SOFTWARE_V07.html
-Windows: output/software_v07/NotrufLabor/NotrufLabor.exe
-Den gesamten Ordner NotrufLabor mit _internal beibehalten.
-
-1. Firmware, P100-Simulator und USB-Konfiguration fuer alle drei ESP32-S3
-   output/software_v07/firmware/{zentrale,fahrkorb,maschinenraum}
-   output/software_v07/Technische_Dokumentation.md
-   21 Hosttests bestanden; drei Firmware-Builds und Windows-Starttests erfolgreich.
-   Physische Flash-/USB-/Audio-/LCD-/RTC-/SD-Tests stehen noch aus.
-   Eigenes dokumentiertes P100-Laborprofil; echte Leitstelle separat pruefen.
-
-2. Bebildertes Software-Benutzerhandbuch (15 Seiten A4 quer)
-   output/software_handbuch_v07/Benutzerhandbuch_NotrufLabor_Software_V07.pdf
-   P100-Funktionen, Fehlerfaelle, Headset, USB, Konfiguration, LCD und Datenlogger.
-
-3. I/O-Simulation auf GENAU EINEM Steckbrett (6 Seiten A3 quer)
-   output/breadboard_io_v07/Breadboard_MCP23017_8Taster_8LED_V07.pdf
-   output/breadboard_io_v07/Breadboard_Gesamtansicht.svg
-   output/breadboard_io_v07/Drahtliste_Breadboard_V07.csv
-   output/breadboard_io_v07/Bauteilpositionen_V07.csv
-   MCP23017 B08YD61LFZ, acht Taster, acht LEDs, 3,3 V.
-
-4. Hardware-Aufbau V0.7 (14 Seiten A4 quer)
-   output/aufbau_firmenwlan_v07/Aufbauanleitung_ESP32S3_FirmenWLAN_V07.pdf
-   Firmen-WLAN WPA2-Personal, PC-Gegenstelle, drei ESP32-S3,
-   LCD1602 ueber I2C-Pegelwandler, SD/RTC. Die fruehere Aussage zum noch
-   fehlenden Software-Lieferumfang wird durch diese Softwarelieferung ergaenzt.
-   Historische Verdrahtungsplaene gelten nicht zusaetzlich zur V0.7.
-
-5. Eigenstaendiges Serienkonzept V0.3 (10 Seiten A3 quer)
-   output/kundenkonzept_serie_v03/Kundenkonzept_ESP32S3_Serie_V03.pdf
-   Zweidraht mit Versorgung, USV, 12/24-V-8/8-Feldkarte, 4G/VoLTE.
-   Entwicklungsziel; keine Serienfreigabe oder Konformitaetszusage.
-
-Original V0.2 unveraendert:
-   output/kundenkonzept_esp32s3_v02/Kundenkonzept_ESP32S3_V02.pdf
-   SHA256: ab9b9f992ea5823a7cedf81b7783c4e44c53918cd68ddc032d983223fe284859
-
-Weitergabe: output/Notruf_Labor_V07_komplett.zip
-Quellcode: output/Notruf_Labor_V07_Quellcode.zip
+Aktueller Stand 12.12.2026 - Notruf-Labor V0.7
+
+
+
+AKTUELL TOUCH V0.8.2: output/START_SOFTWARE_V08.html
+
+Windows: output/software_v08/NotrufLabor/NotrufLabor.exe
+
+Ganzes Paket inklusive _internal verwenden.
+
+Zentrale 4.3B / 16 MB; zwei AMOLED-1.32-Sprechstellen / 8 MB.
+
+Zwei Taster und zwei LEDs direkt an der Zentrale.
+
+Maschinenraum = lokaler Servicekanal zum Fahrkorb; Fahrkorb = P100-Notruf.
+
+Vollduplex-Konferenz ist noch nicht implementiert.
+
+Aufbau: output/aufbau_touch_v08/Aufbauanleitung_Touch_NotrufLabor_V08.pdf
+
+Handbuch: output/software_handbuch_v08/Benutzerhandbuch_NotrufLabor_Touch_V08.pdf
+
+Zeit: RTC nur an Zentrale per USB setzen, Stationen synchronisieren ueber WLAN.
+
+40 Hosttests bestanden; physische Inbetriebnahme bleibt erforderlich.
+
+
+
+HISTORISCHER EINZELMODULAUFBAU - NICHT FUER TOUCHBOARDS:
+
+START: output/START_SOFTWARE_V07.html
+
+Windows: output/software_v07/NotrufLabor/NotrufLabor.exe
+
+Den gesamten Ordner NotrufLabor mit _internal beibehalten.
+
+
+
+1. Firmware, P100-Simulator und USB-Konfiguration fuer alle drei ESP32-S3
+
+   output/software_v07/firmware/{zentrale,fahrkorb,maschinenraum}
+
+   output/software_v07/Technische_Dokumentation.md
+
+   21 Hosttests bestanden; drei Firmware-Builds und Windows-Starttests erfolgreich.
+
+   Physische Flash-/USB-/Audio-/LCD-/RTC-/SD-Tests stehen noch aus.
+
+   Eigenes dokumentiertes P100-Laborprofil; echte Leitstelle separat pruefen.
+
+
+
+2. Bebildertes Software-Benutzerhandbuch (15 Seiten A4 quer)
+
+   output/software_handbuch_v07/Benutzerhandbuch_NotrufLabor_Software_V07.pdf
+
+   P100-Funktionen, Fehlerfaelle, Headset, USB, Konfiguration, LCD und Datenlogger.
+
+
+
+3. I/O-Simulation auf GENAU EINEM Steckbrett (6 Seiten A3 quer)
+
+   output/breadboard_io_v07/Breadboard_MCP23017_8Taster_8LED_V07.pdf
+
+   output/breadboard_io_v07/Breadboard_Gesamtansicht.svg
+
+   output/breadboard_io_v07/Drahtliste_Breadboard_V07.csv
+
+   output/breadboard_io_v07/Bauteilpositionen_V07.csv
+
+   MCP23017 B08YD61LFZ, acht Taster, acht LEDs, 3,3 V.
+
+
+
+4. Hardware-Aufbau V0.7 (14 Seiten A4 quer)
+
+   output/aufbau_firmenwlan_v07/Aufbauanleitung_ESP32S3_FirmenWLAN_V07.pdf
+
+   Firmen-WLAN WPA2-Personal, PC-Gegenstelle, drei ESP32-S3,
+
+   LCD1602 ueber I2C-Pegelwandler, SD/RTC. Die fruehere Aussage zum noch
+
+   fehlenden Software-Lieferumfang wird durch diese Softwarelieferung ergaenzt.
+
+   Historische Verdrahtungsplaene gelten nicht zusaetzlich zur V0.7.
+
+
+
+5. Eigenstaendiges Serienkonzept V0.3 (10 Seiten A3 quer)
+
+   output/kundenkonzept_serie_v03/Kundenkonzept_ESP32S3_Serie_V03.pdf
+
+   Zweidraht mit Versorgung, USV, 12/24-V-8/8-Feldkarte, 4G/VoLTE.
+
+   Entwicklungsziel; keine Serienfreigabe oder Konformitaetszusage.
+
+
+
+Original V0.2 unveraendert:
+
+   output/kundenkonzept_esp32s3_v02/Kundenkonzept_ESP32S3_V02.pdf
+
+   SHA256: ab9b9f992ea5823a7cedf81b7783c4e44c53918cd68ddc032d983223fe284859
+
+
+
+Weitergabe: output/Notruf_Labor_V07_komplett.zip
+
+Quellcode: output/Notruf_Labor_V07_Quellcode.zip
+

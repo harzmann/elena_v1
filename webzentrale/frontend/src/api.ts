@@ -40,6 +40,7 @@ export interface Device {
   p100_id?: string;
   sip_endpoint?: string;
   online: boolean;
+  voice_online?: boolean;
   check_overdue: boolean;
   check_calls_enabled: boolean;
   check_due_at: string;
@@ -64,6 +65,9 @@ export interface Incident {
   resolution: string;
 }
 export interface Call {
+  caller_number?: string;
+  called_number?: string;
+  service_name?: string;
   id: string;
   device_id?: string;
   incident_id?: string;
@@ -154,6 +158,11 @@ export async function logout() {
   if (current && (await current.getUser())) await current.signoutRedirect();
   else location.reload();
 }
+// Each request carries the current session token when one is available.
+// Local headers are copied before the request envelope is assembled.
+// Existing form boundaries stay with the browser's multipart encoder.
+// No successful empty response is asked to produce a JSON body.
+// Application errors retain the server's detail when it can be decoded.
 export async function api<T>(path: string, init: RequestInit = {}): Promise<T> {
   const headers = new Headers(init.headers);
   if (token) headers.set("Authorization", "Bearer " + token);

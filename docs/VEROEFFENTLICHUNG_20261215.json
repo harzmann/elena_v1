@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-15",
+  "tests": {
+    "host": {
+      "run": 111,
+      "passed": 110,
+      "skipped": 1,
+      "failed": 0
+    },
+    "backend": {
+      "passed": 81,
+      "failed": 0
+    },
+    "pico_runtime_scenarios": 17,
+    "pico_network_checks": 1790
+  },
+  "artifacts": {
+    "firmware_roles_verified": 3,
+    "windows_package_files_verified": 1124,
+    "web_files_verified": 8,
+    "delivery": {
+      "archive": "ELENA_Aktuell_20261215.zip",
+      "sha256": "03918a60f5ad337b44dd8bd654d314f71feb8722dbb3539948861a827279f6de",
+      "bytes": 38470276,
+      "files": 1186
+    }
+  },
+  "pilot": {
+    "url": "https://elena.fleeton.info/",
+    "health": "ready",
+    "api_image": "elena-api:current-20261215",
+    "web_image": "elena-web:binary-identity-v1",
+    "backend_files_verified": 30,
+    "web_files_verified": 8,
+    "running_services": 9,
+    "transfer_sha256_verified": true,
+    "loaded_image_layers_and_configuration_verified": true
+  },
+  "private_configuration_published": false,
+  "new_hardware_flash_performed": false
+}

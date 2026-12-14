@@ -9,7 +9,11 @@
 #include "device_config.h"
 
 namespace hardware {
-struct Status{bool lcd=false,rtc=false,mcp=false,sd=false;uint8_t inputs=255,outputs=0;uint32_t epoch=0,epochAt=0,logDropped=0;};
+struct Status{bool lcd=false,rtc=false,mcp=false,sd=false;uint8_t inputs=255,outputs=0;uint32_t epoch=0,epochAt=0,logDropped=0;
+#if NODE_ROLE == 0
+    uint32_t rtcNtpTicket=0,rtcNtpWrites=0,rtcNtpErrors=0,rtcManualGeneration=0,rtcManualEpoch=0,rtcManualAt=0;bool rtcNtpOK=false;
+#endif
+};
 inline portMUX_TYPE mux=portMUX_INITIALIZER_UNLOCKED;
 inline Status status;
 inline Status snapshot(){portENTER_CRITICAL(&mux);auto s=status;portEXIT_CRITICAL(&mux);return s;}
@@ -22,6 +26,7 @@ struct Record{uint32_t ms,epoch,boot;char event[40],detail[100];};
 inline QueueHandle_t uiQueue,peripheralQueue,logRequests,records;
 inline volatile bool mirrorIO=true;
 inline volatile uint8_t wantedOutputs=0;
+inline std::atomic<bool> inputPolling{true};
 inline uint32_t bootId=0;
 inline device::Config cfg;
 inline uint8_t bcd(uint8_t v){return ((v>>4)*10)+(v&15);}
@@ -50,6 +55,12 @@ inline bool rtcWrite(uint32_t epoch){
     Wire.beginTransmission(0x51);Wire.write(4);uint8_t r[]={toBcd(t.second),toBcd(t.minute),toBcd(t.hour),toBcd(t.day),toBcd(t.weekday),toBcd(t.month),toBcd(t.year-2000)};Wire.write(r,7);
     bool ok=Wire.endTransmission()==0;return writeReg(0x51,0,0)&&ok;
 }
+#if NODE_ROLE == 0
+inline bool queueNetworkRTC(uint32_t epoch,uint32_t queuedAt){
+    Request r={};r.id=queuedAt;r.value=epoch;r.type=4;
+    return xQueueSend(peripheralQueue,&r,0)==pdTRUE;
+}
+#endif
 inline void loggerTask(void*);
 inline void peripheralTask(void*){
     bool busOK=board08::initialized;bool lcdOK=display08::begin(cfg);uint32_t epoch=0,lastRtc=0,lastChange=0;uint8_t candidate=255,stable=255,lastOut=255;bool rtcOK=false;
@@ -58,17 +69,34 @@ inline void peripheralTask(void*){
 #endif
     for(;;){uint32_t now=millis();Request req;
         if(xQueueReceive(peripheralQueue,&req,0)==pdTRUE){
+#if NODE_ROLE == 0
+            if(req.type==4){
+                uint32_t age=millis()-req.id,expected=req.value+age/1000,actual=0;
+                bool ok=age<60000&&rtcWrite(expected)&&rtcRead(actual)&&actual>=expected&&actual-expected<=2;
+                portENTER_CRITICAL(&mux);status.rtcNtpTicket=req.id;status.rtcNtpOK=ok;if(ok)status.rtcNtpWrites++;else status.rtcNtpErrors++;portEXIT_CRITICAL(&mux);
+                lastRtc=now-1000;
+            }else
+#endif
+            {
             DynamicJsonDocument d(2048);d["id"]=req.id;d["ok"]=true;
-            if(req.type==1){bool ok=rtcWrite(req.value);d["ok"]=ok;if(!ok)d["error"]="PCF85063 write failed / invalid epoch";lastRtc=now-1000;}
+            if(req.type==1){bool ok=rtcWrite(req.value);d["ok"]=ok;if(!ok)d["error"]="PCF85063 write failed / invalid epoch";lastRtc=now-1000;
+#if NODE_ROLE == 0
+                if(ok){portENTER_CRITICAL(&mux);status.rtcManualEpoch=req.value;status.rtcManualAt=millis();status.rtcManualGeneration++;portEXIT_CRITICAL(&mux);}
+#endif
+            }
             else if(req.type==2){board08::Lock lock;auto a=d.createNestedArray("i2c0");auto b=d.createNestedArray("i2c1");if(lock.ok)for(uint8_t n=8;n<120;n++){if(probe(Wire,n))a.add(n);
 #if NODE_ROLE != 0
                 // Touch and codec share I2C0.
 #endif
             }}String s;serializeJson(d,s);reply(s);
+            }
         }
 #if NODE_ROLE == 0
-        uint8_t input=255;busOK=board08::inputs(input);
-        if(busOK){if(input!=candidate){candidate=input;lastChange=now;}else if(now-lastChange>=35)stable=candidate;}
+        uint8_t input=255;
+        if(inputPolling.load()){
+            busOK=board08::inputs(input);
+            if(busOK){if(input!=candidate){candidate=input;lastChange=now;}else if(now-lastChange>=35)stable=candidate;}
+        }
         uint8_t out=mirrorIO?touch08::mirrorOutputs(stable):(wantedOutputs&3);
         if(out!=lastOut){busOK=board08::outputs(out)&&busOK;if(busOK)lastOut=out;}
         if(now-lastRtc>=1000){lastRtc=now;rtcOK=rtcRead(epoch);}

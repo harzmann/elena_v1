@@ -30,6 +30,7 @@ def rollup(db, device_id, bucket):
         .order_by(Telemetry.effective_at.desc(), Telemetry.sequence.desc())
         .limit(1)
     )
+    # Each hourly ledger starts at its own boundary; a missing interval is never booked as travel time.
     for sample in rows:
         metrics = sample.payload
         row.samples += 1

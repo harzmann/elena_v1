@@ -1,9 +1,9 @@
 {
   "product": "ELENA – Elevator Network Assistent",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "copyright": "© 2026 Jörg Harzmann",
   "hash_basis": "Canonical Git index blob bytes, after text line-ending normalization. This manifest excludes itself.",
-  "file_count_excluding_manifest": 3546,
+  "file_count_excluding_manifest": 3993,
   "files": [
     {
       "path": ".dockerignore",
@@ -25,15 +25,15 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 433,
-      "sha256": "a9eae7e517e7ac5805bf68f95930683cc9d75b5fc592f48cdfb731b397052e00",
-      "git_blob_sha1": "e4b2f34f6ee5a937841cea3377cec38d45e9b298"
+      "bytes": 514,
+      "sha256": "73fc377b876de13e74daac20b0855dd8570cb6350374b46a2339746c8307d7da",
+      "git_blob_sha1": "95f28edf8282aa55f83eea3e4e9484b5f6bde035"
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 3312,
-      "sha256": "6c0b6c579a11dfa63d6d812fa34b01589a0063ccb42281eb1ca377e2476977ba",
-      "git_blob_sha1": "71d30bc081ce87d52cb54ce2c862bac11021d0c8"
+      "bytes": 10297,
+      "sha256": "8ebd271ff08e8051f6326d78abe12d6d9d6e33d8ace3868ca2a473ef9e238c49",
+      "git_blob_sha1": "cc2db56fc8f0c9a32ab79c981b5adb563ddfc941"
     },
     {
       "path": "COPYRIGHT.md",
@@ -78,6 +78,12 @@
       "git_blob_sha1": "0771ee8a11407d33d74054d0323a81e14cb25588"
     },
     {
+      "path": "PUBLICATION_AUDIT_20261215.json",
+      "bytes": 317,
+      "sha256": "d0c7f324e3a634c44db8df16e4c9acbefe06843d4802ce3b68295c71d0c33391",
+      "git_blob_sha1": "ccb9caf9c8108458398f11f9141e984beff9ffe3"
+    },
+    {
       "path": "PUBLICATION_AUDIT_V04.json",
       "bytes": 337,
       "sha256": "0d679f701644349dbc0d7d681856becfd8395f3772051317ea749a95e4f72441",
@@ -85,27 +91,51 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 13796,
-      "sha256": "a351ac989ff6d59776b6ca5dcc7fff2d5e76044630b93b3430522edd1bc39891",
-      "git_blob_sha1": "ce5b97b23837ffda79eb6dc8b5cfa61d8ae62ee5"
+      "bytes": 14459,
+      "sha256": "fade9029ff693a8787acd9fdacee0bf6571b3ad7a300d0c005a533463c63ae27",
+      "git_blob_sha1": "eeb43b101a5e9263c0e8b552fd79bf2c77028517"
     },
     {
       "path": "README.md",
-      "bytes": 14016,
-      "sha256": "58361a4b7dcb0be04cb2e096cbd15b56427adcbe1169fba48b85a6c4e0b68a84",
-      "git_blob_sha1": "b6a698e53fb7480e0962899d3a07c00a0c4088d4"
+      "bytes": 18985,
+      "sha256": "edaecd1e6efa9584437b535333f818586ac6b5ba259d3f51584f44ea00acab23",
+      "git_blob_sha1": "4d9981c773fc2c08d1a5a4fc64d0b6ad161002f8"
     },
     {
       "path": "START_HIER.txt",
-      "bytes": 3154,
-      "sha256": "a35c9e40d2547137cf680af233a4a22e2e2e371297966105e13cd4d9c3a0dd9a",
-      "git_blob_sha1": "59b52bc3455dca16f25b49629a1e0f78a7a8f1f3"
+      "bytes": 6378,
+      "sha256": "62a7c92b8a4ea3e537e0f0006ba6d38086ae67c0725f97e4d9afe9a068113f00",
+      "git_blob_sha1": "1fc271a654b6d685efa69c5194480325484a061a"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
       "bytes": 4088,
       "sha256": "d0ec9a6b77784d8859505927494b9789089c97ca8fdaab30c64c51e89735704d",
       "git_blob_sha1": "f3356dbdde6e8d3ddfe7cb75d7edc7ad95855cf2"
+    },
+    {
+      "path": "build_identity.json",
+      "bytes": 254,
+      "sha256": "1f10c0ec9f34fb27e2bfc9bfc660031914b106a7063bd4cfb4d452b84637a7f8",
+      "git_blob_sha1": "49a33646533047c8098d41d4c8164d7724587ff3"
+    },
+    {
+      "path": "build_support/__init__.py",
+      "bytes": 79,
+      "sha256": "bfa01c376801c74b2eb17b8cf2e7c7814585b2ae46e948d41fffd8c3c11bf0ea",
+      "git_blob_sha1": "cec2bc479a228b8a8f371545fd3b380e2bc73cf0"
+    },
+    {
+      "path": "build_support/binary_identity.py",
+      "bytes": 10833,
+      "sha256": "516cf73e917379ce57d68ff8a0c0115892b13a466812a405e043398dce7baae5",
+      "git_blob_sha1": "47041f0d1cf1cf2b10cf3ccc2d705055e56f625d"
+    },
+    {
+      "path": "build_support/identity.mjs",
+      "bytes": 2590,
+      "sha256": "3ad91e27501a65243edad2209d65b8e425584bdf8cd169c37ee6ecb18069ee73",
+      "git_blob_sha1": "596f83a9823e5fdac2faf9033137c82b5500b38a"
     },
     {
       "path": "docker/Dockerfile",
@@ -150,6 +180,12 @@
       "git_blob_sha1": "1273f2772b7efb7433884568baa72e0254ed0078"
     },
     {
+      "path": "docs/BOOTFIX_V011_1.md",
+      "bytes": 5435,
+      "sha256": "d9dc23b34778b3a832de4e8ca3df0eaf370e46f29106560567dec5bccf240f9f",
+      "git_blob_sha1": "849236f4a335cf5584b1d01761fb7a6f1194aa09"
+    },
+    {
       "path": "docs/GATEWAY_KONZEPT_V01.md",
       "bytes": 28932,
       "sha256": "5118d1c1469252960ab55a89ce93928c8c0e21b2685abac3e687f269194db2ce",
@@ -186,6 +222,48 @@
       "git_blob_sha1": "f3c0774202ea7f1cc66ba4ee7b70e812aee71ab9"
     },
     {
+      "path": "docs/SOFTWARE_V10.md",
+      "bytes": 12916,
+      "sha256": "8dc6d956ae07325417c5fc7eb5d5a0c296cc326646f15278d7cd267d1ea6c472",
+      "git_blob_sha1": "b25970abfe25dee98fcc5d3453970c7c751e18f3"
+    },
+    {
+      "path": "docs/SOFTWARE_V11.md",
+      "bytes": 5287,
+      "sha256": "e44ec7d4ceebe946f3ceac56c9edfc129e8a64a6c660feaf34d7883f9e8ba6a8",
+      "git_blob_sha1": "57a74624c121d4574faa7b1e3cd0be68c97d8d0c"
+    },
+    {
+      "path": "docs/SOFTWARE_V11_2.md",
+      "bytes": 3921,
+      "sha256": "f0f6b0983e394aaea47553decd59a0224c12af6dd756450fba64637bcc6b13b3",
+      "git_blob_sha1": "7d2a3760718cf57c0b656d228e9292702a995644"
+    },
+    {
+      "path": "docs/SOFTWARE_V11_4.md",
+      "bytes": 5888,
+      "sha256": "771e3bb49690c27d8c54bfd3541e1069cee89f814c1d554892cc4a4b792b27cd",
+      "git_blob_sha1": "d3fe5540daba8e9407b172fc8e336306185ea956"
+    },
+    {
+      "path": "docs/SOFTWARE_V11_5.md",
+      "bytes": 5459,
+      "sha256": "b2395832d108e09b7116a797839e1e700961924fab4bdad227f0a3872dc59e2b",
+      "git_blob_sha1": "3499cf332cb6e172b2297de08e81f0c49f72317b"
+    },
+    {
+      "path": "docs/SOFTWARE_V11_6.md",
+      "bytes": 4793,
+      "sha256": "4f1e9722287d699000dbda358d1d437ae12362cccd1648adf598efe07df4c08a",
+      "git_blob_sha1": "11c472ce76f00bdafaff04536ff8e5373956ced8"
+    },
+    {
+      "path": "docs/SOFTWARE_V11_8.md",
+      "bytes": 10466,
+      "sha256": "7a6bf1a1f63d46b4d4e30ffa39f3e00861bd2f5930e8d36a9425d2d12571baa1",
+      "git_blob_sha1": "a3707b662442597676cbf72bf4aa316ebd647b4d"
+    },
+    {
       "path": "docs/TESTUMFANG_V082.md",
       "bytes": 6150,
       "sha256": "95019f21e40a74ce8e19f57e32d31cd0a090b6649c69fccd5208659fd6d86aa8",
@@ -208,6 +286,12 @@
       "bytes": 1505,
       "sha256": "09bebdae9d68a0f136fbd91ac7935fa4d32634c8d161f6b0d98aaf59209ce8fd",
       "git_blob_sha1": "82e9fa408a597b2991cccd58711b6bdeb08bb32a"
+    },
+    {
+      "path": "docs/VEROEFFENTLICHUNG_20261215.json",
+      "bytes": 1051,
+      "sha256": "a3b035a6f88a370973df31dda246853f657a7ce4c579760531cb50a9cfe3ab8a",
+      "git_blob_sha1": "468dd822d3f5a299151526fe12c3df34570ef7bf"
     },
     {
       "path": "docs/VEROEFFENTLICHUNG_V04.json",
@@ -240,6 +324,12 @@
       "git_blob_sha1": "df4e1854a37c9a3475e3c8b75d23de1549400d9f"
     },
     {
+      "path": "firmware/central_sdk.dependencies.lock",
+      "bytes": 15592,
+      "sha256": "9ddee93ace2bfa8fbd149c89471b7fb7301247e02051b8d694996efbb4f508c1",
+      "git_blob_sha1": "bf17803a0647ea66f220345e9491901c6f2885c0"
+    },
+    {
       "path": "firmware/include/aec_backend09.h",
       "bytes": 1237,
       "sha256": "df60c11bf9b35cba13e45bf18fc945875c2519ac667c0fa058d584b77d74cbfb",
@@ -265,15 +355,33 @@
     },
     {
       "path": "firmware/include/device_config.h",
-      "bytes": 9982,
-      "sha256": "ffe247a44e8e9e8555f48698169cef0e80ce1ce535d344835c99bcf344baf615",
-      "git_blob_sha1": "8c6bc916b4e65683876a8e1a9ca00afbc235208b"
+      "bytes": 19015,
+      "sha256": "dc85a51b5b0bb1913f67129988e457082e3074b769e1e7aa7e327effefbcfd12",
+      "git_blob_sha1": "fee09cf788fd451510ea33c01c969de5530dfa24"
     },
     {
       "path": "firmware/include/duplex_core.h",
       "bytes": 3914,
       "sha256": "20c5a257eae985e38d4dd65efefffd571d905ececa016f504f0d4b196feccf96",
       "git_blob_sha1": "86e927c93d90121a731ce86b6ecc69ba54789f81"
+    },
+    {
+      "path": "firmware/include/elena_client10.h",
+      "bytes": 8951,
+      "sha256": "cfc01b2b5300bc1a482960ca02453a1585b2e67f7a218b1e272283c8e1c69194",
+      "git_blob_sha1": "af6089fa92036de43fe81a87d330d3aafcda00c3"
+    },
+    {
+      "path": "firmware/include/elena_logo10.h",
+      "bytes": 14854,
+      "sha256": "01298e16078a16a0830841f0fe7c1b44dca0490cc92637c5e1a69f24625a8ef6",
+      "git_blob_sha1": "d16fef01096497e375040cb8eb1e70aaf5906d98"
+    },
+    {
+      "path": "firmware/include/elena_voice11.h",
+      "bytes": 6500,
+      "sha256": "584066b9e0a20d7be0f8e6d55d8dd9d5d48ee28e266aa7080e244b6da1cde4f3",
+      "git_blob_sha1": "5ef8eb248543e4ec2e36827ad2aaf1b06a4b2060"
     },
     {
       "path": "firmware/include/es8311.h",
@@ -289,9 +397,9 @@
     },
     {
       "path": "firmware/include/lab_core.h",
-      "bytes": 9761,
-      "sha256": "2ace04aa4c4046158dfdfde2db6c856c6e5db54881b77d419a614950da2cddc7",
-      "git_blob_sha1": "22366894e59c7d2aef9f7f58f986b931e4bc47ba"
+      "bytes": 10028,
+      "sha256": "74a698d5dafd24ee062ba6b9a5d6c33bb8c22e982a381c0c081ae6142dda040c",
+      "git_blob_sha1": "171a492f4c62c229cea21cbbfdf8bcae27623d73"
     },
     {
       "path": "firmware/include/lab_hardware.h",
@@ -300,16 +408,70 @@
       "git_blob_sha1": "45516f7905bdbc5479c72c5e6100e9bb0ec4993a"
     },
     {
+      "path": "firmware/include/lift/elena_ca.h",
+      "bytes": 2073,
+      "sha256": "3a4416b26b695980fb9c5743988b0ce86d4cb0955b63cc643981b06f369fc542",
+      "git_blob_sha1": "ee88577f22108efcb16f7a9fcf5ee29b21e4f51f"
+    },
+    {
+      "path": "firmware/include/lift/elena_http.h",
+      "bytes": 3961,
+      "sha256": "a30ab3fec849221e0f8c557f520916d8d635bc8b6926fb7117fc026eb8654baa",
+      "git_blob_sha1": "2bd4eb65e45887dd38d5a5dc92d602c5b8759740"
+    },
+    {
+      "path": "firmware/include/lift/elena_journal.h",
+      "bytes": 3297,
+      "sha256": "da62d0d6adc6f3d972e674e4c8e439a51ca205e609136a82eeadd3773841b3dc",
+      "git_blob_sha1": "9d0ce9e07d67a9a758f62e0b54eb6f0848420d32"
+    },
+    {
+      "path": "firmware/include/lift/sim.h",
+      "bytes": 8935,
+      "sha256": "212f2050710d57fe4778b2b9a2dc4796f0be8cc33b5ad702e25db0faae16b4e7",
+      "git_blob_sha1": "237e770ec741e08560f695fce303f6a43355558c"
+    },
+    {
+      "path": "firmware/include/lift_integration.h",
+      "bytes": 2259,
+      "sha256": "57c6cf351642910ab93610b58042f073376b1b1112b4e8ed593ba3459dee2070",
+      "git_blob_sha1": "264fcee0c2c1dfe5d8a4e74e4a871fc84014348e"
+    },
+    {
+      "path": "firmware/include/network_clock18.h",
+      "bytes": 3817,
+      "sha256": "ba94bcb502bd1ba6317d0ee18747a75dab7a19d1870df30013fb290869588d45",
+      "git_blob_sha1": "20e736594d4f94486a68b89ecd9aaa30ceebe876"
+    },
+    {
+      "path": "firmware/include/network_policy10.h",
+      "bytes": 2100,
+      "sha256": "3bcbed527f83482948ccb1527800b4a30a32e4ff7cda3b78ed3f6c12f0cf76df",
+      "git_blob_sha1": "ca4acef919c669d5d339bdfb7cbdcd874c2ba957"
+    },
+    {
       "path": "firmware/include/service_intercom.h",
       "bytes": 1845,
       "sha256": "43adf8afe70b3c18f37d41bdf03c5b183896668c27696b83e28549a57f4e138d",
       "git_blob_sha1": "6851a31f1387a39710b35b99a23de27b53b1ad69"
     },
     {
+      "path": "firmware/include/sip_account11.h",
+      "bytes": 8249,
+      "sha256": "be4cb0aa1c34c7f1c88056c3d95877f82f01fd9f4bbae025e60bb92cbcf4bdc7",
+      "git_blob_sha1": "0ad1164be07d2c2716108a5807aa3bec3a24ce22"
+    },
+    {
       "path": "firmware/include/sip_lite.h",
-      "bytes": 13999,
-      "sha256": "95a6573216e6f18c935d48b6d70bed3e8105d36125c237b6ffa2c81a97f8c10e",
-      "git_blob_sha1": "910607de048823bc9852062d0b3c6f28aad6afaf"
+      "bytes": 18123,
+      "sha256": "68bd2a809f49ea2a46bfd8b82f3b40a522bcdafc602c0a83cd63a184afd908e6",
+      "git_blob_sha1": "a32b3e0c4bc080ffd94ddb065dc215ff9b19247f"
+    },
+    {
+      "path": "firmware/include/sip_network11.h",
+      "bytes": 8274,
+      "sha256": "81e5813ce293dd4b6c563d489bce2c604117cb3defc437d9480d798120408a1c",
+      "git_blob_sha1": "f1d00f6860a7941acc64009676458a02fa2c1308"
     },
     {
       "path": "firmware/include/station_audio.h",
@@ -325,9 +487,21 @@
     },
     {
       "path": "firmware/include/station_protocol.h",
-      "bytes": 1871,
-      "sha256": "1844d091aab493bcb064be6326f81edbc3398bf8c52b0a16d666dcf701bbe0b5",
-      "git_blob_sha1": "f42617430d2dd248be23c14290d065a4a78db2e8"
+      "bytes": 1966,
+      "sha256": "b1ef475dc15b678db1b3e762888287a86b45cfef0a25304ee0b92d331d70d0cb",
+      "git_blob_sha1": "f8c52fa175d28f8878e1010c969284d80f4d4b4f"
+    },
+    {
+      "path": "firmware/include/telemetry10.h",
+      "bytes": 1935,
+      "sha256": "758404c3f5d69c5a12852bbf7bc9d91501740d54ed1a3fb2c23a31f00a74daa1",
+      "git_blob_sha1": "93b9e6b8ec4d647213c281f7d84c9c4c2686cb96"
+    },
+    {
+      "path": "firmware/include/time_policy18.h",
+      "bytes": 511,
+      "sha256": "6bac55588864345857eaf014b2e3bc1e791def23d73a72ddb685475e9da848c6",
+      "git_blob_sha1": "15cb5f98a8383e64ee4be81b6170db4f99391167"
     },
     {
       "path": "firmware/include/touch_board.h",
@@ -337,21 +511,21 @@
     },
     {
       "path": "firmware/include/touch_core.h",
-      "bytes": 5374,
-      "sha256": "dc6c4b58cf289fb1b86fc947227576ba5fef3f2d853ad3e9cde3272c4474456e",
-      "git_blob_sha1": "dedd112ba393616cef811006e1e63012f93c7ae5"
+      "bytes": 8848,
+      "sha256": "2da1843b63baca4632af1b70de5719efa2c656dfe35b22383da67835ccf693d4",
+      "git_blob_sha1": "4a04535a67187dd1462f8598230e843b68392472"
     },
     {
       "path": "firmware/include/touch_display.h",
-      "bytes": 10550,
-      "sha256": "2794182c77088599249cc6faa49ee1640b4f917db9bc8ee94cffc3bfa0d4e2c1",
-      "git_blob_sha1": "02ac1010e2c103c7e5170ce2d0ba4dc8e0a37aa5"
+      "bytes": 23948,
+      "sha256": "0bbfca12cbbaf8d97b2eb21ad2c198f2c9bd0daef92740a47cba2f6c9940e0b5",
+      "git_blob_sha1": "476a43d4b67a8d015bd5f539d813efad9b07fc5f"
     },
     {
       "path": "firmware/include/touch_hardware.h",
-      "bytes": 7833,
-      "sha256": "f714ac7feaa906bec18a843b13e5a2ce4b6477829d5a7f285e45d58b6b98bc2c",
-      "git_blob_sha1": "70f30fc1a724ef61a8e26036ea8efce0970d3118"
+      "bytes": 8993,
+      "sha256": "773bced77cb57df04c65b4b4e3f23da256a192015047e3b12d6ccbe99c30f6d6",
+      "git_blob_sha1": "fbe6e08dbcb704180361ab031d4397bff8573e2c"
     },
     {
       "path": "firmware/include/touch_panel_alt.h",
@@ -360,22 +534,58 @@
       "git_blob_sha1": "a0442a51cb6256b78c0c9dda487b5b57497b519d"
     },
     {
+      "path": "firmware/include/voice_queue11.h",
+      "bytes": 1602,
+      "sha256": "b2e406a7e8d9465c48b27c0a50ec1a86bcf8ddf38943890748ee0505a276c1f2",
+      "git_blob_sha1": "ba56c2603555df4de06ad98990f8635a2763ae34"
+    },
+    {
+      "path": "firmware/include/watchdog_diagnostics15.h",
+      "bytes": 1148,
+      "sha256": "9c9938513941cfe3f4b8b0aa794f42f4d4c9ebe7fa4e61068df57065920ffddd",
+      "git_blob_sha1": "78b81291640a2468b0d35bbdc2c993b9b2026daf"
+    },
+    {
+      "path": "firmware/include/wifi_diagnostics14.h",
+      "bytes": 4640,
+      "sha256": "9b88b966aee4c033c801874bf1422fafcee5522c10df0f5843c121216ad69a11",
+      "git_blob_sha1": "0ce39f017f5d04727e732c3e3b67ae74c6f690f4"
+    },
+    {
+      "path": "firmware/include/wifi_diagnostics_policy14.h",
+      "bytes": 2228,
+      "sha256": "10b6dbaada6c4b768f69538668ed2c3016c12f87c913862d91d0a4332ef9faa5",
+      "git_blob_sha1": "da2b62d028acc726fb4e22328ad6a3641787e3d5"
+    },
+    {
       "path": "firmware/partitions.csv",
-      "bytes": 154,
-      "sha256": "44de4e443f52e203187264ab83de226cad77bcf6cc7f6931158a9b559e7151b3",
-      "git_blob_sha1": "c3c958962eb98b8c2e70a1e8d885f8858c24fd9f"
+      "bytes": 195,
+      "sha256": "2bd8feee7793b93b40448ad1573c4170d5ba5ba0a0fde0ecfb5c6117a99e1fcc",
+      "git_blob_sha1": "8d53b31960223b23bed6b4d23fc77f4ac0461999"
     },
     {
       "path": "firmware/platformio.ini",
-      "bytes": 1569,
-      "sha256": "e18dadb7cf23d0a5daeb21a8906ac07a1fc6192da6eb0816ad974300b0cdcd30",
-      "git_blob_sha1": "4aa7d3d9ed7506bbf26b47a1e481992638935df2"
+      "bytes": 1946,
+      "sha256": "7ba6d6b390d0ef5e4d65a93f2effbbd8a8d1dc49f79349f9d01d6589d1706e4d",
+      "git_blob_sha1": "86a4ffb7d70189d5e57a6109ed76efc3abdd77a1"
+    },
+    {
+      "path": "firmware/scripts/build_identity.py",
+      "bytes": 1255,
+      "sha256": "9f5ef8b8c4aa2a9249248972dd0615654db6893af798b1109a2e30be19905e95",
+      "git_blob_sha1": "1663ffca7ad1464ae45993ec3d9dbe72df136a83"
     },
     {
       "path": "firmware/src/aec_selftest.cpp",
       "bytes": 1947,
       "sha256": "01717d115f9ee3cad64cd577cc6018ed91eab62870644c69af5fb440d927e4dc",
       "git_blob_sha1": "dc85d3b1d701482ad4a0a2d8b7135f23aa59e2d1"
+    },
+    {
+      "path": "firmware/src/binary_identity.cpp",
+      "bytes": 246,
+      "sha256": "f48af35f3979304f18f3ccce7ba573f46a7e117318b61727b9c86299f54e6aa2",
+      "git_blob_sha1": "7dc44ff91a194363b633c8a0bfa82236b0d2f783"
     },
     {
       "path": "firmware/src/codec_wire09.cpp",
@@ -391,9 +601,9 @@
     },
     {
       "path": "firmware/src/main.cpp",
-      "bytes": 39853,
-      "sha256": "c45e91a4d4464abed52efdb765707a62c666bf9a65d1af9a7b7acdf389033a26",
-      "git_blob_sha1": "4f4b4a8f7231dc780c830dd9a43390806700711b"
+      "bytes": 54135,
+      "sha256": "0efd950ccc0df1e2ba21b39c7f63be04bdefabdd5b4c61f98329d468e9736094",
+      "git_blob_sha1": "da99452cc69510d688eb28d0e90174984633b36d"
     },
     {
       "path": "hardware/elena_cop_v01/EINBAU_INTERAKTIV.md",
@@ -3288,6 +3498,24 @@
       "git_blob_sha1": "2553c43c9ddea46101d2bdabf341cb940bbcd057"
     },
     {
+      "path": "hardware/elena_v02/engineering/Sprechstelle_BoTouch/BOPLA_78010505.S2_BTK-5.0-9005-FP.pdf",
+      "bytes": 262048,
+      "sha256": "b14444c91decdd33269021ef89ec90375e4fd71c0eedb5c6f4d3e18e0e034b3f",
+      "git_blob_sha1": "342a205869743b0a657622fe9bf88c96b0140020"
+    },
+    {
+      "path": "hardware/elena_v02/engineering/Sprechstelle_BoTouch/BOPLA_Seite_1.png",
+      "bytes": 639876,
+      "sha256": "bdd5d5ce38a5db6e25fa89b6f338271047ac903bfb2a799301fd5dbb3bcb279b",
+      "git_blob_sha1": "9d87dd8db7d6a2b701a12febb0c9d6bd0d3937a0"
+    },
+    {
+      "path": "hardware/elena_v02/engineering/Sprechstelle_BoTouch/Projektvorgaben.json",
+      "bytes": 5301,
+      "sha256": "ea2caea32a4b1327dabdc54d2f40e29a63cf6669b9985bf5faba5c698e39a0bd",
+      "git_blob_sha1": "a97f226e912de10038aead4afa17a605c01b3100"
+    },
+    {
       "path": "hardware/elena_v02/engineering/Z/placement_v02.json",
       "bytes": 33816,
       "sha256": "ed125040dfbbe37c762c3dca2c5637bf0c5444c56c060537c37cdde32c97f48c",
@@ -3343,9 +3571,15 @@
     },
     {
       "path": "output/Aufzugssimulator_Pico2W_ELENA_V1_5_komplett.zip",
-      "bytes": 5495178,
-      "sha256": "4a69db329abebfb97a3fd57b780952c7a5517970a651faf470b9eac2986758cb",
-      "git_blob_sha1": "73dd5e043a1af2fba37e71685027e80662f5e921"
+      "bytes": 9240225,
+      "sha256": "135caf755834f430a7d245ccd031306abe6fa04a70c454e330ad4899efd353c2",
+      "git_blob_sha1": "1d2b9930970f653ee4e5a4b26696ef8fb4849174"
+    },
+    {
+      "path": "output/ELENA_Aktuell_20261215.zip",
+      "bytes": 38470276,
+      "sha256": "03918a60f5ad337b44dd8bd654d314f71feb8722dbb3539948861a827279f6de",
+      "git_blob_sha1": "72fa4d5bf0177d043064ce45d3dbe8575be81955"
     },
     {
       "path": "output/Gateway_Konzept_V01.pdf",
@@ -3394,6 +3628,12 @@
       "bytes": 2905,
       "sha256": "03db3ddeb65c5d44bbb5f12e08b4a7632c666ed67ff3180b8c772e385f0a9b16",
       "git_blob_sha1": "95b88cb8fd88321541e070e08a6179d73c6372e5"
+    },
+    {
+      "path": "output/START_SOFTWARE_V10.html",
+      "bytes": 4234,
+      "sha256": "b743d6109cf286e36d429b338485832cb742ce055c0de448d877af0b374aa584",
+      "git_blob_sha1": "bfc4fae6adc3b9109603eea8618a41eafb93e5cb"
     },
     {
       "path": "output/START_V07.html",
@@ -10170,6 +10410,90 @@
       "git_blob_sha1": "539dddf3f004bfb7dd187b44cd0ed6fa81120332"
     },
     {
+      "path": "output/aufzugssimulator_pico2w_v15/Buildlauf.txt",
+      "bytes": 213,
+      "sha256": "84751c0a6af67b33246f8e504923da58c04317c4194ec2fc2c9662392ed2fbbf",
+      "git_blob_sha1": "30cf217b758d1842e98d3b61570ac59f9d63c918"
+    },
+    {
+      "path": "output/aufzugssimulator_pico2w_v15/Konfiguration_0.png",
+      "bytes": 41168,
+      "sha256": "7789dba10793048cb3157e403b613e38d228322abfbe941a49a6d50e43c43030",
+      "git_blob_sha1": "69156ff641f4cdc16e9418166f55fa6296e08463"
+    },
+    {
+      "path": "output/aufzugssimulator_pico2w_v15/Konfiguration_1.png",
+      "bytes": 44684,
+      "sha256": "f624fe4d7a6553d11de4d7139f61352c2f93d41d941b05753babdefc266c0714",
+      "git_blob_sha1": "4ab360cc7b8d786d7bd62800fb81fc0237994a53"
+    },
+    {
+      "path": "output/aufzugssimulator_pico2w_v15/Konfiguration_2.png",
+      "bytes": 42707,
+      "sha256": "67d262ea81802c3784cc9e71700c1d9c845fa485d8994f0b8437bde3b70e686d",
+      "git_blob_sha1": "40675fbf1e3e5a15cb5fed9ca51ab5dd710dfb2c"
+    },
+    {
+      "path": "output/aufzugssimulator_pico2w_v15/Konfiguration_Selbsttest.txt",
+      "bytes": 11,
+      "sha256": "2a8a0535f4ca5a551bd8a918837b8fae0244b9709dcf0308b52856daedff8d32",
+      "git_blob_sha1": "aa348d2ffb50dcc77473049b37ccbf0ad76fe8bb"
+    },
+    {
+      "path": "output/aufzugssimulator_pico2w_v15/Netzwerk_LCD.png",
+      "bytes": 1973,
+      "sha256": "b97fff46b2997472042378f72ea59dc8a594316ae868ae45b45e323436d4c57f",
+      "git_blob_sha1": "0763727dc49e42cd87aa4c429c28eb4dd2317360"
+    },
+    {
+      "path": "output/aufzugssimulator_pico2w_v15/Picotool_Info.txt",
+      "bytes": 858,
+      "sha256": "e0c9cacfce3d698bbc5ca0585474c135e6d49df93ce60d44744fb0873675dbe3",
+      "git_blob_sha1": "4dbf9fac332ddc67e6b199531a88c6d39e460aa4"
+    },
+    {
+      "path": "output/aufzugssimulator_pico2w_v15/RTCSync_Fenster.png",
+      "bytes": 27239,
+      "sha256": "ec25b4317bc0b6241a6e773dd57950ce580a7365693b553e7b9a043c5ce04639",
+      "git_blob_sha1": "7a7ebde7d7a04935a2327fe882113b4a6343d423"
+    },
+    {
+      "path": "output/aufzugssimulator_pico2w_v15/RTCSync_Selbsttest.txt",
+      "bytes": 11,
+      "sha256": "2a8a0535f4ca5a551bd8a918837b8fae0244b9709dcf0308b52856daedff8d32",
+      "git_blob_sha1": "aa348d2ffb50dcc77473049b37ccbf0ad76fe8bb"
+    },
+    {
+      "path": "output/aufzugssimulator_pico2w_v15/SHA256SUMS.txt",
+      "bytes": 21251,
+      "sha256": "de22effec612740e86318283a77225cec0928cead7df8729db6d55aca9f708be",
+      "git_blob_sha1": "ae0dbf6e46816481c907072037bf7eb5297f0ca3"
+    },
+    {
+      "path": "output/aufzugssimulator_pico2w_v15/START_ELENA.html",
+      "bytes": 6987,
+      "sha256": "e048fd0e719a99f95a1ba669758c4a2a93b3fbe219050bf1173ea9b910cfdcdd",
+      "git_blob_sha1": "8995114fc4fd404ace151997299780f7e042f0be"
+    },
+    {
+      "path": "output/aufzugssimulator_pico2w_v15/Splash_ELENA.png",
+      "bytes": 14395,
+      "sha256": "b7a4ab97fdd050dba7d89c1d4d0e779055d6fb9af5c7465fdfb936838ad28c9b",
+      "git_blob_sha1": "c82814e883fee221506eee0ff60eb3a537fb64bf"
+    },
+    {
+      "path": "output/aufzugssimulator_pico2w_v15/WLAN_Anzeige.png",
+      "bytes": 10855,
+      "sha256": "6b5f2cb0ce8939392da732d50e02a361efe6c998df584f0ec42077661b1d4999",
+      "git_blob_sha1": "201bfd151037da7dc498116c97f410e70762c437"
+    },
+    {
+      "path": "output/aufzugssimulator_pico2w_v15/elena-logo.png",
+      "bytes": 60872,
+      "sha256": "4686e1e5d429fb18abcf7fca422444ac454a399a2be44fee3ee1cb34502f9c91",
+      "git_blob_sha1": "ae004fc152d89d0371367fe4eb584e9099753821"
+    },
+    {
       "path": "output/aufzugssimulator_v01/Beispiellog.csv",
       "bytes": 264734,
       "sha256": "4b0d646f4f5c3c92f6e5b4cf24f3417d9a4ed7e509a335cc2e4ccb88921d8def",
@@ -15312,6 +15636,96 @@
       "git_blob_sha1": "81dd1372b2aac9e0e7faefe64869a6f4ddd034b2"
     },
     {
+      "path": "output/inbetriebnahme_waveshare_v10/Installation_Waveshare_ELENA_V010.pdf",
+      "bytes": 448976,
+      "sha256": "4412a259e43913a0fa1f1ee682a0b7dc6edd29736716648a34eeefa2dc186326",
+      "git_blob_sha1": "8dfb3c61b60e3e9f5fd32c61ea9107295100a9d7"
+    },
+    {
+      "path": "output/inbetriebnahme_waveshare_v10/Pruefprotokoll_V010.csv",
+      "bytes": 1278,
+      "sha256": "8fd5ad821cda4263a279e49ddf009435139ba998d951eed55ee406c185ae5d2d",
+      "git_blob_sha1": "1bb9485794ea360f00329b1f20f33fd661355d84"
+    },
+    {
+      "path": "output/inbetriebnahme_waveshare_v10/Uebersicht.html",
+      "bytes": 3082,
+      "sha256": "7d7ab000381958916098961cee6b5bdd8af7b15305e538432a2796c8eb95a830",
+      "git_blob_sha1": "a5581ad7c9570ea8711d6e220ec73069f31fdefb"
+    },
+    {
+      "path": "output/inbetriebnahme_waveshare_v10/seiten/seite-01.png",
+      "bytes": 245314,
+      "sha256": "d9a3931ab97b929cc5839ddf39f7c93e497fd64e7266b6d6dd83a3bd0d7b394e",
+      "git_blob_sha1": "b6c67832ade89e0145ae51294a767e481ff0223f"
+    },
+    {
+      "path": "output/inbetriebnahme_waveshare_v10/seiten/seite-02.png",
+      "bytes": 276192,
+      "sha256": "ac095430728f3b36db8ce60ce1621c180be49ba83534f79f40cc982d455e746f",
+      "git_blob_sha1": "3a3c8883474f78dc170fda21adcdfb99c48f5577"
+    },
+    {
+      "path": "output/inbetriebnahme_waveshare_v10/seiten/seite-03.png",
+      "bytes": 276331,
+      "sha256": "9ce37e9664826ed38fb9f59317c43c7ec07ca4d25bac17eaf77168951624504a",
+      "git_blob_sha1": "dba3ed1f99f2a4373c94cebbfcd411f3929d4a04"
+    },
+    {
+      "path": "output/inbetriebnahme_waveshare_v10/seiten/seite-04.png",
+      "bytes": 388268,
+      "sha256": "da1145bbe1c607fe46d62b254ede887f0d14a90b85945295009af38ac932b2de",
+      "git_blob_sha1": "ba22ddf70724ead5f6e5fae92b582fc57dfa0c87"
+    },
+    {
+      "path": "output/inbetriebnahme_waveshare_v10/seiten/seite-05.png",
+      "bytes": 224618,
+      "sha256": "c98d21dbe74ec74db2ffa22e6045e133a32abca4dfd764141d707afe6929544a",
+      "git_blob_sha1": "379f9d11152ca16c768c6be1919ab4790beefb89"
+    },
+    {
+      "path": "output/inbetriebnahme_waveshare_v10/seiten/seite-06.png",
+      "bytes": 269429,
+      "sha256": "a2c2fdca3d31b1658c69a6f1ea2b5e3a4ed0b294e3221e0630094d7049d7f3a6",
+      "git_blob_sha1": "d4bf606acba375929588ca91dac99f24f6b6b661"
+    },
+    {
+      "path": "output/inbetriebnahme_waveshare_v10/seiten/seite-07.png",
+      "bytes": 483401,
+      "sha256": "5baac53e620900f21bdcc487293c8aae27a34700c9d2c630b92462598ac0938f",
+      "git_blob_sha1": "518a44f766a5003e2cce8881ba731dcc804d6ff0"
+    },
+    {
+      "path": "output/inbetriebnahme_waveshare_v10/seiten/seite-08.png",
+      "bytes": 265057,
+      "sha256": "cf3923dc113fafe6a07417d62ffa30855dd627c99681ec4adacbda28fa4adca2",
+      "git_blob_sha1": "504451a3e7860b1ce4f335e24363a619d1f9e912"
+    },
+    {
+      "path": "output/inbetriebnahme_waveshare_v10/seiten/seite-09.png",
+      "bytes": 268808,
+      "sha256": "0c99143e2a1bf47955b9016f0728967653024d3143b0704c16ad162033999f7a",
+      "git_blob_sha1": "d95932c795d3198da4a9d64ca0a530ac2d2770ef"
+    },
+    {
+      "path": "output/inbetriebnahme_waveshare_v10/seiten/seite-10.png",
+      "bytes": 299447,
+      "sha256": "7928f1906c8b467d0d6706a290cb2a33532f705fa10db164c5b0c77fcc1d6d68",
+      "git_blob_sha1": "ecb0b4b284a4ea916417996398be4859e33a2842"
+    },
+    {
+      "path": "output/inbetriebnahme_waveshare_v10/seiten/seite-11.png",
+      "bytes": 321051,
+      "sha256": "97c8142d65835f564ccf759fe0969e005526c1605f83dc3403cea3c0a5f6210c",
+      "git_blob_sha1": "6cf29b7e923952fbe00b6bb741ae301c812c4e7b"
+    },
+    {
+      "path": "output/inbetriebnahme_waveshare_v10/seiten/seite-12.png",
+      "bytes": 290689,
+      "sha256": "f2a1c429e8f5634d70339b981554572b6cbf8b5117a9da763053aa03cb9a5a34",
+      "git_blob_sha1": "e7695818a4e0044964bc96e399a9edaeee2ac196"
+    },
+    {
       "path": "output/io_lochraster_v03/01_Bestueckung.png",
       "bytes": 152726,
       "sha256": "83d99e1b2770e07148a6c9ba309ae7db35997d39b1d94c612ee567fdd5822c30",
@@ -17964,6 +18378,198 @@
       "git_blob_sha1": "7d8933fd8db82368c0fa9e3ccaffb1cea37d73a5"
     },
     {
+      "path": "output/software_handbuch_v10/Benutzerhandbuch_ELENA_V010.pdf",
+      "bytes": 632090,
+      "sha256": "890cb59092639d0dd4026ebf161107a0c7c0783c7fcbfe33e3158a21b614a3fb",
+      "git_blob_sha1": "dcc1c82cc9d614a6eeaacb91538c8cd81d0e0800"
+    },
+    {
+      "path": "output/software_handbuch_v10/Uebersicht.html",
+      "bytes": 3414,
+      "sha256": "17287159315cca711bcc488512ba5b4eca780a917c0ba8822cf490015f321ef0",
+      "git_blob_sha1": "cb457824b4951055294405c6f50eea9c70b21db0"
+    },
+    {
+      "path": "output/software_handbuch_v10/seiten/seite-01.png",
+      "bytes": 426832,
+      "sha256": "19a2fb27edc055045da0f44ab3b9f80864b3ac2d088c2ee31e0c99fc4e8e0571",
+      "git_blob_sha1": "5eb4a46158daa1ce87a2bb248a08817902d45a2b"
+    },
+    {
+      "path": "output/software_handbuch_v10/seiten/seite-02.png",
+      "bytes": 296830,
+      "sha256": "2403ff1c1c0c5126756f0206d0c38e0e914b6970858cdf734d3368d97d120e1c",
+      "git_blob_sha1": "e0ea6f6fc1b7b1258f498cf9b975dd87d79f872f"
+    },
+    {
+      "path": "output/software_handbuch_v10/seiten/seite-03.png",
+      "bytes": 423968,
+      "sha256": "d25866b32f3c90c3b8bafeb79bcae1c45ee5a4905e6cf8ca260472b0f98199d7",
+      "git_blob_sha1": "225a63776c603a911808000fb3c0d10bad67098c"
+    },
+    {
+      "path": "output/software_handbuch_v10/seiten/seite-04.png",
+      "bytes": 271390,
+      "sha256": "0eef8e4c98b4fe44b489d0c41f0e031f8463a7e48d9575d3681b826cf07d91bc",
+      "git_blob_sha1": "160d2c21cfb14af305b4e95c3bb17dc8faa90761"
+    },
+    {
+      "path": "output/software_handbuch_v10/seiten/seite-05.png",
+      "bytes": 251607,
+      "sha256": "01054e89534e6414263c5d5cc978ced26455923fb9a44aa014124c8a9668c234",
+      "git_blob_sha1": "c22a1869b9c9cd01196da369acd1313f78de599a"
+    },
+    {
+      "path": "output/software_handbuch_v10/seiten/seite-06.png",
+      "bytes": 286964,
+      "sha256": "7e5d4877f1c80c347fb322947c9dbe06eb1a540d66369888dfa0f51d9239f5fc",
+      "git_blob_sha1": "0b9ffd85d51b42984af35568c8df1300dfd87da0"
+    },
+    {
+      "path": "output/software_handbuch_v10/seiten/seite-07.png",
+      "bytes": 238637,
+      "sha256": "20cb1e130207f723508a0c93fc3403e2e0eae84081d8666a4f7699d9983c2704",
+      "git_blob_sha1": "c14a093f72e5a6023caac4d3a4f9862e88b9ce5f"
+    },
+    {
+      "path": "output/software_handbuch_v10/seiten/seite-08.png",
+      "bytes": 503395,
+      "sha256": "373751364f16a32eb8aa567565233e7f02be232cd6f7ea241d30979c9ec788c1",
+      "git_blob_sha1": "5e46be3b372cc7c3d71b3d30cf09ef1b31015fba"
+    },
+    {
+      "path": "output/software_handbuch_v10/seiten/seite-09.png",
+      "bytes": 274745,
+      "sha256": "225cb178023386951973ddf0c29f31b5f0322ea28aa3cb8b4ba6ba2340d73a9a",
+      "git_blob_sha1": "4ec687e69c957fc6e24f987a60014d775dac4ea6"
+    },
+    {
+      "path": "output/software_handbuch_v10/seiten/seite-10.png",
+      "bytes": 252492,
+      "sha256": "28af78996fd1b7fa7884d69264ea30f40cb161548e17d97347720113ab4fea75",
+      "git_blob_sha1": "9715adff9f7a72ab124778c9ebef3ac926904831"
+    },
+    {
+      "path": "output/software_handbuch_v10/seiten/seite-11.png",
+      "bytes": 415576,
+      "sha256": "fd7846c530af1c1161f7a1a02657f0eec0f59dbc3a7fcf44907b91a99881eb4e",
+      "git_blob_sha1": "b2b33672b032cbd18ea4c1dd24e4745d06cd2a61"
+    },
+    {
+      "path": "output/software_handbuch_v10/seiten/seite-12.png",
+      "bytes": 215071,
+      "sha256": "e5d7e235b4ad59fcee141f8d610c9aee256e5b3597fe3a9d7c7032e1f48e8909",
+      "git_blob_sha1": "101e702a671d13b13a591b5bf783590365dd0798"
+    },
+    {
+      "path": "output/software_handbuch_v10/seiten/seite-13.png",
+      "bytes": 317364,
+      "sha256": "51004146b44c3d13853819ee0a25d5729e48cac1715f0f6caeb5cb629a619e92",
+      "git_blob_sha1": "aa4a410e4b49f4856fea121722f659e1e7828098"
+    },
+    {
+      "path": "output/software_handbuch_v10/seiten/seite-14.png",
+      "bytes": 323328,
+      "sha256": "b14d8332bb8948357de836725367ba8481d19e369e284575aab3586f5da56b8b",
+      "git_blob_sha1": "3d7114ee532b0e10b51e29a0e8b76a91b8f9086c"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/fahrkorb_conference.png",
+      "bytes": 5253,
+      "sha256": "aa053ee1284226cabf7249a8d9fe2c2be1cc43a6c3e2429eaae43fb7c1bdde95",
+      "git_blob_sha1": "bd20da5dadc3db7263e1602b32f85d47d4e690a6"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/fahrkorb_full.png",
+      "bytes": 5270,
+      "sha256": "e4d7f54fc854a94d0df68a3a0b550783299eb67f6114f42744e18cdf70aa6c9a",
+      "git_blob_sha1": "4113dc015948705338133f88c3bd8b2a820a2bc2"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/fahrkorb_ready.png",
+      "bytes": 5041,
+      "sha256": "1491ae1e5f3476d94467f7deba5049602e78843dcf3e99e01070bd1964346d74",
+      "git_blob_sha1": "0d5ca7266987e18fb1ca34f2f559d674d2acf802"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/maschinenraum_full.png",
+      "bytes": 5587,
+      "sha256": "6eeae750b48abdde18669bddabc3f63f3e1a70aba9eaa7d2228cfeadde7b3ed7",
+      "git_blob_sha1": "11d9db6064dc776cb4f06d14fc3f59d4003cde98"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/maschinenraum_join.png",
+      "bytes": 5423,
+      "sha256": "0d36bb5103c5b38ec7062d5553f75a5f88985dd71e46363c625fd9890e6aecab",
+      "git_blob_sha1": "11dd22f70c76f6a81c5c067f017424b388b4bc4f"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/maschinenraum_ready.png",
+      "bytes": 5363,
+      "sha256": "6f285bc974e398d7d18ef114ea2f92ae8bbf6cddda391cf08f50109d4071552a",
+      "git_blob_sha1": "1f3e53d1a9cf383fd62dede959bf6c1219e2389c"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/pc_central.png",
+      "bytes": 143279,
+      "sha256": "4528e68234af408dd5f756eda9ed3d8f6c325a1afe2a7d4986e32d2ad8f9ebec",
+      "git_blob_sha1": "af94e0c677fde5f9f42ff6bc3606ad84b869bc17"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/pc_network.png",
+      "bytes": 106178,
+      "sha256": "7a223a10709c4b2b96c413edd151afa9a810eb6c6a1be3c06eb59902e8f128d4",
+      "git_blob_sha1": "6b5544a39679f1b8bac760181c3e0c35797879b8"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/pc_simulator.png",
+      "bytes": 110706,
+      "sha256": "2045b08c23d862bfd5810f1f66d1f3184df396f21a1fff59e98c330c15bb7a9a",
+      "git_blob_sha1": "41799d8abc2fe0a85462b471b05e30a2938e6ec1"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/zentrale_central_diagnose.png",
+      "bytes": 9647,
+      "sha256": "a1e759415a55f280e11e84f4b5ba2c193abca7b114eba3c771e34d040ef83863",
+      "git_blob_sha1": "235fe0e1b83266a92652f1b3d562fa28eeaa2212"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/zentrale_central_elena.png",
+      "bytes": 9585,
+      "sha256": "7e85fc2d57a6914d2208b64fc074978a44b2291d6c32cf4f106de313fbea8977",
+      "git_blob_sha1": "2708484c74759bb54417dcb571f99d9401305b13"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/zentrale_central_overview.png",
+      "bytes": 9681,
+      "sha256": "6d436f214164682459df3313f129cad010621c31d1b475a413af3d740ea53f1b",
+      "git_blob_sha1": "c484029e3de0ff16e07c6fcfc986da19f4237655"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/zentrale_central_simulator.png",
+      "bytes": 11340,
+      "sha256": "d0ad480328585cf381ee2e1826fae49b57b6124382351bc3e89b69c069890574",
+      "git_blob_sha1": "41c3d6c8d77e04c4686d6100c1f70446faad1bf1"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/zentrale_central_simulator_down.png",
+      "bytes": 11323,
+      "sha256": "146703770663afbdd6ea1e6c8d4bf312ddeb8fe00a7ada1d974acb89a06e26c1",
+      "git_blob_sha1": "a537f0e079b3b2ccec869702fca87c43481e5225"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/zentrale_central_simulator_hold.png",
+      "bytes": 11663,
+      "sha256": "a21243051b86407548fba9bd37e3505e11455b6e3ecf4832c37d9567fbb8bf09",
+      "git_blob_sha1": "557645fd1c1ce415467ba3d33ee390e8bb5548e0"
+    },
+    {
+      "path": "output/software_handbuch_v10/ui/zentrale_central_simulator_open.png",
+      "bytes": 11255,
+      "sha256": "e59e60c67bb1bf97fe40cb80b770c8f6bb5411c269a40aa31891166ad2b26c9e",
+      "git_blob_sha1": "7245cd73aba333f7ed7961661cdbeb481d2f31d7"
+    },
+    {
       "path": "output/software_v07/EXE_Loopbacktest.json",
       "bytes": 455,
       "sha256": "9d9705c6a809f06578043c119fe18320662ce32059d32c26f06f13cdfc274c73",
@@ -18240,6 +18846,1404 @@
       "git_blob_sha1": "fcb88425c03010c230de722304a40b4fb33f1595"
     },
     {
+      "path": "output/software_v11/COPYRIGHT.md",
+      "bytes": 261,
+      "sha256": "932728f692220fe017dc9b7353d11b9ff2f213812875db7d5b3a46e5d5bd8b22",
+      "git_blob_sha1": "9b24915865db8e08c712352217c64e4ef0004102"
+    },
+    {
+      "path": "output/software_v11/Einrichtung_Webzentrale.md",
+      "bytes": 4469,
+      "sha256": "3548365b336ea63a0b179f0c329105abd1b82dcae4a469569c6337dcd8d67866",
+      "git_blob_sha1": "7c3601838443877811a16567914c1069adb7ec03"
+    },
+    {
+      "path": "output/software_v11/README.txt",
+      "bytes": 1761,
+      "sha256": "83c1bd5cc49dc49b12d2c9d04a3d384c841449c54185725837cfaca6c8243d45",
+      "git_blob_sha1": "3cea8e16fc9e3cb15c68559a9833dd0366e30a0a"
+    },
+    {
+      "path": "output/software_v11/Server/Bereitstellungsstand.md",
+      "bytes": 2642,
+      "sha256": "9c50a3f026521cf9ff7b276c907baf8a0faea73b73a10ecebcb63b771adeb940",
+      "git_blob_sha1": "1f5d64bf025c0149fa9942a594df07283103cdff"
+    },
+    {
+      "path": "output/software_v11/THIRD_PARTY_NOTICES.md",
+      "bytes": 4088,
+      "sha256": "d0ec9a6b77784d8859505927494b9789089c97ca8fdaab30c64c51e89735704d",
+      "git_blob_sha1": "f3356dbdde6e8d3ddfe7cb75d7edc7ad95855cf2"
+    },
+    {
+      "path": "output/software_v11/Technische_Dokumentation.md",
+      "bytes": 5268,
+      "sha256": "e4a1d489ee0a035f2047d3ea3d621045d846a70e8b779958df1a9d079361fcd0",
+      "git_blob_sha1": "4a321dbb84498b0c83a8332848706bda3b0d99d2"
+    },
+    {
+      "path": "output/software_v11_bootfix/BOOTFIX.md",
+      "bytes": 5435,
+      "sha256": "d9dc23b34778b3a832de4e8ca3df0eaf370e46f29106560567dec5bccf240f9f",
+      "git_blob_sha1": "849236f4a335cf5584b1d01761fb7a6f1194aa09"
+    },
+    {
+      "path": "output/software_v11_bootfix/COPYRIGHT.md",
+      "bytes": 261,
+      "sha256": "932728f692220fe017dc9b7353d11b9ff2f213812875db7d5b3a46e5d5bd8b22",
+      "git_blob_sha1": "9b24915865db8e08c712352217c64e4ef0004102"
+    },
+    {
+      "path": "output/software_v11_bootfix/Einrichtung_Webzentrale.md",
+      "bytes": 4469,
+      "sha256": "3548365b336ea63a0b179f0c329105abd1b82dcae4a469569c6337dcd8d67866",
+      "git_blob_sha1": "7c3601838443877811a16567914c1069adb7ec03"
+    },
+    {
+      "path": "output/software_v11_bootfix/README.txt",
+      "bytes": 1496,
+      "sha256": "abec15f1ac3881698accc2cbc671493dc9d88ec0881ff830e7795e92df93d8d6",
+      "git_blob_sha1": "ace5a5b02bc9fd9b62d72a78abd1c72568e1e655"
+    },
+    {
+      "path": "output/software_v11_bootfix/THIRD_PARTY_NOTICES.md",
+      "bytes": 4088,
+      "sha256": "d0ec9a6b77784d8859505927494b9789089c97ca8fdaab30c64c51e89735704d",
+      "git_blob_sha1": "f3356dbdde6e8d3ddfe7cb75d7edc7ad95855cf2"
+    },
+    {
+      "path": "output/software_v11_bootfix/Technische_Dokumentation.md",
+      "bytes": 5268,
+      "sha256": "e4a1d489ee0a035f2047d3ea3d621045d846a70e8b779958df1a9d079361fcd0",
+      "git_blob_sha1": "4a321dbb84498b0c83a8332848706bda3b0d99d2"
+    },
+    {
+      "path": "output/software_v11_branding/COPYRIGHT.md",
+      "bytes": 261,
+      "sha256": "932728f692220fe017dc9b7353d11b9ff2f213812875db7d5b3a46e5d5bd8b22",
+      "git_blob_sha1": "9b24915865db8e08c712352217c64e4ef0004102"
+    },
+    {
+      "path": "output/software_v11_branding/Einrichtung_Webzentrale.md",
+      "bytes": 4469,
+      "sha256": "3548365b336ea63a0b179f0c329105abd1b82dcae4a469569c6337dcd8d67866",
+      "git_blob_sha1": "7c3601838443877811a16567914c1069adb7ec03"
+    },
+    {
+      "path": "output/software_v11_branding/README.txt",
+      "bytes": 1275,
+      "sha256": "d362c4f4d4a91972d26f01523b2a87b0b1adb161d0a32ed08731a32bde61cd52",
+      "git_blob_sha1": "757b067d2bae1ac28c84935fb329609e2a2d53ed"
+    },
+    {
+      "path": "output/software_v11_branding/Server/Bereitstellungsstand.md",
+      "bytes": 2642,
+      "sha256": "9c50a3f026521cf9ff7b276c907baf8a0faea73b73a10ecebcb63b771adeb940",
+      "git_blob_sha1": "1f5d64bf025c0149fa9942a594df07283103cdff"
+    },
+    {
+      "path": "output/software_v11_branding/THIRD_PARTY_NOTICES.md",
+      "bytes": 4088,
+      "sha256": "d0ec9a6b77784d8859505927494b9789089c97ca8fdaab30c64c51e89735704d",
+      "git_blob_sha1": "f3356dbdde6e8d3ddfe7cb75d7edc7ad95855cf2"
+    },
+    {
+      "path": "output/software_v11_branding/Technische_Dokumentation.md",
+      "bytes": 5268,
+      "sha256": "e4a1d489ee0a035f2047d3ea3d621045d846a70e8b779958df1a9d079361fcd0",
+      "git_blob_sha1": "4a321dbb84498b0c83a8332848706bda3b0d99d2"
+    },
+    {
+      "path": "output/software_v11_rtc_station/COPYRIGHT.md",
+      "bytes": 261,
+      "sha256": "932728f692220fe017dc9b7353d11b9ff2f213812875db7d5b3a46e5d5bd8b22",
+      "git_blob_sha1": "9b24915865db8e08c712352217c64e4ef0004102"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Einrichtung_Webzentrale.md",
+      "bytes": 5468,
+      "sha256": "7f0306d0f71c35ef622a04a45d672f14dde02781f9f5d5ecd8e4ad95644c4a54",
+      "git_blob_sha1": "86d5ff3f68cac14a44424de367221c277d41b195"
+    },
+    {
+      "path": "output/software_v11_rtc_station/NEU_V011_8.md",
+      "bytes": 10396,
+      "sha256": "65dd73b232baf5692cbc3f4457f7e32d931b3889d72df1eeaa9fdd9210ae1a7b",
+      "git_blob_sha1": "c65289cb39a4dab5842a210875ab59e9c5405189"
+    },
+    {
+      "path": "output/software_v11_rtc_station/README.txt",
+      "bytes": 1036,
+      "sha256": "b0c0796911c2a935b05eb74d3efa46ff752f599543589e23ad1e57c872af6e0b",
+      "git_blob_sha1": "c279e207460e55e29145fa773caf872ca20b6fbf"
+    },
+    {
+      "path": "output/software_v11_rtc_station/THIRD_PARTY_NOTICES.md",
+      "bytes": 4088,
+      "sha256": "d0ec9a6b77784d8859505927494b9789089c97ca8fdaab30c64c51e89735704d",
+      "git_blob_sha1": "f3356dbdde6e8d3ddfe7cb75d7edc7ad95855cf2"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Technische_Dokumentation.md",
+      "bytes": 5287,
+      "sha256": "e44ec7d4ceebe946f3ceac56c9edfc129e8a64a6c660feaf34d7883f9e8ba6a8",
+      "git_blob_sha1": "57a74624c121d4574faa7b1e3cd0be68c97d8d0c"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/fahrkorb_conference.png",
+      "bytes": 5558,
+      "sha256": "b2c7fabd21f409100050cf2e8cbc53bd531006d530ea092b508c3f6ad4fc4b36",
+      "git_blob_sha1": "71feaab6a5c8bfd9644ce8dde341e164fc555225"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/fahrkorb_full.png",
+      "bytes": 5575,
+      "sha256": "75dbce89986a27c7bfce713d9c66bc0aaeb284daa30b35fcf47f96788228ff86",
+      "git_blob_sha1": "d1d28e878b23a449681ae469a41a0a530f5ee6bb"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/fahrkorb_ready.png",
+      "bytes": 5354,
+      "sha256": "40ff440a2429e1a2960bdf938326d0d46ec331905c310fcebd8a3eaee659c027",
+      "git_blob_sha1": "0fbeac212fb991502ebc590e6db05dc249be7656"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/fahrkorb_wifi_connecting.png",
+      "bytes": 5486,
+      "sha256": "8a87b8b7d880bf5aa19366007b6134bd8f8dfcbdab5975309970474c307d1d1a",
+      "git_blob_sha1": "63a649d14fc377d16f0e3e01f4ffd34d83e6c4df"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/fahrkorb_wifi_off.png",
+      "bytes": 5491,
+      "sha256": "baf877e18770ad7a5898d0fe64c108b125ff1a64d83a17df0a14695a17b0ac5c",
+      "git_blob_sha1": "c602a48f96f0847621581c3e300b81e6f067f572"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/fahrkorb_wifi_unpaired.png",
+      "bytes": 5463,
+      "sha256": "abd743936e854223813da755974b76a5deb2170a6cd1218baf4db41d5caeb750",
+      "git_blob_sha1": "f825fc334a5a62ed009a0946588e6cbf562674de"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/fahrkorb_wifi_weak.png",
+      "bytes": 5370,
+      "sha256": "cb9bcd8d8bec55856b918a041ff6a8554d86d043d2f6a4e3058a1ee6a4ed706d",
+      "git_blob_sha1": "07bc92bc4349c59992c1e2f7f3d2e6d534a4ff58"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/maschinenraum_full.png",
+      "bytes": 5890,
+      "sha256": "709a35a385206e4488fdaeefd9c96045a667ecef28b390d939842b489c998cc8",
+      "git_blob_sha1": "dd99b55d6e6a77937fde364e3540e476e4604684"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/maschinenraum_join.png",
+      "bytes": 5730,
+      "sha256": "3c428c1eca712ce03553848de20ff47f451502de3c39be90658322f086756d75",
+      "git_blob_sha1": "0b23cfcc22ddf320650eff2b77359c379641ddbe"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/maschinenraum_ready.png",
+      "bytes": 5671,
+      "sha256": "03c5088bea009ebacf2015151ff668eb1dea43f3fe8305b3fe0ecd7ad80a53be",
+      "git_blob_sha1": "64dbb17b0c62cebe417e32eb5b0934dec6906cd7"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/maschinenraum_wifi_connecting.png",
+      "bytes": 5726,
+      "sha256": "1e3d6fac2daec55d65e5a670c8d1dc888480a9903b599dcee1f63f86c3e5eae6",
+      "git_blob_sha1": "59ca7fbb02e85e3457edba5e9ecf9cb7b8e1ebed"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/maschinenraum_wifi_off.png",
+      "bytes": 5731,
+      "sha256": "f201e9a610a34a8db823a4cb3304cb1e703ad2382ed69217b16b26bb6b04ead2",
+      "git_blob_sha1": "43df83646daff4847ea7c7d8d74db7007983b8ec"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/maschinenraum_wifi_unpaired.png",
+      "bytes": 5707,
+      "sha256": "c5b336735e20713a66aedc0de03fdefbb7b9916aeddd401487283cc9efd7bc97",
+      "git_blob_sha1": "21f0991f1f5a1183c1d7c8b5ea0cc39c99d3f2d9"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/maschinenraum_wifi_weak.png",
+      "bytes": 5689,
+      "sha256": "5f2dd4349e13737f859573d4de1ada33943b2fe4476afbaa5d786c6ccd111bd7",
+      "git_blob_sha1": "48e65e461939320aff8010444f9f40dfb541148f"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_diagnose.png",
+      "bytes": 10871,
+      "sha256": "55ba3a3c89608525a85400218d48b8405abe1d4f3b604fbda9e613b7ce1ed443",
+      "git_blob_sha1": "406d1172c6b7983da578c43290d8937d98d4b53a"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_elena.png",
+      "bytes": 10500,
+      "sha256": "24d41148dc95cee725063ddc0e4d95a4ea2a6b91d91eb652d38cac1bc4c4649f",
+      "git_blob_sha1": "c02451299ea7a1437651bb1dd09ea18ea07b8d8f"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_elena_no_time.png",
+      "bytes": 11283,
+      "sha256": "c708acbf23a07c3d353547ec30427ab6636c65f14c034a02233af2d1ea568e33",
+      "git_blob_sha1": "7cb5dac8caf6fc052085f0f5aed87a2c9f504e92"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_elena_old_untimed.png",
+      "bytes": 11036,
+      "sha256": "737fb5d8b854b4cac38c5f79bdf5ab38dd9a3c604a611832aa631dab418a2529",
+      "git_blob_sha1": "64165d1ac5f5f883c670ca3063cec368c8d580b1"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_io.png",
+      "bytes": 10259,
+      "sha256": "7c4db4bbc20215addc1132ad860e61e4845c3aee3752f5393feb1c35f1b7f665",
+      "git_blob_sha1": "0f800a74789b30e35e837b6441225d2c5960e019"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_ntp.png",
+      "bytes": 10808,
+      "sha256": "078e236a11817efcd9cb7ac390e9ed5ea6594aa60a56698af28174139964633f",
+      "git_blob_sha1": "973572e82b35fbe3f873f0ae9923eb472bd75743"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_overview.png",
+      "bytes": 10745,
+      "sha256": "462ed7fcd4e3edf8159cc6c8d30c48222d3e8967afaf799ab92ae0490c3f3ab7",
+      "git_blob_sha1": "feef91b841999533caed56c5fdc5ebcba0fd25af"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_simulator.png",
+      "bytes": 12237,
+      "sha256": "068ecf41f20489d27d80220ac326030545ae1fd2fec8095860241e5efbcff8f1",
+      "git_blob_sha1": "e281ddd3d4428797d79b659bc12b09e9b6766644"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_simulator_down.png",
+      "bytes": 12221,
+      "sha256": "bc647dad30f13e1376e830f1dcd33d191242bb0350002bb7c86f07e94229b206",
+      "git_blob_sha1": "8b2498952867b6a3da7655ccf351e3a650fe3b4b"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_simulator_hold.png",
+      "bytes": 12558,
+      "sha256": "3643db646d0b78be1505958ae4e41b9f0504b572091c098a95c4ae6f80c63e64",
+      "git_blob_sha1": "5133eb7cd6a011ec859d8bf4bf6ae496598a514f"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_simulator_no_time.png",
+      "bytes": 12619,
+      "sha256": "ad9d9fd9d73f19f4576608f88750c5e359e111aa4721f7a613918456d096e7a3",
+      "git_blob_sha1": "83ffaffd5fb7890f91129c15f52071e7605bac5e"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_simulator_open.png",
+      "bytes": 12151,
+      "sha256": "c34004fd39f03f891d71f74b49565280c4c65e72e3e8941159f383e35cbfd62e",
+      "git_blob_sha1": "6ede0271807e130bd0fd6c546e42c8fd43f95474"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_status_alarm.png",
+      "bytes": 11047,
+      "sha256": "6478e08ad76375b1c12b82dd6196b6dcaab8f0189c5da7ddff8fa076cbd11538",
+      "git_blob_sha1": "bc0e4d45f010cefa7f6c0fda5b4da897addb6349"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_status_fault.png",
+      "bytes": 10812,
+      "sha256": "c1f8720f47f0528f29f92c208330023691fba4637740eb4d6b2a12562572f23c",
+      "git_blob_sha1": "d9a56562bc6f97f3c3e939df4bd05cd61d7a1493"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_status_off.png",
+      "bytes": 10693,
+      "sha256": "53016e79cb8ad8ae850a84f11b26cb494cf0d5d213c9ed09eeaf047b484ae573",
+      "git_blob_sha1": "1cbb4f6a15774e3a88cbae47a3581d2fe553d7df"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_status_pause.png",
+      "bytes": 10751,
+      "sha256": "d9dc9b7a2096ace8c95a11ca6904864da040920bc399dbe2d8db2af0affa02e3",
+      "git_blob_sha1": "0ca2a44323b4c100995e4ddcd166f9d2619e95b3"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_status_resume.png",
+      "bytes": 10859,
+      "sha256": "0873d4240db520db3be40e739a1ba2c8978300872be4e01eadc64a363ed18a68",
+      "git_blob_sha1": "371c84c2dfe396bcfa1fab90cc7abfdf90899ad8"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_status_sending.png",
+      "bytes": 10853,
+      "sha256": "8f2c87b779566d6c5f49702e92dcbfd6d2988d6c6dcca981c55783dac1480596",
+      "git_blob_sha1": "e1c44b60bade975bd5bbad7b14441910ae60074c"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_status_service.png",
+      "bytes": 10931,
+      "sha256": "dab63e10b8b70e86f8fd3e4d100143907a8043e8826f865778fd77be4b9cbbdf",
+      "git_blob_sha1": "d1ad108a7fe22a632d53a66b08dfd68233ad1135"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_status_stale.png",
+      "bytes": 10866,
+      "sha256": "002cb6b056e2839e82e5f253d3c15a9c66a91869465ceb602b76e0d8a0af74e2",
+      "git_blob_sha1": "c8679a4e1876e2999b28313a94f2e1f5b2d9c7e3"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_status_stopped.png",
+      "bytes": 10729,
+      "sha256": "acc9e485382269ba41d53bf819f1621aa1759440debad173de40ca26aeb1f114",
+      "git_blob_sha1": "0317f0dfca85b13175ee6f94b362291d5db11e24"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_status_test.png",
+      "bytes": 10809,
+      "sha256": "72edb7dc3058ff75c0ad8d4a82682ae7609e448d73b6b3b0c964e93a602b9c3e",
+      "git_blob_sha1": "87d77622bdb01c8b54ee4acb75adca1e20b23584"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_status_wait.png",
+      "bytes": 11013,
+      "sha256": "97ebe0e647a52ee8dacd1046dce089819541f9b9d244c95c091b9acb63c54443",
+      "git_blob_sha1": "4410ffd9773c919a0c61760f907be30a2f2fc406"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_wifi_connecting.png",
+      "bytes": 10649,
+      "sha256": "db34f8cde95bf65d2a231cf85bd149025484f8bc3046e055b16e21ddebb74d4f",
+      "git_blob_sha1": "6d62649333b8f10e1d6f221410f457bf1b417ed6"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_wifi_diagnostic.png",
+      "bytes": 12151,
+      "sha256": "34669545c5228e8a3a8b64ae7d359ef5761f42125e30cba113226913aa41ce33",
+      "git_blob_sha1": "5e3748af81a793c5faf0ab57cda56bb7d8d37828"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_wifi_diagnostic_auth.png",
+      "bytes": 12308,
+      "sha256": "820e9987aed74c6d0cb8b5ddb8dc14035b98d06424bc370b2e5191380c923253",
+      "git_blob_sha1": "6d81dae46e86dc97d8b968c91b67b9c01172ce3d"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_wifi_off.png",
+      "bytes": 10688,
+      "sha256": "ad396a5409a8870757527dd2e80c6039348c21b6e67ee9df363cace720a1bb41",
+      "git_blob_sha1": "9f7ace2db08cbc68f415155199d7bb812e408c6b"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Vorschau/zentrale_central_wifi_weak.png",
+      "bytes": 10746,
+      "sha256": "3c366f4c0766f400ee148559c67bf04370ff596b7a4fad99a7811f4016b92f47",
+      "git_blob_sha1": "0997fa72875fefc855dd0206ed99a890bf295815"
+    },
+    {
+      "path": "output/software_v11_rtc_station/Windows_Bedienung_V011_5.md",
+      "bytes": 5459,
+      "sha256": "b2395832d108e09b7116a797839e1e700961924fab4bdad227f0a3872dc59e2b",
+      "git_blob_sha1": "3499cf332cb6e172b2297de08e81f0c49f72317b"
+    },
+    {
+      "path": "output/software_v11_speichern/BOOTFIX.md",
+      "bytes": 5435,
+      "sha256": "d9dc23b34778b3a832de4e8ca3df0eaf370e46f29106560567dec5bccf240f9f",
+      "git_blob_sha1": "849236f4a335cf5584b1d01761fb7a6f1194aa09"
+    },
+    {
+      "path": "output/software_v11_speichern/COPYRIGHT.md",
+      "bytes": 261,
+      "sha256": "932728f692220fe017dc9b7353d11b9ff2f213812875db7d5b3a46e5d5bd8b22",
+      "git_blob_sha1": "9b24915865db8e08c712352217c64e4ef0004102"
+    },
+    {
+      "path": "output/software_v11_speichern/Einrichtung_Webzentrale.md",
+      "bytes": 5468,
+      "sha256": "7f0306d0f71c35ef622a04a45d672f14dde02781f9f5d5ecd8e4ad95644c4a54",
+      "git_blob_sha1": "86d5ff3f68cac14a44424de367221c277d41b195"
+    },
+    {
+      "path": "output/software_v11_speichern/NEU_V011_2.md",
+      "bytes": 3921,
+      "sha256": "f0f6b0983e394aaea47553decd59a0224c12af6dd756450fba64637bcc6b13b3",
+      "git_blob_sha1": "7d2a3760718cf57c0b656d228e9292702a995644"
+    },
+    {
+      "path": "output/software_v11_speichern/NEU_V011_4.md",
+      "bytes": 5888,
+      "sha256": "771e3bb49690c27d8c54bfd3541e1069cee89f814c1d554892cc4a4b792b27cd",
+      "git_blob_sha1": "d3fe5540daba8e9407b172fc8e336306185ea956"
+    },
+    {
+      "path": "output/software_v11_speichern/NEU_V011_5.md",
+      "bytes": 5459,
+      "sha256": "b2395832d108e09b7116a797839e1e700961924fab4bdad227f0a3872dc59e2b",
+      "git_blob_sha1": "3499cf332cb6e172b2297de08e81f0c49f72317b"
+    },
+    {
+      "path": "output/software_v11_speichern/Pruefungen/USB_Konfiguration_1050.png",
+      "bytes": 52234,
+      "sha256": "6891bcbe6c883f68193762651447d33177dd206703b9772afd2adc5ebcfd1df7",
+      "git_blob_sha1": "f4ff0448b98c70c0d0fe1718ef552a0ebd3cbb95"
+    },
+    {
+      "path": "output/software_v11_speichern/Pruefungen/USB_Konfiguration_1240.png",
+      "bytes": 61144,
+      "sha256": "a56e433c5069454058180fab50f12610422ebdfbb922a338c67292fb6241b2e3",
+      "git_blob_sha1": "1ec462ebb0a4f5a733dda4c16712ff01460195c1"
+    },
+    {
+      "path": "output/software_v11_speichern/README.txt",
+      "bytes": 1427,
+      "sha256": "9deee7822d8022d8fefe5997407be498a64e6bd3ef675177b11d6cc1f35c57a3",
+      "git_blob_sha1": "4ba084c1d380e7d07e066067f46b616269dc736b"
+    },
+    {
+      "path": "output/software_v11_speichern/THIRD_PARTY_NOTICES.md",
+      "bytes": 4088,
+      "sha256": "d0ec9a6b77784d8859505927494b9789089c97ca8fdaab30c64c51e89735704d",
+      "git_blob_sha1": "f3356dbdde6e8d3ddfe7cb75d7edc7ad95855cf2"
+    },
+    {
+      "path": "output/software_v11_speichern/Technische_Dokumentation.md",
+      "bytes": 5287,
+      "sha256": "e44ec7d4ceebe946f3ceac56c9edfc129e8a64a6c660feaf34d7883f9e8ba6a8",
+      "git_blob_sha1": "57a74624c121d4574faa7b1e3cd0be68c97d8d0c"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/fahrkorb_conference.png",
+      "bytes": 5253,
+      "sha256": "aa053ee1284226cabf7249a8d9fe2c2be1cc43a6c3e2429eaae43fb7c1bdde95",
+      "git_blob_sha1": "bd20da5dadc3db7263e1602b32f85d47d4e690a6"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/fahrkorb_full.png",
+      "bytes": 5270,
+      "sha256": "e4d7f54fc854a94d0df68a3a0b550783299eb67f6114f42744e18cdf70aa6c9a",
+      "git_blob_sha1": "4113dc015948705338133f88c3bd8b2a820a2bc2"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/fahrkorb_ready.png",
+      "bytes": 5041,
+      "sha256": "1491ae1e5f3476d94467f7deba5049602e78843dcf3e99e01070bd1964346d74",
+      "git_blob_sha1": "0d5ca7266987e18fb1ca34f2f559d674d2acf802"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/maschinenraum_full.png",
+      "bytes": 5587,
+      "sha256": "6eeae750b48abdde18669bddabc3f63f3e1a70aba9eaa7d2228cfeadde7b3ed7",
+      "git_blob_sha1": "11d9db6064dc776cb4f06d14fc3f59d4003cde98"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/maschinenraum_join.png",
+      "bytes": 5423,
+      "sha256": "0d36bb5103c5b38ec7062d5553f75a5f88985dd71e46363c625fd9890e6aecab",
+      "git_blob_sha1": "11dd22f70c76f6a81c5c067f017424b388b4bc4f"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/maschinenraum_ready.png",
+      "bytes": 5363,
+      "sha256": "6f285bc974e398d7d18ef114ea2f92ae8bbf6cddda391cf08f50109d4071552a",
+      "git_blob_sha1": "1f3e53d1a9cf383fd62dede959bf6c1219e2389c"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/zentrale_central_diagnose.png",
+      "bytes": 10405,
+      "sha256": "07161288a7c3e0bb50f48ffa96c2ebfcc126979f9beeb3a0c5145f49ec8bbdc4",
+      "git_blob_sha1": "a611a644491118e7ba3a0191abce741690bf942b"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/zentrale_central_elena.png",
+      "bytes": 10043,
+      "sha256": "57913bcc5c246814bb0ff118cd70e78adca1fd0121e82cb59ba50fdfba81c8fc",
+      "git_blob_sha1": "e7aa48bb8a89b1ab5d516ef1cb74d08dff00a121"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/zentrale_central_io.png",
+      "bytes": 9795,
+      "sha256": "391a11adf899d34eaeb6913c76a18cde95369da1aac3d7d503fd70ff640e9e02",
+      "git_blob_sha1": "fb2349b105d5b0599fcf66386e43e1e9778065db"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/zentrale_central_overview.png",
+      "bytes": 10136,
+      "sha256": "1fc1b07cb0a4cedaef7115d02a33a2f233a0f6cc3bb07d5a683598cfb5e0564b",
+      "git_blob_sha1": "5ea5a6e65d100292bc464830bae736ee324f4765"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/zentrale_central_simulator.png",
+      "bytes": 11788,
+      "sha256": "b143fd04318b6da08ab5777b9b0bdfb5378ec25275dfcb7fdaac57c332186283",
+      "git_blob_sha1": "1229d862b247c67c72ecbbb7b85367c61dd98b98"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/zentrale_central_simulator_down.png",
+      "bytes": 11770,
+      "sha256": "062fb4d44c2c7c9dd5da972834e4a790da5f23fd81678f1bbe8d7573039518a4",
+      "git_blob_sha1": "5ca3f038b0852ce0d307b39738a451ea708c244b"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/zentrale_central_simulator_hold.png",
+      "bytes": 12109,
+      "sha256": "0f6c728e05bdc77610b34dcbf32fe9e1874d1c96caa2adb02db892224e971e19",
+      "git_blob_sha1": "2b514f645971df5f771299150b9600b3fc6f2ce5"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/zentrale_central_simulator_open.png",
+      "bytes": 11703,
+      "sha256": "27d94daa5a5b6cdddb527d20800ea70e4f818f5347a145c17eeba39f8edb16be",
+      "git_blob_sha1": "ecbc0b6809af49bf93637d88bd4f713018806c60"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/zentrale_central_wifi_connecting.png",
+      "bytes": 10104,
+      "sha256": "40462b4434d8324466f57e75b9d26e01bfd1b35a7cb433cf95c9a654fd84b240",
+      "git_blob_sha1": "b86133cee9c40e16ca23e5d1902f2e97195dd5bd"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/zentrale_central_wifi_diagnostic.png",
+      "bytes": 11703,
+      "sha256": "e0be1d1a596544ecf29ac1420e0bd58ee22afe1af0b0a78856242be7e70b974b",
+      "git_blob_sha1": "fc49f7b6420f44180caeb6e12099bb8a40e5cce0"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/zentrale_central_wifi_diagnostic_auth.png",
+      "bytes": 11884,
+      "sha256": "30ace849cd38b84fff578a0c42d0ebd96638a516539c17f7d6e4c4e54027c585",
+      "git_blob_sha1": "e6e97729cd0d9ab9dbc18180cefa5dd61e4afb05"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/zentrale_central_wifi_off.png",
+      "bytes": 10223,
+      "sha256": "b5bc2fae6b1a0dcf2e22f51730c7ef3288fd0ecf0d66f0d624225c8757206380",
+      "git_blob_sha1": "274a63a778719a1d70eec218383a5cb6ac718dd1"
+    },
+    {
+      "path": "output/software_v11_speichern/Vorschau/zentrale_central_wifi_weak.png",
+      "bytes": 10157,
+      "sha256": "99d6964e8133e6401ad27ae0934d097428973bc6aeddf989f04b7771ad38fc4a",
+      "git_blob_sha1": "610406cd95c591bba9f543c50e6aa47e042bb553"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/fahrkorb_conference.png",
+      "bytes": 5558,
+      "sha256": "b2c7fabd21f409100050cf2e8cbc53bd531006d530ea092b508c3f6ad4fc4b36",
+      "git_blob_sha1": "71feaab6a5c8bfd9644ce8dde341e164fc555225"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/fahrkorb_full.png",
+      "bytes": 5575,
+      "sha256": "75dbce89986a27c7bfce713d9c66bc0aaeb284daa30b35fcf47f96788228ff86",
+      "git_blob_sha1": "d1d28e878b23a449681ae469a41a0a530f5ee6bb"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/fahrkorb_ready.png",
+      "bytes": 5354,
+      "sha256": "40ff440a2429e1a2960bdf938326d0d46ec331905c310fcebd8a3eaee659c027",
+      "git_blob_sha1": "0fbeac212fb991502ebc590e6db05dc249be7656"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/fahrkorb_wifi_connecting.png",
+      "bytes": 5486,
+      "sha256": "8a87b8b7d880bf5aa19366007b6134bd8f8dfcbdab5975309970474c307d1d1a",
+      "git_blob_sha1": "63a649d14fc377d16f0e3e01f4ffd34d83e6c4df"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/fahrkorb_wifi_off.png",
+      "bytes": 5491,
+      "sha256": "baf877e18770ad7a5898d0fe64c108b125ff1a64d83a17df0a14695a17b0ac5c",
+      "git_blob_sha1": "c602a48f96f0847621581c3e300b81e6f067f572"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/fahrkorb_wifi_unpaired.png",
+      "bytes": 5463,
+      "sha256": "abd743936e854223813da755974b76a5deb2170a6cd1218baf4db41d5caeb750",
+      "git_blob_sha1": "f825fc334a5a62ed009a0946588e6cbf562674de"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/fahrkorb_wifi_weak.png",
+      "bytes": 5370,
+      "sha256": "cb9bcd8d8bec55856b918a041ff6a8554d86d043d2f6a4e3058a1ee6a4ed706d",
+      "git_blob_sha1": "07bc92bc4349c59992c1e2f7f3d2e6d534a4ff58"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/maschinenraum_full.png",
+      "bytes": 5890,
+      "sha256": "709a35a385206e4488fdaeefd9c96045a667ecef28b390d939842b489c998cc8",
+      "git_blob_sha1": "dd99b55d6e6a77937fde364e3540e476e4604684"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/maschinenraum_join.png",
+      "bytes": 5730,
+      "sha256": "3c428c1eca712ce03553848de20ff47f451502de3c39be90658322f086756d75",
+      "git_blob_sha1": "0b23cfcc22ddf320650eff2b77359c379641ddbe"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/maschinenraum_ready.png",
+      "bytes": 5671,
+      "sha256": "03c5088bea009ebacf2015151ff668eb1dea43f3fe8305b3fe0ecd7ad80a53be",
+      "git_blob_sha1": "64dbb17b0c62cebe417e32eb5b0934dec6906cd7"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/maschinenraum_wifi_connecting.png",
+      "bytes": 5726,
+      "sha256": "1e3d6fac2daec55d65e5a670c8d1dc888480a9903b599dcee1f63f86c3e5eae6",
+      "git_blob_sha1": "59ca7fbb02e85e3457edba5e9ecf9cb7b8e1ebed"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/maschinenraum_wifi_off.png",
+      "bytes": 5731,
+      "sha256": "f201e9a610a34a8db823a4cb3304cb1e703ad2382ed69217b16b26bb6b04ead2",
+      "git_blob_sha1": "43df83646daff4847ea7c7d8d74db7007983b8ec"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/maschinenraum_wifi_unpaired.png",
+      "bytes": 5707,
+      "sha256": "c5b336735e20713a66aedc0de03fdefbb7b9916aeddd401487283cc9efd7bc97",
+      "git_blob_sha1": "21f0991f1f5a1183c1d7c8b5ea0cc39c99d3f2d9"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/maschinenraum_wifi_weak.png",
+      "bytes": 5689,
+      "sha256": "5f2dd4349e13737f859573d4de1ada33943b2fe4476afbaa5d786c6ccd111bd7",
+      "git_blob_sha1": "48e65e461939320aff8010444f9f40dfb541148f"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_diagnose.png",
+      "bytes": 10871,
+      "sha256": "64f34baa44477f4a1de4c7207972635ecf9195741f3ecd6e06a336c727c73016",
+      "git_blob_sha1": "489e0b76db4516cb658bfe82458ab153e0678413"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_elena.png",
+      "bytes": 10502,
+      "sha256": "87867a712b8d9c7db71a722a7a6c17823fa63f2f69d327b2c5c594f623162a5d",
+      "git_blob_sha1": "588371c61b07b621cd8f492e7e70c69a3e9ac085"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_io.png",
+      "bytes": 10260,
+      "sha256": "8829d76ecdab31c597725a16b803b5ccadbfc8106d5262a520b5af3b1c5800b8",
+      "git_blob_sha1": "e1d8b62ed29a65a52c9ba73973cee1cb4be6be4c"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_overview.png",
+      "bytes": 10746,
+      "sha256": "874977be64b52a6c954268055b2c9eb4ecf621897aec65945d2056493acb9a45",
+      "git_blob_sha1": "08b08f29c41d99585968fa7950853f23e1052fc5"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_simulator.png",
+      "bytes": 12238,
+      "sha256": "049fea5db2f720abb6f44c30d57debf09d85e8db30df9ddafc8d3110b1f0abe2",
+      "git_blob_sha1": "3d76a75117a220778bc9d12937388cc8b9b8aae7"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_simulator_down.png",
+      "bytes": 12222,
+      "sha256": "754f8c8fcde86558a207a811a4db8f19f2dd4febbf2cc8fb94bc6a3b8ed0ab97",
+      "git_blob_sha1": "01672e17ad76fe57d103663babb961247a57d5fb"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_simulator_hold.png",
+      "bytes": 12559,
+      "sha256": "14b16d826a9aa623780ed3f547aa884a0ce911393196c2b693d0757e525b0d08",
+      "git_blob_sha1": "cc6b291cd3abdf0b5457ce332c2d60c5402a2bf1"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_simulator_open.png",
+      "bytes": 12152,
+      "sha256": "842c2ea95c2e1b2b8d425e31affd15eb49c654223e6972b3d45f7969546f794e",
+      "git_blob_sha1": "dcb9c02fd17c32e4defa40db4e014a2a6b0eac5b"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_status_alarm.png",
+      "bytes": 11049,
+      "sha256": "dd480a0ddfb051ff09f1edd445224bb559aa3bd4ef75bb3e8df3b4ce3ee6d01a",
+      "git_blob_sha1": "76cd2dd85c2c89f62ef01e30721ba09ea880af98"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_status_fault.png",
+      "bytes": 10814,
+      "sha256": "86feb6daea7fa65020a5d599a4beabda39a7e89a73bdc4658499b15697730e46",
+      "git_blob_sha1": "b8170b81a2c8065f5fa0325dc47506bb747a070a"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_status_off.png",
+      "bytes": 10694,
+      "sha256": "78da340c15555ca7c908497949a0b7038a4cc3cfcf3c641f13f5cff2233dcf5d",
+      "git_blob_sha1": "232f87e43293bfad68f0ffaa4861f577d0253e0a"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_status_pause.png",
+      "bytes": 10753,
+      "sha256": "ecfbf50c34dacf6db1abe3918818a133e6e4eeb9e151f9a94f18e178ee2d07c5",
+      "git_blob_sha1": "646db6baa0a6e82f067830d65556e4af85dd61ec"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_status_resume.png",
+      "bytes": 10860,
+      "sha256": "ada4505dd9e26d0b61b0b36a1e3b9dc4c475b18db38fcb8e434c5823c67218b3",
+      "git_blob_sha1": "b4fa9ce2263a882ddaa254f18a37718b83c8d876"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_status_sending.png",
+      "bytes": 10855,
+      "sha256": "dc50bfebfef0985204c7a3d7f2b20680aa905dd1f60e2936d441ba04d14933e5",
+      "git_blob_sha1": "5f20b18c4f32b428e995db8423eebc20a6f1ea62"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_status_service.png",
+      "bytes": 10934,
+      "sha256": "1053fd1d2010e2a644b7b16ff5ab5d2c848879ef26245a80eb329ff29e3835e2",
+      "git_blob_sha1": "5df4df47a6093fedc37f25dd9e6c8b677aaf93b8"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_status_stale.png",
+      "bytes": 10868,
+      "sha256": "fc5ece886032c244476d9751f28f07dde98bea5addec729979819814ca6b41f6",
+      "git_blob_sha1": "699ddd2e5f078a5b4e363184f214deec39b1d828"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_status_stopped.png",
+      "bytes": 10731,
+      "sha256": "567792d3044d502fc82e4a56593c576194f16545c837b2dbb9426cd0fe45d4b2",
+      "git_blob_sha1": "f72f23cafb9bd12967bdfaf7a8036499bd4f421e"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_status_test.png",
+      "bytes": 10811,
+      "sha256": "84a34cd10bd05b290925341dc78a28c91adeb06c0f7789f1a2292566b7b05598",
+      "git_blob_sha1": "2f36795ff08895dfcea62bd6870411cd09f2deee"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_status_wait.png",
+      "bytes": 11015,
+      "sha256": "669b989a7a9aaecfea0ef241f4d2e1d18c9b0602c58a60b66e07df4cf88ed86d",
+      "git_blob_sha1": "a453ea4d567c3278a3c52ec85b4cf3a0e47cabc0"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_wifi_connecting.png",
+      "bytes": 10651,
+      "sha256": "dd34193932f164f698bdccc38764872eb1c77d904ae57e1d0cfd3879e140dd6f",
+      "git_blob_sha1": "e211ddcf84798ea9997678e24c8e9f51747b3873"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_wifi_diagnostic.png",
+      "bytes": 12151,
+      "sha256": "7d4db7ca1fc2afdf17a08597939ff746b7afd862d6da8742790290ae312a76b6",
+      "git_blob_sha1": "63932d81f94e1afe25a8320a4a6e94994a7c3e71"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_wifi_diagnostic_auth.png",
+      "bytes": 12309,
+      "sha256": "611490fdbd58e8b320776b673a7115578ab3e6732c5e8689fd311b3a5d43a353",
+      "git_blob_sha1": "51ed7004059c1f5a95c0143e028e1715669c138b"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_wifi_off.png",
+      "bytes": 10690,
+      "sha256": "36fd57db52bdb984eac5c63c24b5ed80ebc3c8d3a7a971656cb14f1b97b4541d",
+      "git_blob_sha1": "a887f72c682202ba6e8456b27ba044daf6a97788"
+    },
+    {
+      "path": "output/software_v11_sprechstellen/Vorschau/zentrale_central_wifi_weak.png",
+      "bytes": 10749,
+      "sha256": "14660f78c31a28ad95df021a866d94416f07166dbb37ec830b45d2f4749ed4cc",
+      "git_blob_sha1": "e8015af2d1497cebde25015dc7ee35fb4c93759b"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/COPYRIGHT.md",
+      "bytes": 261,
+      "sha256": "932728f692220fe017dc9b7353d11b9ff2f213812875db7d5b3a46e5d5bd8b22",
+      "git_blob_sha1": "9b24915865db8e08c712352217c64e4ef0004102"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Einrichtung_Webzentrale.md",
+      "bytes": 5468,
+      "sha256": "7f0306d0f71c35ef622a04a45d672f14dde02781f9f5d5ecd8e4ad95644c4a54",
+      "git_blob_sha1": "86d5ff3f68cac14a44424de367221c277d41b195"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/NEU_V011_4.md",
+      "bytes": 5888,
+      "sha256": "771e3bb49690c27d8c54bfd3541e1069cee89f814c1d554892cc4a4b792b27cd",
+      "git_blob_sha1": "d3fe5540daba8e9407b172fc8e336306185ea956"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/NEU_V011_5.md",
+      "bytes": 5459,
+      "sha256": "b2395832d108e09b7116a797839e1e700961924fab4bdad227f0a3872dc59e2b",
+      "git_blob_sha1": "3499cf332cb6e172b2297de08e81f0c49f72317b"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/NEU_V011_6.md",
+      "bytes": 4793,
+      "sha256": "4f1e9722287d699000dbda358d1d437ae12362cccd1648adf598efe07df4c08a",
+      "git_blob_sha1": "11c472ce76f00bdafaff04536ff8e5373956ced8"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/README.txt",
+      "bytes": 1023,
+      "sha256": "cd73843e69a66c7a067bf7d70d29dabd5ae882d7b12d2118ae4b8e3bd86ff2cd",
+      "git_blob_sha1": "5fa76c75e500ff371069f527f606733bc17150a1"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/THIRD_PARTY_NOTICES.md",
+      "bytes": 4088,
+      "sha256": "d0ec9a6b77784d8859505927494b9789089c97ca8fdaab30c64c51e89735704d",
+      "git_blob_sha1": "f3356dbdde6e8d3ddfe7cb75d7edc7ad95855cf2"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Technische_Dokumentation.md",
+      "bytes": 5287,
+      "sha256": "e44ec7d4ceebe946f3ceac56c9edfc129e8a64a6c660feaf34d7883f9e8ba6a8",
+      "git_blob_sha1": "57a74624c121d4574faa7b1e3cd0be68c97d8d0c"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/fahrkorb_conference.png",
+      "bytes": 5253,
+      "sha256": "aa053ee1284226cabf7249a8d9fe2c2be1cc43a6c3e2429eaae43fb7c1bdde95",
+      "git_blob_sha1": "bd20da5dadc3db7263e1602b32f85d47d4e690a6"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/fahrkorb_full.png",
+      "bytes": 5270,
+      "sha256": "e4d7f54fc854a94d0df68a3a0b550783299eb67f6114f42744e18cdf70aa6c9a",
+      "git_blob_sha1": "4113dc015948705338133f88c3bd8b2a820a2bc2"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/fahrkorb_ready.png",
+      "bytes": 5041,
+      "sha256": "1491ae1e5f3476d94467f7deba5049602e78843dcf3e99e01070bd1964346d74",
+      "git_blob_sha1": "0d5ca7266987e18fb1ca34f2f559d674d2acf802"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/maschinenraum_full.png",
+      "bytes": 5587,
+      "sha256": "6eeae750b48abdde18669bddabc3f63f3e1a70aba9eaa7d2228cfeadde7b3ed7",
+      "git_blob_sha1": "11d9db6064dc776cb4f06d14fc3f59d4003cde98"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/maschinenraum_join.png",
+      "bytes": 5423,
+      "sha256": "0d36bb5103c5b38ec7062d5553f75a5f88985dd71e46363c625fd9890e6aecab",
+      "git_blob_sha1": "11dd22f70c76f6a81c5c067f017424b388b4bc4f"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/maschinenraum_ready.png",
+      "bytes": 5363,
+      "sha256": "6f285bc974e398d7d18ef114ea2f92ae8bbf6cddda391cf08f50109d4071552a",
+      "git_blob_sha1": "1f3e53d1a9cf383fd62dede959bf6c1219e2389c"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_diagnose.png",
+      "bytes": 10871,
+      "sha256": "64f34baa44477f4a1de4c7207972635ecf9195741f3ecd6e06a336c727c73016",
+      "git_blob_sha1": "489e0b76db4516cb658bfe82458ab153e0678413"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_elena.png",
+      "bytes": 10502,
+      "sha256": "87867a712b8d9c7db71a722a7a6c17823fa63f2f69d327b2c5c594f623162a5d",
+      "git_blob_sha1": "588371c61b07b621cd8f492e7e70c69a3e9ac085"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_io.png",
+      "bytes": 10260,
+      "sha256": "8829d76ecdab31c597725a16b803b5ccadbfc8106d5262a520b5af3b1c5800b8",
+      "git_blob_sha1": "e1d8b62ed29a65a52c9ba73973cee1cb4be6be4c"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_overview.png",
+      "bytes": 10746,
+      "sha256": "874977be64b52a6c954268055b2c9eb4ecf621897aec65945d2056493acb9a45",
+      "git_blob_sha1": "08b08f29c41d99585968fa7950853f23e1052fc5"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_simulator.png",
+      "bytes": 12238,
+      "sha256": "049fea5db2f720abb6f44c30d57debf09d85e8db30df9ddafc8d3110b1f0abe2",
+      "git_blob_sha1": "3d76a75117a220778bc9d12937388cc8b9b8aae7"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_simulator_down.png",
+      "bytes": 12222,
+      "sha256": "754f8c8fcde86558a207a811a4db8f19f2dd4febbf2cc8fb94bc6a3b8ed0ab97",
+      "git_blob_sha1": "01672e17ad76fe57d103663babb961247a57d5fb"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_simulator_hold.png",
+      "bytes": 12559,
+      "sha256": "14b16d826a9aa623780ed3f547aa884a0ce911393196c2b693d0757e525b0d08",
+      "git_blob_sha1": "cc6b291cd3abdf0b5457ce332c2d60c5402a2bf1"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_simulator_open.png",
+      "bytes": 12152,
+      "sha256": "842c2ea95c2e1b2b8d425e31affd15eb49c654223e6972b3d45f7969546f794e",
+      "git_blob_sha1": "dcb9c02fd17c32e4defa40db4e014a2a6b0eac5b"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_status_alarm.png",
+      "bytes": 11049,
+      "sha256": "dd480a0ddfb051ff09f1edd445224bb559aa3bd4ef75bb3e8df3b4ce3ee6d01a",
+      "git_blob_sha1": "76cd2dd85c2c89f62ef01e30721ba09ea880af98"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_status_fault.png",
+      "bytes": 10814,
+      "sha256": "86feb6daea7fa65020a5d599a4beabda39a7e89a73bdc4658499b15697730e46",
+      "git_blob_sha1": "b8170b81a2c8065f5fa0325dc47506bb747a070a"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_status_off.png",
+      "bytes": 10694,
+      "sha256": "78da340c15555ca7c908497949a0b7038a4cc3cfcf3c641f13f5cff2233dcf5d",
+      "git_blob_sha1": "232f87e43293bfad68f0ffaa4861f577d0253e0a"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_status_pause.png",
+      "bytes": 10753,
+      "sha256": "ecfbf50c34dacf6db1abe3918818a133e6e4eeb9e151f9a94f18e178ee2d07c5",
+      "git_blob_sha1": "646db6baa0a6e82f067830d65556e4af85dd61ec"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_status_resume.png",
+      "bytes": 10860,
+      "sha256": "ada4505dd9e26d0b61b0b36a1e3b9dc4c475b18db38fcb8e434c5823c67218b3",
+      "git_blob_sha1": "b4fa9ce2263a882ddaa254f18a37718b83c8d876"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_status_sending.png",
+      "bytes": 10855,
+      "sha256": "dc50bfebfef0985204c7a3d7f2b20680aa905dd1f60e2936d441ba04d14933e5",
+      "git_blob_sha1": "5f20b18c4f32b428e995db8423eebc20a6f1ea62"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_status_service.png",
+      "bytes": 10934,
+      "sha256": "1053fd1d2010e2a644b7b16ff5ab5d2c848879ef26245a80eb329ff29e3835e2",
+      "git_blob_sha1": "5df4df47a6093fedc37f25dd9e6c8b677aaf93b8"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_status_stale.png",
+      "bytes": 10868,
+      "sha256": "fc5ece886032c244476d9751f28f07dde98bea5addec729979819814ca6b41f6",
+      "git_blob_sha1": "699ddd2e5f078a5b4e363184f214deec39b1d828"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_status_stopped.png",
+      "bytes": 10731,
+      "sha256": "567792d3044d502fc82e4a56593c576194f16545c837b2dbb9426cd0fe45d4b2",
+      "git_blob_sha1": "f72f23cafb9bd12967bdfaf7a8036499bd4f421e"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_status_test.png",
+      "bytes": 10811,
+      "sha256": "84a34cd10bd05b290925341dc78a28c91adeb06c0f7789f1a2292566b7b05598",
+      "git_blob_sha1": "2f36795ff08895dfcea62bd6870411cd09f2deee"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_status_wait.png",
+      "bytes": 11015,
+      "sha256": "669b989a7a9aaecfea0ef241f4d2e1d18c9b0602c58a60b66e07df4cf88ed86d",
+      "git_blob_sha1": "a453ea4d567c3278a3c52ec85b4cf3a0e47cabc0"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_wifi_connecting.png",
+      "bytes": 10651,
+      "sha256": "dd34193932f164f698bdccc38764872eb1c77d904ae57e1d0cfd3879e140dd6f",
+      "git_blob_sha1": "e211ddcf84798ea9997678e24c8e9f51747b3873"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_wifi_diagnostic.png",
+      "bytes": 12151,
+      "sha256": "7d4db7ca1fc2afdf17a08597939ff746b7afd862d6da8742790290ae312a76b6",
+      "git_blob_sha1": "63932d81f94e1afe25a8320a4a6e94994a7c3e71"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_wifi_diagnostic_auth.png",
+      "bytes": 12309,
+      "sha256": "611490fdbd58e8b320776b673a7115578ab3e6732c5e8689fd311b3a5d43a353",
+      "git_blob_sha1": "51ed7004059c1f5a95c0143e028e1715669c138b"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_wifi_off.png",
+      "bytes": 10690,
+      "sha256": "36fd57db52bdb984eac5c63c24b5ed80ebc3c8d3a7a971656cb14f1b97b4541d",
+      "git_blob_sha1": "a887f72c682202ba6e8456b27ba044daf6a97788"
+    },
+    {
+      "path": "output/software_v11_statusanzeige/Vorschau/zentrale_central_wifi_weak.png",
+      "bytes": 10749,
+      "sha256": "14660f78c31a28ad95df021a866d94416f07166dbb37ec830b45d2f4749ed4cc",
+      "git_blob_sha1": "e8015af2d1497cebde25015dc7ee35fb4c93759b"
+    },
+    {
+      "path": "output/software_v11_taskbar/BOOTFIX.md",
+      "bytes": 5435,
+      "sha256": "d9dc23b34778b3a832de4e8ca3df0eaf370e46f29106560567dec5bccf240f9f",
+      "git_blob_sha1": "849236f4a335cf5584b1d01761fb7a6f1194aa09"
+    },
+    {
+      "path": "output/software_v11_taskbar/COPYRIGHT.md",
+      "bytes": 261,
+      "sha256": "932728f692220fe017dc9b7353d11b9ff2f213812875db7d5b3a46e5d5bd8b22",
+      "git_blob_sha1": "9b24915865db8e08c712352217c64e4ef0004102"
+    },
+    {
+      "path": "output/software_v11_taskbar/Einrichtung_Webzentrale.md",
+      "bytes": 5468,
+      "sha256": "7f0306d0f71c35ef622a04a45d672f14dde02781f9f5d5ecd8e4ad95644c4a54",
+      "git_blob_sha1": "86d5ff3f68cac14a44424de367221c277d41b195"
+    },
+    {
+      "path": "output/software_v11_taskbar/NEU_V011_2.md",
+      "bytes": 3921,
+      "sha256": "f0f6b0983e394aaea47553decd59a0224c12af6dd756450fba64637bcc6b13b3",
+      "git_blob_sha1": "7d2a3760718cf57c0b656d228e9292702a995644"
+    },
+    {
+      "path": "output/software_v11_taskbar/README.txt",
+      "bytes": 1342,
+      "sha256": "274923cb59f5b4608e9d56ff6da557e717783212041cffbcbfa0d85967d76ad1",
+      "git_blob_sha1": "70bc985da1522a9196694a957c297752153334bd"
+    },
+    {
+      "path": "output/software_v11_taskbar/THIRD_PARTY_NOTICES.md",
+      "bytes": 4088,
+      "sha256": "d0ec9a6b77784d8859505927494b9789089c97ca8fdaab30c64c51e89735704d",
+      "git_blob_sha1": "f3356dbdde6e8d3ddfe7cb75d7edc7ad95855cf2"
+    },
+    {
+      "path": "output/software_v11_taskbar/Technische_Dokumentation.md",
+      "bytes": 5287,
+      "sha256": "e44ec7d4ceebe946f3ceac56c9edfc129e8a64a6c660feaf34d7883f9e8ba6a8",
+      "git_blob_sha1": "57a74624c121d4574faa7b1e3cd0be68c97d8d0c"
+    },
+    {
+      "path": "output/software_v11_wlan/BOOTFIX.md",
+      "bytes": 5435,
+      "sha256": "d9dc23b34778b3a832de4e8ca3df0eaf370e46f29106560567dec5bccf240f9f",
+      "git_blob_sha1": "849236f4a335cf5584b1d01761fb7a6f1194aa09"
+    },
+    {
+      "path": "output/software_v11_wlan/COPYRIGHT.md",
+      "bytes": 261,
+      "sha256": "932728f692220fe017dc9b7353d11b9ff2f213812875db7d5b3a46e5d5bd8b22",
+      "git_blob_sha1": "9b24915865db8e08c712352217c64e4ef0004102"
+    },
+    {
+      "path": "output/software_v11_wlan/Einrichtung_Webzentrale.md",
+      "bytes": 5468,
+      "sha256": "7f0306d0f71c35ef622a04a45d672f14dde02781f9f5d5ecd8e4ad95644c4a54",
+      "git_blob_sha1": "86d5ff3f68cac14a44424de367221c277d41b195"
+    },
+    {
+      "path": "output/software_v11_wlan/NEU_V011_2.md",
+      "bytes": 3921,
+      "sha256": "f0f6b0983e394aaea47553decd59a0224c12af6dd756450fba64637bcc6b13b3",
+      "git_blob_sha1": "7d2a3760718cf57c0b656d228e9292702a995644"
+    },
+    {
+      "path": "output/software_v11_wlan/Pruefungen/Flashprotokoll.txt",
+      "bytes": 2958,
+      "sha256": "76cbf9577549e108ee20f82b854829135e6a4d06d4c2f61a70bb0def559d93bb",
+      "git_blob_sha1": "e93b7a129b43078805d477a1db89bb60fdf6e6ef"
+    },
+    {
+      "path": "output/software_v11_wlan/README.txt",
+      "bytes": 1376,
+      "sha256": "e235fa10dd4da2ee329c5cd827854de6729f437a702ef3abd237cd350d7fe8d4",
+      "git_blob_sha1": "fb71f916e4ce1a8db800ef19978c8185eec50d27"
+    },
+    {
+      "path": "output/software_v11_wlan/THIRD_PARTY_NOTICES.md",
+      "bytes": 4088,
+      "sha256": "d0ec9a6b77784d8859505927494b9789089c97ca8fdaab30c64c51e89735704d",
+      "git_blob_sha1": "f3356dbdde6e8d3ddfe7cb75d7edc7ad95855cf2"
+    },
+    {
+      "path": "output/software_v11_wlan/Technische_Dokumentation.md",
+      "bytes": 5287,
+      "sha256": "e44ec7d4ceebe946f3ceac56c9edfc129e8a64a6c660feaf34d7883f9e8ba6a8",
+      "git_blob_sha1": "57a74624c121d4574faa7b1e3cd0be68c97d8d0c"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/WLAN_Status_Uebersicht.png",
+      "bytes": 29284,
+      "sha256": "7f2b97ff26aceb5de1fd8f651c3cf7f58b2fd466d819d92d48c216a36dbffb5c",
+      "git_blob_sha1": "4ff330a33b9d1dd6a2162868cc392016f033c649"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/fahrkorb_conference.png",
+      "bytes": 5253,
+      "sha256": "aa053ee1284226cabf7249a8d9fe2c2be1cc43a6c3e2429eaae43fb7c1bdde95",
+      "git_blob_sha1": "bd20da5dadc3db7263e1602b32f85d47d4e690a6"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/fahrkorb_full.png",
+      "bytes": 5270,
+      "sha256": "e4d7f54fc854a94d0df68a3a0b550783299eb67f6114f42744e18cdf70aa6c9a",
+      "git_blob_sha1": "4113dc015948705338133f88c3bd8b2a820a2bc2"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/fahrkorb_ready.png",
+      "bytes": 5041,
+      "sha256": "1491ae1e5f3476d94467f7deba5049602e78843dcf3e99e01070bd1964346d74",
+      "git_blob_sha1": "0d5ca7266987e18fb1ca34f2f559d674d2acf802"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/maschinenraum_full.png",
+      "bytes": 5587,
+      "sha256": "6eeae750b48abdde18669bddabc3f63f3e1a70aba9eaa7d2228cfeadde7b3ed7",
+      "git_blob_sha1": "11d9db6064dc776cb4f06d14fc3f59d4003cde98"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/maschinenraum_join.png",
+      "bytes": 5423,
+      "sha256": "0d36bb5103c5b38ec7062d5553f75a5f88985dd71e46363c625fd9890e6aecab",
+      "git_blob_sha1": "11dd22f70c76f6a81c5c067f017424b388b4bc4f"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/maschinenraum_ready.png",
+      "bytes": 5363,
+      "sha256": "6f285bc974e398d7d18ef114ea2f92ae8bbf6cddda391cf08f50109d4071552a",
+      "git_blob_sha1": "1f3e53d1a9cf383fd62dede959bf6c1219e2389c"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/zentrale_central_diagnose.png",
+      "bytes": 10097,
+      "sha256": "5876239c69bbac175ff457b243cabafc0ad34c5f0a96c4ec68c3ae3a79657c34",
+      "git_blob_sha1": "84fe6b86d76685aabbb514d120ea6469798778c7"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/zentrale_central_elena.png",
+      "bytes": 10041,
+      "sha256": "1315de41c44df8eb000a58e086253a50692a611d43694760f2205d1876962342",
+      "git_blob_sha1": "11bc9b340402d0249b64fcb3e063572c13839fd5"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/zentrale_central_io.png",
+      "bytes": 9794,
+      "sha256": "76583bb320406e99cf6033dbfe38bd25f4daf68eb0ed6222153c618eb29c3734",
+      "git_blob_sha1": "f6df19289c9e80ba5b7365071d5ef3d4d66f4c8e"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/zentrale_central_overview.png",
+      "bytes": 10134,
+      "sha256": "3a06eeb21ef440feb926dfb78775ae1e0e0e28e64dd291a0c45110809ea9a75c",
+      "git_blob_sha1": "d8b07b027b23bcee1a36ef75ff962d94b7d3dcfb"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/zentrale_central_simulator.png",
+      "bytes": 11786,
+      "sha256": "f2e7c6094d4e9537b6d1660748a78b346e24d999f369b077dfa126dd59b8ced4",
+      "git_blob_sha1": "656db8260b9a380397fb99597261e79d4e30ccee"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/zentrale_central_simulator_down.png",
+      "bytes": 11769,
+      "sha256": "87fb42080f2f8a87c389e3d85a64d2b19d5e06ae0c40e6d03f1635e961d615ab",
+      "git_blob_sha1": "412533732fbee4bd84b6f026faca9e1dc5db7044"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/zentrale_central_simulator_hold.png",
+      "bytes": 12107,
+      "sha256": "26facd9f19926d617cb14618ea3f3641c6adce9e3e4ff9c4ee3cbe576f8ea426",
+      "git_blob_sha1": "120c461c9b5acd421d30e48cd8d04c7803a4f484"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/zentrale_central_simulator_open.png",
+      "bytes": 11701,
+      "sha256": "67b4312d47b60c2f48329c07aca11ed6e22689f1f433c5962a30a203892d50cb",
+      "git_blob_sha1": "a867d116a5af43a1db90e57301848dae129f0cd9"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/zentrale_central_wifi_connecting.png",
+      "bytes": 10103,
+      "sha256": "b1e8e6587978514c3ecd6c1080486bb69c10526eadf93a6e78e5dad5bedeb4f6",
+      "git_blob_sha1": "91a5a948b03be094353d495aad1f66871a83779b"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/zentrale_central_wifi_off.png",
+      "bytes": 10224,
+      "sha256": "0b40d6e896545d9e7d2e8264069cf9145049b006850997fca315e08bbde87251",
+      "git_blob_sha1": "10ce09706aca5912dd67fc6461e070cdb930c1fd"
+    },
+    {
+      "path": "output/software_v11_wlan/Vorschau/zentrale_central_wifi_weak.png",
+      "bytes": 10155,
+      "sha256": "7db752899629e1da09f4e940152c9ab7563a4e83088655af30cab0d9c6dfc5d3",
+      "git_blob_sha1": "eaf8a410b9844abd115122aed97ab72ff2383f3f"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/BOOTFIX.md",
+      "bytes": 5435,
+      "sha256": "d9dc23b34778b3a832de4e8ca3df0eaf370e46f29106560567dec5bccf240f9f",
+      "git_blob_sha1": "849236f4a335cf5584b1d01761fb7a6f1194aa09"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/COPYRIGHT.md",
+      "bytes": 261,
+      "sha256": "932728f692220fe017dc9b7353d11b9ff2f213812875db7d5b3a46e5d5bd8b22",
+      "git_blob_sha1": "9b24915865db8e08c712352217c64e4ef0004102"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Einrichtung_Webzentrale.md",
+      "bytes": 5468,
+      "sha256": "7f0306d0f71c35ef622a04a45d672f14dde02781f9f5d5ecd8e4ad95644c4a54",
+      "git_blob_sha1": "86d5ff3f68cac14a44424de367221c277d41b195"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/NEU_V011_2.md",
+      "bytes": 3921,
+      "sha256": "f0f6b0983e394aaea47553decd59a0224c12af6dd756450fba64637bcc6b13b3",
+      "git_blob_sha1": "7d2a3760718cf57c0b656d228e9292702a995644"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/NEU_V011_4.md",
+      "bytes": 5888,
+      "sha256": "771e3bb49690c27d8c54bfd3541e1069cee89f814c1d554892cc4a4b792b27cd",
+      "git_blob_sha1": "d3fe5540daba8e9407b172fc8e336306185ea956"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/README.txt",
+      "bytes": 1316,
+      "sha256": "52c0cbb3504892c0783d6e94e7b30689b31bd637ed748e8751998078ea3284f1",
+      "git_blob_sha1": "a47f07bd20fe563bb330c44bff0dbfad3bef69f7"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/THIRD_PARTY_NOTICES.md",
+      "bytes": 4088,
+      "sha256": "d0ec9a6b77784d8859505927494b9789089c97ca8fdaab30c64c51e89735704d",
+      "git_blob_sha1": "f3356dbdde6e8d3ddfe7cb75d7edc7ad95855cf2"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Technische_Dokumentation.md",
+      "bytes": 5287,
+      "sha256": "e44ec7d4ceebe946f3ceac56c9edfc129e8a64a6c660feaf34d7883f9e8ba6a8",
+      "git_blob_sha1": "57a74624c121d4574faa7b1e3cd0be68c97d8d0c"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/fahrkorb_conference.png",
+      "bytes": 5253,
+      "sha256": "aa053ee1284226cabf7249a8d9fe2c2be1cc43a6c3e2429eaae43fb7c1bdde95",
+      "git_blob_sha1": "bd20da5dadc3db7263e1602b32f85d47d4e690a6"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/fahrkorb_full.png",
+      "bytes": 5270,
+      "sha256": "e4d7f54fc854a94d0df68a3a0b550783299eb67f6114f42744e18cdf70aa6c9a",
+      "git_blob_sha1": "4113dc015948705338133f88c3bd8b2a820a2bc2"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/fahrkorb_ready.png",
+      "bytes": 5041,
+      "sha256": "1491ae1e5f3476d94467f7deba5049602e78843dcf3e99e01070bd1964346d74",
+      "git_blob_sha1": "0d5ca7266987e18fb1ca34f2f559d674d2acf802"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/maschinenraum_full.png",
+      "bytes": 5587,
+      "sha256": "6eeae750b48abdde18669bddabc3f63f3e1a70aba9eaa7d2228cfeadde7b3ed7",
+      "git_blob_sha1": "11d9db6064dc776cb4f06d14fc3f59d4003cde98"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/maschinenraum_join.png",
+      "bytes": 5423,
+      "sha256": "0d36bb5103c5b38ec7062d5553f75a5f88985dd71e46363c625fd9890e6aecab",
+      "git_blob_sha1": "11dd22f70c76f6a81c5c067f017424b388b4bc4f"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/maschinenraum_ready.png",
+      "bytes": 5363,
+      "sha256": "6f285bc974e398d7d18ef114ea2f92ae8bbf6cddda391cf08f50109d4071552a",
+      "git_blob_sha1": "1f3e53d1a9cf383fd62dede959bf6c1219e2389c"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/zentrale_central_diagnose.png",
+      "bytes": 10411,
+      "sha256": "f2ff1d5b3b02b77da6976a4c8790657c3a5a5e97b7e5f6f8455c690e439d39b5",
+      "git_blob_sha1": "ca2a920a787acdd7bef9ed2613f7bd47719eaed3"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/zentrale_central_elena.png",
+      "bytes": 10049,
+      "sha256": "72b15b1cec6f9b31c1cd7c590402cccb13ff155e1df62fbef206da2fb7f2c587",
+      "git_blob_sha1": "10022033690b7fa0499eea534eda22815cfd8f2c"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/zentrale_central_io.png",
+      "bytes": 9802,
+      "sha256": "571e3db436b4309f5013a0fbb01503e02249a296148877652f1aedee2072181a",
+      "git_blob_sha1": "9bf3a39002d08d57761e8007b39ac31e0168c2ac"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/zentrale_central_overview.png",
+      "bytes": 10142,
+      "sha256": "c9d9a56744dd82a20582a35af74b2fa6d21c97d8ce59a71c8f4158d26b77af63",
+      "git_blob_sha1": "d09b16c2e12fffa594761d8761ba8d0e498d1eac"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/zentrale_central_simulator.png",
+      "bytes": 11795,
+      "sha256": "d4ac92b4e4ccd31a727ce0dce6583cf087bd7d3079b60df11888c8ab368b21ea",
+      "git_blob_sha1": "e2acc32f0071fbc22dd4050464bc9788aed764fb"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/zentrale_central_simulator_down.png",
+      "bytes": 11777,
+      "sha256": "794d7da8dbb00190d12ad0920911fb97a03bbe2b6653e2b9837eddf71e3ae212",
+      "git_blob_sha1": "2d3c6d2d08507fe2eacb213c01d5040ca9e55f4a"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/zentrale_central_simulator_hold.png",
+      "bytes": 12115,
+      "sha256": "fd9ac3013dcc0a3374629b4269c5b31c9858a4c7d0aacc53607701daefcd03eb",
+      "git_blob_sha1": "032214e9cfc03f1e8c89f76d66fbdc7fef1d1707"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/zentrale_central_simulator_open.png",
+      "bytes": 11709,
+      "sha256": "fa5afa48922aae8c091d4358260daec3c240b00c9161c618e3a19af67241f691",
+      "git_blob_sha1": "005f54b0aa3cf241fba128655cf9cb8a8e6f5d3a"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/zentrale_central_wifi_connecting.png",
+      "bytes": 10110,
+      "sha256": "efb212f4b3bd3318dfc4a133f3bddf0e9629f6fa9e99326b48dcd16b1c5ecc52",
+      "git_blob_sha1": "c9a78ce3817add0c2032febba3ed76fe02eaa5d2"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/zentrale_central_wifi_diagnostic.png",
+      "bytes": 11709,
+      "sha256": "5fcc607cadc2a55e9a0913963fa6993c3233c4c5cb5d11340729f03a276103bd",
+      "git_blob_sha1": "5feedcd64d3602e700277aa323e5a6e38e3777ad"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/zentrale_central_wifi_diagnostic_auth.png",
+      "bytes": 11889,
+      "sha256": "bd3d6a57d714a5a23f05bed004a8d4791ccc210f2af6288de4ba821d23ee0536",
+      "git_blob_sha1": "ae289c96fd89dcc7df16ad06b333fc94b18b6421"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/zentrale_central_wifi_off.png",
+      "bytes": 10231,
+      "sha256": "dcde9a79f07a6c8853cbccca0ebf58eb95a6e7ecb7bdcf66c16e837f29d92fb0",
+      "git_blob_sha1": "dd4a7119a565067cd02969990f0ea529b3789867"
+    },
+    {
+      "path": "output/software_v11_wlan_diagnose/Vorschau/zentrale_central_wifi_weak.png",
+      "bytes": 10161,
+      "sha256": "c4ee525c768c9cd1ec3e4b35c49d976d762da000106063e8d767a27e615693fd",
+      "git_blob_sha1": "11d496fc9421c2a9f60185556f440a2ad04db2e0"
+    },
+    {
       "path": "output/virtual_tests_v082/README.md",
       "bytes": 1144,
       "sha256": "a1036541739ca2ce28b90204f39c91bee0c8c38131a725f72eb42cda42dd8637",
@@ -18487,15 +20491,69 @@
     },
     {
       "path": "pc/notruf_simulator/__init__.py",
-      "bytes": 94,
-      "sha256": "df0d8e147c7c7d2932e22c42f61087738ff7b5b6cc7fa66140d73e327293191a",
-      "git_blob_sha1": "2742f8734b0899a5b31efe4a07403ac97cd0dda7"
+      "bytes": 97,
+      "sha256": "5253abf08ea9905487667de165e575d7807b955faf94f3ab5abc8c6d4351a538",
+      "git_blob_sha1": "2e28439c6cc87aac96176cba6dfe28e817bcddb7"
     },
     {
       "path": "pc/notruf_simulator/__main__.py",
-      "bytes": 1636,
-      "sha256": "5b5d78a7bb6e9fe07abd5a3837b882aeebdc154b8546b1a78441e4460b8a67d5",
-      "git_blob_sha1": "f9ccbf328970a51537c560a6bbda5d880d422bec"
+      "bytes": 2050,
+      "sha256": "a1944700f8c215f0afaac40ae3b51bdc5b7225ee3fc8a1eb6e24c0216202c7f3",
+      "git_blob_sha1": "bdd8509b7e7e6f851c9a7ae6aa3b3f9120bc1372"
+    },
+    {
+      "path": "pc/notruf_simulator/assets/README.md",
+      "bytes": 875,
+      "sha256": "03cdb9bd22bb8ea14794b5153be7a59eb22dc0205a4691f723c2e2bca9c2d53b",
+      "git_blob_sha1": "de23dbc267242c0733c0a95001543811f68481dc"
+    },
+    {
+      "path": "pc/notruf_simulator/assets/elena-logo.png",
+      "bytes": 487749,
+      "sha256": "d327970892310f9f007470bd880fe62aa0c29e88b14a8c0f0323900526c6bfd5",
+      "git_blob_sha1": "8ffb4a4be4aa5aec43f894093891560edf29c652"
+    },
+    {
+      "path": "pc/notruf_simulator/assets/elena-ui.png",
+      "bytes": 60872,
+      "sha256": "4686e1e5d429fb18abcf7fca422444ac454a399a2be44fee3ee1cb34502f9c91",
+      "git_blob_sha1": "ae004fc152d89d0371367fe4eb584e9099753821"
+    },
+    {
+      "path": "pc/notruf_simulator/assets/elena.ico",
+      "bytes": 5304,
+      "sha256": "31b254b200b4960fd3cbebb4936e4fa3190150ea81e7e1f65c0fd14e5426e963",
+      "git_blob_sha1": "e9e696b552749c2577074180fd4739ee940d28c2"
+    },
+    {
+      "path": "pc/notruf_simulator/assets/icons-v3/elena-icon-16x16-white.png",
+      "bytes": 192,
+      "sha256": "587200ebe591b3a03c923a4749e838ac30db24b94896572e44b8af326ecba91e",
+      "git_blob_sha1": "dfa98c33e426886d41fd0f06157811d36e6a7305"
+    },
+    {
+      "path": "pc/notruf_simulator/assets/icons-v3/elena-icon-32x32-white.png",
+      "bytes": 311,
+      "sha256": "59074a3e4c2ea6bcb8dd8adb30333e6d0d57ca3f88a9646be9ec2e77d7bb237f",
+      "git_blob_sha1": "7088ac72ce97104f18d125d2ab669a4c998369b6"
+    },
+    {
+      "path": "pc/notruf_simulator/assets/icons-v3/elena-icon-64x64-white.png",
+      "bytes": 4747,
+      "sha256": "441deda4f7a438af2ef5385ca5bc2cecb8fc058812b9a53563055129205eea92",
+      "git_blob_sha1": "346c32de599e5e238d13a86cd9a2743bdcca3eb2"
+    },
+    {
+      "path": "pc/notruf_simulator/assets/icons-v3/elena-icon-white.ico",
+      "bytes": 5304,
+      "sha256": "31b254b200b4960fd3cbebb4936e4fa3190150ea81e7e1f65c0fd14e5426e963",
+      "git_blob_sha1": "e9e696b552749c2577074180fd4739ee940d28c2"
+    },
+    {
+      "path": "pc/notruf_simulator/central_address.py",
+      "bytes": 964,
+      "sha256": "5451d928bc24ce93c1ee6d8feed247506b64cfca50ce5b8bfbdefc233f805008",
+      "git_blob_sha1": "45a45304ea43867d906b12bf11cdfee5d4148a66"
     },
     {
       "path": "pc/notruf_simulator/dsp.py",
@@ -18504,16 +20562,22 @@
       "git_blob_sha1": "c7e818d5e4fc047532cd30f0be52c36155545c5b"
     },
     {
+      "path": "pc/notruf_simulator/elena_config.py",
+      "bytes": 3248,
+      "sha256": "e9fbb496955d33cbfacba4c06ad84ba2503733c8b5fb7d25bac1588f0863f48f",
+      "git_blob_sha1": "fcf734bbdfe34659a06f66be9026574fbe83d415"
+    },
+    {
       "path": "pc/notruf_simulator/flash.py",
-      "bytes": 1436,
-      "sha256": "3f6d6a6414e5e65fa662943a1baff139d9904d9fb1061de34494b31b549c44dc",
-      "git_blob_sha1": "4ae8e95965f0ced19cda2b0a72041d7ef106bead"
+      "bytes": 1596,
+      "sha256": "94ea7514755c57ba32542bdaefd4d6227d7719e19d39cf6fdf4c5664592b726b",
+      "git_blob_sha1": "ec8f6c0075aa658669e3b0ec3615f328fc49a268"
     },
     {
       "path": "pc/notruf_simulator/p100.py",
-      "bytes": 2175,
-      "sha256": "0f44a4b049eed17a90d2f074317b94ae98a1798e0c92d8a5f38cf304743183bb",
-      "git_blob_sha1": "3e0c70e9bc9d57f84e139495d90b95c7a898ce46"
+      "bytes": 2515,
+      "sha256": "0686f89ff8a496d23ea4e042f63fbd0c5bb900e9062568ce9dca47654c5d4963",
+      "git_blob_sha1": "a672ac274a35914a5b2e75c542173a0606cbd033"
     },
     {
       "path": "pc/notruf_simulator/server.py",
@@ -18529,21 +20593,27 @@
     },
     {
       "path": "pc/notruf_simulator/ui.py",
-      "bytes": 23438,
-      "sha256": "ac506eac42ebdb4c1b32d1eef9c7e288432c642d9d7237f0ddae67617ca1b573",
-      "git_blob_sha1": "8f544f444fa55961dc1d3f55aaecc9e9cac87405"
+      "bytes": 42225,
+      "sha256": "acd7350de43f8c4d27befa1122a2746a3b49791577dcd15f934a7f40d0552692",
+      "git_blob_sha1": "9d611e331f5282d4aebf3706b6f105b760e9992a"
     },
     {
       "path": "pc/notruf_simulator/usb_config.py",
       "bytes": 2876,
-      "sha256": "691a1198c791d01c88ce1bc30982d33d77b4026285a4f01444098235145d0b8d",
-      "git_blob_sha1": "a99cb1feade3fb63cd5e7f4501bcae40f2b59ed1"
+      "sha256": "5ce50b4b5b6ed5281d9f79618a580d8a13a6581a529417def35fd00fed54602a",
+      "git_blob_sha1": "f280b9bbc9e9074a0a69acb057da1dcf8f454e7e"
+    },
+    {
+      "path": "pc/notruf_simulator/windows_branding.py",
+      "bytes": 3604,
+      "sha256": "182e8a2ee5956774e0889b64fcf9c0df087550b1d19695ee9d1c700783dc3ff8",
+      "git_blob_sha1": "9caef1cc2548a9d396e6b61d1dd560d054c0b5a5"
     },
     {
       "path": "pc/requirements.txt",
-      "bytes": 62,
-      "sha256": "4daeb4dff44493fada818ee3a40d309460331d19a1e56e3f512de2317a29875b",
-      "git_blob_sha1": "39bdc642e73e020c3e501e6663caece8ba01707e"
+      "bytes": 77,
+      "sha256": "01e06d01060da2269d24022931ce812bcf12c055a173f92c27f7c589599f2205",
+      "git_blob_sha1": "54bdd7d5e554259acc2d3832cbcbe0c05a222a78"
     },
     {
       "path": "simulator_rp2040/CHANGELOG.md",
@@ -18554,20 +20624,20 @@
     {
       "path": "simulator_rp2040/CMakeLists.txt",
       "bytes": 2057,
-      "sha256": "81ba316bf6d7b7031c6558b4e3ae57e29d631cfc83975bdfcf27133e7ffd8d21",
-      "git_blob_sha1": "8080604203684dba7b29d4e8c03ee129b849225f"
+      "sha256": "f0231d490219e29a50647f068abca7f84d7eb8e576e50f493637693f6796bcc8",
+      "git_blob_sha1": "59682952ced4a17e051f68767490a35917a9ec3e"
     },
     {
       "path": "simulator_rp2040/README.md",
-      "bytes": 6505,
-      "sha256": "3bba8a7d6fb32202cff4d4a5a457865f2c887e4fdf62b9cc1b011aee8a1b0f34",
-      "git_blob_sha1": "a415206c34cbbf27ec8b736ab52e1c79423320f3"
+      "bytes": 7165,
+      "sha256": "ca4774daa8d2cab8d1a4e99d7c1f3bdd7bb4e3a9dc36520e005ca8c12acb246f",
+      "git_blob_sha1": "e17371b32f10a2a5875dc4264e13b445b1acc53f"
     },
     {
       "path": "simulator_rp2040/assets/branding.json",
-      "bytes": 304,
-      "sha256": "29492f6435072293730dc86f64484aeddfb39dea4b11463ae4d654436a3a5dad",
-      "git_blob_sha1": "ab56e5ee5735cb536a17d89f3e8975d5c5592693"
+      "bytes": 417,
+      "sha256": "cf729a0d8e7820456390500613697fd0115d3d6f63942946ab5124266349792b",
+      "git_blob_sha1": "2d390412d37ab3fd013c1af4a85e201e978f9395"
     },
     {
       "path": "simulator_rp2040/assets/elena-logo.png",
@@ -18583,9 +20653,39 @@
     },
     {
       "path": "simulator_rp2040/assets/elena.ico",
-      "bytes": 51896,
-      "sha256": "b9ce5caf15240220ff8f8aba1ea49b19359e2b48ab5e710c217ec3c9c416f1b9",
-      "git_blob_sha1": "0f1c3422ce2a796b5b28bdf90c435c425ce6a0f8"
+      "bytes": 5304,
+      "sha256": "31b254b200b4960fd3cbebb4936e4fa3190150ea81e7e1f65c0fd14e5426e963",
+      "git_blob_sha1": "e9e696b552749c2577074180fd4739ee940d28c2"
+    },
+    {
+      "path": "simulator_rp2040/assets/icons-v3/elena-icon-16x16-white.png",
+      "bytes": 192,
+      "sha256": "587200ebe591b3a03c923a4749e838ac30db24b94896572e44b8af326ecba91e",
+      "git_blob_sha1": "dfa98c33e426886d41fd0f06157811d36e6a7305"
+    },
+    {
+      "path": "simulator_rp2040/assets/icons-v3/elena-icon-32x32-white.png",
+      "bytes": 311,
+      "sha256": "59074a3e4c2ea6bcb8dd8adb30333e6d0d57ca3f88a9646be9ec2e77d7bb237f",
+      "git_blob_sha1": "7088ac72ce97104f18d125d2ab669a4c998369b6"
+    },
+    {
+      "path": "simulator_rp2040/assets/icons-v3/elena-icon-64x64-white.png",
+      "bytes": 4747,
+      "sha256": "441deda4f7a438af2ef5385ca5bc2cecb8fc058812b9a53563055129205eea92",
+      "git_blob_sha1": "346c32de599e5e238d13a86cd9a2743bdcca3eb2"
+    },
+    {
+      "path": "simulator_rp2040/assets/icons-v3/elena-icon-white.ico",
+      "bytes": 5304,
+      "sha256": "31b254b200b4960fd3cbebb4936e4fa3190150ea81e7e1f65c0fd14e5426e963",
+      "git_blob_sha1": "e9e696b552749c2577074180fd4739ee940d28c2"
+    },
+    {
+      "path": "simulator_rp2040/assets/icons-v3/source.json",
+      "bytes": 474,
+      "sha256": "f8c5c9cebeefa945f3df0ce9f2290e88b8be52ed10c313924392b923e00bfa7a",
+      "git_blob_sha1": "e93425d222e4d0a5939c704408906351982db587"
     },
     {
       "path": "simulator_rp2040/dependencies.lock.json",
@@ -18595,9 +20695,9 @@
     },
     {
       "path": "simulator_rp2040/docs/ELENA_WLAN.md",
-      "bytes": 7313,
-      "sha256": "5647a91ab8ed1eb19ba9aa2ff66c8d4a44eeedca7f3606d0c72a3eed48834d0e",
-      "git_blob_sha1": "b19feaca12cb230950eac1a955c7c6338b77a46e"
+      "bytes": 12320,
+      "sha256": "d91616bd065a0bd5f648af0ca7dfa472225bbed5f422dfad0383b9b57b32b2a7",
+      "git_blob_sha1": "588523b21712210568d343e3d9553fb55a67a72e"
     },
     {
       "path": "simulator_rp2040/docs/PICO2W_LCD.md",
@@ -18607,9 +20707,9 @@
     },
     {
       "path": "simulator_rp2040/docs/START_ELENA.html",
-      "bytes": 4672,
-      "sha256": "f09e63776cd116ed3433b1b545f429e7998aab21af1aadde21e922db6f607f78",
-      "git_blob_sha1": "1ca929dd1b4749da5e2b523f80b2614507b03e08"
+      "bytes": 6987,
+      "sha256": "e048fd0e719a99f95a1ba669758c4a2a93b3fbe219050bf1173ea9b910cfdcdd",
+      "git_blob_sha1": "8995114fc4fd404ace151997299780f7e042f0be"
     },
     {
       "path": "simulator_rp2040/docs/i2c_receiver_example.cpp",
@@ -18619,9 +20719,9 @@
     },
     {
       "path": "simulator_rp2040/licenses/README.txt",
-      "bytes": 1058,
-      "sha256": "c48ac46d48d66e760e03b9f58bca3161bdc98c92fcf7c671a24791aafeebd9c4",
-      "git_blob_sha1": "1fc69ed75df34b30b03231a5524bd3dbfb124d5e"
+      "bytes": 1293,
+      "sha256": "bb1d2baca0df3e5a89e8d8f7e57c07094da7e027a9eccefa3de6849a18cee34f",
+      "git_blob_sha1": "53cb40dfe3784289fc0d5383e41a3a86b3d3d13a"
     },
     {
       "path": "simulator_rp2040/licenses/Tiny-DLTNG-Reuse.json",
@@ -18697,9 +20797,9 @@
     },
     {
       "path": "simulator_rp2040/src/config_payload.h",
-      "bytes": 997129,
-      "sha256": "e1c8053f8844b146e1118fc46014ec3d67c06ea4ee9d9d8f32eaa072c63eb6d1",
-      "git_blob_sha1": "f51334cd5ac56d3791fac85468de59b3eab84ae6"
+      "bytes": 2699273,
+      "sha256": "1677c7c13ca29c64ed641cd8067486c1b43dd6f0193cd1ac395fb370fb86b0f2",
+      "git_blob_sha1": "dbab701d8d7cecfdb619875647394288fe096db3"
     },
     {
       "path": "simulator_rp2040/src/display.h",
@@ -18721,9 +20821,9 @@
     },
     {
       "path": "simulator_rp2040/src/elena_http.h",
-      "bytes": 3961,
-      "sha256": "a30ab3fec849221e0f8c557f520916d8d635bc8b6926fb7117fc026eb8654baa",
-      "git_blob_sha1": "2bd4eb65e45887dd38d5a5dc92d602c5b8759740"
+      "bytes": 4737,
+      "sha256": "0d79534c3143e299ad016e0ae72a31a8951e9a09e48d68165522b0fbff8ceb10",
+      "git_blob_sha1": "54fe18489f462954f79a86c8a4b1d4877cea1a35"
     },
     {
       "path": "simulator_rp2040/src/elena_journal.h",
@@ -18733,21 +20833,21 @@
     },
     {
       "path": "simulator_rp2040/src/elena_runtime.cpp",
-      "bytes": 8168,
-      "sha256": "8bd185074df7144cfd1d3e2d8223f0b0b48e18cca24ea8a255e75fbb0d9b0138",
-      "git_blob_sha1": "0d10afd9b2a3afbaa4840e393d1113d66deb4f41"
+      "bytes": 9986,
+      "sha256": "734042f8f0cec825fea743081bdc1738d0fc1dacb155a3a99f830e439374660e",
+      "git_blob_sha1": "96189e11952898a19508e030063d1321fe088505"
     },
     {
       "path": "simulator_rp2040/src/elena_runtime.h",
-      "bytes": 847,
-      "sha256": "b9cc28a5babf1392e2e285d58c3038290d5ffb1a833c1beeb0954d4be05b8270",
-      "git_blob_sha1": "bae703298c8784f4e07b9707e44f07ff43b06721"
+      "bytes": 952,
+      "sha256": "0665f1eab4f10922e2792f44bb3c1591908df905a8571af51b8808f9eda68f2f",
+      "git_blob_sha1": "4d070c6ce39246642d044718909b87b5e6135efa"
     },
     {
       "path": "simulator_rp2040/src/elena_sample.h",
       "bytes": 1523,
-      "sha256": "e8f1167e52da00698335cc1dcdb600975310593946a2d96aa93dbd910d867c67",
-      "git_blob_sha1": "83c938499b978cbb8a56d22d6e98e747110391c1"
+      "sha256": "bd90d9bf672f0ee429dcd65e6ceb3154ac433cb03de38160b90444b10fad9b06",
+      "git_blob_sha1": "d3931f68dd94841e0e1559b25df1f3d907dabacb"
     },
     {
       "path": "simulator_rp2040/src/elena_splash.h",
@@ -18758,8 +20858,8 @@
     {
       "path": "simulator_rp2040/src/elena_storage.cpp",
       "bytes": 4478,
-      "sha256": "0d9d2941422b0e5fe821aae3b8b41dc9411ff9292f551cbf60b1cf052f88984e",
-      "git_blob_sha1": "47cc9ec449296682a5059eeafb4f264007ca024b"
+      "sha256": "8e232cacd203d86e0949d2e21eaf0cd3e3acb78e72c33e8795389da7f256bf98",
+      "git_blob_sha1": "758fff3ad97786c215240cc89304543f9c438c29"
     },
     {
       "path": "simulator_rp2040/src/elena_storage.h",
@@ -18799,9 +20899,9 @@
     },
     {
       "path": "simulator_rp2040/src/lcd_view.h",
-      "bytes": 8368,
-      "sha256": "e2a61077ef413b2db4b4af01ab1fd0667b7318c5ba1fe31d9f7df7eb5a7a9e29",
-      "git_blob_sha1": "e9cbece84d217f5a6e9637cc82db3dd772056c99"
+      "bytes": 9254,
+      "sha256": "75f0e6d4208d557000d96d3b4a4e37140a5d381521538c935db51a5f89014e23",
+      "git_blob_sha1": "8e50e746c23b836074513ea3e4e6ffedcf39b268"
     },
     {
       "path": "simulator_rp2040/src/lift_tusb_config.h",
@@ -18817,21 +20917,21 @@
     },
     {
       "path": "simulator_rp2040/src/main.cpp",
-      "bytes": 12206,
-      "sha256": "109c093e1b496b448eb8998cfa8ecdebd7bf489ba072fa23d806cd65217adb02",
-      "git_blob_sha1": "23cc6248f85c913221f4db33208baaf7c6a515fa"
+      "bytes": 12293,
+      "sha256": "48eb918cf8f02a419a75d460748560d2cef43d9584d5c5bf7f8577c41e2dc879",
+      "git_blob_sha1": "e46b3b12c4f72b246f78d4d57243b8b77473f8b0"
     },
     {
       "path": "simulator_rp2040/src/mbedtls_config.h",
-      "bytes": 1410,
-      "sha256": "75bae4d9692c12e593b256c25763c19147f9476f774b618fe742049b43d5643b",
-      "git_blob_sha1": "0406e19d7b0a465198a6b99b48a6d2ab86926527"
+      "bytes": 1519,
+      "sha256": "cfa7f16db9a222b47afe5955eb77312f119d5eb93c1c58194e694148b5aefab1",
+      "git_blob_sha1": "7db4ab1665a424cb0c5829458150baf6b781e438"
     },
     {
       "path": "simulator_rp2040/src/rtcsync_payload.h",
-      "bytes": 91381,
-      "sha256": "ba9374a3ea1e5a866b9b4289dc8399dfb5294c45ecb9381a9b0be25d49e70a47",
-      "git_blob_sha1": "13c170933d8beb2693a28593439e71924095426c"
+      "bytes": 2641995,
+      "sha256": "7d96141ab54095af1cda5bbbbfb783833ef720a890e1e441550a497f23db6d0d",
+      "git_blob_sha1": "b594958b35f66301daa44c71d0412ac823a14651"
     },
     {
       "path": "simulator_rp2040/src/sim.h",
@@ -18895,9 +20995,15 @@
     },
     {
       "path": "simulator_rp2040/tests/core_tests.cpp",
-      "bytes": 15587,
-      "sha256": "bf510e754a8242a7cb5771c4947edb1c1cda59c5c31685b9288961d683847a13",
-      "git_blob_sha1": "5460dbcb7a2cfdc6ef2c93276d4c50eee422e054"
+      "bytes": 15991,
+      "sha256": "537b505b6b06946b2c0da748899647d6d506e9aed497c246a5b8e0594ce439fd",
+      "git_blob_sha1": "cbb09002374ca8fdcb7373ea21e141ada8b3dd52"
+    },
+    {
+      "path": "simulator_rp2040/tests/fixtures/tls-chain-2026-12-14.pem",
+      "bytes": 4817,
+      "sha256": "78b83dc7b11a58699791cb8f18ae9d20c11af739ed6ba2319ab01addf05f50cb",
+      "git_blob_sha1": "ab58b147090be8aadbc194b98ba650c79fec7164"
     },
     {
       "path": "simulator_rp2040/tests/mocks/hardware/i2c.h",
@@ -18942,6 +21048,48 @@
       "git_blob_sha1": "6cbda62bf989348d54ab8abede80cd1fe1c486d3"
     },
     {
+      "path": "simulator_rp2040/tests/network_mocks/lwip/altcp_tls.h",
+      "bytes": 40,
+      "sha256": "e0994d6e843aeefbb98f08a2fae6e0c2eef7a1ddbb555205109d85b0bfbd442c",
+      "git_blob_sha1": "4412c071f2dfcc0e3e2092f1b842ee80c07e361e"
+    },
+    {
+      "path": "simulator_rp2040/tests/network_mocks/lwip/dns.h",
+      "bytes": 40,
+      "sha256": "e0994d6e843aeefbb98f08a2fae6e0c2eef7a1ddbb555205109d85b0bfbd442c",
+      "git_blob_sha1": "4412c071f2dfcc0e3e2092f1b842ee80c07e361e"
+    },
+    {
+      "path": "simulator_rp2040/tests/network_mocks/mbedtls/platform_time.h",
+      "bytes": 40,
+      "sha256": "e0994d6e843aeefbb98f08a2fae6e0c2eef7a1ddbb555205109d85b0bfbd442c",
+      "git_blob_sha1": "4412c071f2dfcc0e3e2092f1b842ee80c07e361e"
+    },
+    {
+      "path": "simulator_rp2040/tests/network_mocks/mbedtls/ssl.h",
+      "bytes": 40,
+      "sha256": "e0994d6e843aeefbb98f08a2fae6e0c2eef7a1ddbb555205109d85b0bfbd442c",
+      "git_blob_sha1": "4412c071f2dfcc0e3e2092f1b842ee80c07e361e"
+    },
+    {
+      "path": "simulator_rp2040/tests/network_mocks/network_types.h",
+      "bytes": 2083,
+      "sha256": "d21c4113245043ada696d3e2abf61d43d26f8e1b5217346ec1a26aa3c1483793",
+      "git_blob_sha1": "8cb07e07f01f936b63747c04b7e03d7a89627ed5"
+    },
+    {
+      "path": "simulator_rp2040/tests/network_mocks/pico/cyw43_arch.h",
+      "bytes": 40,
+      "sha256": "e0994d6e843aeefbb98f08a2fae6e0c2eef7a1ddbb555205109d85b0bfbd442c",
+      "git_blob_sha1": "4412c071f2dfcc0e3e2092f1b842ee80c07e361e"
+    },
+    {
+      "path": "simulator_rp2040/tests/network_mocks/pico/rand.h",
+      "bytes": 40,
+      "sha256": "e0994d6e843aeefbb98f08a2fae6e0c2eef7a1ddbb555205109d85b0bfbd442c",
+      "git_blob_sha1": "4412c071f2dfcc0e3e2092f1b842ee80c07e361e"
+    },
+    {
       "path": "simulator_rp2040/tests/network_tests.cpp",
       "bytes": 5570,
       "sha256": "bedfc1a052cfa8f6f28f57eb5726ce9258c1069c9c62a3456add292cee721492",
@@ -18954,10 +21102,22 @@
       "git_blob_sha1": "20033b9ec80dc800356e1e8f0abf3665aab85897"
     },
     {
+      "path": "simulator_rp2040/tests/runtime_network_tests.cpp",
+      "bytes": 9602,
+      "sha256": "3c9991ce1a3883584b2c5c7cf38689f47405d54100d523eb412e8f39bc7b1b8e",
+      "git_blob_sha1": "a165c1cacb8a489e346fff5cbaf129db427d8aee"
+    },
+    {
       "path": "simulator_rp2040/tests/storage_tests.cpp",
       "bytes": 11891,
       "sha256": "7e55025ec357a5a03cb0b3aff0bf6940d27f237353f97f9dcfbc7564633e7252",
       "git_blob_sha1": "97e5d8133a0aa1584fa3a849b7d228eb9557d2d4"
+    },
+    {
+      "path": "simulator_rp2040/tests/tls_probe.c",
+      "bytes": 4898,
+      "sha256": "10157d5122401101ce02980b8f1527281877781b7516fcd44de90266dee0d321",
+      "git_blob_sha1": "199a5c7142ce6bd22f8473cd6ade929b77756b91"
     },
     {
       "path": "simulator_rp2040/tools/build.py",
@@ -18967,27 +21127,27 @@
     },
     {
       "path": "simulator_rp2040/tools/build_branding.py",
-      "bytes": 2342,
-      "sha256": "bd929ea4fe28fc96b08ccb94f9fd67a8943e518b73f1734084c220db3ce6af81",
-      "git_blob_sha1": "b625f50e3b369b13787829de644b6ebd9ff2b8c2"
+      "bytes": 2286,
+      "sha256": "6b01632c349a5e77e4259ee78d482fd45b2acd77caf8cf2253824c967a86ee41",
+      "git_blob_sha1": "179b2aa2239fa644064dcfb3517035d8b63c094b"
     },
     {
       "path": "simulator_rp2040/tools/build_config.py",
-      "bytes": 2520,
-      "sha256": "fb933b3d85a8d872c3ca3c5d61b45a001f56930f816e5b98f266c5f41e9a24ee",
-      "git_blob_sha1": "5f62bf58991f1cc15de17587bbf84ceca628def4"
+      "bytes": 2822,
+      "sha256": "f5bd7858a29fdadb562ff0af8afd2e3ef49741728d73061238b86670b4094992",
+      "git_blob_sha1": "290589163b307a5b8dd6c67563eda82947e8ba8c"
     },
     {
       "path": "simulator_rp2040/tools/build_pico2w.py",
       "bytes": 4181,
-      "sha256": "53e6771360020c37d82cbc5fde8c279741c32c0684adc13350ba6076e7385f6f",
-      "git_blob_sha1": "3c31fe185f6eeb29ce6425ec155e84acfebdacec"
+      "sha256": "62c5a0f680b0014e9dd8abfd7cd439c89966c599633c8f0a9e98a3dc3d35e85c",
+      "git_blob_sha1": "a34e41362165c0d6df5d19e4c2e3652fd766b0cc"
     },
     {
       "path": "simulator_rp2040/tools/build_rtcsync.py",
-      "bytes": 2579,
-      "sha256": "74898b620c06035dd3f34b8011ed31979c0084cbd67480c5affa304e972a00a0",
-      "git_blob_sha1": "9aa6470698de2856c5b1247820d1011d02d2d0ab"
+      "bytes": 2995,
+      "sha256": "cfbb5677bf8506273ade106fdc0f0389dab555ec6c97c28ad9756cee7679815e",
+      "git_blob_sha1": "cf447d8a156c93a4e9c0bab93c3796bf0ff336a8"
     },
     {
       "path": "simulator_rp2040/tools/console.py",
@@ -19015,9 +21175,9 @@
     },
     {
       "path": "simulator_rp2040/tools/release_wireless.py",
-      "bytes": 3781,
-      "sha256": "d219d5376a483af74f54399efdd9a4a4a90439cb511248baf8b0e33bedcc230c",
-      "git_blob_sha1": "81a4cc5356359c3c47d0478c7fb7aa3c5827551b"
+      "bytes": 5191,
+      "sha256": "1e5da013e612af4db4e8de98fe0f5b95f89119b873c996522a26fb3cb74c23c4",
+      "git_blob_sha1": "be4c88b199f154c330ed393eec472d686f59e009"
     },
     {
       "path": "simulator_rp2040/tools/setup.py",
@@ -19044,10 +21204,22 @@
       "git_blob_sha1": "11eb28ec2d82975bfc5890e7079482f992a0abdd"
     },
     {
+      "path": "simulator_rp2040/tools/test_runtime_network.py",
+      "bytes": 2472,
+      "sha256": "4f09f81e753cc53f024eff2045a0eb5b98f8def26860e29c0eb1b2b59c636832",
+      "git_blob_sha1": "c2708df1050bd8c8198e858bca193b4b9a052186"
+    },
+    {
       "path": "simulator_rp2040/tools/test_storage.py",
       "bytes": 2275,
       "sha256": "6f44b9c4768728e2453b87407770ab18c7e471faa9e776bac7d15f0c1c8ce71f",
       "git_blob_sha1": "96f0ff23add74fd552c9c6b31b1dea4bbbe0aeed"
+    },
+    {
+      "path": "simulator_rp2040/tools/test_tls.py",
+      "bytes": 6470,
+      "sha256": "2021b74ba38f86b3629519cc46e425e5ecbc0c21409f2bdb4955002ebe3daa32",
+      "git_blob_sha1": "840f07b5976b2a11a24f680930fad6208d8e80ac"
     },
     {
       "path": "simulator_rp2040/tools/windows_config/AccessCheck.cs",
@@ -19057,9 +21229,9 @@
     },
     {
       "path": "simulator_rp2040/tools/windows_config/Program.cs",
-      "bytes": 12459,
-      "sha256": "fb0d6642fa31ff74841d52aadd3faa16a4cb549e9cfc411a6e9f9aa830dbf44e",
-      "git_blob_sha1": "907ab33a641355897281849ca59cd4efafa758d3"
+      "bytes": 11743,
+      "sha256": "31d22956c5bca434fa3f1b5ddfc33927a4ceb07c84eb947f7464ec71a5ddbb8f",
+      "git_blob_sha1": "ea5371fac95dd2cd92f00c218925aed22cc5206e"
     },
     {
       "path": "simulator_rp2040/tools/windows_config/Settings.cs",
@@ -19070,8 +21242,8 @@
     {
       "path": "simulator_rp2040/tools/windows_rtcsync/Program.cs",
       "bytes": 5745,
-      "sha256": "e0bf6b61257ee78e2cc0ce2d8541d91bca38ef9f4288a7e39a7f7313a111fe0e",
-      "git_blob_sha1": "1d4fc4f48d5ff7df38be63d60b56212f53e31d85"
+      "sha256": "c7a7e5482e02bb0a9ecbbbaf29b9448dd8bd0578da34df2023954e0b67e2cd0a",
+      "git_blob_sha1": "3f015b1d8f97a28c1248ce9ece1ecc402e511d6a"
     },
     {
       "path": "simulator_rp2040/tools/windows_rtcsync/UPSTREAM.json",
@@ -19081,9 +21253,21 @@
     },
     {
       "path": "simulator_rp2040/tools/windows_rtcsync/Window.cs",
-      "bytes": 5054,
-      "sha256": "0283618ed16388f700927a1654614843b4333084358864b6398c05a7a7d3dd5c",
-      "git_blob_sha1": "a6d2bbce42625cae06159304b6cc8adbb1146c3f"
+      "bytes": 5372,
+      "sha256": "33432d05b368d2231e2d84385ecefe11893dcb817f5af2dc3979733fb0e30a11",
+      "git_blob_sha1": "6899a1fc0e81e4ffddea871ab3a93677d0ccf598"
+    },
+    {
+      "path": "simulator_rp2040/tools/windows_shared/Branding.cs",
+      "bytes": 2534,
+      "sha256": "a068d6c33f80c1e684d8271380b0938525f2833a759b6357609fa86dd84e39a2",
+      "git_blob_sha1": "4d7702c24e50cc97c6377fcacfdbf59bc5c4fe24"
+    },
+    {
+      "path": "simulator_rp2040/tools/windows_shared/app.manifest",
+      "bytes": 598,
+      "sha256": "6307746cc39f71288a12c8b2c5bca5f9c3e2ad587bc2380f5d25775f6cc99466",
+      "git_blob_sha1": "ad46c773238dc7084546cec9956b6ce2139c8230"
     },
     {
       "path": "simulator_rp2040/vendor/fatfs-sha256.json",
@@ -19488,6 +21672,12 @@
       "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
     },
     {
+      "path": "site/aktuell/index.html",
+      "bytes": 2246,
+      "sha256": "eaf7211a87debf0738228cdb4d1ab0546626cbb3847434d9567e36eaab06d7a3",
+      "git_blob_sha1": "51cf9ec6a033e336a31fbd4b0fabb4b79e9826b9"
+    },
+    {
       "path": "site/cop/e/index.html",
       "bytes": 1448578,
       "sha256": "8a8634c7cdf9c2fd97e12c70f78327cefcfb9d2747d0fd287cf787e7700b2a7c",
@@ -19507,9 +21697,9 @@
     },
     {
       "path": "site/index.html",
-      "bytes": 1627701,
-      "sha256": "f04471fe10d6fff0a9c4d0e7335bae80bc3db511ca89d5cf290acf70a0967935",
-      "git_blob_sha1": "62f01efd753f42f7e8903abf3ab6402910929f76"
+      "bytes": 1627791,
+      "sha256": "73d5a1a6602d17dc6c9b8f405788dbc3240be95b6ff930ebebbd007432887e03",
+      "git_blob_sha1": "d8376042fa97333ef087068a3dd972dcf8d37a28"
     },
     {
       "path": "site/sprechstelle/index.html",
@@ -19518,10 +21708,76 @@
       "git_blob_sha1": "ed853ff40d6f8b268aff2f41e4db2121dce9e001"
     },
     {
+      "path": "tests/clock18_stubs/esp_sntp.h",
+      "bytes": 337,
+      "sha256": "765ff2d9d1a6f7a8b57ba11671dd9375248b1f773b1a4ae1daed334cf520c310",
+      "git_blob_sha1": "563508dadd5a6b6708472747ea997a1f562e2902"
+    },
+    {
+      "path": "tests/config_stubs/Arduino.h",
+      "bytes": 669,
+      "sha256": "89f190d8d190ef39cb4c35cab3e7c78216eac118b997b46815eaa5a4df1c03ca",
+      "git_blob_sha1": "f50ab42b4f8f314111810f6ef6dad13b45bd997d"
+    },
+    {
+      "path": "tests/config_stubs/Preferences.h",
+      "bytes": 647,
+      "sha256": "a193949b69e74aa983b77ebeb56ca17e19a0628710193219fae1d0dfc7f503c4",
+      "git_blob_sha1": "c429cd6aa8835363c486699ceab7552393b61342"
+    },
+    {
+      "path": "tests/config_stubs/WiFi.h",
+      "bytes": 280,
+      "sha256": "35a1c092ef5d288f9dfb97a7e2de6e21defe04eb3a16956f1b129b3d7fa480f4",
+      "git_blob_sha1": "b7208ed4442d3b69ac1cdeed20fd3f623d07acce"
+    },
+    {
+      "path": "tests/native_clock18.cpp",
+      "bytes": 3158,
+      "sha256": "4c4d0172bfcea4c9deba040d9b7cd9239c1c78800858837e42a8eba1391aeba4",
+      "git_blob_sha1": "8b0aaec804a117b50e95eba63e4d1279db4150b1"
+    },
+    {
+      "path": "tests/native_config10.cpp",
+      "bytes": 2670,
+      "sha256": "79f9001b4d9d2e6625d947b5c3dd50fcbb499b93198dfa4b448c6837806a52b1",
+      "git_blob_sha1": "f1bf879f764993008bf186a1aff163760e751e58"
+    },
+    {
       "path": "tests/native_core.cpp",
-      "bytes": 9530,
-      "sha256": "99cd0ce9b64c2ba5d572afce719642af3af2744fd991212324d3e4f60a7c36cf",
-      "git_blob_sha1": "4f21fda2ef77a8f2b95d50daadf8a4008f91c58b"
+      "bytes": 11619,
+      "sha256": "e8a050e7c2ab5cda52aa7d323577e26b4820f6e2c9eee00b5971e5fd8d79081a",
+      "git_blob_sha1": "7d7570ec605fc8b97dee5b9f738af4663bef74c7"
+    },
+    {
+      "path": "tests/native_sip11.cpp",
+      "bytes": 2110,
+      "sha256": "770d58b65ca6a3f6d5c7d01a8afcf69954eed4dbd4b98353fe4ddc182ba1a31a",
+      "git_blob_sha1": "421699d4d34f8440713b7f11e14183c52306a9d3"
+    },
+    {
+      "path": "tests/native_status16.cpp",
+      "bytes": 3031,
+      "sha256": "0534e53a0e5b50cd2979664d98e1666ec108a587d71e84b5fe46d5310094afea",
+      "git_blob_sha1": "cee86b1f63bfe9cb7501dd3ef7c1b9898a5b1acf"
+    },
+    {
+      "path": "tests/native_time18.cpp",
+      "bytes": 2530,
+      "sha256": "2e0a7739db23a37b49bac8ff916f5421be4ce2df46253e5ae4673a21abd45b9e",
+      "git_blob_sha1": "d90588a6ba6381d771abf289014cd25b29f7a842"
+    },
+    {
+      "path": "tests/test_binary_identity.py",
+      "bytes": 6677,
+      "sha256": "ff612b143ee3e7eddd420c9a45e954abfc17f0c292a55775b2a87f8a87dbca70",
+      "git_blob_sha1": "77ec2bf26a8cc6d9bb2e26b1c5416743f89e2606"
+    },
+    {
+      "path": "tests/test_central_address12.py",
+      "bytes": 3044,
+      "sha256": "bc8d62c9e03b7a064af1c9cc5030c46cdd0e8288c26f7d641056bedb7a9945a7",
+      "git_blob_sha1": "e0a2a17c93876e357716edbf6240bbcc648e467d"
     },
     {
       "path": "tests/test_duplex_v09.py",
@@ -19530,16 +21786,34 @@
       "git_blob_sha1": "2f1966cfb7b0014d278012b692096d69b6bd824c"
     },
     {
+      "path": "tests/test_flash_boot11.py",
+      "bytes": 2235,
+      "sha256": "678b602b1e7cdb2eaf4f27519d378e33ed774b4e3f89f228c8047f9d23c4b94d",
+      "git_blob_sha1": "c4f378f1c7b171b63f2bfd61ad5649237d418a05"
+    },
+    {
+      "path": "tests/test_network_elena_v10.py",
+      "bytes": 13966,
+      "sha256": "bb6a476f736c1d08b21a538af771718fe8844919aa526dba7480e6f3fc4a4186",
+      "git_blob_sha1": "30c580146cd55bdad485d311a176d49fe2fb7118"
+    },
+    {
       "path": "tests/test_service_intercom.py",
       "bytes": 3864,
       "sha256": "fa569651bff3b8091b322c1743a2d8ba5795ccab79f3f357f1e3e4844e267548",
       "git_blob_sha1": "5f9212d7d1730b80a9d45745efb144b62e026ed5"
     },
     {
+      "path": "tests/test_sip_account_v11.py",
+      "bytes": 5917,
+      "sha256": "571888d694a4bd012529d941162f41ad4cceedec3cf72723ae1d654445a8e860",
+      "git_blob_sha1": "e670488420218939c79ef1b597164a6c8c90bb93"
+    },
+    {
       "path": "tests/test_software.py",
-      "bytes": 14767,
-      "sha256": "5d36c6fd8eb7825da0128a4ef35e627b5d3a48306de7daf2e57c4a1f1a362ac2",
-      "git_blob_sha1": "cb4931d65c481548339330dd79dcd0bb10e53744"
+      "bytes": 15209,
+      "sha256": "399bccc3465e0662f1b22de2fc82f8c538ee000d3f9a56405629c9cd322e1951",
+      "git_blob_sha1": "6810c571c1010419197aacb5915ca4b21780f5ca"
     },
     {
       "path": "tests/test_time_sync.py",
@@ -19552,6 +21826,12 @@
       "bytes": 3642,
       "sha256": "56c0297a29a09ee95e297f391d620f08c627e972c9cd0a35f35c60d51de44008",
       "git_blob_sha1": "3601339bbd32725edd56b71c02412433b0166e88"
+    },
+    {
+      "path": "tests/test_wifi_diagnostics14.py",
+      "bytes": 3463,
+      "sha256": "0fa855c28d631949086b349023e4b678a4c01d6efbaae0a398de4e3fc1b75408",
+      "git_blob_sha1": "e402690d7eec4ed672032bc93a0dcf5ff6eb5cbc"
     },
     {
       "path": "tools/amazon_v04_items.txt",
@@ -19636,6 +21916,12 @@
       "bytes": 29681,
       "sha256": "5eef211f8da3c4b489d0210eb3a57fcf132d3b50a7b965fea13849b8699bc081",
       "git_blob_sha1": "58a5775b12be29a842b0f00c90b203222734d8d9"
+    },
+    {
+      "path": "tools/build_central_display15.py",
+      "bytes": 4570,
+      "sha256": "b94b9986bdf48804e8d4d46e00956feb6e5bd79a9f1e4eadef2a99de256b21c7",
+      "git_blob_sha1": "0898bf6ee0e27c343dfa085f1e220beedeaff916"
     },
     {
       "path": "tools/build_concept.py",
@@ -19740,6 +22026,18 @@
       "git_blob_sha1": "8747c5cddc819eb0a0900eacd8597c170ad6a5a7"
     },
     {
+      "path": "tools/build_firmware_v10.py",
+      "bytes": 1915,
+      "sha256": "2d677bd331be62cadcf3840a5f58af2611a7352df9765334b05feb4bd7b748a7",
+      "git_blob_sha1": "bdf8e0a9da7d1083537ee547aa4db306472c3866"
+    },
+    {
+      "path": "tools/build_firmware_v11.py",
+      "bytes": 3060,
+      "sha256": "9bd882119a9421763f78811d18e9c2f0c03d240995a14517de4203870e3925a1",
+      "git_blob_sha1": "008c39f67a2181c40cd8ba8e2bc09679688fa385"
+    },
+    {
       "path": "tools/build_freenove_update.py",
       "bytes": 23003,
       "sha256": "11f365b0b17c903b2ec5f042175d92a5024dd0267dc606604fcfadce1d59e4c0",
@@ -19758,6 +22056,12 @@
       "git_blob_sha1": "b62d4fe1cc0480430a9246d0b47aad4b23b432cb"
     },
     {
+      "path": "tools/build_installation_v10.py",
+      "bytes": 25306,
+      "sha256": "50887c5b43455a70037c838e104681c53c5d0872a1ae39060f794fbec0686e1b",
+      "git_blob_sha1": "5e62b980144f6f3dc6b977a976d5d825a68135ae"
+    },
+    {
       "path": "tools/build_io_amazon_v04.py",
       "bytes": 3291,
       "sha256": "680b8c9d085b56f40d783af3050335499f4bb1ef279e7dd1bcdcd3ca36350a97",
@@ -19768,6 +22072,12 @@
       "bytes": 31624,
       "sha256": "d0a4be730d758063b8432d0e9a296177231647e21722d687b6ccce8d9d0c52b5",
       "git_blob_sha1": "7cdee6613f7a399ce2d5c7e40c144599e91e3ea5"
+    },
+    {
+      "path": "tools/build_manual_v10.py",
+      "bytes": 23589,
+      "sha256": "20b2baf2932eb226691f15fa336e2f4f95a82d907c73ab0351db0cb9f296fe82",
+      "git_blob_sha1": "8c7322576efea60a6d3b6c598cfae29789f904cf"
     },
     {
       "path": "tools/build_series_schematics_v01.py",
@@ -19806,6 +22116,12 @@
       "git_blob_sha1": "b726b98a9d7508a5019fc0b4c24c050aba82605d"
     },
     {
+      "path": "tools/build_stations17.py",
+      "bytes": 2143,
+      "sha256": "5b352a9c69989cfdb53a215027727ef5cf990c7a845516621e182c8dc779a8e4",
+      "git_blob_sha1": "516d08348f19cce78f73c9e7c1027529ee6b7453"
+    },
+    {
       "path": "tools/build_stromlauf_v02.py",
       "bytes": 56244,
       "sha256": "744d96a45bbb5120c2a93f4f88abb68b16cc0260a0c2020613f196db5fd6efc7",
@@ -19824,10 +22140,28 @@
       "git_blob_sha1": "4d4ce95c7872013d63de5fc33bfcf306fbfc3491"
     },
     {
+      "path": "tools/build_web.py",
+      "bytes": 1391,
+      "sha256": "ba12636be84a2d5e80fb024ecd80c51e4c02da54c03cc502bf25fbfb6cd8bd5e",
+      "git_blob_sha1": "a7e86938962a6bb5ad1ccd4207b93cf37fc47a10"
+    },
+    {
       "path": "tools/build_windows_v09.py",
       "bytes": 1430,
       "sha256": "17b4a00dc644b28b3f16057fd2cf07c4068c42d6ecf3c872aad9a6fa19f2a49b",
       "git_blob_sha1": "204d02561dc044209df3031a8b316bf21ac0506f"
+    },
+    {
+      "path": "tools/build_windows_v10.py",
+      "bytes": 2608,
+      "sha256": "471290800006363e45d7789464fae2355862c4a385e017843a84118af36fb269",
+      "git_blob_sha1": "3068ff64fa108cb6dec400b8e1877c950459184b"
+    },
+    {
+      "path": "tools/build_windows_v11.py",
+      "bytes": 5176,
+      "sha256": "70c0702121ca1fbd43aa86269d45b2e54dfb7ed57a89912083548e3e7c01f62e",
+      "git_blob_sha1": "adabe52bec5c7cc59b61993156df07d3738d2641"
     },
     {
       "path": "tools/build_wlan_v06.py",
@@ -19846,6 +22180,12 @@
       "bytes": 2588,
       "sha256": "9df52e6bcaa65a265f7fc3ae967c8b6cc07f21ba2f13fec6de56f110fb63648f",
       "git_blob_sha1": "08c630e3682c66cc714232a2bbeb611b62b644c3"
+    },
+    {
+      "path": "tools/check_central18.py",
+      "bytes": 5173,
+      "sha256": "0a5bf614ba44eb704e4997ae2207b3d1655b63cfca26473fbe9c6cf5219f2b4a",
+      "git_blob_sha1": "d1d8afd5776db9c0a2f6649a6fd0218752d8bd83"
     },
     {
       "path": "tools/check_cop_design_v01.py",
@@ -19878,6 +22218,12 @@
       "git_blob_sha1": "36c81912e87b6e902944a2dbb0cc86b27a670203"
     },
     {
+      "path": "tools/check_display_hardware15.py",
+      "bytes": 4113,
+      "sha256": "3c82c35e8b6d56af9be288c9b52f1b9c8f97b1980646e72f62a7d7e910f46783",
+      "git_blob_sha1": "523c2c70ec1a7dd93d20c53e792fc5b2330d5035"
+    },
+    {
       "path": "tools/check_elena_delivery_v03.cjs",
       "bytes": 3122,
       "sha256": "11e578277e7ea87bdbcd9ee13d7e1998fe1019143753c887597270995aad3c85",
@@ -19896,10 +22242,40 @@
       "git_blob_sha1": "2a45ae9b05214159d4f6365c2405f4aedc57c5d8"
     },
     {
+      "path": "tools/check_long_display18.py",
+      "bytes": 1896,
+      "sha256": "d5fe624f2c8ba53cb4153ef4065c0cdcc2192041172ffce6a1369538f10a0464",
+      "git_blob_sha1": "c8536c6f8c04d975e4aca74c3d6c1ae19a2e8571"
+    },
+    {
       "path": "tools/check_series_schematics_v01.py",
       "bytes": 3784,
       "sha256": "c21ba0bb70c3f1035393bd14c5e8189a65fadb454b72834fb072055c654c607c",
       "git_blob_sha1": "9f8ce2da65a95647789afe1273e14eeae548a6f9"
+    },
+    {
+      "path": "tools/check_station17.py",
+      "bytes": 3861,
+      "sha256": "43c1f0202f92d17dc18c8c32e29e447d0cb9d6f271c5349c743732655d587fa0",
+      "git_blob_sha1": "3ef1b92a038cc6e77d114d11061c925309860f67"
+    },
+    {
+      "path": "tools/check_status16.py",
+      "bytes": 1275,
+      "sha256": "2918450f1da06ef4d4ebc231addbfde5c949b25c966aacc0a44e8efffb2eecf0",
+      "git_blob_sha1": "6a027e790b4476cf69bae045f378a75dc780dbe6"
+    },
+    {
+      "path": "tools/check_time18.py",
+      "bytes": 1149,
+      "sha256": "8528a7b807bd0ace83f6f9be0c9812974b4c58d9084a7c662208c719608629b6",
+      "git_blob_sha1": "5c91df1fbbf1b4436de576ccd14eb553033b1a24"
+    },
+    {
+      "path": "tools/check_wifi_hardware14.py",
+      "bytes": 3262,
+      "sha256": "22671883a273b4c94de6398cacdbff59a0773c909fbf308734a02067446680f2",
+      "git_blob_sha1": "6d56e0c9294f5e89dd7b198b51f1131c5784c19d"
     },
     {
       "path": "tools/clean_cop_checks_v02.py",
@@ -20070,10 +22446,28 @@
       "git_blob_sha1": "e9410e03951a9ca10c41de92f17d1ec352e82cda"
     },
     {
+      "path": "tools/deploy_internet_v11.py",
+      "bytes": 5486,
+      "sha256": "ac155fc558255b4f11a989f96ea0d6e4718b54012fd31832ddd8fc63d0725793",
+      "git_blob_sha1": "b75c5bea7e6e4d1cd2ba9dc4b1984cbf568a2a14"
+    },
+    {
+      "path": "tools/deploy_sip_portal.py",
+      "bytes": 7478,
+      "sha256": "a666ebeaf6dd5243d398e52cee40956a50276f1f6e93afae7d2715fd6e81d226",
+      "git_blob_sha1": "44d61be2e8a2b65886e62b884b828689004836f3"
+    },
+    {
+      "path": "tools/deploy_web_hints.py",
+      "bytes": 5193,
+      "sha256": "bf6755f9f48fa1cee541e36966d86b7f06532857640047668bddf1de46207455",
+      "git_blob_sha1": "e6f94572fa2bea64fea06c336ed29988bdf68138"
+    },
+    {
       "path": "tools/doc_graphics.py",
-      "bytes": 3648,
-      "sha256": "59f7527d34efd7f6083d3700b4dba09e1fc950957762584653e8d57b14efe135",
-      "git_blob_sha1": "190b53d44cb55c9ff434da932d204c3624cc390f"
+      "bytes": 3661,
+      "sha256": "13daf7d8ec7c4cf06fd4c04d000954eb2350656e0eb7a5f949bfdf47aff07600",
+      "git_blob_sha1": "5f3d3cbef05a48fc6d089e6261db38371d712f96"
     },
     {
       "path": "tools/document_bopla_layout_v01.py",
@@ -20262,6 +22656,12 @@
       "git_blob_sha1": "1839fc8bdfc9b40d509d24f6f06e06e55bb79ddb"
     },
     {
+      "path": "tools/generate_logo_v10.py",
+      "bytes": 906,
+      "sha256": "f3535d38a35bc48102d4286adc5c44706ca666fe335100b00411367b359a66d4",
+      "git_blob_sha1": "a62e08bf1d4f684084a56030b6c4d5695b506dca"
+    },
+    {
       "path": "tools/index_cop_files_v01.py",
       "bytes": 760,
       "sha256": "3ed5bfcebaee676da6425064de8622eb1d4d21c85ba47bef99d640a21da3cd9d",
@@ -20292,10 +22692,22 @@
       "git_blob_sha1": "4b83294cd29f20428b52a1a97f93bd74d8aad815"
     },
     {
+      "path": "tools/package_bootfix_v11.py",
+      "bytes": 5904,
+      "sha256": "aef77ed801044a6c49503afe6fdcf810bdb2e484a4ca2c7890bbe3a236aca101",
+      "git_blob_sha1": "fc2811f5b66b266e38d963a01b2c9fab276fd05a"
+    },
+    {
       "path": "tools/package_bopla_layout_v01.py",
       "bytes": 10542,
       "sha256": "76f9d351405da9b416174058a2c683f6f16d1f646ca602915131d95c7cc3db18",
       "git_blob_sha1": "74a10a9b92517fa904193604113601419100662c"
+    },
+    {
+      "path": "tools/package_branding_v11.py",
+      "bytes": 5179,
+      "sha256": "ee0ccb8e1c2dc8fa72684cc96d0b0afefd974ded4e79e0cfc3fb44e936dd5953",
+      "git_blob_sha1": "de4ad6e3b12c236b5ba73fb6f4e04aeda8b1a09a"
     },
     {
       "path": "tools/package_cop_documents_v01.py",
@@ -20316,6 +22728,24 @@
       "git_blob_sha1": "c318b645e12adc0326b3eec0c822b827e925c1fe"
     },
     {
+      "path": "tools/package_elena_v10.py",
+      "bytes": 14640,
+      "sha256": "821b3f3c8e9db778035362845442c1b6e6d57703e19948c2ebb33d537083b3f3",
+      "git_blob_sha1": "95dd4ec09642996bbcb78c01b4fd6419c92061c7"
+    },
+    {
+      "path": "tools/package_internet_v11.py",
+      "bytes": 4572,
+      "sha256": "6a85821499272a66d7370506ac5f8e93d4ee04ed23b6dd3aae60c9d3ef0a8422",
+      "git_blob_sha1": "dc13a1e9d6e8719bf6066d550e8cc46f2a6ac042"
+    },
+    {
+      "path": "tools/package_save_display15.py",
+      "bytes": 7766,
+      "sha256": "c5d9f61a509ca524c62ad8dcc3cd423acac524e42aeaccd731cafdfe5a806149",
+      "git_blob_sha1": "4a44c6699be989e89d714eecc1cbf5b595388890"
+    },
+    {
       "path": "tools/package_software_v07.py",
       "bytes": 11878,
       "sha256": "36918548056931c216d967edcbeccb1dba6ff519772f6645c4589651b523cc43",
@@ -20328,10 +22758,40 @@
       "git_blob_sha1": "7a85b15dcb7447b5d59e3975e760a77fb4231b10"
     },
     {
+      "path": "tools/package_status16.py",
+      "bytes": 5727,
+      "sha256": "507c58e934222ff1867425579b0323c5f6bb964aef5495ffae74e45e676c15b8",
+      "git_blob_sha1": "8594fe50de3e167dc88588598a3550d350a6e20f"
+    },
+    {
+      "path": "tools/package_taskbar_v11.py",
+      "bytes": 5324,
+      "sha256": "fdb7b44ec9e0d607fd577a2adba7e0d27f633ca590ec442906cfcecb13ad8e85",
+      "git_blob_sha1": "d0080bdac881b8adb568e206063c5c65ae0aa45b"
+    },
+    {
+      "path": "tools/package_time18.py",
+      "bytes": 6514,
+      "sha256": "c1e54f5d2a4282ff65a24cfebc1ffea2bd9fc40f92d05e23c3540f4664e559c6",
+      "git_blob_sha1": "144f218459c9fa71666e87a7cd1a155dcbd4199f"
+    },
+    {
       "path": "tools/package_touch_v08.py",
       "bytes": 7911,
       "sha256": "e342088172a1df35752dd6caa536299dc15904750ffbb8a2d2fe6b90026095af",
       "git_blob_sha1": "634eacff2715c4979652cb2e8c550e924fb7fc15"
+    },
+    {
+      "path": "tools/package_wifi_diag14.py",
+      "bytes": 6763,
+      "sha256": "700547122e0823fb851ed9a227bb5f297f2792573b3bc2201ac5f50606771430",
+      "git_blob_sha1": "cca147b47b25dea883fd82b35a681e92a769718c"
+    },
+    {
+      "path": "tools/package_wlan_v11.py",
+      "bytes": 6615,
+      "sha256": "87a23fcb4b23d0f80f92de7ff69a9c23a1f5ee1a647a6805f937230587c32485",
+      "git_blob_sha1": "69365f4bb1190393ecad7ed11458e236f4587c15"
     },
     {
       "path": "tools/prepare_cop_layout_pdf_v01.py",
@@ -20394,6 +22854,18 @@
       "git_blob_sha1": "571cb696a697d23e8529e0fd1e86bed6ab3b82af"
     },
     {
+      "path": "tools/preview_ui_v10.py",
+      "bytes": 1466,
+      "sha256": "6c46b5892569ea0bcb28fb7efe7b2921474ec087a14abf18dda5a22cc9ee0f2b",
+      "git_blob_sha1": "989380e132cb46f2cfd2b0365f69e2681213f936"
+    },
+    {
+      "path": "tools/provenance_gate.py",
+      "bytes": 2755,
+      "sha256": "2f9b799120071a9cb15bafd2ae1f03d262b66faeb2e02ffae700d5f404a231a7",
+      "git_blob_sha1": "29bb52f68c57c1015a783cde496ff05070450f9d"
+    },
+    {
       "path": "tools/publish_cop_installation_v02.py",
       "bytes": 5690,
       "sha256": "5a7529e650659ba67dd7cdaf2cd2931bec7dd5a22209379ab242cdf764a62cc9",
@@ -20407,9 +22879,9 @@
     },
     {
       "path": "tools/publish_current_sources_v04.py",
-      "bytes": 2368,
-      "sha256": "61eb513d017a93b92831145f26c4ada1315f13c4af8da84d5d3deb5c7abbf88d",
-      "git_blob_sha1": "01e7e92060a08923ab96629ee3f32fa38df18bca"
+      "bytes": 3081,
+      "sha256": "a1511034ceb00505cb2cba333a652110f7b9348f304204174437ec1db100e8da",
+      "git_blob_sha1": "e54d8e2a7456dcda29782f0606f4e1b5f80a6e2d"
     },
     {
       "path": "tools/qualify_cop_footprints_v01.py",
@@ -20464,6 +22936,12 @@
       "bytes": 3963,
       "sha256": "0c376aea6aafba8b97417e13ebede241c6844b11fcbbc66c48f2dfe5bcf4ed6f",
       "git_blob_sha1": "d9de8a6e532b6d93d93fba2b372272328dc05346"
+    },
+    {
+      "path": "tools/render_central_v10.py",
+      "bytes": 12425,
+      "sha256": "66af2956daffb68f6fab49aa665dac5031b177353eaa225df9dceaeb46f7af7f",
+      "git_blob_sha1": "2414c5dc833f3ff66615074503dedc8398649d1a"
     },
     {
       "path": "tools/render_cop_v01.cjs",
@@ -20521,6 +22999,12 @@
     },
     {
       "path": "tools/requirements_build_v09.txt",
+      "bytes": 142,
+      "sha256": "62294a6874e912fd0b94c952800b87377e4fd3348ae7814ccf92db549da679be",
+      "git_blob_sha1": "6abf4657a6942e87936129fb385712cbd6926108"
+    },
+    {
+      "path": "tools/requirements_build_v10.txt",
       "bytes": 142,
       "sha256": "62294a6874e912fd0b94c952800b87377e4fd3348ae7814ccf92db549da679be",
       "git_blob_sha1": "6abf4657a6942e87936129fb385712cbd6926108"
@@ -20610,6 +23094,12 @@
       "git_blob_sha1": "63a2eaff33742292130ffef910de61b14a36245c"
     },
     {
+      "path": "tools/run_network_elena_tests.py",
+      "bytes": 2674,
+      "sha256": "7a7a1d96c947e29c974d6313f20d48bc932ba48bd5246d5d21b35b5cdd4049e9",
+      "git_blob_sha1": "1bad1fde358c02cdb281e5c3f33a7221989ed012"
+    },
+    {
       "path": "tools/run_software_tests.py",
       "bytes": 1823,
       "sha256": "7fc55bcc6fe7bf4f4ee368bec77729f3272db8c49950a0dc650882171b5dbe93",
@@ -20640,6 +23130,18 @@
       "git_blob_sha1": "85c755f8eb3809307f5284d863c73139bc92f65b"
     },
     {
+      "path": "tools/test_elena_queue_v10.py",
+      "bytes": 1422,
+      "sha256": "7e830dac0cff5ddb5a1fe09c992c0429fba8d9b1c2a97a77421cf15180365900",
+      "git_blob_sha1": "9d3871183179c8ba4fdf2050dab575346427bdfc"
+    },
+    {
+      "path": "tools/test_internet_v11.py",
+      "bytes": 1219,
+      "sha256": "a481c841fe616fff158dff133cfa5bf51b9d9fc0895ab4b190aac0aaf462ddf0",
+      "git_blob_sha1": "8590abed7c442e51a5ab2163fe02dce76b3571d0"
+    },
+    {
       "path": "tools/unify_elena_case_branding_v02.py",
       "bytes": 2103,
       "sha256": "f79d49b571318e4a8ec9008b157597c0d4609db3334172ca1f0b80e9ed2e1841",
@@ -20648,8 +23150,8 @@
     {
       "path": "tools/update_publication_manifest_v03.py",
       "bytes": 1557,
-      "sha256": "940c4e1e81da20d7b3d3548d629ca2a3912580c788f15afea5990ae83138d4d0",
-      "git_blob_sha1": "68abd2058e7eadf271ffc67feb7c8516dbcbda26"
+      "sha256": "0f30ba943f6e5eb8c6b89e38fffe19a20a7ea97e50843221d744f3487599b7d6",
+      "git_blob_sha1": "d06210a5881e860fcfec0258b68e8c00058fae84"
     },
     {
       "path": "tools/validate_cop_pdf_v01.py",
@@ -20664,10 +23166,28 @@
       "git_blob_sha1": "6a60934fa202bd30709d414a4f997c479df45d32"
     },
     {
+      "path": "tools/verify_build_artifacts.py",
+      "bytes": 792,
+      "sha256": "2e09bd04dd72877ff671bb4c09f1cfb05b1f5dc0e3d9764ac9ac2c7541e37bd0",
+      "git_blob_sha1": "c96508fe3af50642660102ef542303d3645af168"
+    },
+    {
       "path": "tools/verify_cop_netlist_v01.py",
       "bytes": 1512,
       "sha256": "b372bc344e7a898d73319b75953040ac9cec3ea0ac99f4928ce96f925bb9c0cb",
       "git_blob_sha1": "b1bffbc6d7d016a12a334c62f8e0db90140742e6"
+    },
+    {
+      "path": "tools/verify_sip_portal_ui.py",
+      "bytes": 2316,
+      "sha256": "8e873d21ffc0550a17c759b1c8c454eb0916619906f628ebdc88345fc477c853",
+      "git_blob_sha1": "e3b94927ab8977c3290f511b24d84e178a024ecb"
+    },
+    {
+      "path": "tools/verify_ui_v11.py",
+      "bytes": 3009,
+      "sha256": "eff98bf4466e5cf2d6e154eeef892ae824e8a9f08c257747e4f12be9790ae846",
+      "git_blob_sha1": "0c39d56d8d6e40e56d0a00abb6143b53550c1796"
     },
     {
       "path": "tools/write_design_rules_v02.py",
@@ -20731,15 +23251,15 @@
     },
     {
       "path": "webzentrale/backend/elena/analytics.py",
-      "bytes": 9269,
-      "sha256": "e703ab0eee758c1609dfa67e24502d97134a49691a814877d4d386194e0b5c3a",
-      "git_blob_sha1": "c884abb4fde4d755afacd40be8180b37591ba99b"
+      "bytes": 9373,
+      "sha256": "47f13fa28f056abb88dee7cd022b7aa7c9987549173d4ad91bed0506e4769844",
+      "git_blob_sha1": "1a7b3340bc3653516ce300e559fbd6bfae980052"
     },
     {
       "path": "webzentrale/backend/elena/api.py",
-      "bytes": 35461,
-      "sha256": "0f18ef5ce0019cb9278aba14bc4d07e8224758b41193c3ebd531494ef7c35111",
-      "git_blob_sha1": "15b0dc8960a6bbdbd2257fc074ef56ae8c6fd901"
+      "bytes": 38606,
+      "sha256": "a753bf04fca0bd49f67d6c5efe31abb1b853a26264f4bcb682a99c151afd8813",
+      "git_blob_sha1": "b1bf58ebce16ec50bd2a572e624796f20715590c"
     },
     {
       "path": "webzentrale/backend/elena/auth.py",
@@ -20766,6 +23286,12 @@
       "git_blob_sha1": "f314ac7067c1a94e6ee5fb1c59e72dbdcbb1639d"
     },
     {
+      "path": "webzentrale/backend/elena/internet_voice.py",
+      "bytes": 12117,
+      "sha256": "04f40221fdd8c0148e8cc414a0d0cdebdd4a29d2864780a4221f5fa9834fa1d7",
+      "git_blob_sha1": "a43762679b199b10734acc78d9f20826aa17849e"
+    },
+    {
       "path": "webzentrale/backend/elena/logging_utils.py",
       "bytes": 813,
       "sha256": "13369a8b74c44c41396f2c15391694f5c9a9a83e04de01caeab94c08f45620f7",
@@ -20773,9 +23299,9 @@
     },
     {
       "path": "webzentrale/backend/elena/models.py",
-      "bytes": 10003,
-      "sha256": "fb43c5f12f36e835667d4d9d6ffd48bbf4ca0b7fc6c60bbbafccbc7f18dc6cd0",
-      "git_blob_sha1": "3d73023782231d92e10886c4c10dc7086c147606"
+      "bytes": 11518,
+      "sha256": "17ee7f66f25d862b79a967c1b83fc91784f51d219188a28f8970014159f355a8",
+      "git_blob_sha1": "46a17653d69aaeb0d8039ea280ee2916715e719d"
     },
     {
       "path": "webzentrale/backend/elena/protocol/__init__.py",
@@ -20791,33 +23317,45 @@
     },
     {
       "path": "webzentrale/backend/elena/protocol/p100.py",
-      "bytes": 1630,
-      "sha256": "2bcce215a9ed9af72d834bd2493906498164b2d6452171d74b62e4ed95f4fcd8",
-      "git_blob_sha1": "1e42d0f7bd8ec546d3ad22e1b567aa933e6b2199"
+      "bytes": 1945,
+      "sha256": "482c39ed126878313aaa2da6c6730fd71c584d6667a3aa2825a99a7e8084b646",
+      "git_blob_sha1": "22fb1a5bca02fdf728a29dde6bbf52c2fbc3baf7"
     },
     {
       "path": "webzentrale/backend/elena/protocol/server.py",
-      "bytes": 18999,
-      "sha256": "ec1a5dbebe0e3107285b750af79566dc56a1eb51665588b364e3ce64b3b582ac",
-      "git_blob_sha1": "6002083d9072d5a3b081663d0c7327149e482f9f"
+      "bytes": 23814,
+      "sha256": "7d7f12d2f03ab1d7a50e099244c011f4beef357d07b6ddec13346b18de6d816c",
+      "git_blob_sha1": "6d88ab2a99400ecf53a2c9b3082d891c78a88cf5"
     },
     {
       "path": "webzentrale/backend/elena/schemas.py",
-      "bytes": 5162,
-      "sha256": "835580489366b538f2168c5b8057dc67746fce02f3cb250bc267d438c9bec8fa",
-      "git_blob_sha1": "3473adb28a5aa3564e31f1a85e164257dc36929b"
+      "bytes": 5231,
+      "sha256": "4518b4a7fbf5321ae1997807f707e57db3716a80f30bcefd964cc72718dbe74e",
+      "git_blob_sha1": "d726e6fa163ec9d6ce2d895a9e51e308a4b3a53f"
+    },
+    {
+      "path": "webzentrale/backend/elena/service_numbers.py",
+      "bytes": 4862,
+      "sha256": "7c0c384155669581664c0560234b584a76ef63e98ca70f0d79707a4df39fa713",
+      "git_blob_sha1": "7f454dff8d99134bd611a0ff57aff3ac7a74fb5e"
     },
     {
       "path": "webzentrale/backend/elena/services.py",
-      "bytes": 13856,
-      "sha256": "a92cf719b0ad857787964bdc8ac86d7dd92bdd0bda1ffbc72577d975a8f29850",
-      "git_blob_sha1": "5f626af91aa032507d9649150e1619538a540733"
+      "bytes": 14696,
+      "sha256": "ec024b2ef9226ad459cf4c56748d0e442fcde2dd5a89ac4e445848f457ddd8aa",
+      "git_blob_sha1": "8e32aee7056ab20f96f476dd7a9209f42321b931"
     },
     {
       "path": "webzentrale/backend/elena/settings.py",
-      "bytes": 2191,
-      "sha256": "cf9c2e3d334b81d9a3402a43c6a3c26a90f9288a168ac5f48ebc3f7d7a8d527c",
-      "git_blob_sha1": "07eabdf2ee854c334cdb80f496b8fcd76f7dd4c7"
+      "bytes": 2921,
+      "sha256": "91f48bd9e20c73e622b93368364ea5cac36264056ec7213225b8d686339786c6",
+      "git_blob_sha1": "2129411b5c6f058b0d979fafb398cb505af02b1a"
+    },
+    {
+      "path": "webzentrale/backend/elena/sip_connections.py",
+      "bytes": 24705,
+      "sha256": "f2f4a3da266342efb554451b1996c0dee837e99e69fa1715b73a2ae5acd6c3f7",
+      "git_blob_sha1": "19adf99c1b3dbe67fba9a914677c671f33fa6075"
     },
     {
       "path": "webzentrale/backend/elena/worker.py",
@@ -20856,10 +23394,22 @@
       "git_blob_sha1": "8de7c3386202a75653ef1f775e30ae2560a317ce"
     },
     {
+      "path": "webzentrale/backend/migrations/versions/d93f0d220003_service_numbers.py",
+      "bytes": 959,
+      "sha256": "3518533801296884e92b1b7132c2d2fe79b8138ded9254ebb7a2aa8a53e79d00",
+      "git_blob_sha1": "69147c039dd4fb084c4aab83510c3b088a93a8cc"
+    },
+    {
+      "path": "webzentrale/backend/migrations/versions/ea4f0d220004_sip_connections.py",
+      "bytes": 1063,
+      "sha256": "579c3084caa943e4d31a78c1c94c008371ab36e2de7cca30ddb411e7a90df835",
+      "git_blob_sha1": "c361d3ffcacb7d04a0f296401a70eace3d234cca"
+    },
+    {
       "path": "webzentrale/backend/pyproject.toml",
-      "bytes": 1051,
-      "sha256": "3fe7385f8f7fdf7e6d4b4112725c5dbfba4bd08be5c29bcd4124593c0630ea7f",
-      "git_blob_sha1": "64ad4270370a77892143cedfbcd813e688f250b2"
+      "bytes": 1052,
+      "sha256": "f4420037011d62f661c8e806a822e8df6c7702650e24a0d51311e3a1f749e17d",
+      "git_blob_sha1": "3d9d5b61d1250fd29355bb7491b306415d53568a"
     },
     {
       "path": "webzentrale/backend/requirements.lock",
@@ -20886,6 +23436,18 @@
       "git_blob_sha1": "45de2ef876eaa864d950e543485978322a37e0ec"
     },
     {
+      "path": "webzentrale/backend/tests/test_central_v10.py",
+      "bytes": 2625,
+      "sha256": "819e24ae2c5358e3177d6406d48344bcbc2ea0b77b0a6061062fa5c0fa963c87",
+      "git_blob_sha1": "89ec9945b0ce903428b1681dd1aa0c6f7a05d66e"
+    },
+    {
+      "path": "webzentrale/backend/tests/test_internet_voice.py",
+      "bytes": 4293,
+      "sha256": "59b83d5866f320466c418e4f6cbe4bb729f3d8ea436642a2a03e56440c217f34",
+      "git_blob_sha1": "94de7fc3f9a7b8b8cf6a52fced83403f072e433e"
+    },
+    {
       "path": "webzentrale/backend/tests/test_pico_onboarding.py",
       "bytes": 3941,
       "sha256": "ac30ebd4c1095ebcd1bc2803efa4f6960cf08970d2a74b4fde3c1963fc7b9ddc",
@@ -20904,10 +23466,28 @@
       "git_blob_sha1": "a6318f54a37dd60f4737fb76e081327cad7a07ef"
     },
     {
+      "path": "webzentrale/backend/tests/test_service_numbers.py",
+      "bytes": 5347,
+      "sha256": "681f70e90551723c10c7d8e494560c79414c1190ec3f60ba4cf7160fa9a3bc71",
+      "git_blob_sha1": "0d25e93a9bb334e58754a0f29bd34a7665acd2e6"
+    },
+    {
+      "path": "webzentrale/backend/tests/test_sip_connections.py",
+      "bytes": 9195,
+      "sha256": "e8eee8431ebe800ff2aea00682bdcf4121ca43c345f128cd1fa2e203944929f3",
+      "git_blob_sha1": "c36ed0bf87bde7595dd0af8c689542353f8c602b"
+    },
+    {
       "path": "webzentrale/compose.nginx.yaml",
       "bytes": 270,
       "sha256": "e611c0b7092ce4d27bbdad6df9d172a0f388cfd8134b988ee4f088ac7b4e3131",
       "git_blob_sha1": "6807b67a7f418e60450a693efc8bdf58db407760"
+    },
+    {
+      "path": "webzentrale/compose.service.yaml",
+      "bytes": 195,
+      "sha256": "e60e218d910fd962629a9f9194821893c275c9b3e16e714db8569e7c2e8209fb",
+      "git_blob_sha1": "37ac6bad85946830a6a0e3ce93a17f32620bb08b"
     },
     {
       "path": "webzentrale/compose.test.yaml",
@@ -20917,9 +23497,9 @@
     },
     {
       "path": "webzentrale/compose.yaml",
-      "bytes": 6295,
-      "sha256": "4e9f939143c5e301632884206a4826b6c8f59ce73f020658eb3d1a846c93eab4",
-      "git_blob_sha1": "ab5396db6afe349de9b4f796e163dcf37d6c82a0"
+      "bytes": 6782,
+      "sha256": "461f4f868a56e3fd8196b5198d70d73ec0487ac601a5f7c6660f8a460530ec92",
+      "git_blob_sha1": "c8b9cd6079b669b4f256846eee9a7aa11eb98d05"
     },
     {
       "path": "webzentrale/deploy/Caddyfile",
@@ -20950,6 +23530,12 @@
       "bytes": 1600,
       "sha256": "5eed7fdc9c5c369af8d1d4bcfb7165ca181aa7d703a1cb65108d6630a9407152",
       "git_blob_sha1": "350bdd34b5a10fee638108f81de529acd74df9ce"
+    },
+    {
+      "path": "webzentrale/deploy/cloud_voice.py",
+      "bytes": 1145,
+      "sha256": "8db20d160c3c9c34ab45d99ecacb6d87d4421ab877e1da770824b28be358e4ad",
+      "git_blob_sha1": "914bfa7bbfefa3284690964162d0b827cf3c583b"
     },
     {
       "path": "webzentrale/deploy/development.env.example",
@@ -21036,10 +23622,28 @@
       "git_blob_sha1": "3ffe30bf892d36852b6032a0de867f9c1b8be7d0"
     },
     {
+      "path": "webzentrale/deploy/service_trunk.example.json",
+      "bytes": 341,
+      "sha256": "11186c0b6ab4fc50f9c82eb2751f9781130569e667b6664edafc01e88a3b1497",
+      "git_blob_sha1": "c083bc48c24b60acb0b959c11c3c495b886afa51"
+    },
+    {
+      "path": "webzentrale/deploy/service_trunk.py",
+      "bytes": 4242,
+      "sha256": "cab90670b35bfa12342b39eabf3ea17bf3b3afadcc7b52a86fc0ad8469f6b9af",
+      "git_blob_sha1": "9f2027923c826f114d28a1f7a675baf2b9081eac"
+    },
+    {
       "path": "webzentrale/deploy/setup.py",
-      "bytes": 14333,
-      "sha256": "0649c1b8d576bc76c971c9a45a88787800191b4705e412afde6d169bc93761fe",
-      "git_blob_sha1": "6bc0a13e5c9ac8aef542c35522b2813d2b02ef15"
+      "bytes": 14540,
+      "sha256": "527e7ecf1ee3f6e142bfcd01821e9c8d0e2c73020f3aeecd8f3c32a1da5d898a",
+      "git_blob_sha1": "6131af7f4e6a85b7f75e996603d598c9769c9e43"
+    },
+    {
+      "path": "webzentrale/deploy/sip_management.py",
+      "bytes": 2793,
+      "sha256": "be64e7d14fbee32bcfe443af6fc340da00699e3d04c4bcfcea16b2e94041f876",
+      "git_blob_sha1": "2a8a2e8215d1d9a9a48119afedafcb8d63a7c6e0"
     },
     {
       "path": "webzentrale/deploy/web.Dockerfile",
@@ -21055,15 +23659,21 @@
     },
     {
       "path": "webzentrale/docs/DEPLOYMENT_STATUS.md",
-      "bytes": 1392,
-      "sha256": "aaa03ab9af7eec810b023a94cea51b4c9eadd3d14b51348eb8312bd0a5d7450a",
-      "git_blob_sha1": "b8a46270032f0b56f32f5e774a3b08c5ad6c35e0"
+      "bytes": 2149,
+      "sha256": "b71bc212488000f0cb02f1b4c7b00759ca79f2b95afabaaa73eea30fe95cdfce",
+      "git_blob_sha1": "9b61d12cc35266d41cdae080dfdc5b556b8fdc5f"
+    },
+    {
+      "path": "webzentrale/docs/INTERNET_TELEFONIE_V11.md",
+      "bytes": 5468,
+      "sha256": "7f0306d0f71c35ef622a04a45d672f14dde02781f9f5d5ecd8e4ad95644c4a54",
+      "git_blob_sha1": "86d5ff3f68cac14a44424de367221c277d41b195"
     },
     {
       "path": "webzentrale/docs/PICO_ANBINDUNG.md",
-      "bytes": 2217,
-      "sha256": "94c008f0a53ee561d83e8022cc741395ae13f3141880263193cd0e8b7167b17a",
-      "git_blob_sha1": "58075e65f8e103ebfc1a5f946d4ddee5ca75fe4d"
+      "bytes": 3104,
+      "sha256": "6a8ac99bf26cad151739b623e027311d0e027a2f57a94f895bfe6a457f4de8ed",
+      "git_blob_sha1": "ad7ef2556c485dc560a801bd18679fc1329667bc"
     },
     {
       "path": "webzentrale/docs/PRUEFUNGEN.md",
@@ -21073,9 +23683,15 @@
     },
     {
       "path": "webzentrale/docs/SCHNITTSTELLEN.md",
-      "bytes": 6605,
-      "sha256": "754e81632121f22e12d6fd51a36dd629371d20220234242aa12c7934c0b30987",
-      "git_blob_sha1": "4118c942ad7bf25488beb4ac4c4eb9c463e0f340"
+      "bytes": 6606,
+      "sha256": "fdd665a3ac8de4b8a4741fc123bc9e9c7ffc8a513645bbe529d5add6aeece0d2",
+      "git_blob_sha1": "5a2b7a1dca95ff706a14f91a09447ea115d8ee9e"
+    },
+    {
+      "path": "webzentrale/docs/SIP_ANSCHLUESSE.md",
+      "bytes": 10100,
+      "sha256": "965d517d875f42bec2e3d2e77455ad515101ff807368b70500c54d55170b68b2",
+      "git_blob_sha1": "a01f2b139623ab7930a39acf7e8e122832d25f6d"
     },
     {
       "path": "webzentrale/frontend/index.html",
@@ -21127,9 +23743,9 @@
     },
     {
       "path": "webzentrale/frontend/src/App.tsx",
-      "bytes": 85599,
-      "sha256": "9f00131208b827fd4cbcbb499736374bf00354c0dd2a8711a8b434f5fadba570",
-      "git_blob_sha1": "9c067f9605632024c0f4e23b5047a079ba3a9827"
+      "bytes": 87796,
+      "sha256": "35819276f540b545e310eb52c6e54c29ac64e60e5f6abc8d6b634af0aa3397d7",
+      "git_blob_sha1": "8c3b9407c9b6bee39aadec530feec3dd92ece08b"
     },
     {
       "path": "webzentrale/frontend/src/LegalNotice.tsx",
@@ -21139,15 +23755,27 @@
     },
     {
       "path": "webzentrale/frontend/src/Phone.tsx",
-      "bytes": 4686,
-      "sha256": "6ebb8cf39781f649e38582157cec92ae55edbe4f656d605f97e076e50a71cb59",
-      "git_blob_sha1": "709570183416411af5cc5b6a4c21e2b407e0d794"
+      "bytes": 6159,
+      "sha256": "7590a80fde918b54920426fd05bfa3d5a1b4dd981e5ce7232fd32565f51b07f8",
+      "git_blob_sha1": "3d8f97f8396f8f089fc74dcab66f3c27c2ac239d"
+    },
+    {
+      "path": "webzentrale/frontend/src/ServiceNumbers.tsx",
+      "bytes": 3716,
+      "sha256": "ac457d44f8d4651ef700f6cae08b0e23319fc7a591bfcd963dffcb8d6d0d4959",
+      "git_blob_sha1": "6f70adbc95bc9778364d0bca28ba7fed45f8f995"
+    },
+    {
+      "path": "webzentrale/frontend/src/SipConnections.tsx",
+      "bytes": 14587,
+      "sha256": "3bce8bd2efeeda4a8e5659781f79e85f5c5a8520bee1c968e55bdcc53e3b2342",
+      "git_blob_sha1": "346b307060d9ccf51a3aeb55f84af010cc9221b9"
     },
     {
       "path": "webzentrale/frontend/src/api.ts",
-      "bytes": 5132,
-      "sha256": "b63b684ce4d2fba81457d95c35b34528b32463362349dd0aac25802d92d5a7c4",
-      "git_blob_sha1": "5f6635cf7a4c09293d661d8e50ebf33fb61cfa16"
+      "bytes": 5587,
+      "sha256": "703b6dfa06c8b2c9ce4e72f1416244b2e0c9dddfabb7384c8f7c7edb9a9d72cf",
+      "git_blob_sha1": "7fae6e97b3fb4d5153723105f048059d3e8e2e32"
     },
     {
       "path": "webzentrale/frontend/src/legal-notices.json",
@@ -21174,6 +23802,30 @@
       "git_blob_sha1": "5def3f2369602387140ad29d5207ca39b93f6a8c"
     },
     {
+      "path": "webzentrale/frontend/tests/sip-connections.spec.ts",
+      "bytes": 3330,
+      "sha256": "9213c138d39cf4679b54d95736643f4228299ce4be51a0489f61743304272939",
+      "git_blob_sha1": "8f0932c83bfb42c018eae736de5a1c60f00af634"
+    },
+    {
+      "path": "webzentrale/frontend/tests/telephony.spec.ts",
+      "bytes": 2413,
+      "sha256": "42442500c1fedc59274c5fd0774cf9a7dd4dd7a311a777e0432d49b2fe6b5288",
+      "git_blob_sha1": "d9b1aac14d7137a12485e912b147a61d5a602233"
+    },
+    {
+      "path": "webzentrale/frontend/tools/build-identity.d.mts",
+      "bytes": 85,
+      "sha256": "a6e937b8e24a128c627cc1e59c8b5a0202f5c54759afeced1d40a9a58f307107",
+      "git_blob_sha1": "14b489799376355cae82469be1241c1cafe32492"
+    },
+    {
+      "path": "webzentrale/frontend/tools/build-identity.mjs",
+      "bytes": 3259,
+      "sha256": "691e724123f7841bda4b73d5ca256f46b6ebc9cc01c41a3bdd664376e2e3d18f",
+      "git_blob_sha1": "8fb82d927f44b7dfd4b77a63bc673038810e7a00"
+    },
+    {
       "path": "webzentrale/frontend/tools/sync-legal-notices.mjs",
       "bytes": 1047,
       "sha256": "bf53458f3be23720c92845cd27a98d32f7f352473833db45842a8dc8f8364eaa",
@@ -21187,9 +23839,9 @@
     },
     {
       "path": "webzentrale/frontend/vite.config.ts",
-      "bytes": 332,
-      "sha256": "5de516573791fd394112e2c9291d0aa41b71bd55e9ccd9edd0cb2d898731ba2c",
-      "git_blob_sha1": "301e93def6f63249a1175cf6ece4b1578143aa67"
+      "bytes": 405,
+      "sha256": "1f025810823b78d59466aae2ba9a36beecf329dc3f31a21c4db92498a34d3627",
+      "git_blob_sha1": "f98d0abfd3d1904d6049b396c8d22a5213340200"
     },
     {
       "path": "webzentrale/tools/auth_smoke.mjs",
@@ -21234,6 +23886,18 @@
       "git_blob_sha1": "9fedc20e8c82bf2708d4baf9fcf700cfda7e866f"
     },
     {
+      "path": "webzentrale/tools/internet_voice_fixture.py",
+      "bytes": 6491,
+      "sha256": "74f40a33fbd31d0fa7569131ec6ddc2cc7904248798206d9ee69ea36be368474",
+      "git_blob_sha1": "c894dbcfff04d92c668cbbef23e66f1af28297d5"
+    },
+    {
+      "path": "webzentrale/tools/internet_voice_integration.py",
+      "bytes": 13526,
+      "sha256": "4f328a56c711b152e8312e99131ebdc6c5dc800b296e122d38e6b9ed2ee7d3bf",
+      "git_blob_sha1": "13ae7f97e0d9024d464410b62c6cbf30bd260079"
+    },
+    {
       "path": "webzentrale/tools/load_client.py",
       "bytes": 4898,
       "sha256": "81f017d8ba4968c336e163ecb6dee0f85d3b9feab04c964cb8cdcffb32decc82",
@@ -21250,6 +23914,24 @@
       "bytes": 5820,
       "sha256": "126cb01df82cf4453594b6a0914e25ea2f7854e73f9443b1c4000e58775c70ff",
       "git_blob_sha1": "d71ece25473ea1e1ec785f32c33428f6d3828dac"
+    },
+    {
+      "path": "webzentrale/tools/pbx_voice_fixture.py",
+      "bytes": 4307,
+      "sha256": "d5e6cf5450aa3db96b9fbd95f7314a4a4abfe6ea7d5ce15910964791cc8488b8",
+      "git_blob_sha1": "12eaf05510a8f2d75c38ee5371eddda7cc550970"
+    },
+    {
+      "path": "webzentrale/tools/service_voice_fixture.py",
+      "bytes": 2830,
+      "sha256": "324821c1e973fa233a624db66bb10653906ddfee19980cd87bfc33dcc044a91e",
+      "git_blob_sha1": "cec9d82bc613fa92bfaaf975dac48e8ca2b51ed6"
+    },
+    {
+      "path": "webzentrale/tools/sip_portal_integration.py",
+      "bytes": 18352,
+      "sha256": "b08f81acd7eacd90c5552a8c65e3ebeb9c85db8dedd69069400fc8f154ed8187",
+      "git_blob_sha1": "11cd2918ecac8f5b0c1d5673a00e99c9a1720012"
     },
     {
       "path": "webzentrale/tools/start-dev.ps1",

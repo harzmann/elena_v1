@@ -180,6 +180,8 @@ class ConfigurationTests(unittest.TestCase):
             def close(self):pass
         a=App.__new__(App);a.role='ZENTRALE';a.usb=Fake();a.fields={k:Var(v) for k,v in {'ssid':' Office WLAN ','wifi_password':' secret123 ','link_key':'a'*64,'pc_ip':'127.0.0.1','central_ip':'','p100_id':'12345678','sip_port':'5070','pc_sip_port':'5080','rtp_port':'40000','station_port':'42000','lcd_addr':'0x27','mic_gain':'2','speaker_gain':'.15','mic_slot':'0','tone_ms':'100','gap_ms':'100','max_call_s':'180','test_interval_min':'0'}.items()};a.mirror=Var(True);a.sender_start=Var(False);a.background=lambda fn,done:fn()
         a.duplex=Var('half');a.aec=Var(True);a.fields['aec_ref_lead_ms']=Var('20')
+        a.ip_mode=Var('dhcp');a.network_fields={k:Var(v) for k,v in dict(static_ip='192.168.77.1',netmask='255.255.255.0',gateway='0.0.0.0',dns='0.0.0.0').items()}
+        a.sip_profile=Var('lab_v09');a.lift_enabled=Var(False);a.lift_autostart=Var(False);a.lift_mode=Var('0');a.elena_enabled=Var(False);a.elena_fields={k:Var(v) for k,v in dict(elena_host='elena.fleeton.info',elena_device_id='',elena_token='',elena_interval_s='10').items()}
         a.save_config();self.assertEqual(a.usb.patch['ssid'],' Office WLAN ');self.assertEqual(a.usb.patch['wifi_password'],' secret123 ');self.assertEqual(a.usb.patch['lcd_addr'],39)
     def test_gui_rejects_wrong_role_operations(self):
         from notruf_simulator.ui import App

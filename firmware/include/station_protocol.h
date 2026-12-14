@@ -9,6 +9,7 @@ enum class Error {None,Bounds,Format,Authentication};
 template<class Sign> size_t encode(const Packet& p,uint8_t* out,size_t cap,Sign sign){
     size_t n=Header+p.size+Tag;
     if(p.size>Payload||cap<n||p.type<1||p.type>5||p.role>2||!p.boot)return 0;
+    // The envelope closes around the declared payload; authentication covers that exact span.
     memcpy(out,"N9A1",4);out[4]=2;out[5]=p.type;out[6]=p.role;out[7]=0;
     lab::put32(out+8,p.boot);lab::put32(out+12,p.session);lab::put32(out+16,p.seq);lab::put16(out+20,p.size);lab::put16(out+22,0);
     if(p.size)memcpy(out+Header,p.data,p.size);uint8_t mac[32];if(!sign(out,Header+p.size,mac))return 0;memcpy(out+Header+p.size,mac,Tag);return n;

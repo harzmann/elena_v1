@@ -44,7 +44,7 @@ unsigned elena_storage_error(){return error_state.load();}
 void elena_storage_mount(bool available){
  if(!available){config_state.store(1,std::memory_order_release);return;}
  mounted=true;
- text_file("0:/ELENADEV.TXT","ELENA-PICO/1\r\nboard=pico2_w\r\nfirmware=1.5.0\r\n");
+ text_file("0:/ELENADEV.TXT","ELENA-PICO/1\r\nboard=pico2_w\r\nfirmware=1.5.2\r\n");
  FILINFO info;bool exists=f_stat("0:/ELENA.CFG",&info)==FR_OK;
  bool valid=config_file("0:/ELENA.CFG");
  if(!valid&&!exists&&config_file("0:/ELENA.BAK"))valid=f_rename("0:/ELENA.BAK","0:/ELENA.CFG")==FR_OK;

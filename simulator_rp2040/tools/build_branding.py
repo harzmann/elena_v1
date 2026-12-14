@@ -1,4 +1,4 @@
-"""Convert the unchanged operator-provided logo to app-icon and LCD pixel formats."""
+"""Keep the supplied app icon intact; derive web preview and LCD pixel formats."""
 from pathlib import Path
 import hashlib
 import json
@@ -12,10 +12,8 @@ ui=ImageOps.contain(logo,(320,410),Image.Resampling.LANCZOS)
 ui.save(ROOT/'assets/elena-ui.png',optimize=True)
 web=ROOT.parent/'webzentrale/frontend/public'
 if web.is_dir():shutil.copyfile(ROOT/'assets/elena-ui.png',web/'elena-logo.png')
-icon=Image.new('RGBA',(256,256),(255,255,255,0))
-small=ImageOps.contain(logo,(240,240),Image.Resampling.LANCZOS)
-icon.alpha_composite(small,((256-small.width)//2,(256-small.height)//2))
-icon.save(ROOT/'assets/elena.ico',sizes=[(n,n) for n in [16,24,32,48,64,128,256]])
+icon_source=ROOT/'assets/icons-v3/elena-icon-white.ico'
+shutil.copyfile(icon_source,ROOT/'assets/elena.ico')
 lcd=Image.new('RGB',(240,240),'black')
 background=Image.new('RGB',(238,238),'white')
 small=ImageOps.contain(logo,(222,208),Image.Resampling.LANCZOS)
@@ -32,6 +30,6 @@ lines+=['{%u,0x%04x},'%(n,v) for n,v in runs]
 lines+=['};','inline constexpr unsigned elena_logo_runs=sizeof(elena_logo_rle)/sizeof(elena_logo_rle[0]);',
         'inline void elena_logo_draw(uint16_t*pixels){unsigned at=0;for(unsigned r=0;r<elena_logo_runs;r++)for(unsigned n=0;n<elena_logo_rle[r][0]&&at<57600;n++)pixels[at++]=elena_logo_rle[r][1];}']
 (ROOT/'src/elena_splash.h').write_text('\n'.join(lines)+'\n',encoding='utf-8')
-proof={'source':'Operator-provided ELENA logo, 2026-12-13; no source artwork changes','original_sha256':hashlib.sha256(source.read_bytes()).hexdigest(),'icon_sha256':hashlib.sha256((ROOT/'assets/elena.ico').read_bytes()).hexdigest(),'lcd_pixels':len(pixels),'rle_bytes':4*len(runs)}
+proof={'source':'Operator-provided ELENA logo, 2026-12-13; no source artwork changes','original_sha256':hashlib.sha256(source.read_bytes()).hexdigest(),'desktop_logo':'elena-logo.png (native resolution)','icon_source':icon_source.relative_to(ROOT).as_posix(),'icon_sha256':hashlib.sha256((ROOT/'assets/elena.ico').read_bytes()).hexdigest(),'lcd_pixels':len(pixels),'rle_bytes':4*len(runs)}
 (ROOT/'assets/branding.json').write_text(json.dumps(proof,indent=2),encoding='utf-8')
 print(json.dumps({'icon':True,'lcd_rle_bytes':4*len(runs)}))

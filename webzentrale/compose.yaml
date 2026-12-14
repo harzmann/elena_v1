@@ -32,7 +32,7 @@ services:
     restart: unless-stopped
     logging: *logging
   migrate:
-    image: elena-api:0.1.0
+    image: elena-api:0.12.0
     build: {context: ./backend}
     command: [alembic, upgrade, head]
     environment: *app-env
@@ -41,12 +41,18 @@ services:
     mem_limit: 256m
     logging: *logging
   api:
-    image: elena-api:0.1.0
-    command: [uvicorn, elena.api:app, --host, 0.0.0.0, --port, "8000", --workers, "1", --no-access-log, --proxy-headers, --forwarded-allow-ips, "172.30.88.2"]
-    environment: *app-env
-    volumes: [./runtime/operator-secrets:/operator-secrets:ro]
+    image: elena-api:0.12.0
+    command: [uvicorn, elena.api:app, --host, 0.0.0.0, --port, "8000", --workers, "1", --no-access-log, --proxy-headers, --forwarded-allow-ips, "172.30.88.2", --ws-max-size, "9000", --ws-max-queue, "8"]
+    environment:
+      <<: *app-env
+      ELENA_VOICE_RELAY_ENABLED: "true"
+      ELENA_SIP_MANAGEMENT_ENABLED: "true"
+      ELENA_SIP_SECRET_KEY: ${SIP_SECRET_KEY:?Run sip_management.py}
+      ELENA_SIP_AMI_PASSWORD: ${SIP_AMI_PASSWORD:?Run sip_management.py}
+      ELENA_SIP_PUBLIC_ADDRESS: ${PUBLIC_IP:?Required}
+    volumes: [./runtime/operator-secrets:/operator-secrets:ro, ./runtime/asterisk/portal:/sip-config:rw]
     depends_on: {migrate: {condition: service_completed_successfully}}
-    networks: [private]
+    networks: {private: {ipv4_address: 172.30.88.20}}
     mem_limit: 320m
     cpu_shares: 512
     cap_drop: [ALL]
@@ -54,7 +60,7 @@ services:
     restart: unless-stopped
     logging: *logging
   worker:
-    image: elena-api:0.1.0
+    image: elena-api:0.12.0
     command: [nice, -n, "10", python, -m, elena.worker]
     environment: *app-env
     volumes:
@@ -70,7 +76,7 @@ services:
     restart: unless-stopped
     logging: *logging
   protocol:
-    image: elena-api:0.1.0
+    image: elena-api:0.12.0
     command: [uvicorn, elena.protocol.server:app, --host, 0.0.0.0, --port, "8001", --no-access-log]
     environment: *app-env
     depends_on: {api: {condition: service_started}}
@@ -121,6 +127,8 @@ services:
     ports:
       - "${VPN_ADDRESS:-10.77.0.1}:5060:5060/udp"
       - "10000-10039:10000-10039/udp"
+      - "15060-15084:15060-15084/udp"
+      - "15060-15084:15060-15084/tcp"
     networks: {private: {ipv4_address: 172.30.88.10}}
     mem_limit: 256m
     cpu_shares: 2048
@@ -129,7 +137,7 @@ services:
     restart: unless-stopped
     logging: *logging
   caddy:
-    image: elena-web:0.1.0
+    image: elena-web:0.12.1
     build: {context: ., dockerfile: deploy/web.Dockerfile}
     environment: {DOMAIN: "${DOMAIN}", GOMEMLIMIT: "96MiB"}
     ports: ["80:80", "443:443"]

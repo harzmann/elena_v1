@@ -47,6 +47,9 @@ class Session:
     detector: Dtmf = field(default_factory=Dtmf)
     tones: ToneStream = field(default_factory=ToneStream)
     failures: int = 0
+    service_name: str = ""
+    caller: str = ""
+    called: str = ""
     outgoing: bool = False
     closing: bool = False
 
@@ -134,6 +137,64 @@ class Controller:
             await self.close(session, interrupted=True)
             raise
 
+    async def incoming_service(self, channel, number):
+        match = re.fullmatch(r"PJSIP/(service[0-9]{2})-[0-9a-fA-F]{8}", channel.get("name", ""))
+        if not match or not re.fullmatch(r"[A-Za-z0-9_+.*@-]{1,128}", number):
+            await self.request("DELETE", f"channels/{channel['id']}")
+            return
+        session = Session(channel["id"], match[1], "elena-" + str(uuid4()), approved=True, kind="service")
+        self.sessions[session.channel] = session
+        admitted = False
+        try:
+            route = await self.persist(
+                "/internal/service-entry",
+                {
+                    "call_id": session.channel,
+                    "endpoint": session.endpoint,
+                    "called_number": number,
+                    "caller_number": channel.get("caller", {}).get("number", "")[:80],
+                },
+            )
+            admitted = True
+            session.service_name = route["name"]
+            session.caller, session.called = route["caller"], route["number"]
+            if sum(bool(s.operators or s.pending) for s in self.sessions.values()) >= settings().max_voice_calls:
+                raise RuntimeError("Both voice channels occupied")
+            await self.request("POST", "bridges", bridgeId=session.bridge, type="mixing,proxy_media")
+            await self.request("POST", f"channels/{session.channel}/ring")
+            self.spawn(self.offer_service(session, route["operators"]))
+        except Exception:
+            if admitted:
+                await self.close(session, interrupted=True)
+            else:
+                self.sessions.pop(session.channel, None)
+                with contextlib.suppress(httpx.HTTPError):
+                    await self.request("DELETE", f"channels/{session.channel}")
+            raise
+
+    async def offer_service(self, session, operators):
+        for operator in operators:
+            if session.closing or session.operators:
+                return
+            try:
+                endpoint = await self.request("GET", "endpoints/PJSIP/" + operator)
+                if endpoint.get("state") != "online" or endpoint.get("channel_ids"):
+                    continue
+                await self.dial_operator(session, operator)
+            except (httpx.HTTPError, HTTPException):
+                continue
+            until = time.monotonic() + 31
+            while time.monotonic() < until and not session.closing and not session.operators and session.pending:
+                await asyncio.sleep(0.2)
+            if session.operators or session.closing:
+                return
+            for identity in list(session.pending):
+                with contextlib.suppress(httpx.HTTPError):
+                    await self.request("DELETE", "channels/" + identity)
+                session.pending.pop(identity, None)
+        if not session.operators and not session.closing:
+            await self.close(session, interrupted=True)
+
     async def telegram(self, session, raw):
         if session.approved:
             return
@@ -218,6 +279,11 @@ class Controller:
                 await self.close(session, interrupted=True)
 
     async def dial_operator(self, session, operator, replace=False):
+        if (
+            not (session.operators or session.pending)
+            and sum(bool(s.operators or s.pending) for s in self.sessions.values()) >= settings().max_voice_calls
+        ):
+            raise HTTPException(409, "Beide Pilot-Sprachkanäle sind belegt")
         identity = "operator-" + str(uuid4())
         session.pending[identity] = {"endpoint": operator, "replace": replace}
         try:
@@ -229,6 +295,17 @@ class Controller:
                 app="elena",
                 appArgs="operator," + session.channel,
                 timeout=30,
+                **(
+                    {
+                        "callerId": "Service "
+                        + session.called
+                        + " <"
+                        + (session.caller if re.fullmatch(r"[+0-9*#]{1,40}", session.caller) else "anonymous")
+                        + ">"
+                    }
+                    if session.kind == "service"
+                    else {}
+                ),
             )
         except Exception:
             session.pending.pop(identity, None)
@@ -240,6 +317,9 @@ class Controller:
             await self.request("DELETE", f"channels/{channel['id']}")
             return
         previous = set(session.operators)
+        if session.kind == "service" and not previous:
+            await self.request("POST", f"channels/{session.channel}/answer")
+            await self.request("POST", f"bridges/{session.bridge}/addChannel", channel=session.channel)
         await self.request("POST", f"bridges/{session.bridge}/addChannel", channel=channel["id"])
         session.operators.add(channel["id"])
         if session.media:
@@ -257,12 +337,23 @@ class Controller:
     async def control(self, data):
         if not self.connected:
             raise HTTPException(503, "Asterisk-Verbindung fehlt")
+        if data.action == "incoming":
+            for session in self.sessions.values():
+                if any(value.get("endpoint") == data.operator for value in session.pending.values()):
+                    return {
+                        "kind": session.kind,
+                        "caller_number": session.caller,
+                        "called_number": session.called,
+                        "service_name": session.service_name,
+                    }
+            return {"kind": "unknown"}
         if data.action == "callback":
             if sum(bool(s.operators or s.pending) for s in self.sessions.values()) >= settings().max_voice_calls:
                 raise HTTPException(409, "Beide Pilot-Sprachkanäle sind belegt")
             identity = "callback-" + str(uuid4())
             session = Session(identity, data.endpoint, "elena-" + str(uuid4()), approved=True, outgoing=True)
             self.sessions[identity] = session
+            session.pending["callback_operator"] = {"endpoint": data.operator}
             try:
                 await self.state(session, "waiting")
                 await self.request("POST", "bridges", bridgeId=session.bridge, type="mixing,proxy_media")
@@ -336,6 +427,8 @@ class Controller:
         if kind == "StasisStart" and args:
             if args[0] == "incoming":
                 await self.incoming(channel)
+            elif args[0] == "service" and len(args) > 1:
+                await self.incoming_service(channel, args[1])
             elif args[0] == "operator" and len(args) > 1:
                 session = self.sessions.get(args[1])
                 if session:
@@ -348,7 +441,7 @@ class Controller:
                     await self.request("POST", f"bridges/{session.bridge}/addChannel", channel=identity)
                     operator = session.pending.pop("callback_operator")["endpoint"]
                     await self.dial_operator(session, operator)
-        elif kind == "ChannelDestroyed":
+        elif kind in {"ChannelDestroyed", "StasisEnd"}:
             if identity in self.sessions:
                 await self.close(self.sessions[identity])
             else:
@@ -356,7 +449,10 @@ class Controller:
                     if identity in session.operators:
                         session.operators.remove(identity)
                         if not session.operators:
-                            await self.state(session, "waiting")
+                            if session.kind == "service":
+                                await self.close(session)
+                            else:
+                                await self.state(session, "waiting")
                     session.pending.pop(identity, None)
 
     async def watch(self):

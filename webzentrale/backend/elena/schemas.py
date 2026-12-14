@@ -32,6 +32,7 @@ class DeviceInput(Strict):
     kind: Literal["elena", "pico", "logger"] = "elena"
     p100_id: str | None = Field(default=None, pattern=r"^[0-9]{8}$")
     sip_endpoint: str | None = Field(default=None, pattern=r"^[a-zA-Z0-9_-]{1,60}$")
+    voice_connection: Literal["manual", "elena_internet"] = "manual"
     check_interval_minutes: int = Field(default=1440, ge=1, le=4320)
     check_grace_minutes: int = Field(default=15, ge=0, le=120)
     check_calls_enabled: bool | None = None

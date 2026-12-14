@@ -176,6 +176,32 @@ class Note(Base):
     created_at = mapped_column(UTCDateTime, default=now)
 
 
+class SipConnection(Base):
+    __tablename__ = "sip_connections"
+    id: Mapped[str] = mapped_column(String(36), primary_key=True, default=uid)
+    endpoint: Mapped[str] = mapped_column(String(60), unique=True)
+    name: Mapped[str] = mapped_column(String(160))
+    config: Mapped[dict] = mapped_column(JSON, default=dict)
+    encrypted_secrets: Mapped[str] = mapped_column(Text, default="")
+    enabled: Mapped[bool] = mapped_column(Boolean, default=False)
+    revision: Mapped[int] = mapped_column(Integer, default=1)
+    applied_revision: Mapped[int] = mapped_column(Integer, default=0)
+    apply_state: Mapped[str] = mapped_column(String(30), default="pending")
+    apply_error: Mapped[str] = mapped_column(String(200), default="")
+    updated_at = mapped_column(UTCDateTime, default=now)
+
+
+class ServiceNumber(Base):
+    __tablename__ = "service_numbers"
+    __table_args__ = (UniqueConstraint("endpoint", "phone_number"),)
+    id: Mapped[str] = mapped_column(String(36), primary_key=True, default=uid)
+    endpoint: Mapped[str] = mapped_column(String(60))
+    phone_number: Mapped[str] = mapped_column(String(32))
+    name: Mapped[str] = mapped_column(String(160))
+    operators: Mapped[list] = mapped_column(JSON, default=list)
+    enabled: Mapped[bool] = mapped_column(Boolean, default=True)
+
+
 class Call(Base):
     __tablename__ = "calls"
     id: Mapped[str] = mapped_column(String(120), primary_key=True)
@@ -184,6 +210,9 @@ class Call(Base):
     endpoint: Mapped[str] = mapped_column(String(80), default="")
     kind: Mapped[str] = mapped_column(String(30), default="unknown")
     state: Mapped[str] = mapped_column(String(30), default="identifying")
+    caller_number: Mapped[str] = mapped_column(String(80), default="")
+    called_number: Mapped[str] = mapped_column(String(32), default="")
+    service_name: Mapped[str] = mapped_column(String(160), default="")
     telegram: Mapped[str | None] = mapped_column(String(32))
     created_at = mapped_column(UTCDateTime, default=now)
     ended_at = mapped_column(UTCDateTime, nullable=True)

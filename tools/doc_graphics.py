@@ -19,14 +19,14 @@ tree=ast.parse((ROOT/'tools/build_illustrated_v07.py').read_text(encoding='utf-8
 names={'Page','pict','label','wire','lcd','resistor','gnd','led','link'}
 exec(compile(ast.Module(body=[n for n in tree.body if isinstance(n,(ast.ClassDef,ast.FunctionDef)) and n.name in names],type_ignores=[]),'Graphics','exec'))
 
-def export(folder,name,pages,footer,paper=(841.89,595.276),scale=1800):
+def export(folder,name,pages,footer,paper=(841.89,595.276),scale=1800,date='12.12.2026'):
     folder.mkdir(parents=True,exist_ok=True);pdf=folder/name;c=canvas.Canvas(str(pdf),pagesize=paper);c.setTitle(name[:-4]);c.setAuthor('Notruf-Labor / Entwicklungsunterlagen')
     for n,p in enumerate(pages,1):
         c.bookmarkPage('page'+str(n));c.addOutlineEntry(p.title,'page'+str(n),level=0)
         c.saveState();c.scale(paper[0]/W,paper[1]/H);p.pdf(c)
         for path,x,y,w,h in p.photos:c.drawImage(str(path),x,H-y-h,width=w,height=h,preserveAspectRatio=True,anchor='c',mask='auto')
         for obj,x,y,w,h in p.rich:obj.drawOn(c,x,H-y-h)
-        c.setFillColor(HexColor(MUTED));c.setFont('Customer',13);c.drawString(45,24,footer+' | 12.12.2026');c.drawRightString(1555,24,f'{n:02} / {len(pages):02}');c.restoreState();c.showPage()
+        c.setFillColor(HexColor(MUTED));c.setFont('Customer',13);c.drawString(45,24,footer+' | '+date);c.drawRightString(1555,24,f'{n:02} / {len(pages):02}');c.restoreState();c.showPage()
     c.save();dest=folder/'seiten';dest.mkdir(exist_ok=True)
     subprocess.run(['pdftoppm','-scale-to',str(scale),'-png',str(pdf),str(dest/'seite')],check=True,capture_output=True)
     imgs=sorted(dest.glob('seite-*.png'));assert len(imgs)==len(pages)

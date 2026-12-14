@@ -1,0 +1,36 @@
+import {test,expect} from "@playwright/test";
+
+test("SIP-Anschluss vollständig konfigurieren, registrieren und deaktivieren",async({page})=>{
+ test.skip(!process.env.ELENA_E2E_TOKEN,"Benötigt den isolierten Asterisk-Registrierungstest");
+ const errors:string[]=[];page.on("pageerror",e=>errors.push(e.message));
+ await page.addInitScript(token=>sessionStorage.setItem("elena-token",token),process.env.ELENA_E2E_TOKEN!);
+ await page.goto("/");await expect(page.getByRole("heading",{name:"Deine Zentrale im Überblick"})).toBeVisible();
+ await page.getByRole("button",{name:"Administration",exact:true}).click();
+ const panel=page.getByRole("heading",{name:"SIP-Anschlüsse",exact:true}).locator("..");
+ await panel.getByLabel("Anschlussbezeichnung",{exact:true}).fill("Browser Cloud TK");
+ await panel.getByLabel("Registrar / SIP-Server",{exact:true}).fill("provider");
+ await panel.getByLabel("SIP-Benutzername",{exact:true}).fill("cloud04");
+ await panel.getByLabel("SIP-Passwort",{exact:true}).fill("account-secret");
+ await panel.getByLabel("Zulässige eingehende Anbieter-/TK-IP-Netze",{exact:true}).fill("172.30.88.40/32");
+ await panel.getByLabel("Eingehende Rufnummer bestimmen",{exact:true}).click();await page.getByRole("option",{name:"Feste Servicerufnummer",exact:true}).click();
+ await panel.getByLabel("Standard-Servicerufnummer",{exact:true}).fill("+49301234004");
+ await panel.getByRole("button",{name:"Erweiterte Anschlussparameter"}).click();
+ await panel.locator('input[type="file"]').first().setInputFiles(process.env.ELENA_E2E_CA_FILE!);
+ await panel.getByRole("button",{name:"Speichern und aktivieren",exact:true}).click();
+ const card=panel.getByText(/^Browser Cloud TK · service/).locator("../..");
+ await expect(card.getByText("Registriert",{exact:true})).toBeVisible({timeout:30000});
+ await expect(panel.getByLabel("SIP-Passwort",{exact:true})).toHaveValue("");
+ await card.getByRole("button",{name:"Status prüfen",exact:true}).click();
+ const listing=await page.evaluate(async()=>{const r=await fetch("/api/v1/telephony/sip-connections",{headers:{Authorization:"Bearer "+sessionStorage.getItem("elena-token")}});return r.text();});
+ expect(listing).not.toContain("account-secret");expect(listing).not.toContain("BEGIN CERTIFICATE");
+ await panel.getByLabel("Betriebsart",{exact:true}).click();await page.getByRole("option",{name:"Lokales Hosting mit TK im selben Netzwerk",exact:true}).click();
+ await expect(panel.getByText(/Am Server müssen passende LAN-Adressen für SIP und Audio eingerichtet sein/)).toBeVisible();
+ await panel.getByRole("button",{name:"Anschluss speichern",exact:true}).click();
+ await expect(card.getByText("Registriert",{exact:true})).toBeVisible({timeout:30000});
+ await page.screenshot({path:"test-results/05-sip-registriert.png",fullPage:true});
+ await card.getByRole("button",{name:"Deaktivieren",exact:true}).click();
+ await expect(card.getByText("Deaktiviert",{exact:true})).toBeVisible({timeout:20000});
+ await page.setViewportSize({width:390,height:844});await expect(panel.getByRole("button",{name:"Anschluss speichern",exact:true})).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBeTruthy();
+ await page.screenshot({path:"test-results/06-sip-mobil.png",fullPage:true});expect(errors).toEqual([]);
+});

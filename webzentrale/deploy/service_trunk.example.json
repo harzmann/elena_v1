@@ -1,0 +1,13 @@
+{
+  "endpoint": "service01",
+  "registrar": "sip.provider.example",
+  "domain": "sip.provider.example",
+  "username": "SIP_USER",
+  "auth_username": "SIP_AUTH_USER",
+  "password": "REPLACE_IN_PRIVATE_FILE",
+  "transport": "tls",
+  "server_port": 5061,
+  "srtp": true,
+  "public_ip": "203.0.113.10",
+  "incoming_cidrs": ["198.51.100.0/24"]
+}

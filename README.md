@@ -4,6 +4,12 @@
 
 Offline-HTML-Dateien herunterladen und lokal im Browser öffnen; die 3D-Ressourcen sind eingebettet.
 
+## Internet-Telefonie V0.11
+
+Die Zentrale kann sich mit individuellem ELENA-Gerätezugang direkt über HTTPS-Port 443 mit der Webzentrale verbinden. Am Standortrouter sind dafür keine VPN-Einstellungen oder Portfreigaben nötig. Alternativ steht ein registrierendes SIP-Konto für Telefonanlagen zur Verfügung (IPv4/PCMA, UDP/TCP/TLS; RTP, kein ESP32-SRTP). Die unterstützten Profile und Grenzen beschreibt [SOFTWARE V0.11](docs/SOFTWARE_V11.md).
+
+Das [V0.11-Paket](output/software_v11/README.txt) enthält Firmware für alle drei Rollen und das Windows-Konfigurationsprogramm. [Einrichtung, Servicerufnummern und Operatorzuordnung](webzentrale/docs/INTERNET_TELEFONIE_V11.md).
+
 ## Projektbeschreibung
 
 ELENA ist ein Entwicklungsprojekt für Aufzug-Notruf, Sprachkommunikation, Vernetzung und Anlagenanalyse. Es verbindet eine Zentrale, Sprechstellen, optionale I/O- und Mobilfunkmodule, einen Pico-Fahrstuhlsimulator und eine webbasierte Leitstelle.
@@ -115,6 +121,8 @@ Der bereitgestellte Softwarestand ist ein Pilot. Standortanbindung, reale Audiow
 
 ## ELENA Versuchsträger mit Waveshare Development Hardware
 
+Aktueller Versuchsträger: **Zentrale V0.11.8 / Sprechstellen V0.11.7**. [Lieferpaket](output/ELENA_Aktuell_20261215.zip) · [Uhrzeit, Zeitsperren, Sprechstellen und Diagnose](docs/SOFTWARE_V11_8.md). Internetabgleich der RTC, Simulatorstart und Telemetrie nur mit gültiger Zeit, ELENA-Hinweise sowie SD-Log-Export sind am Aufbau geprüft. Windows-Tool: kompatible V0.11.5 mit neuen Firmwaredateien. Maschinenraum nur gebaut, physische Prüfung offen.
+
 Der Laboraufbau besteht aus einer **Waveshare ESP32-S3-Touch-LCD-4.3B-Zentrale** und zwei **ESP32-S3-Touch-AMOLED-1.32-Sprechstellen** für Fahrkorb und Maschinenraum. Die Laboranbindung erfolgt über WLAN; die SPE-Serienplatinen sind ein eigener Hardwarestand. Maschinenraum-Servicegespräch, Fahrkorb-Notruf, Halbduplex-PTT und AEC-abhängige Vollduplex-/Konferenzfunktionen sind im V09-Softwarestand dokumentiert.
 
 | Unterlage | Link |
@@ -128,6 +136,26 @@ Der Laboraufbau besteht aus einer **Waveshare ESP32-S3-Touch-LCD-4.3B-Zentrale**
 
 Die neuere Firmware ergänzt ein optionales Standard-SIP-Profil für die Standortanbindung; Konfiguration und Grenzen sind in den [Schnittstellenhinweisen](webzentrale/docs/SCHNITTSTELLEN.md) beschrieben. Die veröffentlichten V09-Binärpakete sind anhand ihres jeweiligen Buildstands zu beurteilen. Reale Leitstellenkompatibilität und akustische Abnahme bleiben erforderlich.
 
+### Aktueller Auslieferungsstand – 15.12.2026
+
+[Geprüftes Windows-/Firmwarepaket](output/ELENA_Aktuell_20261215.zip) · [Zentrale V0.11.8 / Sprechstellen V0.11.7](docs/SOFTWARE_V11_8.md) · [Windows-Bedienung V0.11.5](docs/SOFTWARE_V11_5.md) · [SIP-Anschlüsse](webzentrale/docs/SIP_ANSCHLUESSE.md).
+
+Das Paket enthält die aktuellen fertigen Firmwaredateien für alle drei Rollen und die vollständige Windows-Anwendung. Binärkennungen, vollständige Dateiprüfsummen und Zuordnung zum aktuellen Quellstand sind geprüft. Firmware- und Windows-Quellen, Buildwerkzeuge, Pico-Netzwerkerweiterungen und die versionierten Anleitungen stehen in diesem Repository. Frühere Dokumente beschreiben ihren jeweiligen historischen Entwicklungsstand.
+
+### Aktualisierung V0.10 – Netzwerk, Simulator und ELENA
+
+Stand 14.12.2026: [Startübersicht](output/START_SOFTWARE_V10.html) · [Benutzerhandbuch V0.10](output/software_handbuch_v10/Benutzerhandbuch_ELENA_V010.pdf) · [Technische Referenz](docs/SOFTWARE_V10.md) · [Historische technische Referenz V0.10](docs/SOFTWARE_V10.md).
+
+Die [Schritt-für-Schritt-Installation für Waveshare und ELENA](output/inbetriebnahme_waveshare_v10/Installation_Waveshare_ELENA_V010.pdf) führt auf zwölf Seiten durch Flashen/BOOT-Modus, WLAN- und Stationskonfiguration, Geräteanlage und Zugangsexport im Portal sowie lokale, HTTPS- und SIP/P100-Funktionstests. Das [Prüfprotokoll mit 22 offenen Prüfpositionen](output/inbetriebnahme_waveshare_v10/Pruefprotokoll_V010.csv) wird am tatsächlichen Aufbau ausgefüllt; HTTPS-Telemetrie und Notruftelefonie werden getrennt geprüft.
+
+Die drei Touch-Boards unterstützen wahlweise DHCP oder feste IPv4-Adressen. Vorgaben: Zentrale `192.168.77.1`, Fahrkorb `.11`, Maschinenraum `.12`, Netzmaske `/24`. Gültige bestehende V0.9-/V0.8-Konfigurationen werden übernommen; DHCP bleibt zunächst aktiv.
+
+Der vorhandene Pico-Fahrstuhlsimulationskern läuft als Modellfunktion direkt auf der Zentrale. Die Touch-Seite zeigt Schacht, Fahrkorb, Tür und Last. Ein echter Fahrkorb-Notruf friert den Modellzustand ein, ohne den Notruf-/Audiobetrieb anzuhalten. Nach Rufende muss die Simulation bewusst fortgesetzt werden. Modellbefehle wirken nie auf reale Ausgänge. Die Sprechstellen behalten ihre bisherige UI ohne Logo.
+
+Die Zentrale überträgt optional über verifiziertes HTTPS an die vorhandene ELENA-Webzentrale, mit individuellem Gerätezugang und einem dauerhaften Sendepuffer. P100/Audio bleibt ein gesonderter SIP-Weg. Das Windows-USB-Tool trägt dasselbe ELENA-Logo und EXE-/Fenstersymbol wie die Pico-Konfiguration. Paket vollständig entpacken und `software_v10/ELENA-Konfiguration/ELENA-Konfiguration.exe` starten; `_internal` beibehalten.
+
+88 Hosttests, zwei Tests gegen eine isolierte ELENA-API-Datenbank sowie Prüfungen des gemeinsamen Puffer-/Quittungskerns gehören zur Verifikation. Hardwaretests, reale ESP32-TLS-/Flash-Ausfälle und Akustikabnahme stehen aus. WLAN bleibt die aktive Schnittstelle; Ethernet/SPE ist separate Hardware-/Treiberentwicklung. Die jeweiligen Build- und Testberichte liegen im V0.10-Paket.
+
 ## Lizenzhinweis
 
 **Copyright © 2026 Jörg Harzmann. Jegliche kommerzielle Nutzung der eigenen ELENA-Materialien ist ohne vorherige ausdrückliche schriftliche Zustimmung von Jörg Harzmann untersagt.** Das betrifft insbesondere gewerbliche Fertigung, Verkauf, Vertrieb, Dienstleistungen und Integration in kommerzielle Systeme.
@@ -135,3 +163,5 @@ Die neuere Firmware ergänzt ein optionales Standard-SIP-Profil für die Standor
 Es gelten die [Nutzungsbedingungen](LICENSE) und der [Copyright-Hinweis](COPYRIGHT.md). Das Projekt wird unter projektspezifischen nichtkommerziellen Bedingungen veröffentlicht, nicht unter einer OSI-Open-Source-Lizenz. Drittbestandteile behalten ihre eigenen Rechte und Lizenzen: [Drittanbieterhinweise](THIRD_PARTY_NOTICES.md), [Webzentrale](webzentrale/THIRD_PARTY.md) und [Pico](simulator_rp2040/licenses/README.txt).
 
 Lizenz- und Zustimmungsanfragen: [GitHub-Profil harzmann](https://github.com/harzmann).
+
+Die Webzentrale unterstützt die vollständige [SIP-Anschlussverwaltung im Portal](webzentrale/docs/SIP_ANSCHLUESSE.md): Zugangsdaten, Aktivierung und Asterisk-Registrierungsstatus für Cloud-Hosting mit Cloud-TK und lokales Hosting mit einer TK-Anlage im selben Netzwerk. In beiden Fällen meldet sich ELENA als SIP-Client an der TK an.

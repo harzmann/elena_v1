@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "origin": "77666821-0c70-4a6d-9833-91dbc4316182",
+  "components": {
+    "firmware": "bb4d5d94-b397-4b5f-9d40-f1cddf9902c4",
+    "windows": "66419d90-8f88-48d3-8f9c-7628cab15908",
+    "web": "b6931ec1-bbd4-402d-9d3b-65790174f655"
+  }
+}

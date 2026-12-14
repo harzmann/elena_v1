@@ -2,13 +2,20 @@ import argparse,json,time,sys
 from pathlib import Path
 
 def main():
-    p=argparse.ArgumentParser(description='Notruf-Labor V0.8')
+    p=argparse.ArgumentParser(description='ELENA Labor V0.10')
     p.add_argument('--headless',action='store_true');p.add_argument('--bind',default='127.0.0.1');p.add_argument('--allowed',default='127.0.0.1');p.add_argument('--sip-port',type=int,default=5080);p.add_argument('--rtp-port',type=int,default=41000);p.add_argument('--duration',type=float,default=0);p.add_argument('--mode',default='normal');p.add_argument('--report');p.add_argument('--smoke-gui',action='store_true')
     a=p.parse_args()
+    if not a.headless:
+        from .windows_branding import configure_process
+        configure_process() # Must precede creation of the first Tk HWND.
     if a.smoke_gui:
         import tkinter as tk
         from .ui import App
-        root=tk.Tk();root.withdraw();app=App(root);root.update_idletasks();root.update();result={'gui':'ok','tabs':4,'fields':len(app.fields)};root.destroy()
+        root=tk.Tk();root.withdraw();app=App(root);root.update_idletasks();root.update()
+        from .windows_branding import report
+        branding=report(root)
+        if sys.platform=='win32':assert all(branding[k] for k in ['app_id_correct','large_window_icon_correct','small_window_icon_correct']),branding
+        result={'gui':'ok','tabs':4,'fields':len(app.fields),'windows_branding':branding};root.destroy()
         if a.report:Path(a.report).write_text(json.dumps(result),encoding='utf-8')
         return
     if a.headless:

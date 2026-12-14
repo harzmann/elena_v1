@@ -80,12 +80,58 @@ inline Point transform(Point p,int width,int height,uint8_t flags){
     if(flags&2)p.x=width-1-p.x;if(flags&4)p.y=height-1-p.y;
     if(p.x<0||p.y<0||p.x>=width||p.y>=height)p.down=false;return p;
 }
-enum Action:uint8_t {None,Alarm,CallF,CallM,Selftest,Fault,Hangup,Output0,Output1,Mirror,ServiceEnd,ConferenceJoin,ConferenceLeave};
+enum Action:uint8_t {None,Alarm,CallF,CallM,Selftest,Fault,Hangup,Output0,Output1,Mirror,ServiceEnd,ConferenceJoin,ConferenceLeave,
+SimStart,SimStop,SimPause,SimResume,SimClear,SimFloor0,SimFloor1,SimFloor2,SimFloor3,SimFloor4,SimFault1,SimFault2,SimFault3,SimFault4,SimFault5,SimFault6,SimFault7,SimFault8,SimFault9,WiFiDiagnostic};
+inline int liftIndicatorFloor(int position,int floor,int direction){
+    if(floor>=0&&floor<=4)return floor;
+    if(!direction)return -1;position=position<0?0:position>12000?12000:position;
+    return direction<0?(position+2999)/3000:position/3000;
+}
 struct View {
     bool configured=false,wifi=false,link=false,audio=false,f=false,m=false,pc=false,pending=false,active=false,talking=false,failed=false;
     bool service=false,serviceReady=false,serviceBusy=false,technicianTalking=false;
     bool full=false,conference=false,joinReady=false,mediaReady=false,fallback=false,aec=false;
     uint8_t inputs=255,outputs=0;bool rtc=false,sd=false,io=false,mirror=true;
     uint32_t lost=0,auth=0,uptime=0,utc=0;bool timeFresh=false;int16_t rssi=0;char ip[16]={},phase[24]={},message[64]={};
+    bool staticIP=false,simulator=false,simRunning=false,simPaused=false,simEmergency=false,simBlocked=false,elena=false;
+    int8_t simFloor=0,simTarget=0,simDirection=0;uint8_t simDoor=0,simLoad=0,simFault=0;uint32_t simTrips=0,elenaQueued=0,elenaAccepted=0;
+    int32_t simPosition=0,simSpeed=0;int elenaHTTP=0;char simState[24]={},elenaPhase[28]={};
+    bool wifiConfigured=false,wifiDiagRunning=false,wifiPasswordSet=false,wifiKeySet=false,wifiAssociated=false,wifiAPFound=false;
+    uint16_t wifiReason=0;int16_t wifiScanRSSI=0,wifiChannel=0;
+    char wifiSSID[33]={},wifiDiagPhase[28]={},wifiDiagResult[64]={},wifiDiagHint[80]={},wifiGateway[16]={},wifiDNS[16]={};
+    enum class Telemetry:uint8_t {Off,Waiting,Checking,Sending,Confirmed,Paused,Fault,Stale};
+    enum class Call:uint8_t {Idle,Connecting,Emergency,Service,Test};
+    Telemetry telemetry=Telemetry::Off;Call call=Call::Idle;
+    bool ntpSynced=false,ntpTimeOnly=false;
+    bool simClockBlocked=false,simTimeHold=false,elenaTimeBlocked=false,elenaStoredUntimed=false;
 };
+inline View::Telemetry telemetryIndicator(bool enabled,bool wifi,bool storageFault,bool checking,bool sending,bool paused,bool fault,bool identity,bool acknowledged,uint32_t ageMs,uint32_t intervalMs){
+    using T=View::Telemetry;
+    if(!enabled)return T::Off;if(!wifi)return T::Waiting;
+    if(storageFault)return T::Fault;if(paused)return T::Paused;
+    if(checking)return T::Checking;if(sending)return T::Sending;if(fault)return T::Fault;
+    uint32_t freshness=intervalMs>10000?intervalMs*3:30000;
+    if(identity&&acknowledged)return ageMs<=freshness?T::Confirmed:T::Stale;
+    return T::Waiting;
+}
+inline const char* telemetryLabel(View::Telemetry s){
+    using T=View::Telemetry;switch(s){case T::Off:return "AUS";case T::Waiting:return "WARTET";case T::Checking:return "PRUEFT";case T::Sending:return "SENDET";case T::Confirmed:return "OK";case T::Paused:return "RUFPAUSE";case T::Fault:return "FEHLER";default:return "VERALTET";}
+}
+inline View::Call callIndicator(int current,int type,bool alarmQueued,bool voice,bool incoming,bool service,bool otherQueued){
+    using C=View::Call;
+    if(current==1&&type==1&&!incoming&&voice)return C::Emergency;
+    if(alarmQueued||(current==1&&type==1&&!incoming))return C::Connecting;
+    if(service||incoming)return C::Service;
+    return current>=0||otherQueued?C::Test:C::Idle;
+}
+inline const char* callLabel(View::Call s){using C=View::Call;switch(s){case C::Connecting:return "VERBIND.";case C::Emergency:return "AKTIV";case C::Service:return "SERVICE";case C::Test:return "PRUEFUNG";default:return "RUHE";}}
+inline const char* simulatorLabel(const View& v){
+    if(!v.simulator)return "SIM: AUS";
+    if(v.simEmergency)return v.simBlocked?"SIM: RUFHALT":"SIM: HALT / FORTSETZEN";
+    if(v.simClockBlocked)return "SIM: ZEIT FEHLT";
+    if(v.simTimeHold)return "SIM: ZEITPAUSE / FORTSETZEN";
+    if(!v.simRunning)return "SIM: GESTOPPT";
+    if(v.simPaused)return "SIM: PAUSE";
+    return v.simFault?"SIM: FEHLER":"SIM: LAEUFT";
+}
 }

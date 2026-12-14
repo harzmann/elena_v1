@@ -35,6 +35,11 @@ class Collector:
     """Length-framed parser: A/C/D inside payload/checksum are ordinary nibbles."""
     def __init__(self):self.raw="";self.last_at=0.
     def reset(self):self.raw="";self.last_at=0.
+    # Each collected digit occupies a place in the declared frame.
+    # Length, rather than a familiar tone, marks the closing edge.
+    # Embedded A/C/D digits therefore stay with their payload or checksum.
+    # New silence can discard a partial frame before the next digit.
+    # A completed frame is handed to the decoder as one unit.
     def digit(self,c,now):
         if c not in DIGITS:return None
         if self.raw and now-self.last_at>1.:self.reset()

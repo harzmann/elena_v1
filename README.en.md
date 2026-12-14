@@ -126,6 +126,12 @@ The laboratory comprises a **Waveshare ESP32-S3-Touch-LCD-4.3B central unit** an
 
 Newer firmware adds an optional standard SIP profile for site integration; configuration and limitations are covered by the [interface notes](webzentrale/docs/SCHNITTSTELLEN.md). Published V09 binaries must be evaluated against their individual build records. Real control-centre interoperability and acoustic acceptance remain required.
 
+### Current delivery – 15 December 2026
+
+[Verified Windows and firmware package](output/ELENA_Aktuell_20261215.zip) · [Central V0.11.8 and stations V0.11.7](docs/SOFTWARE_V11_8.md) · [Windows V0.11.5 guide](docs/SOFTWARE_V11_5.md) · [SIP connections](webzentrale/docs/SIP_ANSCHLUESSE.md).
+
+The archive contains finished firmware for all three roles and the complete Windows application. Binary identities, complete file hashes and their match to the current source have been verified. This repository includes the current sources, build tools, Pico network updates and versioned documentation. Earlier documents describe their historical development state.
+
 ## Licence notice
 
 **Copyright © 2026 Jörg Harzmann. Any commercial use of the project's own ELENA materials is prohibited without prior express written consent from Jörg Harzmann.** This includes commercial manufacturing, sale, distribution, services and integration into commercial systems.

@@ -1,6 +1,8 @@
 import asyncio
 import base64
 import csv
+import contextlib
+from contextlib import asynccontextmanager
 import hashlib
 import hmac
 import io
@@ -13,6 +15,8 @@ from xml.sax.saxutils import escape
 import httpx
 import jwt
 from fastapi import FastAPI, Depends, HTTPException, UploadFile, File, Query, Header, WebSocket, WebSocketDisconnect
+from fastapi.exceptions import RequestValidationError
+from fastapi.exception_handlers import request_validation_exception_handler
 from fastapi.encoders import jsonable_encoder
 from fastapi.responses import Response
 from pydantic import AwareDatetime
@@ -35,11 +39,49 @@ from .auth import (
 )
 from .db import factory, get_db, now
 from .settings import settings
+from .internet_voice import router as internet_voice_router
+from .service_numbers import router as service_numbers_router
+from .sip_connections import router as sip_connections_router, runtime as sip_runtime
 from .logging_utils import protect_websocket_logs
 
 protect_websocket_logs()
 
-app = FastAPI(title="ELENA Webzentrale", version="0.1.0", docs_url="/api/docs", openapi_url="/api/openapi.json")
+
+@asynccontextmanager
+async def lifespan(app):
+    task = asyncio.create_task(sip_runtime.watch()) if settings().sip_management_enabled else None
+    yield
+    if task:
+        task.cancel()
+        with contextlib.suppress(asyncio.CancelledError):
+            await task
+
+
+app = FastAPI(
+    title="ELENA Webzentrale",
+    version="0.12.0",
+    docs_url="/api/docs",
+    openapi_url="/api/openapi.json",
+    lifespan=lifespan,
+)
+
+
+@app.exception_handler(RequestValidationError)
+async def validation_error(request, exc):
+    if request.url.path.startswith("/api/v1/telephony/sip-connections"):
+        from fastapi.responses import JSONResponse
+
+        return JSONResponse(
+            status_code=422,
+            content={"detail": [{"loc": e["loc"], "msg": e["msg"], "type": e["type"]} for e in exc.errors()]},
+        )
+    return await request_validation_exception_handler(request, exc)
+
+
+app.include_router(internet_voice_router)
+
+app.include_router(service_numbers_router)
+app.include_router(sip_connections_router)
 API = "/api/v1"
 login_attempts = defaultdict(deque)
 
@@ -211,8 +253,13 @@ def devices(actor: Actor = Depends(current_actor), db: Session = Depends(get_db)
     technical_ids = set(asset_ids(db, actor, technical=True))
     for row in db.scalars(select(m.Device).where(m.Device.asset_id.in_(asset_ids(db, actor))).order_by(m.Device.name)):
         value = public(row)
+        from .internet_voice import active, slot_of
+
+        value["voice_online"] = slot_of(row.sip_endpoint) in active
         value["online"] = bool(row.last_seen and now() - row.last_seen < timedelta(seconds=180))
-        value["check_overdue"] = row.check_calls_enabled and now() > row.check_due_at + timedelta(minutes=row.check_grace_minutes)
+        value["check_overdue"] = row.check_calls_enabled and now() > row.check_due_at + timedelta(
+            minutes=row.check_grace_minutes
+        )
         if row.asset_id not in technical_ids:
             value.pop("sip_endpoint", None)
             value.pop("p100_id", None)
@@ -228,6 +275,29 @@ def add_device(data: s.DeviceInput, actor: Actor = Depends(current_actor), db: S
     return {**public(row), "device_token_once": secret}
 
 
+@app.post(API + "/devices/{identity}/internet-voice")
+def enable_internet_voice(identity: str, actor: Actor = Depends(current_actor), db: Session = Depends(get_db)):
+    actor.require("operator_admin")
+    row = require_device(db, actor, identity)
+    from .internet_voice import slot_of, SLOT_COUNT
+
+    services.lock(db, "pilot-caps")
+    if row.kind != "elena" or not row.p100_id:
+        fail(422, "Nur ELENA-Geräte mit achtstelliger P100-Kennung unterstützen Internettelefonie")
+    if slot_of(row.sip_endpoint):
+        return public(row)
+    if db.scalar(select(m.Call.id).where(m.Call.device_id == row.id, m.Call.ended_at.is_(None))):
+        fail(409, "Laufendes Gespräch zuerst beenden")
+    used = {slot_of(x) for x in db.scalars(select(m.Device.sip_endpoint))}
+    slot = next((x for x in range(1, SLOT_COUNT + 1) if x not in used), None)
+    if slot is None:
+        fail(409, "Keine freien ELENA-Sprachplätze")
+    row.sip_endpoint = f"internet{slot:02d}"
+    services.audit(db, actor.subject, "device.internet_voice_enabled", row.id, db.get(m.Asset, row.asset_id))
+    db.commit()
+    return public(row)
+
+
 @app.post(API + "/devices/{identity}/rotate-token")
 def rotate_token(identity: str, actor: Actor = Depends(current_actor), db: Session = Depends(get_db)):
     actor.require("operator_admin")
@@ -241,7 +311,9 @@ def rotate_token(identity: str, actor: Actor = Depends(current_actor), db: Sessi
 
 @app.post(API + "/ingest/telemetry")
 def telemetry(
-    data: s.TelemetryInput, device: m.Device = Depends(device_auth), db: Session = Depends(get_db),
+    data: s.TelemetryInput,
+    device: m.Device = Depends(device_auth),
+    db: Session = Depends(get_db),
     expected_device: str | None = Header(default=None, alias="X-ELENA-Device-Id"),
 ):
     if expected_device is not None and expected_device != device.id:
@@ -257,7 +329,9 @@ def ingest_identity(device: m.Device = Depends(device_auth)):
 
 
 @app.patch(API + "/devices/{identity}/check-monitoring")
-def check_monitoring(identity: str, data: s.CheckMonitoringInput, actor: Actor = Depends(current_actor), db: Session = Depends(get_db)):
+def check_monitoring(
+    identity: str, data: s.CheckMonitoringInput, actor: Actor = Depends(current_actor), db: Session = Depends(get_db)
+):
     actor.require("operator_admin")
     device = require_device(db, actor, identity)
     if device.kind == "elena" and not data.enabled:
@@ -266,13 +340,24 @@ def check_monitoring(identity: str, data: s.CheckMonitoringInput, actor: Actor =
         device.check_due_at = (device.last_check or now()) + timedelta(minutes=device.check_interval_minutes)
     device.check_calls_enabled = data.enabled
     if not data.enabled:
-        for incident in db.scalars(select(m.Incident).where(
-            m.Incident.device_id == identity, m.Incident.category == "check_overdue", m.Incident.status.in_(services.ACTIVE)
-        )):
+        for incident in db.scalars(
+            select(m.Incident).where(
+                m.Incident.device_id == identity,
+                m.Incident.category == "check_overdue",
+                m.Incident.status.in_(services.ACTIVE),
+            )
+        ):
             incident.status = "closed"
             incident.closed_at = incident.updated_at = now()
             incident.resolution = "Kontrollrufüberwachung durch Administration deaktiviert; kein Kontrollruf empfangen"
-    services.audit(db, actor.subject, "device.check_monitoring", identity, db.get(m.Asset, device.asset_id), {"enabled": data.enabled})
+    services.audit(
+        db,
+        actor.subject,
+        "device.check_monitoring",
+        identity,
+        db.get(m.Asset, device.asset_id),
+        {"enabled": data.enabled},
+    )
     db.commit()
     return public(device)
 
@@ -441,6 +526,15 @@ def telephony_profile(actor: Actor = Depends(current_actor)):
         "websocket": f"wss://{cfg.telephony_domain}/sip",
         "ice_servers": ice,
     }
+
+
+@app.get(API + "/telephony/incoming")
+async def incoming_phone(actor: Actor = Depends(current_actor)):
+    actor.require("operator_admin", "dispatcher")
+    member = next((x for x in actor.memberships if x.sip_endpoint), None)
+    if not member:
+        fail(409, "Kein persönlicher SIP-Arbeitsplatz eingerichtet")
+    return await protocol_control({"action": "incoming", "operator": member.sip_endpoint})
 
 
 @app.post(API + "/calls/{identity}/{action}")
@@ -896,7 +990,7 @@ def internal_call(data: s.CallEvent, db: Session = Depends(get_db)):
             incident.assigned_to, incident.status, incident.updated_at = member.subject, "speaking", now()
     if data.state in {"ended", "interrupted"}:
         row.ended_at = now()
-        if not row.telegram and not data.outgoing:
+        if not row.telegram and not data.outgoing and row.kind != "service":
             device = db.get(m.Device, row.device_id) if row.device_id else None
             incident = services.open_incident(db, device, "identity", "Anruf ohne gültige P100-Identifikation")
             row.incident_id = incident.id

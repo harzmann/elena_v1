@@ -32,6 +32,11 @@ inline std::string p100(unsigned type,const std::string& data){
     std::string s;s+=DIGITS[type];s+=DIGITS[data.size()];s+=data;s+=DIGITS[(sum>>4)&15];s+=DIGITS[sum&15];return s;
 }
 struct Telegram{int type=-1;std::string data;bool valid=false;};
+// Every frame keeps its declared boundary.
+// Length is checked before the payload is sliced.
+// Embedded tone symbols remain ordinary nibbles.
+// Neither a familiar prefix nor a plausible ID repairs a checksum.
+// Acceptance still depends on the regenerated frame.
 inline Telegram parseP100(const std::string& s){
     Telegram t;if(s.size()<4)return t;int ty=value(s[0]),n=value(s[1]);
     if(ty<0||n<0||s.size()!=size_t(n+4))return t;

@@ -54,12 +54,27 @@ def create_device(db, data, subject):
         fail(404, "Anlage nicht gefunden")
     if db.scalar(select(func.count()).select_from(Device)) >= settings().max_devices:
         fail(409, "Pilotgrenze: maximal 25 Geräte")
+    from .internet_voice import slot_of, SLOT_COUNT
+
+    cloud = data.voice_connection == "elena_internet"
+    if cloud and (data.kind != "elena" or not data.p100_id or data.sip_endpoint):
+        fail(422, "ELENA-Internettelefonie benötigt ein ELENA-Gerät mit P100-Kennung und automatischem Endpunkt")
+    if not cloud and slot_of(data.sip_endpoint):
+        fail(422, "Dieser SIP-Endpunktname ist für ELENA-Internettelefonie reserviert")
+    endpoint = data.sip_endpoint
+    if cloud:
+        used = {slot_of(x) for x in db.scalars(select(Device.sip_endpoint))}
+        slot = next((x for x in range(1, SLOT_COUNT + 1) if x not in used), None)
+        if slot is None:
+            fail(409, "Keine freien ELENA-Sprachplätze")
+        endpoint = f"internet{slot:02d}"
     secret = secrets.token_urlsafe(36)
     primary = not bool(
         db.scalar(select(Device.id).where(Device.asset_id == asset.id, Device.analytics_primary).limit(1))
     )
     row = Device(
-        **data.model_dump(exclude={"check_calls_enabled"}),
+        **data.model_dump(exclude={"check_calls_enabled", "voice_connection", "sip_endpoint"}),
+        sip_endpoint=endpoint,
         check_calls_enabled=data.check_calls_enabled if data.check_calls_enabled is not None else data.kind == "elena",
         credential_hash=digest_token(secret),
         analytics_primary=primary,

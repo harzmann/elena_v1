@@ -29,7 +29,7 @@ target_link_libraries(aufzug_sim pico_stdlib pico_multicore pico_i2c_slave hardw
 pico_enable_stdio_uart(aufzug_sim 0)
 pico_set_program_name(aufzug_sim "Aufzugssimulator")
 if(PICO_BOARD STREQUAL "pico2_w")
-    pico_set_program_version(aufzug_sim "1.5.0")
+    pico_set_program_version(aufzug_sim "1.5.2")
 else()
     pico_set_program_version(aufzug_sim "1.4.0")
 endif()

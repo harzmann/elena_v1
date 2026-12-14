@@ -1,0 +1,4 @@
+{"icon": true, "lcd_rle_bytes": 33856}
+RTCSync unchanged; verified cached EXE/payload
+{"built": "Aufzug-Konfiguration.exe", "bytes": 530944, "self_test": true}
+Built pico2_w : 1698884 bytes; UF2 family 0xe48bff59

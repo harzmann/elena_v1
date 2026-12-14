@@ -89,6 +89,8 @@ import {
   type Report,
 } from "./api";
 import Phone from "./Phone";
+import ServiceNumbers from "./ServiceNumbers";
+import SipConnections from "./SipConnections";
 import LegalNotice from "./LegalNotice";
 
 const statusNames: Record<string, string> = {
@@ -969,7 +971,7 @@ function Workspace({ config }: { config: Config }) {
               {tech && (
                 <Panel
                   title="Anrufhistorie"
-                  subtitle="Notruf, Kontrollruf und ausgehende Verbindung"
+                  subtitle="Notruf, Kontrollruf, Serviceanruf und Rückruf"
                 >
                   <TableContainer>
                     <Table size="small">
@@ -987,10 +989,11 @@ function Workspace({ config }: { config: Config }) {
                             <TableCell>{fmt(c.created_at)}</TableCell>
                             <TableCell>
                               {allDevices.find((d) => d.id === c.device_id)
-                                ?.name || "Unbekannt"}
+                                ?.name || (c.kind === "service" ? `${c.service_name} · ${c.caller_number || "Anonym"} → ${c.called_number}` : "Unbekannt")}
                             </TableCell>
                             <TableCell>
                               {{
+                                service: "Serviceanruf",
                                 alarm: "Notruf",
                                 check: "Kontrollruf",
                                 fault: "Störung",
@@ -1361,12 +1364,12 @@ function Workspace({ config }: { config: Config }) {
             </>
           )}
           {page === "admin" && admin && (
-            <Administration
+            <><Administration
               assets={allAssets}
               customers={customers.data || []}
               action={action}
               onError={setError}
-            />
+            /><SipConnections action={action}/><ServiceNumbers action={action}/></>
           )}
           <footer>
             <span>ELENA · Elevator Network Assistent</span>
@@ -1704,6 +1707,8 @@ function DeviceCard({
         <br />
         {d.check_calls_enabled ? `Kontrollruf fällig: ${fmt(d.check_due_at)}` : "Kontrollrufüberwachung deaktiviert"}
       </Typography>
+      {tech && d.kind === "elena" && d.sip_endpoint?.startsWith("internet") && <Typography variant="body2" sx={{mt:1}}>Internettelefonie: {d.voice_online ? "verbunden" : "nicht verbunden"}</Typography>}
+      {administrator && d.kind === "elena" && !d.sip_endpoint?.startsWith("internet") && <Button sx={{mt:1}} size="small" onClick={()=>action(()=>post(`/devices/${d.id}/internet-voice`,{}),"Internettelefonie eingerichtet. Im Technikerprogramm ELENA über Internet wählen und vorhandenen Gerätezugang verwenden.")}>Internettelefonie einrichten</Button>}
       {d.latest?.quality?.includes("simulated") && (
         <Alert
           icon={<InsightsOutlined fontSize="small" />}
@@ -2177,7 +2182,8 @@ function CreationDialog({
           asset_id: values.asset_id,
           kind: values.kind || "elena",
           p100_id: values.p100_id || null,
-          sip_endpoint: values.sip_endpoint || null,
+          sip_endpoint: (values.kind || "elena") === "elena" && values.voice_connection !== "manual" ? null : values.sip_endpoint || null,
+          voice_connection: (values.kind || "elena") === "elena" && values.voice_connection !== "manual" ? "elena_internet" : "manual",
         });
         setTokenValue(result.device_token_once);
         setDeviceIdentity(result.id);
@@ -2201,9 +2207,8 @@ function CreationDialog({
         {token ? (
           <>
             <Alert severity="warning">
-              Dieser Token wird nur einmal angezeigt. Für den Pico-WLAN-Zugang
-              Geräte-ID und Token im lokalen Konfigurationsprogramm hinterlegen.
-              MQTT-Zertifikate und SIP-Endpunkte werden bei Bedarf separat eingerichtet.
+              Diesen Gerätezugang einmalig speichern und im lokalen Konfigurationsprogramm importieren.
+              ELENA über Internet benötigt keine VPN-Einrichtung und keine Portfreigaben am Standort.
             </Alert>
             <TextField fullWidth label="Geräte-ID" value={deviceIdentity} slotProps={{input:{readOnly:true}}} sx={{mt:2}} />
             <TextField
@@ -2214,7 +2219,7 @@ function CreationDialog({
               sx={{ mt: 2 }}
             />
             <Button sx={{mt:2}} onClick={() => {
-              const url = URL.createObjectURL(new Blob([JSON.stringify({schema_version:1, device_id:deviceIdentity, device_token:token}, null, 2)], {type:"application/json"}));
+              const url = URL.createObjectURL(new Blob([JSON.stringify({schema_version:1, device_id:deviceIdentity, device_token:token, elena_host:window.location.hostname, ...((values.kind || "elena") === "elena" && values.voice_connection !== "manual" ? {sip_profile:"elena_cloud",p100_id:values.p100_id} : {})}, null, 2)], {type:"application/json"}));
               const link = document.createElement("a");link.href=url;link.download=`elena-device-${deviceIdentity}.json`;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
             }}>Gerätezugang lokal speichern</Button>
           </>
@@ -2281,7 +2286,16 @@ function CreationDialog({
                   </Select>
                 </FormControl>
                 {field("p100_id", "P100-Kennung (8 Ziffern, optional)")}
-                {field("sip_endpoint", "SIP-Endpunkt (optional)")}
+                {(values.kind || "elena") === "elena" && (
+                  <FormControl fullWidth sx={{mt:2}}><InputLabel>Sprachverbindung</InputLabel>
+                    <Select label="Sprachverbindung" value={values.voice_connection || "elena_internet"} onChange={(e)=>setValues({...values,voice_connection:e.target.value})}>
+                      <MenuItem value="elena_internet">ELENA über Internet</MenuItem>
+                      <MenuItem value="manual">Vorhandene SIP-Anbindung</MenuItem>
+                    </Select>
+                  </FormControl>
+                )}
+                {values.voice_connection === "manual" && field("sip_endpoint", "Vorhandener SIP-Endpunkt")}
+                {(values.kind || "elena") === "elena" && values.voice_connection !== "manual" && <Alert severity="info" sx={{mt:2}}>Gerätezugang importieren, Internetverbindung herstellen und speichern. Sprache und P100 werden verschlüsselt zur Webzentrale übertragen. Eine achtstellige P100-Kennung ist erforderlich.</Alert>}
                 <Typography variant="body2" sx={{mt:2}}>
                   Bei Pico-Simulatoren und Datenloggern ist die Kontrollrufüberwachung zunächst deaktiviert.
                   Sie lässt sich auf der Gerätekarte einschalten, wenn das Gerät echte Kontrollrufe liefert.

@@ -80,3 +80,4 @@ SIP-Arbeitsplätze werden persönlich provisioniert. `/telephony/profile` liefer
 `GET /api/v1/ingest/identity` verwendet denselben individuellen Bearer-Gerätetoken wie Telemetrie und liefert ausschließlich die eigene `device_id`, den Namen und Gerätetyp. Das Windows-Tool vergleicht Geräte-ID und Typ `pico`. Beim Telemetrie-POST kann zusätzlich `X-ELENA-Device-Id` mitgesendet werden; eine vom Token abweichende ID wird mit HTTP 403 abgewiesen.
 
 Geräte erhalten `check_calls_enabled`. Für neue Pico-/Logger-Geräte ist es standardmäßig `false`, für ELENA `true`. `PATCH /api/v1/devices/{device_id}/check-monitoring` mit `{"enabled":false}` ist Administratoren vorbehalten und nur für Pico/Logger zulässig. Eine explizite Deaktivierung beendet offene Vorgänge wegen überfälliger Kontrollrufe mit dokumentiertem Grund; sie bestätigt keinen Kontrollruf und beendet keine Notruf-/Befreiungsvorgänge.
+

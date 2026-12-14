@@ -1,4 +1,8 @@
-# Aufzugssimulator V1.5 - Pico 2 W, WLAN und ELENA
+# Aufzugssimulator V1.5.2 - Pico 2 W, WLAN und ELENA
+
+Firmware 1.5.2 verwendet HTTPS-Verbindungen für mehrere Meldungen und begrenzt das Nachsenden auf maximal fünf Meldungen pro Sekunde. Nach jeder bestätigten Meldung bleibt die dauerhafte SD-Quittierung erhalten. Der tatsächliche Sendecode wird mit Verbindungs- und Antwortfehlern geprüft.
+
+Firmware 1.5.1 korrigiert die fehlende SHA-384-Unterstützung bei der Prüfung der Serverzertifikatskette. Das Startbild zeigt die neue Version. Der native TLS-Test mit derselben Kryptokonfiguration besteht gegen den Pilotserver; falsche Hostnamen und ungültige Zertifikatszeiten werden abgewiesen.
 
 Neu: direkte HTTPS-Telemetrie zur ELENA-Webzentrale ohne Linux-Gateway, Windows-Konfiguration auf dem USB-SD-Datenträger, ELENA-Logo als Programm-Icon und LCD-Startbild. [WLAN-Einrichtung](docs/ELENA_WLAN.md). Die Verdrahtung von V1.4 bleibt gültig. Das Pico-H-Ziel bleibt bei V1.4 ohne WLAN.
 
@@ -32,6 +36,8 @@ python -m pip install ziglang==0.13.0
 python tools/test.py --pico2w
 python tools/test_storage.py
 python tools/test_network.py
+python tools/test_tls.py
+python tools/test_runtime_network.py
 ```
 
 Das Setup fixiert Pico SDK 2.2.0, TinyUSB, FatFs und offizielles picotool 2.2.0-a4. Der Download wird anhand des in dependencies.lock.json festgelegten SHA256 geprüft. Das SDK erzeugt die RP2350-UF2 samt Metadaten und zusätzlichem absoluten Block. Keine manuelle Umbenennung oder Änderung einer RP2040-UF2 verwenden.

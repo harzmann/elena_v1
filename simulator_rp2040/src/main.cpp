@@ -171,7 +171,14 @@ int main(){
    oldseq=sim.s.seq;oldhealth=health;log_at=now+1000000;
   }
 #ifdef SIM_PICO2W_LCD
-  if(now>=splash_until&&now>=display_at&&!lcd_busy()){display_at=now+200000;if(pc||(!menu.open&&menu.page==2))lcd_storage(lcd_frame,storage_view(),clockchip.epoch(),health,lost,pc);else if(menu.open)lcd_render_menu(lcd_frame,sim.s,menu.selected);else if(menu.page==3)lcd_network(lcd_frame,elena_runtime_view());else lcd_render(lcd_frame,sim.s,menu.page,clockchip.epoch(),health,lost);lcd_show(lcd_frame.pixels);}
+  if(now>=splash_until&&now>=display_at&&!lcd_busy()){
+   display_at=now+200000;auto network=elena_runtime_view();
+   if(pc||(!menu.open&&menu.page==2))lcd_storage(lcd_frame,storage_view(),clockchip.epoch(),health,lost,pc,network.wifi);
+   else if(menu.open)lcd_render_menu(lcd_frame,sim.s,menu.selected,network.wifi);
+   else if(menu.page==3)lcd_network(lcd_frame,network);
+   else lcd_render(lcd_frame,sim.s,menu.page,clockchip.epoch(),health,lost,network.wifi);
+   lcd_show(lcd_frame.pixels);
+  }
 #else
   if(now>=display_at){display_at=now+200000;if(menu.open)oled_show(render_menu(sim.s,menu.selected));else oled_show(render(sim.s,menu.page,clockchip.epoch(),health,lost));}
   gpio_put(25,(now/500000)&1);

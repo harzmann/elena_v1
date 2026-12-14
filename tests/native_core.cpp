@@ -5,13 +5,30 @@
 #include "duplex_core.h"
 #include "station_protocol.h"
 #include "aec_reference09.h"
+#include "network_policy10.h"
+#include "lift_integration.h"
+#include "telemetry10.h"
+#include "wifi_diagnostics_policy14.h"
+#include "lift/elena_http.h"
 #include <cstring>
 #include <memory>
 #ifndef _WIN32
 #define __declspec(x) __attribute__((visibility("default")))
 #endif
 #define API extern "C" __declspec(dllexport)
+API const char* wifi_phase14(const int* a){return wifi14::evaluate(a[0],a[1],a[2],a[3],a[4],a[5],a[6],a[7],a[8],a[9],a[10],a[11]).phase;}
 struct Core{lab::SipClient sip;lab::P100Sender p100;lab::Dtmf dtmf;lab::Jitter jitter;};
+API int ip_validate(const char* a,const char* m,const char* g,const char* d){return network10::validate(a,m,g,d)==nullptr;}
+API int lift_indicator(int position,int floor,int direction){return touch08::liftIndicatorFloor(position,floor,direction);}
+API void* lift_new(int mode){auto* c=new lift10::Controller;c->begin(true,mode,false,0);return c;}
+API void lift_delete(void* p){delete (lift10::Controller*)p;}
+API int lift_command(void* p,unsigned command){return ((lift10::Controller*)p)->command(command);}
+API unsigned lift_generation(void* p){return ((lift10::Controller*)p)->generation;}
+API void lift_emergency(void* p,int active,unsigned now){((lift10::Controller*)p)->emergency(active,now);}
+API void lift_tick(void* p,unsigned now){((lift10::Controller*)p)->tick(now);}
+API int lift_telemetry(void* p,unsigned epoch,int simulated,unsigned sequence,char* out,int size){elena10::Input in;in.lift=((lift10::Controller*)p)->model.s;in.emergencyHold=((lift10::Controller*)p)->emergencyHold;in.simulated=simulated;in.epoch=epoch;in.inputs=254;lift::net::Message m;
+    if(!elena10::encode(m,in,"c2aa1012-4155-4fad-9050-e18c5a670017","c2aa1012-4155-4fad-9050-e18c5a670018",sequence,0))return 0;strncpy(out,m.json,size-1);out[size-1]=0;return m.valid();}
+API int elena_receipt(const char* data){return lift::net::JsonReceipt(data,strlen(data)).accepted();}
 API void* core_new(){return new Core;}
 API void core_delete(void* p){delete (Core*)p;}
 API unsigned core_encode_alaw(int value){return lab::alaw((int16_t)value);}
@@ -91,3 +108,8 @@ __declspec(dllexport) int service_tick(void* p,unsigned ms,int available,int eme
 __declspec(dllexport) unsigned service_flags(void* p,int role,int ready,int busy){return static_cast<service08::Intercom*>(p)->flags(role,ready,busy);}
 __declspec(dllexport) int service_relay(void* p,int source,const uint8_t* data,unsigned n,uint8_t* out){int target=0;static_cast<service08::Intercom*>(p)->relay(source,data,n,[&](int r,const uint8_t* bytes,size_t size){target=r;memcpy(out,bytes,size);});return target;}
 }
+
+API void core_standard(void* p,int enabled){auto& sip=((Core*)p)->sip;sip.standardProfile=enabled;sip.allowIncoming=enabled;}
+API int core_callback_ready(void* p){auto& sip=((Core*)p)->sip;bool ready=sip.incomingReady;sip.incomingReady=false;return ready;}
+
+API void core_config_seed(void* p,const char* ip,const char* peer,unsigned sip,unsigned peerSip,unsigned rtp,unsigned seed){((Core*)p)->sip.configure(ip,peer,sip,peerSip,rtp,seed);}

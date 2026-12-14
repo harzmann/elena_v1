@@ -1,0 +1,9 @@
+{
+  "source": "Operator supplied elena-icons-v3.zip",
+  "sha256": {
+    "elena-icon-white.ico": "31b254b200b4960fd3cbebb4936e4fa3190150ea81e7e1f65c0fd14e5426e963",
+    "elena-icon-16x16-white.png": "587200ebe591b3a03c923a4749e838ac30db24b94896572e44b8af326ecba91e",
+    "elena-icon-32x32-white.png": "59074a3e4c2ea6bcb8dd8adb30333e6d0d57ca3f88a9646be9ec2e77d7bb237f",
+    "elena-icon-64x64-white.png": "441deda4f7a438af2ef5385ca5bc2cecb8fc058812b9a53563055129205eea92"
+  }
+}

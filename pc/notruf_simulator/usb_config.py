@@ -19,7 +19,7 @@ class USBDevice:
             if not self.serial or not self.serial.is_open:raise RuntimeError('Kein USB-Gerät verbunden')
             self.counter+=1;req=dict(id=self.counter,cmd=command,**args)
             raw=(json.dumps(req,separators=(',',':'),ensure_ascii=False)+'\n').encode('utf-8')
-            if len(raw)>4096:raise ValueError('USB-Anfrage zu lang')
+            if len(raw)>6144:raise ValueError('USB-Anfrage zu lang')
             self.serial.write(raw);self.serial.flush();deadline=time.monotonic()+timeout;buffer=bytearray()
             while time.monotonic()<deadline:
                 ch=self.serial.read(1024)

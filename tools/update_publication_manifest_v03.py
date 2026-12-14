@@ -13,4 +13,4 @@ try:
   size,sha=cache[oid];files.append({'path':name,'bytes':size,'sha256':sha,'git_blob_sha1':oid.decode()})
 finally:
  proc.stdin.close();proc.wait()
-manifest={'product':'ELENA – Elevator Network Assistent','date':'2026-12-14','copyright':'© 2026 Jörg Harzmann','hash_basis':'Canonical Git index blob bytes, after text line-ending normalization. This manifest excludes itself.','file_count_excluding_manifest':len(files),'files':files};(P/'PUBLICATION_MANIFEST.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n');print('Manifest:',len(files),'files,',round(sum(x['bytes'] for x in files)/1048576,1),'MiB')
+manifest={'product':'ELENA – Elevator Network Assistent','date':'2026-12-15','copyright':'© 2026 Jörg Harzmann','hash_basis':'Canonical Git index blob bytes, after text line-ending normalization. This manifest excludes itself.','file_count_excluding_manifest':len(files),'files':files};(P/'PUBLICATION_MANIFEST.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n');print('Manifest:',len(files),'files,',round(sum(x['bytes'] for x in files)/1048576,1),'MiB')

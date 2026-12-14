@@ -39,6 +39,17 @@ class Settings(BaseSettings):
     turn_secret: str = ""
     telephony_domain: str = ""
     ws_origin: str = ""
+    sip_management_enabled: bool = False
+    sip_secret_key: str = ""
+    sip_config_directory: str = "/sip-config"
+    sip_ami_host: str = "asterisk"
+    sip_ami_port: int = 5038
+    sip_ami_user: str = "elena-status"
+    sip_ami_password: str = ""
+    sip_public_address: str = ""
+    voice_relay_enabled: bool = False
+    voice_relay_address: str = "172.30.88.20"
+    voice_asterisk_address: str = "172.30.88.10"
 
     @model_validator(mode="after")
     def secure_defaults(self):
@@ -52,6 +63,11 @@ class Settings(BaseSettings):
                 raise ValueError("Development authentication is forbidden in production")
             if not self.oidc_issuer.startswith("https://"):
                 raise ValueError("Production issuer requires HTTPS")
+        if self.sip_management_enabled:
+            from cryptography.fernet import Fernet
+            Fernet(self.sip_secret_key.encode())
+            if len(self.sip_ami_password) < 32 or not self.sip_public_address:
+                raise ValueError("SIP management requires AMI credentials and public address")
         return self
 
 

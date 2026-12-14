@@ -22,8 +22,19 @@ struct LcdCanvas {
  void text(int x,int y,const char*t,int scale=2,uint16_t color=White){while(*t){unsigned c=(unsigned char)*t++;if(c<32||c>95)c=63;for(int col=0;col<5;col++)for(int row=0;row<7;row++)if(font[c-32][col]&(1<<row))fill(x+col*scale,y+row*scale,scale,scale,color);x+=6*scale;}}
 };
 inline int lcd_car_y(float pos){return 5+int(lroundf((1.f-std::max(0.f,std::min(12.f,pos))/12.f)*196.f));}
-inline void lcd_splash(LcdCanvas&c){elena_logo_draw(c.pixels);c.text(66,225,"PICO SIMULATOR 1.5",1,0x0107);}
-inline void lcd_storage(LcdCanvas&c,const StorageView&s,uint32_t epoch,uint8_t health,uint32_t lost,bool pc){
+inline void lcd_splash(LcdCanvas&c){elena_logo_draw(c.pixels);c.text(60,225,"PICO SIMULATOR 1.5.2",1,0x0107);}
+inline void lcd_wifi_icon(LcdCanvas&c,WifiStatus status,int x,int y){
+ uint16_t color=status==WifiStatus::Connected?LcdCanvas::Green:status==WifiStatus::Connecting?LcdCanvas::Amber:status==WifiStatus::Disconnected?LcdCanvas::Red:LcdCanvas::Muted;
+ c.fill(x,y,23,16,LcdCanvas::Background);
+ int cx=x+11,cy=y+14;
+ for(int row=y;row<y+14;row++)for(int col=x;col<x+23;col++){
+  int dx=col-cx,dy=cy-row,d=dx*dx+dy*dy;
+  if(dy>=std::abs(dx)&&((d>=144&&d<=169)||(d>=64&&d<=81)||(d>=16&&d<=25)))c.pixel(col,row,color);
+ }
+ c.fill(cx-1,cy-1,3,3,color);
+ if(status==WifiStatus::Off||status==WifiStatus::Disconnected)for(int i=0;i<15;i++)c.fill(x+4+i,y+3+i*11/14,1,2,color);
+}
+inline void lcd_storage(LcdCanvas&c,const StorageView&s,uint32_t epoch,uint8_t health,uint32_t lost,bool pc,WifiStatus wifi=WifiStatus::Off){
  c.clear();char b[64];
  if(pc){c.text(7,9,"USB / PC",2,LcdCanvas::Cyan);const char*state=s.owner==StorageOwner::Usb?"SD: PC-ZUGRIFF":s.owner==StorageOwner::Ejected?"SD AUSGEWORFEN":s.owner==StorageOwner::Error?"SD FEHLER":"SD FREIGABE ...";c.text(7,36,state,2,LcdCanvas::Amber);}
  else c.text(7,9,(health&1)?"RTC OK / UTC":"RTC UNGUELTIG",2,(health&1)?LcdCanvas::Green:LcdCanvas::Amber);
@@ -41,6 +52,7 @@ inline void lcd_storage(LcdCanvas&c,const StorageView&s,uint32_t epoch,uint8_t h
   snprintf(b,sizeof b,"LOGVERLUST %lu",(unsigned long)lost);c.text(7,172,b,1,LcdCanvas::Muted);
   c.text(7,190,"I2C1:0X42 SDA26 SCL27",1,LcdCanvas::Cyan);c.text(7,209,(health&16)?"TIMING FEHLER":"TIMING OK",1,LcdCanvas::Muted);c.text(7,228,"A: MENUE  B: PAUSE",1,LcdCanvas::Muted);
  }
+ lcd_wifi_icon(c,wifi,208,7);
 }
 inline void lcd_shaft(LcdCanvas&c,const Snapshot&s){
  c.rect(164,1,75,238,LcdCanvas::Muted);int y=lcd_car_y(s.pos);
@@ -53,7 +65,7 @@ inline void lcd_shaft(LcdCanvas&c,const Snapshot&s){
  int load=std::max(0,std::min(45,int(lroundf(s.load*45.f/100.f))));c.fill(187,y+25,load,5,s.load>100?LcdCanvas::Red:LcdCanvas::Green);
  if(s.load>100)c.text(223,y+24,"!",1,LcdCanvas::White);
 }
-inline void lcd_render(LcdCanvas&c,const Snapshot&s,unsigned page,uint32_t epoch,uint8_t health,uint32_t lost){
+inline void lcd_render(LcdCanvas&c,const Snapshot&s,unsigned page,uint32_t epoch,uint8_t health,uint32_t lost,WifiStatus wifi=WifiStatus::Off){
  c.clear();char b[48];
  c.text(7,8,"UTC",1,LcdCanvas::Muted);
  if(epoch)snprintf(b,sizeof b,"%02lu:%02lu:%02lu",(unsigned long)(epoch/3600%24),(unsigned long)(epoch/60%60),(unsigned long)(epoch%60));else snprintf(b,sizeof b,"UNBEKANNT");
@@ -82,6 +94,7 @@ inline void lcd_render(LcdCanvas&c,const Snapshot&s,unsigned page,uint32_t epoch
   c.text(7,205,(health&16)?"TIMING FEHLER":"TIMING OK",2,(health&16)?LcdCanvas::Red:LcdCanvas::Green);
   c.text(7,228,"A: MENUE  B: PAUSE",1,LcdCanvas::Muted);
  }
+ lcd_wifi_icon(c,wifi,120,7);
 }
 inline void lcd_network(LcdCanvas&c,const ElenaView&s){
  c.clear();char b[48];c.text(7,10,"WLAN / ELENA",2,LcdCanvas::Cyan);c.fill(7,35,226,1,LcdCanvas::Muted);
@@ -91,11 +104,13 @@ inline void lcd_network(LcdCanvas&c,const ElenaView&s){
  snprintf(b,sizeof b,"BESTAETIGT %lu",(unsigned long)s.confirmed);c.text(7,174,b);
  snprintf(b,sizeof b,"VERLUSTE %lu",(unsigned long)s.lost);c.text(7,202,b,1,s.lost?LcdCanvas::Amber:LcdCanvas::Muted);
  c.text(7,228,"SETUP PER USB-DATENTRAEGER",1,LcdCanvas::Muted);
+ lcd_wifi_icon(c,s.wifi,208,7);
 }
-inline void lcd_render_menu(LcdCanvas&c,const Snapshot&s,unsigned selected){
+inline void lcd_render_menu(LcdCanvas&c,const Snapshot&s,unsigned selected,WifiStatus wifi=WifiStatus::Off){
  c.clear();c.text(7,9,"SIMULATOR",2,LcdCanvas::Cyan);c.text(165,10,!s.running?"STOPP":s.paused?"PAUSE":"LAUF",2,s.paused?LcdCanvas::Amber:LcdCanvas::Green);
  c.text(7,33,s.mode==Mode::Normal?"NORMAL":s.mode==Mode::Demo?"DEMO":"MANUELL",2,LcdCanvas::Muted);
  for(unsigned i=0;i<6;i++){int y=61+i*24;if(i==selected)c.fill(5,y-3,230,21,LcdCanvas::Cyan);c.text(12,y,Menu::label(s,i),2,i==selected?LcdCanvas::Black:LcdCanvas::White);}
  c.text(7,211,"A: WAHL",2,LcdCanvas::Muted);c.text(145,211,"B: OK",2,LcdCanvas::Muted);c.text(7,231,"X: PAUSE  Y: MENUE",1,LcdCanvas::Muted);
+ lcd_wifi_icon(c,wifi,120,7);
 }
 }

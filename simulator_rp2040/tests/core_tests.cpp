@@ -117,7 +117,12 @@ int main(int argc,char**argv){
  {Simulator s;s.end_run();pbm((out+"/screen_menue_start.pbm").c_str(),render_menu(s.s,0));s.begin_run();pbm((out+"/screen_menue_ende.pbm").c_str(),render_menu(s.s,0));s.s.paused=true;pbm((out+"/screen_menue_pause.pbm").c_str(),render_menu(s.s,1));}
 #ifdef SIM_PICO2W_LCD
  {Simulator s;s.end_run();lcd_render_menu(lcd_test,s.s,0);ppm(out+"/raw_lcd/menu_start.ppm",lcd_test);s.begin_run();lcd_render_menu(lcd_test,s.s,0);ppm(out+"/raw_lcd/menu_end.ppm",lcd_test);lcd_render(lcd_test,s.s,2,1797076800,3,0);ppm(out+"/raw_lcd/diagnose.ppm",lcd_test);s.s.fault=Fault::Overload;s.s.state=State::Overload;s.s.pos=6;s.s.floor=2;s.s.target=2;s.s.load=115;s.s.door=100;lcd_render(lcd_test,s.s,0,1797076800,3,0);ppm(out+"/raw_lcd/overload.ppm",lcd_test);}
- {lcd_splash(lcd_test);ppm(out+"/raw_lcd/elena_splash.ppm",lcd_test);ElenaView v;v.state=11;v.http=200;v.confirmed=12;lcd_network(lcd_test,v);ppm(out+"/raw_lcd/elena_network.ppm",lcd_test);}
+ {lcd_splash(lcd_test);ppm(out+"/raw_lcd/elena_splash.ppm",lcd_test);ElenaView v;v.state=11;v.http=200;v.confirmed=12;v.wifi=WifiStatus::Connected;lcd_network(lcd_test,v);ppm(out+"/raw_lcd/elena_network.ppm",lcd_test);}
+ {Simulator demo;demo.begin_run();demo.s.state=State::Open;demo.s.floor=2;demo.s.target=2;demo.s.pos=6;demo.s.door=100;demo.s.load=45;
+  for(auto wifi:{WifiStatus::Off,WifiStatus::Connecting,WifiStatus::Connected,WifiStatus::Disconnected}){
+   lcd_render(lcd_test,demo.s,0,1797076800,3,0,wifi);ppm(out+"/raw_lcd/wifi_"+std::to_string(unsigned(wifi))+".ppm",lcd_test);
+  }
+ }
  {StorageView v;v.owner=StorageOwner::Firmware;v.space_valid=true;v.free_mib=14312;v.total_mib=15200;v.tool_ready=true;lcd_storage(lcd_test,v,1797076800,3,0,false);ppm(out+"/raw_lcd/sd_space.ppm",lcd_test);v.owner=StorageOwner::Usb;v.cached=true;lcd_storage(lcd_test,v,1797076800,193,0,true);ppm(out+"/raw_lcd/usb_pc.ppm",lcd_test);v.owner=StorageOwner::Ejected;lcd_storage(lcd_test,v,1797076800,193,0,true);ppm(out+"/raw_lcd/usb_ejected.ppm",lcd_test);}
 #endif
  // UI fixtures make door and load ranges comparable at the same landing.

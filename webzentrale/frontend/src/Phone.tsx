@@ -19,6 +19,9 @@ export default function Phone({
 }) {
   const user = useRef<SimpleUser | undefined>(undefined);
   const audio = useRef<HTMLAudioElement>(null);
+  const ringtone=useRef<AudioContext|undefined>(undefined);
+  const [caller,setCaller]=useState("");
+  useEffect(()=>()=>{void ringtone.current?.close();},[]);
   useEffect(
     () => () => {
       const phone = user.current;
@@ -35,8 +38,17 @@ export default function Phone({
     [incoming, setIncoming] = useState(false),
     [talking, setTalking] = useState(false),
     [muted, setMuted] = useState(false);
+  useEffect(()=>{
+    if(!incoming||!ringtone.current)return;
+    const context=ringtone.current;
+    const sound=()=>{if(context.state!=="running")return;const oscillator=context.createOscillator(),gain=context.createGain();oscillator.frequency.value=660;gain.gain.setValueAtTime(0,context.currentTime);gain.gain.linearRampToValueAtTime(.08,context.currentTime+.02);gain.gain.linearRampToValueAtTime(0,context.currentTime+.35);oscillator.connect(gain);gain.connect(context.destination);oscillator.start();oscillator.stop(context.currentTime+.4);};
+    sound();const interval=window.setInterval(sound,1800);return()=>window.clearInterval(interval);
+  },[incoming]);
+  // The operator's connect gesture opens the audio context before the personal phone is registered.
   async function connect() {
     try {
+      if(!ringtone.current)ringtone.current=new AudioContext();
+      await ringtone.current.resume();
       const profile = await api<{
         configured: boolean;
         websocket: string;
@@ -67,7 +79,10 @@ export default function Phone({
           onRegistered: () => setRegistered(true),
           onUnregistered: () => setRegistered(false),
           onServerDisconnect: () => setRegistered(false),
-          onCallReceived: () => setIncoming(true),
+          onCallReceived: () => {
+            setIncoming(true);setCaller("");
+            void api<{kind:string;caller_number?:string;called_number?:string;service_name?:string}>("/telephony/incoming").then(info=>setCaller(info.kind==="service"?`${info.service_name || "Serviceanruf"} · ${info.caller_number || "Anonym"} → ${info.called_number}`:"ELENA-Sprachverbindung")).catch(()=>setCaller("Anrufdaten im Leitstand prüfen"));
+          },
           onCallAnswered: () => {
             setIncoming(false);
             setTalking(true);
@@ -138,7 +153,7 @@ export default function Phone({
         <DialogTitle>Eingehendes Gespräch</DialogTitle>
         <DialogContent>
           <Alert severity="info">
-            Headset prüfen und Gespräch ausdrücklich annehmen.
+            {caller && <><strong>{caller}</strong><br/></>}Headset prüfen und Gespräch ausdrücklich annehmen.
           </Alert>
         </DialogContent>
         <DialogActions>

@@ -1,12 +1,14 @@
-# Bereitstellungsstand – 14. Dezember 2026
+# Bereitstellungsstand – 15. Dezember 2026
 
-- Öffentlicher Pilot: [https://elena.fleeton.info/](https://elena.fleeton.info/).
-- Anwendungsstand: Pilot 0.1 mit Pico-Direktanbindung und ELENA-Branding. Anmeldung erfolgt über ein Betreiberkonto mit OIDC/MFA.
-- Die aktuellen 22 Python-Anwendungs-/Migrationsdateien wurden mit dem laufenden API-Image verglichen: keine Unterschiede.
-- Die neun lokal gebauten Webdateien wurden mit dem bereitgestellten Web-Image verglichen: keine Unterschiede.
-- API, Worker, Protokolldienst, Asterisk, Caddy, Keycloak, MQTT, PostgreSQL und TURN wurden laufend vorgefunden. Der einmalige Migrationsdienst gehört nicht zu den dauerhaft laufenden Diensten.
-- Die Repository-Dokumentation und 3D-Ansichten werden getrennt über GitHub Pages veröffentlicht. Der öffentliche Pilot wird über Docker Compose betrieben.
+- Öffentlicher Pilot: [ELENA](https://elena.fleeton.info/); öffentliche Bereitschaftsprüfung: `ready`.
+- Portal V0.12 mit SIP-Anschlussverwaltung, ELENA-Internettelefonie und Servicerufnummern. Anmeldung über Betreiberkonto mit OIDC/MFA.
+- Aktuelles Backendimage: `elena-api:current-20261215`. Alle 30 Python-/Migrations-/Konfigurationsdateien im laufenden Image stimmen bytegenau mit den geprüften lokalen Buildquellen überein.
+- Aktuelles Webimage: `elena-web:binary-identity-v1`. Der ausgewählte Tag und der rekonstruierte Inhalt des tatsächlichen Docker-Transferarchivs wurden geprüft. Nach Aktivierung stimmen alle acht öffentlich ausgelieferten Dateien mit dem Buildbeleg überein.
+- Die Prüfsummen beider übertragenen Imagearchive sowie die geladenen Image-Layer und Imagekonfigurationen wurden verglichen. Vor Aktivierung bestanden keine aktiven Asterisk-Kanäle; die vorherige Compose-Datei und ein geprüfter Datenbankdump wurden gesichert.
+- API, Worker, Protokolldienst, Asterisk, Caddy, Keycloak, MQTT, PostgreSQL und TURN laufen. Datenbankrevision und private Betriebskonfiguration wurden beibehalten.
+- Drei fertige Firmwarevarianten und die vollständige Windows-Auslieferung wurden erneut gegen den aktuellen Quellstand geprüft. [Aktuelles Paket](../../output/ELENA_Aktuell_20261215.zip), [Veröffentlichungsprüfung](../../docs/VEROEFFENTLICHUNG_20261215.json).
+- 110 Hosttests bestanden, einer übersprungen; 81 Backendtests bestanden. Die Pico-Prüfung bestand 17 Netzwerkszenarien und 1.790 Parser-/Pufferprüfungen.
 
-Der Stand enthält keine praktischen Abnahmen für den vollständigen Standortbetrieb. Reale Geräte-/Headset-Audiowege, Standortrouting, längerer Last-/Ausfallbetrieb sowie externe Sicherung und Wiederherstellung bleiben gesondert nachzuweisen. Das Projekt ist kein freigegebener Ersatz einer alleinigen produktiven Notrufzentrale.
+Die Repository-Dokumentation und 3D-Ansichten werden getrennt über GitHub Pages veröffentlicht. Private Betriebsdateien, Schlüssel, Register und Betriebsdatenbanken sind nicht Teil der öffentlichen Auslieferung.
 
-Private Betriebsdateien und Migrationsprotokolle sind bewusst nicht im öffentlichen Repository enthalten. Der Abgleich verwendet Dateihashes und veröffentlicht keine Zugangsdaten oder Betriebsdatenbanken.
+Dieser Lauf hat keine Geräte geflasht und keine neue Hardware-, Audio-, AEC-, Standort- oder Langzeitabnahme vorgenommen. Der Stand ist keine Freigabe als alleinige produktive Notrufzentrale. Reale Standort-/Audioabnahmen sowie externe Sicherung und Wiederherstellung bleiben entsprechend den Prüfunterlagen gesondert nachzuweisen.

@@ -18,25 +18,38 @@ constexpr const char*host="elena.fleeton.info";
 std::atomic<uint32_t> clock_epoch{0},confirmed{0},last_success{0};
 std::atomic<unsigned> visible_state{0};std::atomic<int> http_status{0};std::atomic<bool> suspended{false};
 std::atomic<bool> halted{false};
+std::atomic<WifiStatus> wifi_status{WifiStatus::Off};
 enum Phase {Idle,Wifi,Resolving,Connecting,Sending,Receiving,Acknowledging,Backoff};
 Phase phase=Idle;Config config;
 bool configured=false,initialized=false,have_message=false,response_done=false,eof=false;
+bool tls_ready=false;
+uint64_t connection_started=0,last_request=0,next_send=0;
+unsigned connection_requests=0;
 unsigned deferred_failure=0;
 uint64_t deadline=0,next_attempt=0;unsigned failures=0;uintptr_t dns_serial=0;
 altcp_pcb*connection=nullptr;altcp_tls_config*tls=nullptr;
 Message message;Receipt receipt;char request[1536];size_t request_length=0;
 mbedtls_time_t rtc_time(mbedtls_time_t*out){mbedtls_time_t now=clock_epoch.load();if(out)*out=now;return now;}
 void close_connection(){
+ tls_ready=false;connection_requests=0;
  if(connection){auto*p=connection;connection=nullptr;altcp_arg(p,nullptr);altcp_err(p,nullptr);altcp_recv(p,nullptr);if(altcp_close(p)!=ERR_OK)altcp_abort(p);}
 }
 void fail(unsigned state){
+ response_done=eof=false;
  close_connection();++dns_serial;visible_state.store(state);phase=Backoff;
  unsigned seconds=2u<<((failures<5)?failures++:5);if(seconds>60)seconds=60;
  next_attempt=time_us_64()+uint64_t(seconds)*1000000;
 }
-void transport_error(void*,err_t){connection=nullptr;fail(7);}
+void transport_error(void*,err_t){
+ connection=nullptr;tls_ready=false;
+ // A server close after a complete positive receipt must not undo that receipt.
+ if(phase==Idle||phase==Acknowledging){eof=false;return;}
+ if(phase==Receiving&&receipt.accepted()){response_done=eof=true;return;}
+ deferred_failure=7;
+}
 err_t received(void*,altcp_pcb*pcb,pbuf*p,err_t error){
  if(!p){eof=true;return ERR_OK;}
+ if(phase!=Receiving){altcp_recved(pcb,p->tot_len);pbuf_free(p);eof=true;return ERR_OK;}
  if(error!=ERR_OK){pbuf_free(p);response_done=true;return ERR_OK;}
  for(pbuf*part=p;part;part=part->next)if(!receipt.feed(part->payload,part->len))response_done=true;
  altcp_recved(pcb,p->tot_len);pbuf_free(p);
@@ -49,6 +62,7 @@ void send_request(){
  err_t result=altcp_write(connection,request,u16_t(request_length),TCP_WRITE_FLAG_COPY);
  if(result==ERR_MEM)return;
  if(result!=ERR_OK){fail(7);return;}
+ last_request=time_us_64();++connection_requests;
  if(altcp_output(connection)!=ERR_OK){fail(7);return;}
  phase=Receiving;visible_state.store(5);
 }
@@ -57,7 +71,7 @@ err_t connected(void*,altcp_pcb*pcb,err_t error){
  if(error!=ERR_OK){deferred_failure=7;return ERR_OK;}
  auto*ssl=static_cast<mbedtls_ssl_context*>(altcp_tls_context(pcb));
  if(!ssl||mbedtls_ssl_get_verify_result(ssl)!=0){deferred_failure=7;return ERR_OK;}
- phase=Sending;return ERR_OK;
+ tls_ready=true;connection_started=time_us_64();connection_requests=0;phase=Sending;return ERR_OK;
 }
 void connect_tls(const ip_addr_t*address){
  if(!address){fail(6);return;}
@@ -75,10 +89,12 @@ void dns_found(const char*,const ip_addr_t*address,void*serial){
 void start_request(){
  receipt.reset();response_done=false;eof=false;http_status.store(0);
  int n=snprintf(request,sizeof request,
-  "POST /api/v1/ingest/telemetry HTTP/1.1\r\nHost: %s\r\nAuthorization: Bearer %s\r\nX-ELENA-Device-Id: %s\r\nContent-Type: application/json\r\nContent-Length: %u\r\nConnection: close\r\n\r\n%s",
+  "POST /api/v1/ingest/telemetry HTTP/1.1\r\nHost: %s\r\nAuthorization: Bearer %s\r\nX-ELENA-Device-Id: %s\r\nContent-Type: application/json\r\nContent-Length: %u\r\nConnection: keep-alive\r\n\r\n%s",
   host,config.token,config.device,unsigned(message.length),message.json);
  if(n<=0||n>=int(sizeof request)){fail(6);return;}request_length=size_t(n);
- phase=Resolving;deadline=time_us_64()+20000000;++dns_serial;
+ deadline=time_us_64()+20000000;
+ if(connection&&tls_ready){phase=Sending;return;}
+ phase=Resolving;++dns_serial;
  ip_addr_t address;err_t result=dns_gethostbyname(host,&address,dns_found,reinterpret_cast<void*>(dns_serial));
  if(result==ERR_OK)connect_tls(&address);else if(result!=ERR_INPROGRESS)fail(6);
 }
@@ -108,51 +124,63 @@ void elena_runtime_worker(){
   if(state!=2){visible_state.store(state==3?10:0);return;}
   configured=true;
  }
- if(!config.wifi){visible_state.store(1);return;}
+ if(!config.wifi){wifi_status.store(WifiStatus::Off);visible_state.store(1);return;}
  if(elena_storage_error()==1||elena_storage_error()>=3){elena_runtime_stop();visible_state.store(8);return;}
  uint64_t now=time_us_64();
  if(!initialized){
   if(now<next_attempt)return;
-  if(cyw43_arch_init()!=0){visible_state.store(7);next_attempt=now+60000000;return;}
+  wifi_status.store(WifiStatus::Connecting);
+  if(cyw43_arch_init()!=0){wifi_status.store(WifiStatus::Disconnected);visible_state.store(7);next_attempt=now+60000000;return;}
   initialized=true;mbedtls_platform_set_time(rtc_time);cyw43_arch_enable_sta_mode();
   tls=altcp_tls_create_config_client(reinterpret_cast<const uint8_t*>(elena_ca),sizeof elena_ca);
-  if(!tls){cyw43_arch_deinit();initialized=false;visible_state.store(7);next_attempt=now+60000000;return;}
+  if(!tls){cyw43_arch_deinit();initialized=false;wifi_status.store(WifiStatus::Disconnected);visible_state.store(7);next_attempt=now+60000000;return;}
  }
  cyw43_arch_poll();now=time_us_64();
+ // Track association/IP independently of HTTPS and refresh even during retries.
+ int link=cyw43_tcpip_link_status(&cyw43_state,CYW43_ITF_STA);
+ wifi_status.store(link==CYW43_LINK_UP?WifiStatus::Connected:link<0?WifiStatus::Disconnected:phase==Wifi?WifiStatus::Connecting:WifiStatus::Disconnected);
  if(deferred_failure){unsigned failure=deferred_failure;deferred_failure=0;fail(failure);return;}
+ if(eof&&(phase==Idle||phase==Acknowledging)){close_connection();eof=false;}
  if(phase==Backoff){if(now<next_attempt)return;phase=Idle;}
  if(phase==Acknowledging){
   if(elena_storage_ack(message.event)){
-   have_message=false;confirmed.fetch_add(1);last_success.store(clock_epoch.load());visible_state.store(11);phase=Idle;
+   have_message=false;confirmed.fetch_add(1);last_success.store(clock_epoch.load());visible_state.store(11);next_send=now+200000;phase=Idle;
   }return;
  }
- if(response_done||eof){
-  bool ok=receipt.accepted();http_status.store(receipt.status());response_done=eof=false;close_connection();
+ if(phase==Receiving&&(response_done||eof)){
+  bool ok=receipt.accepted();bool reusable=ok&&connection&&tls_ready&&!eof&&receipt.can_reuse();
+  http_status.store(receipt.status());response_done=eof=false;if(!reusable)close_connection();
   if(ok){failures=0;phase=Acknowledging;}else fail(6);return;
  }
+ if(eof){eof=false;fail(7);return;}
+ // Bound idle sockets, certificate revalidation interval and per-connection work.
+ if(phase==Idle&&connection&&(now-last_request>=15000000||now-connection_started>=120000000||connection_requests>=512))close_connection();
  if(phase>=Resolving&&phase<=Receiving){
   if(now>deadline){fail(7);return;}
   send_request();return;
  }
- int link=cyw43_tcpip_link_status(&cyw43_state,CYW43_ITF_STA);
  if(link!=CYW43_LINK_UP){
+  close_connection();
   if(phase!=Wifi){
-   if(cyw43_arch_wifi_connect_async(config.ssid,config.password,CYW43_AUTH_WPA2_AES_PSK)!=0){fail(3);return;}
+   if(cyw43_arch_wifi_connect_async(config.ssid,config.password,CYW43_AUTH_WPA2_AES_PSK)!=0){wifi_status.store(WifiStatus::Disconnected);fail(3);return;}
+   wifi_status.store(WifiStatus::Connecting);
    phase=Wifi;deadline=now+30000000;visible_state.store(3);
   }else if(link<0||now>deadline)fail(3);
   return;
  }
- if(clock_epoch.load()<1577836800u){visible_state.store(2);phase=Idle;return;}
+ if(clock_epoch.load()<1577836800u){close_connection();visible_state.store(2);phase=Idle;return;}
+ if(now<next_send)return;
  if(!have_message)have_message=elena_storage_head(message);
  if(have_message)start_request();else {phase=Idle;if(!confirmed.load())visible_state.store(4);}
 }
 void elena_runtime_stop(bool permanent){
  if(permanent)halted.store(true);
+ wifi_status.store(WifiStatus::Off);
  close_connection();++dns_serial;phase=Idle;
  if(tls){altcp_tls_free_config(tls);tls=nullptr;}
  if(initialized){cyw43_arch_deinit();initialized=false;}
 }
-ElenaView elena_runtime_view(){return {visible_state.load(),http_status.load(),elena_storage_count(),elena_storage_lost(),confirmed.load(),last_success.load()};}
+ElenaView elena_runtime_view(){return {visible_state.load(),http_status.load(),elena_storage_count(),elena_storage_lost(),confirmed.load(),last_success.load(),wifi_status.load()};}
 void elena_runtime_note(){
- auto s=elena_runtime_view();char text[256];snprintf(text,sizeof text,"Firmware 1.5.0\r\nNetz: %s\r\nHTTP: %d\r\nPuffer: %lu\r\nVerluste: %lu\r\nBestaetigte Anfragen: %lu\r\nLetzte Bestaetigung UTC-Epoch: %lu\r\n",elena_state_name(s.state),s.http,(unsigned long)s.pending,(unsigned long)s.lost,(unsigned long)s.confirmed,(unsigned long)s.last_success);elena_storage_note(text);
+ auto s=elena_runtime_view();char text[256];snprintf(text,sizeof text,"Firmware 1.5.2\r\nNetz: %s\r\nHTTP: %d\r\nPuffer: %lu\r\nVerluste: %lu\r\nBestaetigte Anfragen: %lu\r\nLetzte Bestaetigung UTC-Epoch: %lu\r\n",elena_state_name(s.state),s.http,(unsigned long)s.pending,(unsigned long)s.lost,(unsigned long)s.confirmed,(unsigned long)s.last_success);elena_storage_note(text);
 }
