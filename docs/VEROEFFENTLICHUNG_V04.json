@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-14",
+  "readmes": {
+    "german": "README.md",
+    "english": "README.en.md",
+    "main_sections_each": 9,
+    "links_each": 87,
+    "local_document_links_checked": 164,
+    "broken_links": 0
+  },
+  "tests": {
+    "backend": {
+      "passed": 49,
+      "failed": 0,
+      "warnings": 1,
+      "warning": "Existing Starlette/HTTPX deprecation notice"
+    },
+    "laboratory": {
+      "passed": 70,
+      "failed": 0,
+      "errors": 0,
+      "scope": "Shared C++ P100/SIP/media policy/mix-minus/wire protocol + Windows PC simulator. No full firmware/peripheral or acoustic emulation."
+    },
+    "pico": {
+      "passed_checks": 1790,
+      "scope": "Portable configuration, HTTP response parsing and persistent journal; no physical Wi-Fi/TLS/SD acceptance"
+    }
+  },
+  "http_links": [
+    {
+      "url": "https://harzmann.github.io/elena_v1/?model=I",
+      "status": 200
+    },
+    {
+      "url": "https://harzmann.github.io/elena_v1/?model=Z",
+      "status": 200
+    },
+    {
+      "url": "https://harzmann.github.io/elena_v1/?model=M",
+      "status": 200
+    },
+    {
+      "url": "https://harzmann.github.io/elena_v1/cop/e/",
+      "status": 200
+    },
+    {
+      "url": "https://elena.fleeton.info/",
+      "status": 200
+    },
+    {
+      "url": "https://harzmann.github.io/elena_v1/sprechstelle/",
+      "status": 200
+    },
+    {
+      "url": "https://harzmann.github.io/elena_v1/cop/xe/",
+      "status": 200
+    }
+  ],
+  "pilot_source_comparison": {
+    "pilot": "https://elena.fleeton.info",
+    "api_source_files": 22,
+    "api_differences": [],
+    "web_files": 9,
+    "web_differences": [],
+    "running_services": [
+      "api",
+      "asterisk",
+      "caddy",
+      "keycloak",
+      "mosquitto",
+      "postgres",
+      "protocol",
+      "turn",
+      "worker"
+    ]
+  },
+  "pilot_readiness": {
+    "url": "https://elena.fleeton.info/health/ready",
+    "status": 200
+  },
+  "physical_acceptance": false
+}

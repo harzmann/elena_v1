@@ -60,6 +60,7 @@ class SipClient {
     unsigned remoteCseq_=0;std::string lastInfoReply_;std::deque<std::string> out_;
     unsigned inviteSeq_=0,mediaSeq_=0,mediaTries_=0;uint16_t mediaEpoch_=0;
     uint32_t mediaNext_=0;std::string mediaMessage_;
+    bool uasPending_=false;unsigned uasSeq_=0;uint32_t uasStarted_=0,uasNext_=0;std::string uasAnswer_;
     std::string token(){rand_^=rand_<<13;rand_^=rand_>>17;rand_^=rand_<<5;return std::to_string(rand_);}
     void emit(const std::string& s){if(out_.size()<12)out_.push_back(s);}
     std::string request(const std::string& method,unsigned number,const std::string& branch,const std::string& body="",const std::string& ct=""){
@@ -68,6 +69,7 @@ class SipClient {
 public:
     SipState state=SipState::Idle;uint16_t remoteRtp=0;uint32_t lastOptionsOk=0;std::string infoBody,error;bool gotInfo=false;int sourceStation=0;
     bool extendedMedia=false,peerDuplex=false,peerFull=false,mediaFailed=false;
+    bool standardProfile=false,allowIncoming=false,incomingReady=false;
     uint16_t mediaAckEpoch=0,mediaAcceptedEpoch=0;
     void configure(const std::string& local,const std::string& peer,unsigned lp,unsigned pp,unsigned rp,uint32_t seed){local_=local;peer_=peer;localPort_=lp;peerPort_=pp;rtpPort_=rp;rand_=seed?seed:1;}
     bool dial(uint32_t now){
@@ -93,11 +95,28 @@ public:
         if(state==SipState::Connected){byeSeq_=++seq_;bye_=request("BYE",byeSeq_,"z9hG4bK"+token());emit(bye_);state=SipState::Ending;endAt_=now+5000;next_=now+500;delay_=500;}
         else if(state==SipState::Calling){emit(request("CANCEL",inviteSeq_,branch_));state=SipState::Ending;endAt_=now+5000;bye_.clear();}
     }
-    void reset(){state=SipState::Idle;out_.clear();remoteRtp=0;gotInfo=false;mediaMessage_.clear();mediaAckEpoch=mediaAcceptedEpoch=0;peerDuplex=peerFull=false;}
+    void reset(){state=SipState::Idle;out_.clear();remoteRtp=0;gotInfo=false;mediaMessage_.clear();mediaAckEpoch=mediaAcceptedEpoch=0;peerDuplex=peerFull=false;uasPending_=false;incomingReady=false;uasAnswer_.clear();}
     void receive(const std::string& data,uint32_t now){
         auto m=parseSip(data);if(!m.valid)return;int status=m.status();
+        if(standardProfile&&!status&&m.method()=="OPTIONS"){emit(sipResponse(m,200,"OK"));return;}
+        if(standardProfile&&!status&&m.method()=="INVITE"){
+            if(m.h("call-id")==call_&&!uasAnswer_.empty()&&m.cseq()==uasSeq_){emit(uasAnswer_);return;}
+            if(state!=SipState::Idle||!allowIncoming){emit(sipResponse(m,486,"Busy Here"));return;}
+            uint16_t port=0;
+            if(!m.h("record-route").empty()||lower(m.h("content-type"))!="application/sdp"||!sdpAudio(m.body,peer_,port)){
+                emit(sipResponse(m,488,"Not Acceptable Here"));return;
+            }
+            call_=m.h("call-id");uasSeq_=m.cseq();from_=m.h("to")+";tag="+token();to_=m.h("from");
+            uri_="sip:leitstelle@"+peer_+":"+std::to_string(peerPort_);remoteRtp=port;seq_=1;
+            remoteCseq_=uasSeq_;peerDuplex=peerFull=false;incomingReady=false;uasPending_=true;
+            uasStarted_=now;uasNext_=now+500;state=SipState::Connected;
+            std::string tag=from_.substr(from_.rfind(";tag=")+5);
+            uasAnswer_=sipResponse(m,200,"OK",tag,sdp(local_,rtpPort_,rand_),"Content-Type: application/sdp\r\nContact: <sip:zentrale@"+local_+":"+std::to_string(localPort_)+">\r\n");
+            emit(uasAnswer_);return;
+        }
         if(status&&m.h("call-id")==optionId_&&m.cseqMethod()=="OPTIONS"&&m.cseq()==optionSeq_){if(status==200)lastOptionsOk=now;return;}
         if(m.h("call-id")!=call_){if(!status)emit(sipResponse(m,481,"Call Does Not Exist"));return;}
+        if(!status&&standardProfile&&m.method()=="ACK"&&uasPending_&&m.cseq()==uasSeq_){uasPending_=false;incomingReady=true;return;}
         if(status){
             if(m.cseqMethod()=="INFO"&&m.cseq()==mediaSeq_&&!mediaMessage_.empty()&&status>=200){
                 mediaMessage_.clear();mediaFailed=status>=300;
@@ -121,7 +140,7 @@ public:
             if(state==SipState::Ending&&m.cseqMethod()=="BYE"&&m.cseq()==byeSeq_&&status>=200)state=SipState::Idle;
             return;
         }
-        if(m.method()=="BYE"&&(state==SipState::Connected||state==SipState::Ending)){emit(sipResponse(m,200,"OK"));state=SipState::Idle;return;}
+        if(m.method()=="BYE"&&(state==SipState::Connected||state==SipState::Ending)){emit(sipResponse(m,200,"OK"));state=SipState::Idle;uasPending_=false;incomingReady=false;return;}
         if(m.method()=="INFO"&&state==SipState::Connected){
             if(m.cseq()<remoteCseq_){emit(sipResponse(m,500,"CSeq Out Of Order"));return;}
             if(m.cseq()==remoteCseq_&&!lastInfoReply_.empty()){emit(lastInfoReply_);return;}
@@ -132,6 +151,10 @@ public:
         if(m.method()!="ACK")emit(sipResponse(m,501,"Not Implemented"));
     }
     void tick(uint32_t now){
+        if(uasPending_){
+            if(now-uasStarted_>=32000){uasPending_=false;state=SipState::Idle;error="Callback ACK timeout";}
+            else if(int32_t(now-uasNext_)>=0){emit(uasAnswer_);uasNext_=now+1000;}
+        }
         if(state==SipState::Connected&&!mediaMessage_.empty()&&int32_t(now-mediaNext_)>=0){
             if(++mediaTries_>4){mediaMessage_.clear();mediaFailed=true;peerDuplex=peerFull=false;}
             else{emit(mediaMessage_);mediaNext_=now+std::min<uint32_t>(1600,400u<<mediaTries_);}

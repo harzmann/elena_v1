@@ -3,6 +3,7 @@ from pathlib import Path
 import os,subprocess,hashlib,json
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT.parent if ROOT.name=='Quellcode' else ROOT.parent/'output/aufzugssimulator_pico2w_v14'
+OUT=Path(os.environ.get('LIFT_RELEASE_DIR',str(OUT)))
 OUT.mkdir(exist_ok=True,parents=True)
 compiler=Path(os.environ.get('WINDIR','C:/Windows'))/'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
 sources=list((ROOT/'tools/windows_rtcsync').glob('*.cs'))

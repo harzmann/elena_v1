@@ -130,8 +130,10 @@ void mediaUpdate(uint32_t now){
     c.service=service.active();c.voice=current==1&&pSender.state==lab::PState::Voice&&!closing;
     c.conference=conferenceAttached&&c.voice;c.techTalk=service.active()?service.talking():(peers[2].lastSeen&&now-peers[2].lastSeen<1500&&peers[2].techTalk);
     c.pcTalk=pcTalk;c.pcManaged=sipClient.peerDuplex;c.pcCapable=sipClient.peerFull&&((pcControlAt&&now-pcControlAt<3000)||(voiceAt&&now-voiceAt<3000));c.pcAck=sipClient.mediaAckEpoch;
+    if(sipClient.standardProfile){c.requested=duplex09::Mode::Full;c.pcManaged=false;c.pcCapable=true;c.pcTalk=c.voice;}
     c.f={online(1),peers[1].audio,peers[1].aec&&now-peers[1].lastSeen<1500,peers[1].mediaAck};
     c.m={online(2),peers[2].audio,peers[2].aec&&now-peers[2].lastSeen<1500,peers[2].mediaAck};
+    if(sipClient.standardProfile&&c.voice&&(!c.f.aec||(c.conference&&!c.m.aec))){endCall(false);return;}
     bool wasReady=mediaController.ready();uint8_t oldReason=mediaController.reason();
     bool changed=mediaController.update(c);
     if(changed){AudioFrame f;for(int r=1;r<=2;r++)if(peers[r].mic)while(xQueueReceive(peers[r].mic,&f,0)==pdTRUE){};upSampler.reset();downSampler.reset();rtpJitter.reset();hardware::event("media_mode",String(mediaController.epoch())+" full="+mediaController.full()+" parties="+mediaController.members());}
@@ -219,6 +221,9 @@ void receiveStation(){
 void flushSip(){for(int i=0;i<12;i++){auto s=sipClient.pop();if(s.empty())break;sipSocket.beginPacket(pcIP,cfg.pc_sip_port);sipSocket.write((const uint8_t*)s.data(),s.size());sipSocket.endPacket();}}
 void centralNetwork(){
     uint32_t now=millis();receiveStation();
+#ifdef LAB_DUPLEX_V09
+    sipClient.allowIncoming=sipClient.standardProfile&&current<0&&!service.active()&&!pending[1]&&online(1)&&peers[1].audio&&peers[1].aec;
+#endif
 #ifdef LAB_TOUCH_V08
     auto stopped=service.tick(now,serviceAvailable()&&now-peers[1].lastSeen<1500&&now-peers[2].lastSeen<1500,current>=0||pending[1],uint32_t(cfg.max_call_s)*1000);
     if(stopped!=service08::Stop::None)stopService(stopped==service08::Stop::Emergency?"notruf_priority":stopped==service08::Stop::Timeout?"duration_limit":"link_or_control_lost",true);
@@ -257,10 +262,22 @@ void centralNetwork(){
         if(count==n&&lab::parseRtp(b,n,view)&&rtpJitter.push(view))lastRtp=now;
     }
     sipClient.tick(now);
+    #ifdef LAB_DUPLEX_V09
+    if(sipClient.incomingReady){
+        sipClient.incomingReady=false;
+        if(current<0&&!pending[1]&&!service.active()&&online(1)&&peers[1].audio&&peers[1].aec){
+            current=1;currentType=1;dialAttempts=2;success=true;closing=false;pStarted=true;retryAt=0;
+            voiceAt=now;lastRtp=now;nextMedia=now;pcTalk=true;talkLease=now+2500;
+            txSeq=esp_random();txTimestamp=esp_random();txSSRC=esp_random();rtpJitter.reset();dtmf.reset();
+            downSampler.reset();upSampler.reset();pSender.directVoice();hardware::event("sip_callback_voice");controls();
+        }else sipClient.hangup(now);
+    }
+    #endif
     if(current<0
 #ifdef LAB_TOUCH_V08
        &&!service.active()
 #endif
+       &&sipClient.state==lab::SipState::Idle
     ){for(int r: {1,2,0})if(pending[r]){current=r;currentType=pending[r];pending[r]=0;strlcpy(currentFailure,failureCodes[r],4);dialAttempts=0;dial();break;}}
     if(current>=0&&retryAt&&int32_t(now-retryAt)>=0){retryAt=0;dial();}
     if(current>=0&&!retryAt){
@@ -517,6 +534,9 @@ void setup(){
     setenv("TZ","UTC0",1);tzset();device::load(cfg);hardware::begin(cfg);
 #if NODE_ROLE == 0
     sipClient.extendedMedia=true;
+#ifdef LAB_DUPLEX_V09
+    sipClient.standardProfile=cfg.sip_profile!=0;
+#endif
     for(int r=1;r<=2;r++)peers[r].mic=xQueueCreate(5,sizeof(AudioFrame));pcIP.fromString(cfg.pc_ip);
 #else
 #ifndef LAB_TOUCH_V08

@@ -1,6 +1,37 @@
 {
-  "pico-sdk": {"repository":"https://github.com/raspberrypi/pico-sdk.git","tag":"2.2.0","revision":"a1438dff1d38bd9c65dbd693f0e5db4b9ae91779"},
-  "tinyusb": {"repository":"https://github.com/hathach/tinyusb.git","revision":"86ad6e56c1700e85f1c5678607a762cfe3aa2f47"},
-  "fatfs": {"repository":"https://github.com/carlk3/no-OS-FatFS-SD-SPI-RPi-Pico.git","revision":"196016f525e5b9c161f2b965ddd3045a4ef87649"},
-  "picotool-windows": {"version":"2.2.0-a4","url":"https://github.com/raspberrypi/pico-sdk-tools/releases/download/v2.2.0-1/picotool-2.2.0-a4-x64-win.zip","sha256":"ba9d91cec5558d65917345fccc7f8a88642d11bbab3900aa515f689f7be3f529"}
+  "pico-sdk": {
+    "repository": "https://github.com/raspberrypi/pico-sdk.git",
+    "tag": "2.2.0",
+    "revision": "a1438dff1d38bd9c65dbd693f0e5db4b9ae91779"
+  },
+  "tinyusb": {
+    "repository": "https://github.com/hathach/tinyusb.git",
+    "revision": "86ad6e56c1700e85f1c5678607a762cfe3aa2f47"
+  },
+  "fatfs": {
+    "repository": "https://github.com/carlk3/no-OS-FatFS-SD-SPI-RPi-Pico.git",
+    "revision": "196016f525e5b9c161f2b965ddd3045a4ef87649"
+  },
+  "picotool-windows": {
+    "version": "2.2.0-a4",
+    "url": "https://github.com/raspberrypi/pico-sdk-tools/releases/download/v2.2.0-1/picotool-2.2.0-a4-x64-win.zip",
+    "sha256": "ba9d91cec5558d65917345fccc7f8a88642d11bbab3900aa515f689f7be3f529"
+  },
+  "cyw43-driver": {
+    "repository": "https://github.com/georgerobotics/cyw43-driver.git",
+    "revision": "dd7568229f3bf7a37737b9e1ef250c26efe75b23"
+  },
+  "lwip": {
+    "repository": "https://github.com/lwip-tcpip/lwip.git",
+    "revision": "77dcd25a72509eb83f72b033d219b1d40cd8eb95"
+  },
+  "mbedtls": {
+    "repository": "https://github.com/Mbed-TLS/mbedtls.git",
+    "revision": "107ea89daaefb9867ea9121002fbbdf926780e98"
+  },
+  "sdk-tools-windows": {
+    "version": "2.2.0",
+    "url": "https://github.com/raspberrypi/pico-sdk-tools/releases/download/v2.2.0-1/pico-sdk-tools-2.2.0-x64-win.zip",
+    "sha256": "c18a3652f4987b0bea1bcd0fd0590e8eec00addf230dfb7649cb22777fb242b5"
+  }
 }

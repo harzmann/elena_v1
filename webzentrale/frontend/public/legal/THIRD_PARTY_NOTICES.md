@@ -1,0 +1,12 @@
+# Drittanbieter und Quellen
+
+Die eigenen ELENA-Materialien unterliegen [LICENSE](LICENSE). Bereits vorhandene Lizenzen fremder Bestandteile bleiben vollständig erhalten.
+
+- **Three.js r128 / OrbitControls:** MIT; Copyright der Three.js-Autoren. Mitgelieferter Lizenztext in `LICENSES/ThreeJS_MIT.txt`; unveränderte Bibliotheken unter den jeweiligen `assets`-Verzeichnissen. Eingebettete Kopien in den Offline-HTML-Dateien behalten denselben Lizenzstatus.
+- **KiCad-Footprints:** Copyright KiCad Community; CC BY-SA 4.0 mit KiCad-Ausnahme für elektronische Designs und erzeugte Dateien. Bibliotheksableitungen unter `hardware/elena_v02/KiCad/NotrufV02.pretty` behalten diese Lizenz. Lizenztext und Ausnahme in `LICENSES/KiCad_Libraries.txt`. Elektronische Entwürfe und Dokumente werden dadurch nicht pauschal als KiCad-Bibliothek umgedeutet.
+- **Pico-/RP2040-Simulator:** Die Hinweise unter `simulator_rp2040/licenses` gelten insbesondere für Raspberry Pi Pico SDK, TinyUSB, FatFs und weitere dort benannte Komponenten. Das Vendor-Verzeichnis behält seine eigenen Copyright- und Lizenztexte.
+- **Weitere Softwareabhängigkeiten:** Bestehende SPDX-, Copyright- und Lizenzvermerke in den Firmware-/PC-Quellen sind maßgeblich; Paketabhängigkeiten werden über die jeweiligen Build-Dateien bezogen.
+- **Gehäuse- und Bauteilreferenzen:** [BOPLA CombiNorm Control](https://www.bopla.de/gehaeusetechnik/combinorm-control), [WIZ850io-Herstellerdokumentation](https://docs.wiznet.io/Product/ioModule/WIZ850io). Herstellerzeichnungen werden nur als Referenz verlinkt. Die aktuellen USB-C-/RJ45-Visualisierungen sind eigene parametrische Rekonstruktionen; fremde CAD-Meshes ohne geklärte Weitergaberechte wurden nicht in den öffentlichen Quellenstand übernommen.
+- **ELENA-Logo:** Vom Auftraggeber benanntes Logo; Herkunft und Freistellungs-/Druckvarianten sind unter `output/elena_v02/Logo` dokumentiert. Das fremde Gestaltungselement wird nicht als eigener Bibliothekscode ausgegeben.
+
+Die kommerziellen Beschränkungen der ELENA-Lizenz gelten ausschließlich im Umfang der Rechte an den eigenen ELENA-Materialien. Sie verändern keine MIT-, BSD-, Apache- oder sonstigen Drittlizenzen.

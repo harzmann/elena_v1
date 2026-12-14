@@ -3,7 +3,7 @@ from pathlib import Path
 import subprocess,sys,json,time,struct,csv,argparse
 ROOT=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser();parser.add_argument('--pico2w',action='store_true');args=parser.parse_args()
-OUT=ROOT.parent if ROOT.name=='Quellcode' else ROOT.parent/('output/aufzugssimulator_pico2w_v14' if args.pico2w else 'output/aufzugssimulator_v01')
+OUT=ROOT.parent if ROOT.name=='Quellcode' else ROOT.parent/('output/aufzugssimulator_pico2w_v15' if args.pico2w else 'output/aufzugssimulator_v01')
 OUT.mkdir(parents=True,exist_ok=True)
 if args.pico2w:(OUT/'raw_lcd').mkdir(exist_ok=True)
 TEST_TMP=Path(__import__('os').environ['USERPROFILE'])/'.cache/aufzug-sim/hosttests'

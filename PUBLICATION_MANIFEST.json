@@ -1,9 +1,9 @@
 {
   "product": "ELENA – Elevator Network Assistent",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "copyright": "© 2026 Jörg Harzmann",
   "hash_basis": "Canonical Git index blob bytes, after text line-ending normalization. This manifest excludes itself.",
-  "file_count_excluding_manifest": 3407,
+  "file_count_excluding_manifest": 3546,
   "files": [
     {
       "path": ".dockerignore",
@@ -25,9 +25,15 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 320,
-      "sha256": "dc1aaa708f432421cd824cb2b3e2a3a23a33f53b99d5bbfd06867a67bba29aba",
-      "git_blob_sha1": "36a8098490bb1aa8a7c2a52a3f52b59fd5db0fae"
+      "bytes": 433,
+      "sha256": "a9eae7e517e7ac5805bf68f95930683cc9d75b5fc592f48cdfb731b397052e00",
+      "git_blob_sha1": "e4b2f34f6ee5a937841cea3377cec38d45e9b298"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 3312,
+      "sha256": "6c0b6c579a11dfa63d6d812fa34b01589a0063ccb42281eb1ca377e2476977ba",
+      "git_blob_sha1": "71d30bc081ce87d52cb54ce2c862bac11021d0c8"
     },
     {
       "path": "COPYRIGHT.md",
@@ -72,10 +78,22 @@
       "git_blob_sha1": "0771ee8a11407d33d74054d0323a81e14cb25588"
     },
     {
+      "path": "PUBLICATION_AUDIT_V04.json",
+      "bytes": 337,
+      "sha256": "0d679f701644349dbc0d7d681856becfd8395f3772051317ea749a95e4f72441",
+      "git_blob_sha1": "0218adbdc651a108f064ebcadcc3d22d1b6a09f6"
+    },
+    {
+      "path": "README.en.md",
+      "bytes": 13796,
+      "sha256": "a351ac989ff6d59776b6ca5dcc7fff2d5e76044630b93b3430522edd1bc39891",
+      "git_blob_sha1": "ce5b97b23837ffda79eb6dc8b5cfa61d8ae62ee5"
+    },
+    {
       "path": "README.md",
-      "bytes": 10217,
-      "sha256": "e5fc2a7e7db4411da2e19b4de21d9b5ba9a1ef3fb205a15b2a548439228aa173",
-      "git_blob_sha1": "9358e425743540c789df539562c70c2ffd38e2e8"
+      "bytes": 14016,
+      "sha256": "58361a4b7dcb0be04cb2e096cbd15b56427adcbe1169fba48b85a6c4e0b68a84",
+      "git_blob_sha1": "b6a698e53fb7480e0962899d3a07c00a0c4088d4"
     },
     {
       "path": "START_HIER.txt",
@@ -85,9 +103,9 @@
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 3625,
-      "sha256": "2f1ad612e394e5ee9851080868648d88010ab5114e4c150a4de9b4956411e5a4",
-      "git_blob_sha1": "53a49880cb6b53b9ad4497385d44529af8c417b6"
+      "bytes": 4088,
+      "sha256": "d0ec9a6b77784d8859505927494b9789089c97ca8fdaab30c64c51e89735704d",
+      "git_blob_sha1": "f3356dbdde6e8d3ddfe7cb75d7edc7ad95855cf2"
     },
     {
       "path": "docker/Dockerfile",
@@ -192,6 +210,12 @@
       "git_blob_sha1": "82e9fa408a597b2991cccd58711b6bdeb08bb32a"
     },
     {
+      "path": "docs/VEROEFFENTLICHUNG_V04.json",
+      "bytes": 1948,
+      "sha256": "f6bdcc8df4c3fd07496d515a33bd7cc75d284f462c1fd14ac1975ba6e21d976c",
+      "git_blob_sha1": "78abe58369a43b0f41a8b12459606bdb5ec79271"
+    },
+    {
       "path": "docs/VOLLDUPLEX_UND_VIRTUELLE_TESTS.md",
       "bytes": 5122,
       "sha256": "d882a4407c15dcc117c51c2313c46a6bd6fa92c0b6c7dc1a5b4f2bdfdcf6e108",
@@ -241,9 +265,9 @@
     },
     {
       "path": "firmware/include/device_config.h",
-      "bytes": 8499,
-      "sha256": "d3a972ff12c79e4520f94d9de8df8d582e0314657734ab35415ed5b3ddd6aec9",
-      "git_blob_sha1": "b25d559a2faa8b0fbf2e8c80ac2c9b320ec3f737"
+      "bytes": 9982,
+      "sha256": "ffe247a44e8e9e8555f48698169cef0e80ce1ce535d344835c99bcf344baf615",
+      "git_blob_sha1": "8c6bc916b4e65683876a8e1a9ca00afbc235208b"
     },
     {
       "path": "firmware/include/duplex_core.h",
@@ -265,9 +289,9 @@
     },
     {
       "path": "firmware/include/lab_core.h",
-      "bytes": 9665,
-      "sha256": "2ecdd8fe91c421e070d0f56428805f615f8dc65707eb7d330ebc4b40aa4871c1",
-      "git_blob_sha1": "1d9478476af19cf2f3b283213b9dfb469ce450ad"
+      "bytes": 9761,
+      "sha256": "2ace04aa4c4046158dfdfde2db6c856c6e5db54881b77d419a614950da2cddc7",
+      "git_blob_sha1": "22366894e59c7d2aef9f7f58f986b931e4bc47ba"
     },
     {
       "path": "firmware/include/lab_hardware.h",
@@ -283,9 +307,9 @@
     },
     {
       "path": "firmware/include/sip_lite.h",
-      "bytes": 12109,
-      "sha256": "95e5fa94341469798a013e7bf948efe107782d42b964f76240f8a00f7ea286c3",
-      "git_blob_sha1": "f0a3a222df574f7f01606f2250d647f8b61b1d23"
+      "bytes": 13999,
+      "sha256": "95a6573216e6f18c935d48b6d70bed3e8105d36125c237b6ffa2c81a97f8c10e",
+      "git_blob_sha1": "910607de048823bc9852062d0b3c6f28aad6afaf"
     },
     {
       "path": "firmware/include/station_audio.h",
@@ -367,9 +391,9 @@
     },
     {
       "path": "firmware/src/main.cpp",
-      "bytes": 38671,
-      "sha256": "71a2267490edb594c2a6ed3d8284736e33c9d5d6339e4996e3f9d02d53bff4c0",
-      "git_blob_sha1": "8935ae0de50f7f3a569600e499f3b0eab98c7964"
+      "bytes": 39853,
+      "sha256": "c45e91a4d4464abed52efdb765707a62c666bf9a65d1af9a7b7acdf389033a26",
+      "git_blob_sha1": "4f4b4a8f7231dc780c830dd9a43390806700711b"
     },
     {
       "path": "hardware/elena_cop_v01/EINBAU_INTERAKTIV.md",
@@ -3316,6 +3340,12 @@
       "bytes": 433955,
       "sha256": "35b43986a3437e9f9287c2d2c7e3adaf7127794549fcfe1beb79b6b8983c337c",
       "git_blob_sha1": "22f95df8b2e085c76c7d8163d53a7429e30d5a3b"
+    },
+    {
+      "path": "output/Aufzugssimulator_Pico2W_ELENA_V1_5_komplett.zip",
+      "bytes": 5495178,
+      "sha256": "4a69db329abebfb97a3fd57b780952c7a5517970a651faf470b9eac2986758cb",
+      "git_blob_sha1": "73dd5e043a1af2fba37e71685027e80662f5e921"
     },
     {
       "path": "output/Gateway_Konzept_V01.pdf",
@@ -18517,33 +18547,69 @@
     },
     {
       "path": "simulator_rp2040/CHANGELOG.md",
-      "bytes": 4712,
-      "sha256": "38a43284bae98986986e5b2d48358a7de9382d1c2adce505b3bdba780181a117",
-      "git_blob_sha1": "7c966bf2855702bf48df8b524f50a6aef8a12ec8"
+      "bytes": 5407,
+      "sha256": "537e1a98f4dcdc4c8ae0afc6a95672713b2d133c248632591434a75102d117d8",
+      "git_blob_sha1": "652084b3bbee65276c14e77b86bc21e162d6046d"
     },
     {
       "path": "simulator_rp2040/CMakeLists.txt",
-      "bytes": 1769,
-      "sha256": "d0c527c7a9a1c6999a4626ecf272bb034474eed52255303a273771ae59834a17",
-      "git_blob_sha1": "ed3d47ba205b0cf021abae3c14da1584d5487623"
+      "bytes": 2057,
+      "sha256": "81ba316bf6d7b7031c6558b4e3ae57e29d631cfc83975bdfcf27133e7ffd8d21",
+      "git_blob_sha1": "8080604203684dba7b29d4e8c03ee129b849225f"
     },
     {
       "path": "simulator_rp2040/README.md",
-      "bytes": 6124,
-      "sha256": "b0bfd44d3fd45837a09c3b185441ebc2b497360727d4d4364784e53fdefed01e",
-      "git_blob_sha1": "4a982ccb13b0656e082865f2af6a6b9f688495c8"
+      "bytes": 6505,
+      "sha256": "3bba8a7d6fb32202cff4d4a5a457865f2c887e4fdf62b9cc1b011aee8a1b0f34",
+      "git_blob_sha1": "a415206c34cbbf27ec8b736ab52e1c79423320f3"
+    },
+    {
+      "path": "simulator_rp2040/assets/branding.json",
+      "bytes": 304,
+      "sha256": "29492f6435072293730dc86f64484aeddfb39dea4b11463ae4d654436a3a5dad",
+      "git_blob_sha1": "ab56e5ee5735cb536a17d89f3e8975d5c5592693"
+    },
+    {
+      "path": "simulator_rp2040/assets/elena-logo.png",
+      "bytes": 487749,
+      "sha256": "d327970892310f9f007470bd880fe62aa0c29e88b14a8c0f0323900526c6bfd5",
+      "git_blob_sha1": "8ffb4a4be4aa5aec43f894093891560edf29c652"
+    },
+    {
+      "path": "simulator_rp2040/assets/elena-ui.png",
+      "bytes": 60872,
+      "sha256": "4686e1e5d429fb18abcf7fca422444ac454a399a2be44fee3ee1cb34502f9c91",
+      "git_blob_sha1": "ae004fc152d89d0371367fe4eb584e9099753821"
+    },
+    {
+      "path": "simulator_rp2040/assets/elena.ico",
+      "bytes": 51896,
+      "sha256": "b9ce5caf15240220ff8f8aba1ea49b19359e2b48ab5e710c217ec3c9c416f1b9",
+      "git_blob_sha1": "0f1c3422ce2a796b5b28bdf90c435c425ce6a0f8"
     },
     {
       "path": "simulator_rp2040/dependencies.lock.json",
-      "bytes": 645,
-      "sha256": "4a31f6d6d3889517042ba0727b8e9c297c3e7370dd0520664b14fcc09845eda5",
-      "git_blob_sha1": "3b894f370bdb10c41ab710c654eef410bc9062bd"
+      "bytes": 1404,
+      "sha256": "2c3b877ee4d97e822cef31db707ab23b0acf582b5bc644caef8adedbe3577c33",
+      "git_blob_sha1": "a1bd830feaa8779e6cf5681f09ca60bddd07d9d2"
+    },
+    {
+      "path": "simulator_rp2040/docs/ELENA_WLAN.md",
+      "bytes": 7313,
+      "sha256": "5647a91ab8ed1eb19ba9aa2ff66c8d4a44eeedca7f3606d0c72a3eed48834d0e",
+      "git_blob_sha1": "b19feaca12cb230950eac1a955c7c6338b77a46e"
     },
     {
       "path": "simulator_rp2040/docs/PICO2W_LCD.md",
       "bytes": 15585,
       "sha256": "7be9fb8f67ecc1b93de5125b10a182fad8e262ff36eb0eac354df04f4bfc426e",
       "git_blob_sha1": "78afa83ff0f7048429d02515c761bb3c5ba05285"
+    },
+    {
+      "path": "simulator_rp2040/docs/START_ELENA.html",
+      "bytes": 4672,
+      "sha256": "f09e63776cd116ed3433b1b545f429e7998aab21af1aadde21e922db6f607f78",
+      "git_blob_sha1": "1ca929dd1b4749da5e2b523f80b2614507b03e08"
     },
     {
       "path": "simulator_rp2040/docs/i2c_receiver_example.cpp",
@@ -18553,9 +18619,9 @@
     },
     {
       "path": "simulator_rp2040/licenses/README.txt",
-      "bytes": 660,
-      "sha256": "caf25e2524fc235caae80b80f16b0e9cb3f1df139c61f486126b15c86277627a",
-      "git_blob_sha1": "a3d23ec2993a96d51e5f2420c4a2ad0c0a2ffdbd"
+      "bytes": 1058,
+      "sha256": "c48ac46d48d66e760e03b9f58bca3161bdc98c92fcf7c671a24791aafeebd9c4",
+      "git_blob_sha1": "1fc69ed75df34b30b03231a5524bd3dbfb124d5e"
     },
     {
       "path": "simulator_rp2040/licenses/Tiny-DLTNG-Reuse.json",
@@ -18564,10 +18630,34 @@
       "git_blob_sha1": "33cdf372ddaf6ddfa19722661e61cd152f1de573"
     },
     {
+      "path": "simulator_rp2040/licenses/cyw43-driver.txt",
+      "bytes": 1654,
+      "sha256": "0ce42360898b7c3f168317b559d4783b55c892751580c2a12c76b548aa5858fb",
+      "git_blob_sha1": "537252ad20e2e990d1c5adc38390be6586b0fba7"
+    },
+    {
+      "path": "simulator_rp2040/licenses/cyw43-raspberry-pi.txt",
+      "bytes": 1789,
+      "sha256": "67aca4f10d9edf489871f64cd8f0dcd6c5df3e4ce75bd39e1914fc54f99e40b3",
+      "git_blob_sha1": "7339f7d1126e7875f6481c84117b0001ac43679a"
+    },
+    {
       "path": "simulator_rp2040/licenses/fatfs-spi-apache-2.txt",
       "bytes": 11357,
       "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
       "git_blob_sha1": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "path": "simulator_rp2040/licenses/lwip.txt",
+      "bytes": 1425,
+      "sha256": "ef4aac92e05e87cd1cdc140870ed52206ba03d4a7fe46c1e11d7ffa6c87d252b",
+      "git_blob_sha1": "90465f592ceafc10f2e8d3374cf52d55a39d6cde"
+    },
+    {
+      "path": "simulator_rp2040/licenses/mbedtls.txt",
+      "bytes": 29852,
+      "sha256": "9b405ef4c89342f5eae1dd828882f931747f71001cfba7d114801039b52ad09b",
+      "git_blob_sha1": "776ac77eaf5a0da545f95ad7386b9954378fa8ae"
     },
     {
       "path": "simulator_rp2040/licenses/pico-i2c-slave-source-notice.txt",
@@ -18606,10 +18696,76 @@
       "git_blob_sha1": "6fbdcccff7aaa82b49b55dde47d71d40250e1e61"
     },
     {
+      "path": "simulator_rp2040/src/config_payload.h",
+      "bytes": 997129,
+      "sha256": "e1c8053f8844b146e1118fc46014ec3d67c06ea4ee9d9d8f32eaa072c63eb6d1",
+      "git_blob_sha1": "f51334cd5ac56d3791fac85468de59b3eab84ae6"
+    },
+    {
       "path": "simulator_rp2040/src/display.h",
       "bytes": 5864,
       "sha256": "a33d6cc1c16ed82f49c6551437468bb28da3b46c68f0b67cf7fab7e9ef23d677",
       "git_blob_sha1": "21476df3dce5f4b0605dbc0ea4e3efc27dc12e2b"
+    },
+    {
+      "path": "simulator_rp2040/src/elena_ca.h",
+      "bytes": 2073,
+      "sha256": "3a4416b26b695980fb9c5743988b0ce86d4cb0955b63cc643981b06f369fc542",
+      "git_blob_sha1": "ee88577f22108efcb16f7a9fcf5ee29b21e4f51f"
+    },
+    {
+      "path": "simulator_rp2040/src/elena_config.h",
+      "bytes": 2747,
+      "sha256": "79d1f90036f54d072318b3d6d7d3c3fc7a0082d44b84ef1c11f452854e1a6a4f",
+      "git_blob_sha1": "a86dd4a37ddc04950a7be13aaeb42c5f05651846"
+    },
+    {
+      "path": "simulator_rp2040/src/elena_http.h",
+      "bytes": 3961,
+      "sha256": "a30ab3fec849221e0f8c557f520916d8d635bc8b6926fb7117fc026eb8654baa",
+      "git_blob_sha1": "2bd4eb65e45887dd38d5a5dc92d602c5b8759740"
+    },
+    {
+      "path": "simulator_rp2040/src/elena_journal.h",
+      "bytes": 3297,
+      "sha256": "da62d0d6adc6f3d972e674e4c8e439a51ca205e609136a82eeadd3773841b3dc",
+      "git_blob_sha1": "9d0ce9e07d67a9a758f62e0b54eb6f0848420d32"
+    },
+    {
+      "path": "simulator_rp2040/src/elena_runtime.cpp",
+      "bytes": 8168,
+      "sha256": "8bd185074df7144cfd1d3e2d8223f0b0b48e18cca24ea8a255e75fbb0d9b0138",
+      "git_blob_sha1": "0d10afd9b2a3afbaa4840e393d1113d66deb4f41"
+    },
+    {
+      "path": "simulator_rp2040/src/elena_runtime.h",
+      "bytes": 847,
+      "sha256": "b9cc28a5babf1392e2e285d58c3038290d5ffb1a833c1beeb0954d4be05b8270",
+      "git_blob_sha1": "bae703298c8784f4e07b9707e44f07ff43b06721"
+    },
+    {
+      "path": "simulator_rp2040/src/elena_sample.h",
+      "bytes": 1523,
+      "sha256": "e8f1167e52da00698335cc1dcdb600975310593946a2d96aa93dbd910d867c67",
+      "git_blob_sha1": "83c938499b978cbb8a56d22d6e98e747110391c1"
+    },
+    {
+      "path": "simulator_rp2040/src/elena_splash.h",
+      "bytes": 102818,
+      "sha256": "b4292bb23aa07e56b5afd5b18a7968c1632164158c83bce2a43f423b5c28bb2f",
+      "git_blob_sha1": "4cce8ab5515525a7d0858720316bd71a983ccb27"
+    },
+    {
+      "path": "simulator_rp2040/src/elena_storage.cpp",
+      "bytes": 4478,
+      "sha256": "0d9d2941422b0e5fe821aae3b8b41dc9411ff9292f551cbf60b1cf052f88984e",
+      "git_blob_sha1": "47cc9ec449296682a5059eeafb4f264007ca024b"
+    },
+    {
+      "path": "simulator_rp2040/src/elena_storage.h",
+      "bytes": 739,
+      "sha256": "102848624b856166d5656080732a349b09531b8b66aa9e43b6a679b224b2c614",
+      "git_blob_sha1": "7cd321a703d80cbccafad851f02e49f823dc0789"
     },
     {
       "path": "simulator_rp2040/src/fatfs_clock.cpp",
@@ -18643,9 +18799,9 @@
     },
     {
       "path": "simulator_rp2040/src/lcd_view.h",
-      "bytes": 7448,
-      "sha256": "96c02383b4dfec155d7f9be4bf5fb97db3efcb3a01733e33dd4341d6996becc0",
-      "git_blob_sha1": "087390d64acb30862f3a8157cfb0a3f061a24115"
+      "bytes": 8368,
+      "sha256": "e2a61077ef413b2db4b4af01ab1fd0667b7318c5ba1fe31d9f7df7eb5a7a9e29",
+      "git_blob_sha1": "e9cbece84d217f5a6e9637cc82db3dd772056c99"
     },
     {
       "path": "simulator_rp2040/src/lift_tusb_config.h",
@@ -18654,22 +18810,34 @@
       "git_blob_sha1": "c4d48830d38ae14ec8205033110a0ce8fc12ee99"
     },
     {
+      "path": "simulator_rp2040/src/lwipopts.h",
+      "bytes": 651,
+      "sha256": "4282d2caf94841a94945caaa53c89d010aedb1a4e37d68ea5b4f305ad4c6d35c",
+      "git_blob_sha1": "92502173f7210d3826f5a5fd74f57f70258e733b"
+    },
+    {
       "path": "simulator_rp2040/src/main.cpp",
-      "bytes": 11466,
-      "sha256": "ede9b494ea2b0ed2e805c1d02640c0caa92c16b77f9028605a17867b1a1f54cd",
-      "git_blob_sha1": "e799a3625edc9f02221db9a2825784c7facf0084"
+      "bytes": 12206,
+      "sha256": "109c093e1b496b448eb8998cfa8ecdebd7bf489ba072fa23d806cd65217adb02",
+      "git_blob_sha1": "23cc6248f85c913221f4db33208baaf7c6a515fa"
+    },
+    {
+      "path": "simulator_rp2040/src/mbedtls_config.h",
+      "bytes": 1410,
+      "sha256": "75bae4d9692c12e593b256c25763c19147f9476f774b618fe742049b43d5643b",
+      "git_blob_sha1": "0406e19d7b0a465198a6b99b48a6d2ab86926527"
     },
     {
       "path": "simulator_rp2040/src/rtcsync_payload.h",
       "bytes": 91381,
-      "sha256": "18b3443510b4f15dc5828d038308a0b7c01fa39f9b2b4252b20f575314e93703",
-      "git_blob_sha1": "4682e3dbf032600fb0ec8cc2c33d226bf3ae82ca"
+      "sha256": "ba9374a3ea1e5a866b9b4289dc8399dfb5294c45ecb9381a9b0be25d49e70a47",
+      "git_blob_sha1": "13c170933d8beb2693a28593439e71924095426c"
     },
     {
       "path": "simulator_rp2040/src/sim.h",
-      "bytes": 8874,
-      "sha256": "96cd558221e7440026895548ca0559a2c4206a78b721456d47258ae3d9b274f4",
-      "git_blob_sha1": "46dfe2117ff83021c170d237107f4b81560204e1"
+      "bytes": 8935,
+      "sha256": "212f2050710d57fe4778b2b9a2dc4796f0be8cc33b5ad702e25db0faae16b4e7",
+      "git_blob_sha1": "237e770ec741e08560f695fce303f6a43355558c"
     },
     {
       "path": "simulator_rp2040/src/storage_record.h",
@@ -18679,9 +18847,9 @@
     },
     {
       "path": "simulator_rp2040/src/storage_service.cpp",
-      "bytes": 7345,
-      "sha256": "8a1cc2197fd5a313e852bb0f425edfa75a34179a309add5c1b4f01ad218a75e3",
-      "git_blob_sha1": "7dcc43fc02d2d82983f7e111ca27e8e56680cf62"
+      "bytes": 7832,
+      "sha256": "6a7380ec9bdc02687327ece63d6ae3082f843c1be93686334357a86894b75f91",
+      "git_blob_sha1": "1b927d5ea95f1d8689650fafdb979087f307ce23"
     },
     {
       "path": "simulator_rp2040/src/storage_service.h",
@@ -18703,9 +18871,9 @@
     },
     {
       "path": "simulator_rp2040/src/ui.h",
-      "bytes": 1231,
-      "sha256": "80186b1d46e5522823795f6948ce26b3165bbab87657a138829b4fd02faf1cf7",
-      "git_blob_sha1": "c31b126759d979aae68f31b5329632d1919c42ff"
+      "bytes": 1297,
+      "sha256": "a7d7cceadaf1a14b977c5bcd7d47c760b99c36ecc1da64baeda0fc844a44e6bd",
+      "git_blob_sha1": "3c485fdecf74870c8bb134c172f65f4dc19724d7"
     },
     {
       "path": "simulator_rp2040/src/usb_device.cpp",
@@ -18727,9 +18895,9 @@
     },
     {
       "path": "simulator_rp2040/tests/core_tests.cpp",
-      "bytes": 15396,
-      "sha256": "6744af88a7970e997182d8113c193e1be740a678645ef5e6e323526f54e16cd0",
-      "git_blob_sha1": "474bb934bd959e4689d6069b9e0d149b24344cac"
+      "bytes": 15587,
+      "sha256": "bf510e754a8242a7cb5771c4947edb1c1cda59c5c31685b9288961d683847a13",
+      "git_blob_sha1": "5460dbcb7a2cfdc6ef2c93276d4c50eee422e054"
     },
     {
       "path": "simulator_rp2040/tests/mocks/hardware/i2c.h",
@@ -18774,10 +18942,22 @@
       "git_blob_sha1": "6cbda62bf989348d54ab8abede80cd1fe1c486d3"
     },
     {
+      "path": "simulator_rp2040/tests/network_tests.cpp",
+      "bytes": 5570,
+      "sha256": "bedfc1a052cfa8f6f28f57eb5726ce9258c1069c9c62a3456add292cee721492",
+      "git_blob_sha1": "23b824a313aec729257c54f0543f92ada717e39c"
+    },
+    {
+      "path": "simulator_rp2040/tests/network_worker_mock.cpp",
+      "bytes": 176,
+      "sha256": "f65b1992231a9f472fb6cdc00c888885d91b5c5ab9c52ca5d7457df55ffc86b3",
+      "git_blob_sha1": "20033b9ec80dc800356e1e8f0abf3665aab85897"
+    },
+    {
       "path": "simulator_rp2040/tests/storage_tests.cpp",
-      "bytes": 10126,
-      "sha256": "457dffb1de74f88817ea639304692cfc91c2b9ddccba5086284dc875df702c92",
-      "git_blob_sha1": "45e480e1a3ac9182b4830e89c86e1311b5f42eb3"
+      "bytes": 11891,
+      "sha256": "7e55025ec357a5a03cb0b3aff0bf6940d27f237353f97f9dcfbc7564633e7252",
+      "git_blob_sha1": "97e5d8133a0aa1584fa3a849b7d228eb9557d2d4"
     },
     {
       "path": "simulator_rp2040/tools/build.py",
@@ -18786,16 +18966,28 @@
       "git_blob_sha1": "99bc861d102a86788c93b171be8a8e61a953d192"
     },
     {
+      "path": "simulator_rp2040/tools/build_branding.py",
+      "bytes": 2342,
+      "sha256": "bd929ea4fe28fc96b08ccb94f9fd67a8943e518b73f1734084c220db3ce6af81",
+      "git_blob_sha1": "b625f50e3b369b13787829de644b6ebd9ff2b8c2"
+    },
+    {
+      "path": "simulator_rp2040/tools/build_config.py",
+      "bytes": 2520,
+      "sha256": "fb933b3d85a8d872c3ca3c5d61b45a001f56930f816e5b98f266c5f41e9a24ee",
+      "git_blob_sha1": "5f62bf58991f1cc15de17587bbf84ceca628def4"
+    },
+    {
       "path": "simulator_rp2040/tools/build_pico2w.py",
-      "bytes": 3720,
-      "sha256": "7359af364cf45b2d152f70f638b7b08d5393b0e99524f8d86fa3bdedf0cbcd9e",
-      "git_blob_sha1": "6ef0d9f9dbd083134fdff4bfd2b4126ae9e4b9cf"
+      "bytes": 4181,
+      "sha256": "53e6771360020c37d82cbc5fde8c279741c32c0684adc13350ba6076e7385f6f",
+      "git_blob_sha1": "3c31fe185f6eeb29ce6425ec155e84acfebdacec"
     },
     {
       "path": "simulator_rp2040/tools/build_rtcsync.py",
-      "bytes": 2525,
-      "sha256": "98a8b031cf376c07f9bc0eae9e3da1beb81efd118bccc5f9bfc83cc152d942c3",
-      "git_blob_sha1": "962b3515c480da7e324992fc3bb6caa369dff71c"
+      "bytes": 2579,
+      "sha256": "74898b620c06035dd3f34b8011ed31979c0084cbd67480c5affa304e972a00a0",
+      "git_blob_sha1": "9aa6470698de2856c5b1247820d1011d02d2d0ab"
     },
     {
       "path": "simulator_rp2040/tools/console.py",
@@ -18822,28 +19014,58 @@
       "git_blob_sha1": "11abbadc0a5d4f9a30ee09ee7f5ddfb257dec3c3"
     },
     {
+      "path": "simulator_rp2040/tools/release_wireless.py",
+      "bytes": 3781,
+      "sha256": "d219d5376a483af74f54399efdd9a4a4a90439cb511248baf8b0e33bedcc230c",
+      "git_blob_sha1": "81a4cc5356359c3c47d0478c7fb7aa3c5827551b"
+    },
+    {
       "path": "simulator_rp2040/tools/setup.py",
-      "bytes": 1891,
-      "sha256": "a0bb04d14ab5e4abe1f7d0f4c38840385b0c28c0f661a107c10ed618d1900c2b",
-      "git_blob_sha1": "6bdac8e4e395ecee0d4ad11401ad4a8f681fef3a"
+      "bytes": 1935,
+      "sha256": "8e2ab99f0d91c9ab2cd8ccc2e597e7c19cde9f868b41726dd9d72e9af7ebb189",
+      "git_blob_sha1": "4008bc5ba6e4e18d12b60611c0abc603c8b2c09d"
     },
     {
       "path": "simulator_rp2040/tools/setup_pico2w.py",
-      "bytes": 956,
-      "sha256": "d59696aecdfd5f21f4e7293d975167c0da9a03bb7cdc1f77685dc0d3b25ef86e",
-      "git_blob_sha1": "58acfcaba3decdfc9b99087e2ece2e5aee4a42db"
+      "bytes": 1505,
+      "sha256": "d67dc2fce2d449655d4e9ea80b3eb85a038cd99b809c91ff69928bdfb3aacb83",
+      "git_blob_sha1": "a0cd391afa1036a6e5f7cd32814e74e0e5bd75e4"
     },
     {
       "path": "simulator_rp2040/tools/test.py",
       "bytes": 3047,
-      "sha256": "3a8ed550ed9647726c9611720ba3f5282270f8cc201ab33351e1c20cba5b6959",
-      "git_blob_sha1": "b4e99681d9e26b517dc943a219b908e44f14c34b"
+      "sha256": "f774f21d438dea752778ee953951c089565de1ba6c78a29293174f07ff0aabf1",
+      "git_blob_sha1": "23abad0e2c5ed4c8acdd5d0c400ec526ed8a429d"
+    },
+    {
+      "path": "simulator_rp2040/tools/test_network.py",
+      "bytes": 1569,
+      "sha256": "44ca45fcd6df70ade8068abc0d370fa6e0e2a23f544719fcf6ca29e07e954422",
+      "git_blob_sha1": "11eb28ec2d82975bfc5890e7079482f992a0abdd"
     },
     {
       "path": "simulator_rp2040/tools/test_storage.py",
-      "bytes": 2199,
-      "sha256": "cf0ade0909467fbecebef8566a88800f6967af1ecfac5552c9fb0110a1e34caa",
-      "git_blob_sha1": "e319b48bb0b6e5119ecba025fc053e92b1b0daf1"
+      "bytes": 2275,
+      "sha256": "6f44b9c4768728e2453b87407770ab18c7e471faa9e776bac7d15f0c1c8ce71f",
+      "git_blob_sha1": "96f0ff23add74fd552c9c6b31b1dea4bbbe0aeed"
+    },
+    {
+      "path": "simulator_rp2040/tools/windows_config/AccessCheck.cs",
+      "bytes": 1077,
+      "sha256": "0a195d3ee0ded54226f66d7663fabf7761731ac10d49a68cfdb31001b992c818",
+      "git_blob_sha1": "1ff94734d49bca2eb1f2e82b29341b9196527ecc"
+    },
+    {
+      "path": "simulator_rp2040/tools/windows_config/Program.cs",
+      "bytes": 12459,
+      "sha256": "fb0d6642fa31ff74841d52aadd3faa16a4cb549e9cfc411a6e9f9aa830dbf44e",
+      "git_blob_sha1": "907ab33a641355897281849ca59cd4efafa758d3"
+    },
+    {
+      "path": "simulator_rp2040/tools/windows_config/Settings.cs",
+      "bytes": 7866,
+      "sha256": "101c7fe45077db5bd73fac988b55e3a51a022c8558e6dacc65275b5613f7955d",
+      "git_blob_sha1": "4a3880e00d28d79bc4d7347c033d9391a956e021"
     },
     {
       "path": "simulator_rp2040/tools/windows_rtcsync/Program.cs",
@@ -20184,6 +20406,12 @@
       "git_blob_sha1": "15178a33d59ba380f029688bf83e527e9bff47db"
     },
     {
+      "path": "tools/publish_current_sources_v04.py",
+      "bytes": 2368,
+      "sha256": "61eb513d017a93b92831145f26c4ada1315f13c4af8da84d5d3deb5c7abbf88d",
+      "git_blob_sha1": "01e7e92060a08923ab96629ee3f32fa38df18bca"
+    },
+    {
       "path": "tools/qualify_cop_footprints_v01.py",
       "bytes": 7923,
       "sha256": "a97bf1d97e7357387577f203c5ae067a917d5de428d4879e993a3635b6cdd3ac",
@@ -20420,8 +20648,8 @@
     {
       "path": "tools/update_publication_manifest_v03.py",
       "bytes": 1557,
-      "sha256": "70cf33347f7c5a7a9440f746279931828c52291d20d1ccaa10868fafbd3369e1",
-      "git_blob_sha1": "f61f9911df89cc96a6f829bb776c2242a82b2a43"
+      "sha256": "940c4e1e81da20d7b3d3548d629ca2a3912580c788f15afea5990ae83138d4d0",
+      "git_blob_sha1": "68abd2058e7eadf271ffc67feb7c8516dbcbda26"
     },
     {
       "path": "tools/validate_cop_pdf_v01.py",
@@ -20446,6 +20674,612 @@
       "bytes": 2417,
       "sha256": "a8745f3ac44173e8229e6af11af3d2e2bab6f3b5af1dc827e7b8462e4b90c982",
       "git_blob_sha1": "6bcfb68a936cc0d7cfa83272500564fbe69061c8"
+    },
+    {
+      "path": "webzentrale/.dockerignore",
+      "bytes": 117,
+      "sha256": "d85dd6b84c59fe4f22030bce66dd5aacf95dfb8d60bba362c733c2aab0f1d0c4",
+      "git_blob_sha1": "771df727e8ca1e59e0f2e461acff41b7eeb7a691"
+    },
+    {
+      "path": "webzentrale/.gitignore",
+      "bytes": 140,
+      "sha256": "e7b84f6f8ff58ddc959aa8d5b7147d005d972a0b1da60c641c889f6eb524951a",
+      "git_blob_sha1": "0e6743557af0b027fcaa0dc0026a19896a373f6b"
+    },
+    {
+      "path": "webzentrale/README.md",
+      "bytes": 3562,
+      "sha256": "ce32b69a2206b80238b2fe06c0d989d929122c794455a87c454f3d9463da8598",
+      "git_blob_sha1": "fa624e27f4e9aa748c8bcf75f8afa37b2327d61e"
+    },
+    {
+      "path": "webzentrale/THIRD_PARTY.md",
+      "bytes": 1489,
+      "sha256": "ced8ec1bf364336478995339b8d7300b683ebe45a5aa079c50d509365ba91c68",
+      "git_blob_sha1": "4f45dac549fbb5281337d3eb8b11da7640e595ff"
+    },
+    {
+      "path": "webzentrale/backend/.dockerignore",
+      "bytes": 88,
+      "sha256": "2a8870f8649bfdb5a40b091dfa51d93e72178a67b69964e4473e5889f3981c40",
+      "git_blob_sha1": "a46b66ac247635287ec1e1ac7070c3ebf0631ac2"
+    },
+    {
+      "path": "webzentrale/backend/Dockerfile",
+      "bytes": 473,
+      "sha256": "b8cd9c4d719442adc5bcccdf48bc5cf6cb7b8b515333cd86f5515f13f3e9a4b8",
+      "git_blob_sha1": "3c568075e7cb24469c42e3ff5cb852ebf03acfdb"
+    },
+    {
+      "path": "webzentrale/backend/alembic.ini",
+      "bytes": 96,
+      "sha256": "d3d8706a15ee2eb702811bcc4a45dea9b2a40365965622b80949cf9e7bce9283",
+      "git_blob_sha1": "bf764ffe9f9dfa872d2c4a1ca0658df4b8f2a7d2"
+    },
+    {
+      "path": "webzentrale/backend/elena/__init__.py",
+      "bytes": 84,
+      "sha256": "2ce0e503014b5cf72c282d5f1f9a3e091b71096d57d75ad6f872651a43ab0111",
+      "git_blob_sha1": "7b96bff9f2872f4d4f42235a34d40cd4d824b608"
+    },
+    {
+      "path": "webzentrale/backend/elena/adapters.py",
+      "bytes": 3053,
+      "sha256": "057f5420fdd6d8582436d60fa548b66ae355e96f4e7e9f27e3afaee2e93662ed",
+      "git_blob_sha1": "4e14d3253731652a07adb87e118d23ad0ab1a1e1"
+    },
+    {
+      "path": "webzentrale/backend/elena/analytics.py",
+      "bytes": 9269,
+      "sha256": "e703ab0eee758c1609dfa67e24502d97134a49691a814877d4d386194e0b5c3a",
+      "git_blob_sha1": "c884abb4fde4d755afacd40be8180b37591ba99b"
+    },
+    {
+      "path": "webzentrale/backend/elena/api.py",
+      "bytes": 35461,
+      "sha256": "0f18ef5ce0019cb9278aba14bc4d07e8224758b41193c3ebd531494ef7c35111",
+      "git_blob_sha1": "15b0dc8960a6bbdbd2257fc074ef56ae8c6fd901"
+    },
+    {
+      "path": "webzentrale/backend/elena/auth.py",
+      "bytes": 5406,
+      "sha256": "e0def18abcfe3895826c476b955955b3a75ccb4ba785d9d33f8af832f665ae88",
+      "git_blob_sha1": "61f10ed8b955ada385d4f00269e7f35ec4f4e8b4"
+    },
+    {
+      "path": "webzentrale/backend/elena/cli.py",
+      "bytes": 6385,
+      "sha256": "bce70bdbd71c20b1270ae917bc669ba1156e750eed48882e010059873c4b3dad",
+      "git_blob_sha1": "f4a342968b149e99483f61e645160500b047439b"
+    },
+    {
+      "path": "webzentrale/backend/elena/db.py",
+      "bytes": 1588,
+      "sha256": "5d7a710f979b14823f6b962d4db5506018a0e067081ca8a750a67faa7c41b2b3",
+      "git_blob_sha1": "e5131e023060537f917ab1cf67790f996dd5fd78"
+    },
+    {
+      "path": "webzentrale/backend/elena/edge.py",
+      "bytes": 13664,
+      "sha256": "088a6fa6150e2ba3b204183a46bf3dd8476dd3f06a8001ec88335719ef6dc687",
+      "git_blob_sha1": "f314ac7067c1a94e6ee5fb1c59e72dbdcbb1639d"
+    },
+    {
+      "path": "webzentrale/backend/elena/logging_utils.py",
+      "bytes": 813,
+      "sha256": "13369a8b74c44c41396f2c15391694f5c9a9a83e04de01caeab94c08f45620f7",
+      "git_blob_sha1": "f1f07e15a7d6b9c0a155917c48478d659b00808c"
+    },
+    {
+      "path": "webzentrale/backend/elena/models.py",
+      "bytes": 10003,
+      "sha256": "fb43c5f12f36e835667d4d9d6ffd48bbf4ca0b7fc6c60bbbafccbc7f18dc6cd0",
+      "git_blob_sha1": "3d73023782231d92e10886c4c10dc7086c147606"
+    },
+    {
+      "path": "webzentrale/backend/elena/protocol/__init__.py",
+      "bytes": 56,
+      "sha256": "0fbd97106f474b4d7d42f701bd064e5744fe2c194894da8b44e12ba309ac0ef6",
+      "git_blob_sha1": "7e871eecd070bd51d3003b2b7eb6f79ba565d1c5"
+    },
+    {
+      "path": "webzentrale/backend/elena/protocol/dsp.py",
+      "bytes": 8494,
+      "sha256": "99cb91b3f24010d27c876c8797b8b7d2bdafffa40ff583b69f1cf724c86006e5",
+      "git_blob_sha1": "a577bbc7939f95028631b59b7879213b6902b8bd"
+    },
+    {
+      "path": "webzentrale/backend/elena/protocol/p100.py",
+      "bytes": 1630,
+      "sha256": "2bcce215a9ed9af72d834bd2493906498164b2d6452171d74b62e4ed95f4fcd8",
+      "git_blob_sha1": "1e42d0f7bd8ec546d3ad22e1b567aa933e6b2199"
+    },
+    {
+      "path": "webzentrale/backend/elena/protocol/server.py",
+      "bytes": 18999,
+      "sha256": "ec1a5dbebe0e3107285b750af79566dc56a1eb51665588b364e3ce64b3b582ac",
+      "git_blob_sha1": "6002083d9072d5a3b081663d0c7327149e482f9f"
+    },
+    {
+      "path": "webzentrale/backend/elena/schemas.py",
+      "bytes": 5162,
+      "sha256": "835580489366b538f2168c5b8057dc67746fce02f3cb250bc267d438c9bec8fa",
+      "git_blob_sha1": "3473adb28a5aa3564e31f1a85e164257dc36929b"
+    },
+    {
+      "path": "webzentrale/backend/elena/services.py",
+      "bytes": 13856,
+      "sha256": "a92cf719b0ad857787964bdc8ac86d7dd92bdd0bda1ffbc72577d975a8f29850",
+      "git_blob_sha1": "5f626af91aa032507d9649150e1619538a540733"
+    },
+    {
+      "path": "webzentrale/backend/elena/settings.py",
+      "bytes": 2191,
+      "sha256": "cf9c2e3d334b81d9a3402a43c6a3c26a90f9288a168ac5f48ebc3f7d7a8d527c",
+      "git_blob_sha1": "07eabdf2ee854c334cdb80f496b8fcd76f7dd4c7"
+    },
+    {
+      "path": "webzentrale/backend/elena/worker.py",
+      "bytes": 5942,
+      "sha256": "82351870a3ec7fb3d718f31261f2bddbceaa3ea9a16ce43514e4d39f3612b853",
+      "git_blob_sha1": "06a05aeff76ac95e6b16ee9c89408c87bfb934aa"
+    },
+    {
+      "path": "webzentrale/backend/migrations/env.py",
+      "bytes": 662,
+      "sha256": "04ac3c72cb06e1495bb96d522c9a13185b0081495018abaea69866bbe2bc89df",
+      "git_blob_sha1": "a22af2fdba8a65c901da656536f59fdf5523a69a"
+    },
+    {
+      "path": "webzentrale/backend/migrations/script.py.mako",
+      "bytes": 371,
+      "sha256": "94b7b889eb43b5f1c649711745a71b238a13cc2236dd553e358a6a862ec405fb",
+      "git_blob_sha1": "ee0a9df802d61d59c911686cf10c4086ff96e72d"
+    },
+    {
+      "path": "webzentrale/backend/migrations/versions/a2b15acbaf42_initial_pilot_schema.py",
+      "bytes": 14703,
+      "sha256": "8773625af026ad09d818f3c558e5555cc7783a32ecaeaf0083e8a33eddf4b6b2",
+      "git_blob_sha1": "6065efc8cbecaaf3ee3061913f286a70603c55d2"
+    },
+    {
+      "path": "webzentrale/backend/migrations/versions/b63f0d220001_primary_analytics_source.py",
+      "bytes": 998,
+      "sha256": "ec125827493f48aa968e89571b3af4a6f59995b5b7f3d02b0f02f823810af87d",
+      "git_blob_sha1": "4d5f801b813ed59014c97630e891e8c3e8c36cce"
+    },
+    {
+      "path": "webzentrale/backend/migrations/versions/c82f0d220002_optional_check_calls.py",
+      "bytes": 577,
+      "sha256": "65df9c51cc9763cf8bb769e4e750a9eea83ee857110989c8dda0f5e9049d6fc9",
+      "git_blob_sha1": "8de7c3386202a75653ef1f775e30ae2560a317ce"
+    },
+    {
+      "path": "webzentrale/backend/pyproject.toml",
+      "bytes": 1051,
+      "sha256": "3fe7385f8f7fdf7e6d4b4112725c5dbfba4bd08be5c29bcd4124593c0630ea7f",
+      "git_blob_sha1": "64ad4270370a77892143cedfbcd813e688f250b2"
+    },
+    {
+      "path": "webzentrale/backend/requirements.lock",
+      "bytes": 798,
+      "sha256": "18f4e688b9604159518a954d0abaee71a01652652c093f51de12f149eca8c056",
+      "git_blob_sha1": "3c5c575f35a96d2882f08e9b0cdc5e8442cd612a"
+    },
+    {
+      "path": "webzentrale/backend/tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "webzentrale/backend/tests/conftest.py",
+      "bytes": 3911,
+      "sha256": "c1947c15928416a2b9d58748bf409a8783d61c31d8d48b19a503c130b44352f2",
+      "git_blob_sha1": "f524b4594e952ac28b8524f75dd6b57f82657996"
+    },
+    {
+      "path": "webzentrale/backend/tests/sip_standard.cpp",
+      "bytes": 1801,
+      "sha256": "990338a9d8baeeecccbc9393dc261eba0dd2755f12e3b8ac9cc6b73f42e1c42c",
+      "git_blob_sha1": "45de2ef876eaa864d950e543485978322a37e0ec"
+    },
+    {
+      "path": "webzentrale/backend/tests/test_pico_onboarding.py",
+      "bytes": 3941,
+      "sha256": "ac30ebd4c1095ebcd1bc2803efa4f6960cf08970d2a74b4fde3c1963fc7b9ddc",
+      "git_blob_sha1": "8d3b6e4f60e36cfb83d3c48d40fd5b231bf8aaff"
+    },
+    {
+      "path": "webzentrale/backend/tests/test_pilot.py",
+      "bytes": 18055,
+      "sha256": "da3c604e3534898b4fd998c20eab4e3072098cff6031e1ce73082b3f100d2c09",
+      "git_blob_sha1": "3d1379ecac62d7719bbeeecba974ea8b3673ea68"
+    },
+    {
+      "path": "webzentrale/backend/tests/test_protocol_and_edge.py",
+      "bytes": 8872,
+      "sha256": "2493f969da77cf92922f8b7b1e7c7c16dfd9e00ffc96c92d61ac0a27e28188a3",
+      "git_blob_sha1": "a6318f54a37dd60f4737fb76e081327cad7a07ef"
+    },
+    {
+      "path": "webzentrale/compose.nginx.yaml",
+      "bytes": 270,
+      "sha256": "e611c0b7092ce4d27bbdad6df9d172a0f388cfd8134b988ee4f088ac7b4e3131",
+      "git_blob_sha1": "6807b67a7f418e60450a693efc8bdf58db407760"
+    },
+    {
+      "path": "webzentrale/compose.test.yaml",
+      "bytes": 361,
+      "sha256": "5feaf7b90a6b83f7938aa7c1d8c1d8da0c7c405bd039a4d4d2f5b19c545fecb0",
+      "git_blob_sha1": "fa16c7b571e577bba7c79bf1acef237af9879cf6"
+    },
+    {
+      "path": "webzentrale/compose.yaml",
+      "bytes": 6295,
+      "sha256": "4e9f939143c5e301632884206a4826b6c8f59ce73f020658eb3d1a846c93eab4",
+      "git_blob_sha1": "ab5396db6afe349de9b4f796e163dcf37d6c82a0"
+    },
+    {
+      "path": "webzentrale/deploy/Caddyfile",
+      "bytes": 1166,
+      "sha256": "ad95d4f8477fe14d6c575573665b28897c39066691fa2614080f23782cf38770",
+      "git_blob_sha1": "6cb129244c13926f4c8a2083da7552b80772c746"
+    },
+    {
+      "path": "webzentrale/deploy/Caddyfile.nginx",
+      "bytes": 1490,
+      "sha256": "e5a026a3f3d5aa2b7bc32fe1ac75c0c20b54aafe25f23b5f58f3d484cbcc7580",
+      "git_blob_sha1": "a46ca6e54412dd6d6910057add05eab2e4ae6513"
+    },
+    {
+      "path": "webzentrale/deploy/asterisk/Dockerfile",
+      "bytes": 1652,
+      "sha256": "74e9c9fccb30fd5445f6d3bff25e077473136f97e221164e954ca7c93f097927",
+      "git_blob_sha1": "4176d3de85de1b48070e8f561685d47cd17d2608"
+    },
+    {
+      "path": "webzentrale/deploy/backup.sh",
+      "bytes": 1138,
+      "sha256": "05e784e68cf234e2cd24a5a93272198f50d9c1e7d27fae81af0567b17dc8c6bd",
+      "git_blob_sha1": "3b536e1d648458655b6169554ec3d6bfb190b60f"
+    },
+    {
+      "path": "webzentrale/deploy/bootstrap-server-user.sh",
+      "bytes": 1600,
+      "sha256": "5eed7fdc9c5c369af8d1d4bcfb7165ca181aa7d703a1cb65108d6630a9407152",
+      "git_blob_sha1": "350bdd34b5a10fee638108f81de529acd74df9ce"
+    },
+    {
+      "path": "webzentrale/deploy/development.env.example",
+      "bytes": 336,
+      "sha256": "12393ad51dc146b6bfdd90fea0f4c52c4b1da3dedece4e90de70cb2e8d8beb28",
+      "git_blob_sha1": "478d55acecf0ebf1f01ce78966be8566d82eaf44"
+    },
+    {
+      "path": "webzentrale/deploy/elena-backup.cron",
+      "bytes": 264,
+      "sha256": "46bd11de1fb3c784c6bb044d7d927a945fcd1fa1dda1bbd06a71535858f4dd05",
+      "git_blob_sha1": "021a38dcc8ff291c562379e40be604e5ee92a360"
+    },
+    {
+      "path": "webzentrale/deploy/elena-health.cron",
+      "bytes": 259,
+      "sha256": "9ce8271a1c6c40c59278ed9ea78c632ef7a2e66eb02881b9e395876f628a3757",
+      "git_blob_sha1": "19657487d68866af10bd0138ef7e322fa24bfed1"
+    },
+    {
+      "path": "webzentrale/deploy/elena-health.logrotate",
+      "bytes": 156,
+      "sha256": "a48c16d3185344ab5e7a389a4772e31feb56affa086de3c18f9ac13ce1f7655b",
+      "git_blob_sha1": "80ff87fa367dd29a25f65c53d6156492da5ffcf1"
+    },
+    {
+      "path": "webzentrale/deploy/elena-pilot.service",
+      "bytes": 428,
+      "sha256": "268fdf1194ee25f0070fb80ed79baa80a25d95928523d4dcc6b840fbc493d5b6",
+      "git_blob_sha1": "0d9af4c0f41fad1f92ce23e9dad8f55420a92b3a"
+    },
+    {
+      "path": "webzentrale/deploy/gateway.example.json",
+      "bytes": 300,
+      "sha256": "dc1394104148166c49195b888faffbd2c0e9d6f62c24ba7653ea83c9d5be1562",
+      "git_blob_sha1": "112b694817f35d7f86db7020aff426fcbc85ad5e"
+    },
+    {
+      "path": "webzentrale/deploy/init-db.sh",
+      "bytes": 449,
+      "sha256": "6281d901781d147576e66876dfc1a1bd8bcb519e8f4acd8fe2421b953af45bed",
+      "git_blob_sha1": "99a6c29808b8644c2df72015a3cdcbd91eea26c8"
+    },
+    {
+      "path": "webzentrale/deploy/modbus.example.json",
+      "bytes": 543,
+      "sha256": "58423778e623ff5a46695dd499f61f1eab555b9a8f7268036214340d95930b7b",
+      "git_blob_sha1": "24e11817610f95913e19d67ab2f675c76899896d"
+    },
+    {
+      "path": "webzentrale/deploy/mosquitto.conf",
+      "bytes": 439,
+      "sha256": "d0e6cdc1ae509a51fd7b34a7f7fd6e9ef7622335fad0ef02e0ae125c2008ec02",
+      "git_blob_sha1": "c163e1055c4719f479183b76d1a13d199e7f0cac"
+    },
+    {
+      "path": "webzentrale/deploy/mqtt.acl",
+      "bytes": 354,
+      "sha256": "e8705485dff788e5a4be3cfe5a5ae6ec9530010e008da9edfaa62c337d618a16",
+      "git_blob_sha1": "175ee6341c05226437791d88fd0a2c5116ca09d2"
+    },
+    {
+      "path": "webzentrale/deploy/nginx/elena-bootstrap.conf",
+      "bytes": 290,
+      "sha256": "235d5ce57e7e5b3aa47e0ad076a3707ff600ad5aa806b23a4a990f1bcab34378",
+      "git_blob_sha1": "ca04cd72b0f649f6c8fae9e050005d3546e59de1"
+    },
+    {
+      "path": "webzentrale/deploy/nginx/elena.fleeton.info.conf",
+      "bytes": 1318,
+      "sha256": "70b31e94e78e1178860d56fb284435ebed3c6dab0d5421a3d4003c737f5e20c1",
+      "git_blob_sha1": "af1ff04e6805bbbfd3b3f7d807a32fafe80f94cd"
+    },
+    {
+      "path": "webzentrale/deploy/renew-nginx.sh",
+      "bytes": 69,
+      "sha256": "b5a7f31fd872911a109cf29c15ade753b44c11557adb0f481ef78056d851ddd6",
+      "git_blob_sha1": "d9136b36afc6ce38604b764ac0f1f7676ddd8817"
+    },
+    {
+      "path": "webzentrale/deploy/restore.sh",
+      "bytes": 966,
+      "sha256": "38e88196068dd71d5d00e36cbc119af18377b2b1e11acf12ff52c3a8638c6664",
+      "git_blob_sha1": "3ffe30bf892d36852b6032a0de867f9c1b8be7d0"
+    },
+    {
+      "path": "webzentrale/deploy/setup.py",
+      "bytes": 14333,
+      "sha256": "0649c1b8d576bc76c971c9a45a88787800191b4705e412afde6d169bc93761fe",
+      "git_blob_sha1": "6bc0a13e5c9ac8aef542c35522b2813d2b02ef15"
+    },
+    {
+      "path": "webzentrale/deploy/web.Dockerfile",
+      "bytes": 92,
+      "sha256": "2bae74dfa7f30bf56a6cc42242e76c92f304f06d3b48d9b4f645521576edcf55",
+      "git_blob_sha1": "e978c4a309241f63e745842803c5cd43a70d6ccf"
+    },
+    {
+      "path": "webzentrale/docs/BEREITSTELLUNG.md",
+      "bytes": 2247,
+      "sha256": "87381a52f9748f7bb1e9e89acd55fe1798bca117dac542a7a551f8b76c936bae",
+      "git_blob_sha1": "77557d513eadc48d9e9f79375a986ff40c264eaf"
+    },
+    {
+      "path": "webzentrale/docs/DEPLOYMENT_STATUS.md",
+      "bytes": 1392,
+      "sha256": "aaa03ab9af7eec810b023a94cea51b4c9eadd3d14b51348eb8312bd0a5d7450a",
+      "git_blob_sha1": "b8a46270032f0b56f32f5e774a3b08c5ad6c35e0"
+    },
+    {
+      "path": "webzentrale/docs/PICO_ANBINDUNG.md",
+      "bytes": 2217,
+      "sha256": "94c008f0a53ee561d83e8022cc741395ae13f3141880263193cd0e8b7167b17a",
+      "git_blob_sha1": "58075e65f8e103ebfc1a5f946d4ddee5ca75fe4d"
+    },
+    {
+      "path": "webzentrale/docs/PRUEFUNGEN.md",
+      "bytes": 2671,
+      "sha256": "9ea985328460d3b7c3653fde0259946264a22215f4580d5b25506e75ba61b284",
+      "git_blob_sha1": "cca9d38086ab20e2d496608deeac51c0644a00df"
+    },
+    {
+      "path": "webzentrale/docs/SCHNITTSTELLEN.md",
+      "bytes": 6605,
+      "sha256": "754e81632121f22e12d6fd51a36dd629371d20220234242aa12c7934c0b30987",
+      "git_blob_sha1": "4118c942ad7bf25488beb4ac4c4eb9c463e0f340"
+    },
+    {
+      "path": "webzentrale/frontend/index.html",
+      "bytes": 369,
+      "sha256": "1c3e55d6342b33743c71cdb9aad1a3376e31af75193c6a16beb9d11fef5816c2",
+      "git_blob_sha1": "cc78553b49577b6f5dfcd8c7895954aa828d3d3f"
+    },
+    {
+      "path": "webzentrale/frontend/package-lock.json",
+      "bytes": 95098,
+      "sha256": "6c5851eed44ba3d50d33e2872225687e4baa87760511b5ac52e9458ed262d71a",
+      "git_blob_sha1": "1b766b96541190ed4a907a1a5cbce4ddf706dc57"
+    },
+    {
+      "path": "webzentrale/frontend/package.json",
+      "bytes": 929,
+      "sha256": "a46346154c6b207d6f64b887d97b00c675408d43e1e2f4efba445ba18e177d20",
+      "git_blob_sha1": "aae088b421645ae8e80ae7b120aa66c23764126c"
+    },
+    {
+      "path": "webzentrale/frontend/playwright.config.ts",
+      "bytes": 393,
+      "sha256": "57465f9e3d0d90bb8918b156b6de96d71f53225e286f312a0f674f790a781442",
+      "git_blob_sha1": "06d3c0925f17f0906645f2b4383b3b6fb08c9939"
+    },
+    {
+      "path": "webzentrale/frontend/public/elena-logo.png",
+      "bytes": 60872,
+      "sha256": "4686e1e5d429fb18abcf7fca422444ac454a399a2be44fee3ee1cb34502f9c91",
+      "git_blob_sha1": "ae004fc152d89d0371367fe4eb584e9099753821"
+    },
+    {
+      "path": "webzentrale/frontend/public/legal/COPYRIGHT.txt",
+      "bytes": 261,
+      "sha256": "932728f692220fe017dc9b7353d11b9ff2f213812875db7d5b3a46e5d5bd8b22",
+      "git_blob_sha1": "9b24915865db8e08c712352217c64e4ef0004102"
+    },
+    {
+      "path": "webzentrale/frontend/public/legal/LICENSE.txt",
+      "bytes": 3472,
+      "sha256": "3874decd437b8b40373fd26ec1e21e44973ac6ea78679fe6f25fe434d716fb8a",
+      "git_blob_sha1": "495f6fe284cbdfd970c15fdec5bf2734fefb6df8"
+    },
+    {
+      "path": "webzentrale/frontend/public/legal/THIRD_PARTY_NOTICES.md",
+      "bytes": 2188,
+      "sha256": "9e03e3541e8e33af99318b5b2bc04d359ae1316c538826a5dbe14a9c81dbad65",
+      "git_blob_sha1": "d73ad2098cb86f6e8fca7150c578ba8b2b5d03b3"
+    },
+    {
+      "path": "webzentrale/frontend/src/App.tsx",
+      "bytes": 85599,
+      "sha256": "9f00131208b827fd4cbcbb499736374bf00354c0dd2a8711a8b434f5fadba570",
+      "git_blob_sha1": "9c067f9605632024c0f4e23b5047a079ba3a9827"
+    },
+    {
+      "path": "webzentrale/frontend/src/LegalNotice.tsx",
+      "bytes": 2530,
+      "sha256": "8a591a88a71e3faa21bc6de557386ef78c59499f4ccba774eaf37b4fac2a455a",
+      "git_blob_sha1": "733544afa8f226404f9434426090aed594039d73"
+    },
+    {
+      "path": "webzentrale/frontend/src/Phone.tsx",
+      "bytes": 4686,
+      "sha256": "6ebb8cf39781f649e38582157cec92ae55edbe4f656d605f97e076e50a71cb59",
+      "git_blob_sha1": "709570183416411af5cc5b6a4c21e2b407e0d794"
+    },
+    {
+      "path": "webzentrale/frontend/src/api.ts",
+      "bytes": 5132,
+      "sha256": "b63b684ce4d2fba81457d95c35b34528b32463362349dd0aac25802d92d5a7c4",
+      "git_blob_sha1": "5f6635cf7a4c09293d661d8e50ebf33fb61cfa16"
+    },
+    {
+      "path": "webzentrale/frontend/src/legal-notices.json",
+      "bytes": 6205,
+      "sha256": "f830f179ec258272f3a9ee28027b77082561919b5afa94e4f6601ec0d6998ead",
+      "git_blob_sha1": "d265662be39f1bcc8678eb66174ae48defb0e3d5"
+    },
+    {
+      "path": "webzentrale/frontend/src/main.tsx",
+      "bytes": 1907,
+      "sha256": "f7e2468a99a5eb9481768e0b08c4e823d12c0949eb1be8d63113dc9187883f4a",
+      "git_blob_sha1": "3b7259f85e2e184ce8c8751f26791e78aa211085"
+    },
+    {
+      "path": "webzentrale/frontend/src/style.css",
+      "bytes": 9963,
+      "sha256": "0be6f023ca3aa9066fe3125b007288a2e7b973b35c3ea8c4917cbe37c1e939e8",
+      "git_blob_sha1": "35d0b5fb202a6773991c55789ba2dbc5b2c46866"
+    },
+    {
+      "path": "webzentrale/frontend/tests/pilot.spec.ts",
+      "bytes": 4574,
+      "sha256": "7d21e3605b9a9919c5024e515326a70607aa6f74d81278814e5d616501a972eb",
+      "git_blob_sha1": "5def3f2369602387140ad29d5207ca39b93f6a8c"
+    },
+    {
+      "path": "webzentrale/frontend/tools/sync-legal-notices.mjs",
+      "bytes": 1047,
+      "sha256": "bf53458f3be23720c92845cd27a98d32f7f352473833db45842a8dc8f8364eaa",
+      "git_blob_sha1": "2e1bd8c72ef72968716a191cadca2e50f4ba5eb5"
+    },
+    {
+      "path": "webzentrale/frontend/tsconfig.json",
+      "bytes": 331,
+      "sha256": "ef193989047a36198841eb221badcd55ad5bc6e348121b7dc4706ecf693ec00d",
+      "git_blob_sha1": "9c8fc9c87e00c831ee681ce9053b7e2f0633ce99"
+    },
+    {
+      "path": "webzentrale/frontend/vite.config.ts",
+      "bytes": 332,
+      "sha256": "5de516573791fd394112e2c9291d0aa41b71bd55e9ccd9edd0cb2d898731ba2c",
+      "git_blob_sha1": "301e93def6f63249a1175cf6ece4b1578143aa67"
+    },
+    {
+      "path": "webzentrale/tools/auth_smoke.mjs",
+      "bytes": 3556,
+      "sha256": "777ab939dd4d4c6458ae80c48481760795e7118b3527d84d3f9c4976d3bb4f91",
+      "git_blob_sha1": "b06136236bf345b832ca13295448adcfe452925d"
+    },
+    {
+      "path": "webzentrale/tools/authentication_smoke.py",
+      "bytes": 8084,
+      "sha256": "a7eda3826d412f7fa94308eccbf4d4f27a479dfaf75015b5e1733152058d7389",
+      "git_blob_sha1": "951945351d451fd007811617271192f106871048"
+    },
+    {
+      "path": "webzentrale/tools/branding_smoke.mjs",
+      "bytes": 2320,
+      "sha256": "4de3a68d3aebade44ae17332867534413c17b139d8e73e2e3e7f28536cd1a4d8",
+      "git_blob_sha1": "1901d2746c51122c083db0ab83a69a2e78db5213"
+    },
+    {
+      "path": "webzentrale/tools/bundle.py",
+      "bytes": 5658,
+      "sha256": "15411eb512e6bc6dcd45f8715f44b43fad7c1879e3992ca265742fac52a83e18",
+      "git_blob_sha1": "33eef431d53406f81414ccb303e840ebbcf0b971"
+    },
+    {
+      "path": "webzentrale/tools/deployment_smoke.mjs",
+      "bytes": 5985,
+      "sha256": "13b6def9be28189e20b9465a4a28397a059f338a938604c36a35cba6a9a21ba8",
+      "git_blob_sha1": "a7241ad78acb20dcc7a0982d7e9949498bcccee7"
+    },
+    {
+      "path": "webzentrale/tools/host_health.py",
+      "bytes": 3987,
+      "sha256": "4b753c6a50588cd7d9798033fc4ecaf6b8a04f7eb921c5ca484bced560628b8c",
+      "git_blob_sha1": "c084c0aabc21ac8cb048550d17db6a27c06a2816"
+    },
+    {
+      "path": "webzentrale/tools/integration.py",
+      "bytes": 17373,
+      "sha256": "130cad98179fa70fabf3149e32ae830284250c87bdce13f9c6afa840bd1d4180",
+      "git_blob_sha1": "9fedc20e8c82bf2708d4baf9fcf700cfda7e866f"
+    },
+    {
+      "path": "webzentrale/tools/load_client.py",
+      "bytes": 4898,
+      "sha256": "81f017d8ba4968c336e163ecb6dee0f85d3b9feab04c964cb8cdcffb32decc82",
+      "git_blob_sha1": "3d85b6e1e0e18182437a33458e69e7214a6225b7"
+    },
+    {
+      "path": "webzentrale/tools/migration_inventory.py",
+      "bytes": 4884,
+      "sha256": "6cc45ba7fa50f0e02e52e57be2764782a87534820ba378ff4eef305aa16663b1",
+      "git_blob_sha1": "642fe2355794d32deeb91f6d6e37e3bf9d0ccf25"
+    },
+    {
+      "path": "webzentrale/tools/mqtt_smoke.py",
+      "bytes": 5820,
+      "sha256": "126cb01df82cf4453594b6a0914e25ea2f7854e73f9443b1c4000e58775c70ff",
+      "git_blob_sha1": "d71ece25473ea1e1ec785f32c33428f6d3828dac"
+    },
+    {
+      "path": "webzentrale/tools/start-dev.ps1",
+      "bytes": 4663,
+      "sha256": "3ce5542ac3ef0094a12de550cde80f6a6b70961b7deebfd8f78a07c3ea37bcb3",
+      "git_blob_sha1": "2fc8cbe795b7f091210927330d6595d8714180b9"
+    },
+    {
+      "path": "webzentrale/tools/stop-dev.ps1",
+      "bytes": 909,
+      "sha256": "2af031ae8f1b99f960d30716ea4dec430ac733b56631ae8dc0acb764f2169efb",
+      "git_blob_sha1": "53cc080657a6a3c58f24cf329f2bb4fce990a228"
+    },
+    {
+      "path": "webzentrale/tools/turn_probe.mjs",
+      "bytes": 1691,
+      "sha256": "6626ad04b607884a970e878b73b43ddba106fa5d95adfdbdd9c001d10e85b006",
+      "git_blob_sha1": "59d28f365d4e6ec0c0b754ab5ede494b5ebd1cd0"
+    },
+    {
+      "path": "webzentrale/tools/verify_bundle.py",
+      "bytes": 1765,
+      "sha256": "e97e31e2a75a39c83fda36129c15228e0b76c907031035b26db51373709bf6c3",
+      "git_blob_sha1": "098ee1c55d49ba546093adb9fe046453836c0698"
+    },
+    {
+      "path": "webzentrale/tools/voice_fixture.py",
+      "bytes": 7461,
+      "sha256": "2d035cbeabd25bb63fbde63f1f836cf8381f105755d00e4d015bb4fc31b12422",
+      "git_blob_sha1": "ee56084ae08e320b5ed013fa345818e93890f092"
     }
   ]
 }

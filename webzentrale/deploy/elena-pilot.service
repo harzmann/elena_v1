@@ -1,0 +1,19 @@
+[Unit]
+Description=ELENA pilot application
+Requires=docker.service wg-quick@wg-elena.service
+After=docker.service wg-quick@wg-elena.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+User=elena
+Group=elena
+SupplementaryGroups=docker
+WorkingDirectory=/opt/elena
+ExecStart=/usr/bin/docker compose up -d --no-build
+ExecStop=/usr/bin/docker compose stop
+TimeoutStartSec=180
+TimeoutStopSec=120
+
+[Install]
+WantedBy=multi-user.target

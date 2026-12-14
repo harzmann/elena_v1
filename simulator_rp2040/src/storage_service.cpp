@@ -1,6 +1,9 @@
 #include "storage_service.h"
 #include "storage_record.h"
 #include "rtcsync_payload.h"
+#include "config_payload.h"
+#include "elena_storage.h"
+#include "elena_runtime.h"
 #include "pico/stdlib.h"
 #include "pico/util/queue.h"
 #include "ff.h"
@@ -20,25 +23,25 @@ std::atomic<lift::StorageOwner> owner{lift::StorageOwner::Initializing};
 FATFS fs;FIL log_file;bool mounted=false,file_open=false,active=false,closed_clean=true,handed=false;
 unsigned index=0;uint64_t sync_at=0,space_at=0;
 uint8_t sector_buffer[512]; // Only Core 0 uses this after the ownership handover.
-bool matches(const char*path){
- FIL f;if(f_open(&f,path,FA_READ)!=FR_OK)return false;bool ok=f_size(&f)==rtc_tool_size;uint8_t b[512];
- for(unsigned at=0;ok&&at<rtc_tool_size;){UINT n=0,want=rtc_tool_size-at;if(want>sizeof b)want=sizeof b;
-  ok=f_read(&f,b,want,&n)==FR_OK&&n==want&&!memcmp(b,rtc_tool_data+at,n);at+=n;
+bool matches(const char*path,const uint8_t*data,unsigned size){
+ FIL f;if(f_open(&f,path,FA_READ)!=FR_OK)return false;bool ok=f_size(&f)==size;uint8_t b[512];
+ for(unsigned at=0;ok&&at<size;){UINT n=0,want=size-at;if(want>sizeof b)want=sizeof b;
+  ok=f_read(&f,b,want,&n)==FR_OK&&n==want&&!memcmp(b,data+at,n);at+=n;
  }return f_close(&f)==FR_OK&&ok;
 }
-bool install_tool(){
- const char*target="0:/Aufzug-RTCSync.exe";const char*pending="0:/Aufzug-RTCSync.exe.new";const char*backup="0:/Aufzug-RTCSync.exe.bak";FILINFO info;
+bool install_tool(const char*target,const char*pending,const char*backup,const uint8_t*data,unsigned size){
+ FILINFO info;
  if(f_stat(target,&info)==FR_NO_FILE&&f_stat(backup,&info)==FR_OK)f_rename(backup,target);
- if(matches(target)){f_unlink(pending);f_unlink(backup);return true;}
+ if(matches(target,data,size)){f_unlink(pending);f_unlink(backup);return true;}
  FIL f;if(f_open(&f,pending,FA_WRITE|FA_CREATE_ALWAYS)!=FR_OK)return false;
- bool ok=true;for(unsigned at=0;at<rtc_tool_size&&ok;){UINT n=0,want=rtc_tool_size-at;if(want>1024)want=1024;
-  ok=f_write(&f,rtc_tool_data+at,want,&n)==FR_OK&&n==want;at+=n;
+ bool ok=true;for(unsigned at=0;at<size&&ok;){UINT n=0,want=size-at;if(want>1024)want=1024;
+  ok=f_write(&f,data+at,want,&n)==FR_OK&&n==want;at+=n;
  }
- bool synced=f_sync(&f)==FR_OK,closed=f_close(&f)==FR_OK;closed_clean=closed_clean&&synced&&closed;ok=ok&&synced&&closed;if(!ok||!matches(pending))return false;
+ bool synced=f_sync(&f)==FR_OK,closed=f_close(&f)==FR_OK;closed_clean=closed_clean&&synced&&closed;ok=ok&&synced&&closed;if(!ok||!matches(pending,data,size))return false;
  bool had=f_stat(target,&info)==FR_OK;
  if(had){f_unlink(backup);if(f_rename(target,backup)!=FR_OK)return false;}
  if(f_rename(pending,target)!=FR_OK){if(had)f_rename(backup,target);return false;}
- if(!matches(target))return false;
+ if(!matches(target,data,size))return false;
  f_unlink(backup);return true;
 }
 void space(){
@@ -62,6 +65,7 @@ bool create_log(){
 void handover(bool usb){
  if(usb)handed=true;
  owner.store(usb?lift::StorageOwner::UsbPending:lift::StorageOwner::Released);
+ elena_runtime_stop(true);elena_storage_unmount();
  bool ok=close_log();if(mounted){space();ok=(f_mount(nullptr,"0:",0)==FR_OK)&&ok;mounted=false;}
  sd_health.store(0);
  if(usb&&ok){
@@ -72,10 +76,16 @@ void handover(bool usb){
 }
 }
 void storage_worker_init(){
- if(sd_init_driver()&&f_mount(&fs,"0:",1)==FR_OK){mounted=true;tool_ok.store(install_tool());active=create_log();space();}
+ if(sd_init_driver()&&f_mount(&fs,"0:",1)==FR_OK){
+  mounted=true;
+  bool time=install_tool("0:/Aufzug-RTCSync.exe","0:/Aufzug-RTCSync.exe.new","0:/Aufzug-RTCSync.exe.bak",rtc_tool_data,rtc_tool_size);
+  bool config=install_tool("0:/Aufzug-Konfiguration.exe","0:/Aufzug-Konfiguration.exe.new","0:/Aufzug-Konfiguration.exe.bak",config_tool_data,config_tool_size);
+  tool_ok.store(time&&config);elena_storage_mount();active=create_log();space();
+ }else elena_storage_mount(false);
  owner.store(active?lift::StorageOwner::Firmware:lift::StorageOwner::Error);sd_health.store(active?2:0);
 }
 void storage_worker_poll(){
+ elena_runtime_worker();elena_storage_poll();
  auto state=owner.load();if(handed||state==lift::StorageOwner::Usb||state==lift::StorageOwner::Ejected)return;
  Record r;if(queue_try_remove(&logqueue,&r)){
   if(active){char line[384];int len=snprintf(line,sizeof line,"%llu,%lu,%llu,%lu,%s,%d,%d,%d,%d,%d,%u,%u,%u,%u,%u,%lu,%u,%lu,%lu\r\n",(unsigned long long)r.uptime_ms,(unsigned long)r.epoch,(unsigned long long)r.s.sim_ms,(unsigned long)r.s.seq,lift::name(r.s.state),r.s.floor,r.s.target,int(lroundf(r.s.pos*1000)),int(lroundf(r.s.vel*1000)),int(r.s.door),r.s.load,r.s.calls,lift::flags(r.s),unsigned(r.s.fault),unsigned(r.s.mode),(unsigned long)r.s.trips,r.health,(unsigned long)r.dropped,(unsigned long)r.lag);UINT n;

@@ -1,86 +1,135 @@
 # ELENA – Elevator Network Assistent
 
-**Entwicklungsprojekt für Aufzug-Notruf, Sprechstellen, Vernetzung und Diagnose.**
+[English](README.en.md) · [ChangeLog](CHANGELOG.md) · [3D-Ansichten](https://harzmann.github.io/elena_v1/) · [Webzentrale-Pilot](https://elena.fleeton.info/)
 
-Copyright © 2026 Jörg Harzmann.
-**Jegliche kommerzielle Nutzung ist ohne vorherige ausdrückliche schriftliche Zustimmung von Jörg Harzmann untersagt.** Es gelten die [Nutzungsbedingungen](LICENSE). Fremdbestandteile behalten ihre eigenen Lizenzen; siehe [Drittanbieterhinweise](THIRD_PARTY_NOTICES.md).
+Offline-HTML-Dateien herunterladen und lokal im Browser öffnen; die 3D-Ressourcen sind eingebettet.
 
-## Interaktive Explosionszeichnung
+## Projektbeschreibung
 
-[**ELENA-Explosionszeichnung im Browser öffnen**](https://harzmann.github.io/elena_v1/)
+ELENA ist ein Entwicklungsprojekt für Aufzug-Notruf, Sprachkommunikation, Vernetzung und Anlagenanalyse. Es verbindet eine Zentrale, Sprechstellen, optionale I/O- und Mobilfunkmodule, einen Pico-Fahrstuhlsimulator und eine webbasierte Leitstelle.
 
-[Offline-Version herunterladen](output/elena_v02/ELENA_Explosionszeichnung_Interaktiv.html) · [Produktbilder und Ansichten als A3-PDF](output/elena_v02/PDF/ELENA_Produktbilder_Ansichten_A3.pdf) · [Druckbare Explosionszeichnungen](output/elena_v02/PDF/ELENA_Explosionszeichnungen_A3.pdf) · [Gehäusebeschriftung](output/elena_v02/PDF/ELENA_Gehaeusebeschriftung_A3.pdf)
+Dieses Repository enthält KiCad-Schaltungen und Platinenlayouts, A3-Unterlagen, Gehäuse- und Montageentwürfe, interaktive 3D-Ansichten sowie Firmware, Laborsoftware und Webzentrale. Die einzelnen Baugruppen haben eigene Revisionsstände. Serienentwurf, Waveshare-Versuchsträger und Simulator sind getrennte Entwicklungsstände; ein bestandener CAD- oder Softwaretest ist keine Freigabe für den sicherheitsbezogenen Aufzugbetrieb. Reale Muster-, Akustik-, EMV- und Systemabnahmen stehen entsprechend den jeweiligen Prüfberichten aus.
 
-Die Ansicht lässt Baugruppen getrennt auswählen, zerlegen, drehen und transparent darstellen. Eine Detailansicht zeigt die USB-C- und RJ45-Anschlüsse. Das Logo ist einfarbig und transparent; Größe und Abstand zur linken/oberen Deckelkante sind für alle Module gleich. Rechts daneben steht nur „Zentrale“, „8/8 DI/DO“ bzw. „4G/LTE“.
+## ELENA Zentrale
 
-## Geroutete Zentrale und I/O – Revision V03
+ESP32-basierte Zentrale für RJ45-Ethernet und den vorgesehenen SIP-Rufweg zur Notrufzentrale. Die Sprechstellen werden im Serienkonzept über 10BASE-T1L-SPE einschließlich zentraler Speisung angebunden. USB-C und RJ45 sitzen unten links neben den Schraubklemmen. Das Gehäuse ist für BOPLA CombiNorm Control vorgesehen; I/O und LTE sind getrennte Hutschienenmodule.
 
-[Zentrale: A3-Layout](output/elena_v02/PDF/ELENA_Zentrale_Layout_A3_V02.pdf) · [I/O: A3-Layout](output/elena_v02/PDF/ELENA_IO_Board_Layout_A3_V02.pdf) · [Prüfstand und Fertigungsvorgaben](hardware/elena_v02/STATUS.md)
-
-Beide Platinen sind vollständig geroutet und bestehen die native KiCad-DRC einschließlich Warnungen und Schaltplanparität mit jeweils **0 / 0 / 0**. Die Dateinamen bleiben V02, die Routingrevision ist V03. **Die Zentrale benötigt sechs Lagen mit Laser-VIPPO und vergrabenen Kernvias; I/O nutzt einen konventionellen Sechslagenaufbau.** Die native Prüfung bestätigt Regel- und Netzkonformität; Muster-, Stromtragfähigkeits-, Signalintegritäts- und Funktionsprüfungen stehen aus.
-
-## Sprechstelle im BOPLA BoTouch
-
-[**Sprechstelle interaktiv öffnen**](https://harzmann.github.io/elena_v1/sprechstelle/) · [KiCad-Quellen und Prüfstand](hardware/elena_sprechstelle_v01/) · [A3-Stromlaufplan](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Stromlauf_A3_V01.pdf) · [A3-Layouts](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Layout_A3_V01.pdf) · [Mechanik und Montage](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Mechanik_A3_V01.pdf) · [Druckbare Explosion](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Explosion_A3_V01.pdf)
-
-Die neue Sprechstelle verwendet BOPLA 78010505.S2 mit physischem Notruftaster und kleinem OLED-Statusdisplay. Haupt- und Mikrofonplatine sind vollständig geroutet und bestehen jeweils ERC sowie DRC mit 0 Fehlern, 0 Warnungen, 0 offenen Verbindungen und 0 Schaltplanabweichungen. Stückliste, Padzuordnung, Gerber-/Bohrdaten, Bearbeitungs-DXF und STL-Halter sind enthalten. Der Stand ist ein Hardware-Prototyp; Muster-, Akustik-, Firmware- und Systemprüfung stehen aus.
-
-## Zusätzliche COP-Sprechstellen E / XE – PCB V02
-
-[**Interaktive Explosion und Einbau**](https://harzmann.github.io/elena_v1/cop/) · [KiCad und technische Hinweise](hardware/elena_cop_v02/) · [Native Prüfberichte und Dateihashes](hardware/elena_cop_v02/Pruefberichte/) · [A3-PDFs](output/elena_cop_v02/PDF/)
-
-[COP-E Layout A3](output/elena_cop_v02/PDF/ELENA_COP_E_Layout_A3_V02.pdf) · [COP-XE Layout A3](output/elena_cop_v02/PDF/ELENA_COP_XE_Layout_A3_V02.pdf) · [Offline COP-E](output/elena_cop_v02/ELENA_COP_E_Interaktiv.html) · [Offline COP-XE](output/elena_cop_v02/ELENA_COP_XE_Interaktiv.html)
-
-Die getrennten nativen V02-Platinen sind vollständig geroutet und bestehen ERC sowie DRC mit jeweils **0 Fehlern, 0 Warnungen, 0 offenen Verbindungen und 0 Schaltplanabweichungen**. Die Abstandsregeln bleiben erhalten, ohne DRC-Ausschlüsse. Native Padzuordnung, Stücklisten, Gerber/Bohrdaten und HDI-Prozessverzeichnis sind enthalten.
-
-Modul 65 × 130 × 23,6 mm nominal, maximaler Zielbauraum65 × 130 × 24 mm; M4-Raster 57 × 122 mm. COP-E integriert Mikrofon und LEDs direkt auf der PCB, den K50FL über einen zweiteiligen PCB-Korb und kurze feste Lötleitungen. COP-XE behält abgesetzte Audioteile/LEDs. USB-C sitzt rückseitig an der linken Kante. C706 verwendet den flacheren 100 µF/25 V-Panasonic-Kondensator. Vier 13,6-mm-Distanzen und ein Deckel mit Anschlag bestimmen die Bautiefe; die vorgegebene obere Toleranzsumme beträgt 23,95 mm und ist noch am Muster zu bestätigen.
-
-Explosion und Einbau verwenden denselben montierten Aufbau mit nativen Bestückungspositionen. Die Bedienung enthält fünf Montageschritte, transparente Tableauwand, Maße, bestückte LEDs mit optionalen Lichtleitern sowie abgesetzten Notruftaster und Notbeleuchtung bei den Etagen-/Türtastern. [Browser- und Geometrieprüfung](output/elena_cop_v02/Einbau_Viewer_Pruefung.json). Die Offline-HTML über „Download raw file“ herunterladen und lokal öffnen; alle Ressourcen sind eingebettet. Der Online-Stand ist vom erfolgreichen GitHub-Pages-Deployment abhängig.
-
-**Entwicklungsprototyp ohne bestätigte Austauschfreigabe:** OEM-Musterpassung, Firmware, Akustik, Thermik, EMV und Gesamtsystemprüfung stehen aus. Volle SPE-/Notlichtlast erfordert die separate Class14-ECO der Zentrale; deren vorhandener Class13-Stand wird durch diese Revision nicht geändert. Kabel/Gegenstecker, frontseitige Lichtleiter und externe XE-Akustik brauchen zusätzlichen Einbauraum. [V01-Archiv](hardware/elena_cop_v01/).
-
-## Zielarchitektur und Baugruppen
-
-| Baugruppe | Aufgabe |
+| Unterlage | Link |
 |---|---|
-| Zentrale | ESP32-basierte Steuerung, RJ45-Ethernet und vorgesehener SIP-Client; zwei 10BASE-T1L-SPE-Verbindungen einschließlich Versorgung der Sprechstellen |
-| Sprechstelle | Audio, Notruftaster und Signalisierung im Fahrkorb bzw. Maschinenraum; Anschluss an die Zentrale über 2-Draht-SPE/PoDL |
-| I/O-Modul | Acht Eingänge für 5–30 V sowie acht geschützte Ausgänge; 5/12/24 V je Ausgang einzeln wählbar; LED-Signalisierung |
-| 4G/LTE-Modul | Optionale SIM7600-Erweiterung mit UART/PCM-Anbindung für Mobilfunk und VoLTE |
-| Pico-Fahrstuhlsimulator | Separater RP2040-/Pico- bzw. Pico-2-W-Testaufbau für Aufzugzustände, Anzeigen und Schnittstellentests |
+| Interaktive 3D-Ansicht und Explosion | [Zentrale im Browser](https://harzmann.github.io/elena_v1/?model=Z) · [Offline-Ansicht](output/elena_v02/ELENA_Explosionszeichnung_Interaktiv.html?model=Z) |
+| Stromlaufplan | [Zentrale – A3-PDF](output/elena_v02/PDF/ELENA_Zentrale_Stromlauf_A3_V02.pdf) |
+| Board-Layout | [Zentrale – A3-PDF](output/elena_v02/PDF/ELENA_Zentrale_Layout_A3_V02.pdf) |
+| Produktansichten | [Produktbild](output/elena_v02/Bilder/Zentrale_Produktbild.png) · [Anschlussdetail](output/elena_v02/Bilder/Zentrale_Anschluesse_Detail.png) · [Ansichten als A3-PDF](output/elena_v02/PDF/ELENA_Produktbilder_Ansichten_A3.pdf) |
+| Quellen und Prüfstand | [KiCad](hardware/elena_v02/KiCad/Z/) · [Hardwarestatus und Fertigungsvorgaben](hardware/elena_v02/STATUS.md) |
 
-Die Zentrale und Erweiterungen sind als getrennte Hutschienenmodule für BOPLA CombiNorm Control vorgesehen. USB-C und der native RJ45-Anschluss der Zentrale sitzen an der unteren Platinenkante links neben den Schraubklemmen. Die Gehäusedarstellungen sind aus Herstellerzeichnungen nachgebildet; lokale Aussparungen werden im Entwurf gezeigt. Es handelt sich nicht um freigegebene Hersteller-STEP-Daten oder eine fertige Bearbeitungsschablone.
+Routingrevision V03, bei erhaltenen V02-Dateinamen: vollständig gerouteter Sechslagen-HDI-Entwurf, native ERC/DRC ohne Fehler, Warnungen, offene Verbindungen oder Schaltplanabweichungen. Der Vollausbau mit COP-Sprechstellen und Notlicht benötigt weiterhin die separate **Class-14-Anpassung der Zentrale**; der bestehende Class-13-Stand reicht dafür nicht aus.
 
-## Unterlagen und Quellen
+## ELENA Sprechstellen
 
-| Verzeichnis | Inhalt |
+### COP-E
+
+Einbauziel ist der Ersatz einer 2N 919640E zusammen mit der ELENA-Zentrale. Mikrofon und gelbe/grüne LEDs sind direkt auf der PCB bestückt; bei Nutzung der LEDs werden Lichtleiter benötigt. Der VISATON K50FL wird in einem zweiteiligen PCB-Korb befestigt und über kurze feste Lötleitungen angeschlossen. Notruftaster und Notbeleuchtung sind abgesetzt bei den Etagen-/Türtastern vorgesehen.
+
+| Unterlage | Link |
 |---|---|
-| [hardware/elena_v02](hardware/elena_v02/) | Aktuelle native KiCad-Quellen, Footprints, Padzuordnung, Schaltungsmodell, Platzierungsdaten und Prüfberichte |
-| [output/elena_v02/PDF](output/elena_v02/PDF/) | Aktuelle ELENA-A3-Stromlaufpläne, Gehäusebeschriftung, Produktansichten und Explosionszeichnungen |
-| [output/elena_v02/Logo](output/elena_v02/Logo/) | Transparentes Logo, einfarbige SVG-Druckfassung und geometrische Prüfung der Druckpositionen |
-| [output/elena_v02/Unterlagen](output/elena_v02/Unterlagen/) | Mit ELENA gekennzeichnete Fassungen der Konzepte, Labor-, Software- und bisherigen Schaltungsunterlagen; technischer Quellstand jeweils im Dokument angegeben |
-| [firmware](firmware/) | ESP32-Versuchsfirmware und Konfiguration |
-| [pc](pc/) | PC-Anwendung und Notruf-/Laborwerkzeuge |
-| [simulator_rp2040](simulator_rp2040/) | Pico-Fahrstuhlsimulator einschließlich Build-Anleitung, Varianten und Tests |
-| [docs](docs/) | Aufbau, Bedienung, Softwarestände und technische Hinweise |
-| [tests](tests/) | Vorhandene Softwaretests |
-| [tools](tools/) | Generatoren, Exporte, Prüf- und Paketierungswerkzeuge |
-| [output](output/) | Weitere technische Entwicklungsstände mit ihren jeweiligen Versionsbezeichnungen |
+| Interaktive 3D-Ansicht und Explosion | [COP-E](https://harzmann.github.io/elena_v1/cop/e/) · [Einbauansicht](https://harzmann.github.io/elena_v1/cop/e/?mode=installation) · [Offline-Datei](output/elena_cop_v02/ELENA_COP_E_Interaktiv.html) |
+| Stromlaufplan | [COP-E – A3-PDF](output/elena_cop_v02/PDF/ELENA_COP_E_Stromlauf_A3_V02.pdf) |
+| Board-Layout | [COP-E – A3-PDF](output/elena_cop_v02/PDF/ELENA_COP_E_Layout_A3_V02.pdf) |
+| Produktansichten | [Produktbild](output/elena_cop_v02/Bilder/E/Produktbild.png) · [Mechanik, Ansichten und druckbare Explosion – A3](output/elena_cop_v02/PDF/ELENA_COP_E_Mechanik_A3_V02.pdf) |
+| Quellen und Prüfstand | [KiCad V02](hardware/elena_cop_v02/KiCad/E/) · [Prüfstatus](hardware/elena_cop_v02/Pruefberichte/STATUS_E.json) · [Montage und Grenzen](hardware/elena_cop_v02/README.md) |
 
-## Entwicklungsstand und Nutzung
+### COP-XE
 
-Die Versionsnummern der einzelnen Labor-, Firmware-, Hardware- und Dokumentenstände unterscheiden sich. Die Projektbezeichnung `elena_v1` ist keine Serienfreigabe. Die im Repository enthaltenen Entwicklungs- und Zwischenstände sind ausdrücklich anhand der jeweiligen Prüfberichte zu beurteilen; ältere PDFs bleiben als technische Historie gekennzeichnet.
+Einbauziel ist der Ersatz einer 2N 919640XE. Die eigene V02-Platine verwendet dieselbe SPE-Anbindung und zentrale Versorgung wie COP-E; Lautsprecher, Mikrofon und LEDs sind abgesetzt angeschlossen. Die gezeigten externen Akustikpositionen sind Einbaubeispiele.
 
-Die bisherige Laborsoftware und der Pico-Simulator sind vom Serien-Hardwarekonzept zu unterscheiden. Vorgesehene SIP-/VoLTE-Funktionen des Serienkonzepts sind nicht allein durch einen Schaltplan oder eine Visualisierung als implementiert und geprüft nachgewiesen. Den aktuellen Hardwarestatus beschreibt [hardware/elena_v02/STATUS.md](hardware/elena_v02/STATUS.md).
+| Unterlage | Link |
+|---|---|
+| Interaktive 3D-Ansicht und Explosion | [COP-XE](https://harzmann.github.io/elena_v1/cop/xe/) · [Einbauansicht](https://harzmann.github.io/elena_v1/cop/xe/?mode=installation) · [Offline-Datei](output/elena_cop_v02/ELENA_COP_XE_Interaktiv.html) |
+| Stromlaufplan | [COP-XE – A3-PDF](output/elena_cop_v02/PDF/ELENA_COP_XE_Stromlauf_A3_V02.pdf) |
+| Board-Layout | [COP-XE – A3-PDF](output/elena_cop_v02/PDF/ELENA_COP_XE_Layout_A3_V02.pdf) |
+| Produktansichten | [Produktbild](output/elena_cop_v02/Bilder/XE/Produktbild.png) · [Mechanik, Ansichten und druckbare Explosion – A3](output/elena_cop_v02/PDF/ELENA_COP_XE_Mechanik_A3_V02.pdf) |
+| Quellen und Prüfstand | [KiCad V02](hardware/elena_cop_v02/KiCad/XE/) · [Prüfstatus](hardware/elena_cop_v02/Pruefberichte/STATUS_XE.json) · [Montage und Grenzen](hardware/elena_cop_v02/README.md) |
 
-Für die Firmware zunächst [docs](docs/) und die `platformio.ini` lesen. Der Pico-Simulator besitzt eine eigene [Build- und Bedienungsanleitung](simulator_rp2040/README.md). KiCad-Dateien sind für KiCad 9 vorbereitet; die lokale Footprint-Bibliothek ist mitgeliefert. Die interaktive HTML-Datei läuft offline ohne Installation und ohne CDN-Abhängigkeit.
+Beide COP-V02-PCBs sind vollständig geroutet und bestehen ERC/DRC mit jeweils 0 Fehlern, 0 Warnungen, 0 offenen Verbindungen und 0 Schaltplanabweichungen. Der CAD-Modulbauraum beträgt nominal **65 × 130 × 23,6 mm**, bei einer Zielgrenze von 65 × 130 × 24 mm. Gegenstecker, Kabelradien, frontseitige Lichtleiter und externe XE-Akustik brauchen zusätzlichen Einbauraum. Eine bestätigte 1:1-Austauschfreigabe setzt den Originalmustervergleich voraus. [V01-Archiv](hardware/elena_cop_v01/).
 
-Temporäre Caches, Debug-ELF-Dateien, PyInstaller-Laufzeitkopien und redundant gepackte ZIP-Bundles sind nicht Teil des Quellenstands. Die zugehörigen eigenen Quellen und Dokumente sind in den oben genannten Verzeichnissen enthalten. Zugangsdaten sind vor eigenen Tests lokal einzutragen und dürfen nicht eingecheckt werden.
+### Standard – BOPLA BoTouch
 
-## Rechte und kommerzielle Nutzung
+Sprechstelle im BOPLA-Gehäuse 78010505.S2 mit physischem Notruftaster und kleinem OLED-Statusdisplay. Haupt- und Mikrofonplatine sind getrennt ausgeführt. Es ist kein zusätzliches 5-Zoll-Touchdisplay vorgesehen.
 
-Dieses Projekt wird mit **projektspezifischen nichtkommerziellen Nutzungsbedingungen** veröffentlicht. Es wird nicht als OSI-Open-Source-Lizenz angeboten.
+| Unterlage | Link |
+|---|---|
+| Interaktive 3D-Ansicht und Explosion | [Standard-Sprechstelle](https://harzmann.github.io/elena_v1/sprechstelle/) · [Offline-Datei](output/elena_sprechstelle_v01/ELENA_Sprechstelle_Interaktiv.html) |
+| Stromlaufplan | [Standard-Sprechstelle – A3-PDF](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Stromlauf_A3_V01.pdf) |
+| Board-Layouts | [Haupt- und Mikrofonplatine – A3-PDF](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Layout_A3_V01.pdf) |
+| Produktansichten | [Produktbild](output/elena_sprechstelle_v01/Bilder/Produktbild.png) · [Produktansichten – A3](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Produktbilder_A3_V01.pdf) · [Mechanik](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Mechanik_A3_V01.pdf) · [Druckbare Explosion](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Explosion_A3_V01.pdf) |
+| Quellen und Prüfstand | [KiCad, Montage und Prüfberichte](hardware/elena_sprechstelle_v01/) |
 
-**Vor jeder kommerziellen Nutzung ist die ausdrückliche schriftliche Zustimmung von Jörg Harzmann einzuholen.** Dies betrifft insbesondere gewerbliche Fertigung, Verkauf, Vertrieb, kommerzielle Dienstleistungen und die Integration in kommerzielle Systeme. Die vollständigen Bedingungen stehen in [LICENSE](LICENSE). Vorhandene Rechte an Drittbestandteilen werden dadurch nicht eingeschränkt.
+S-V01: beide Platinen vollständig geroutet, ERC/DRC jeweils ohne Fehler, Warnungen, offene Verbindungen oder Schaltplanabweichungen. Physische Hardware- und Systemabnahme bleiben erforderlich.
+
+## ELENA 4G/LTE Gateway
+
+Optionale SIM7600-Erweiterung für Mobilfunk und den vorgesehenen VoLTE-Rufweg, angebunden über UART/PCM. Das Serienmodul ist ein separates Hutschienenmodul. Das zusätzliche ESP32-VoIP-/Mobilfunk-Gateway des Laboraufbaus ist als eigenes Integrationskonzept dokumentiert; sein Firmwarestand ist vom gerouteten LTE-Board zu unterscheiden.
+
+| Unterlage | Link |
+|---|---|
+| Interaktive 3D-Ansicht und Explosion | [4G/LTE-Modul](https://harzmann.github.io/elena_v1/?model=M) |
+| Stromlaufplan | [4G/LTE – A3-PDF](output/elena_v02/PDF/ELENA_4G_LTE_Board_Stromlauf_A3_V02.pdf) |
+| Board-Layout | [4G/LTE – A3-PDF](output/elena_v02/PDF/ELENA_4G_LTE_Board_Layout_A3_V02.pdf) |
+| Produktansichten | [Produktbild](output/elena_v02/Bilder/LTE_Produktbild.png) · [Geöffnet](output/elena_v02/Bilder/LTE_Offen.png) · [Ansichten als A3-PDF](output/elena_v02/PDF/ELENA_Produktbilder_Ansichten_A3.pdf) |
+| Quellen und Konzept | [KiCad](hardware/elena_v02/KiCad/M/) · [Hardwarestatus](hardware/elena_v02/STATUS.md) · [Labor-Gateway-Konzept](docs/GATEWAY_KONZEPT_V01.md) |
+
+Die native CAD-Prüfung ist ohne Fehler und offene Verbindungen dokumentiert. Ein realer VoLTE-/SIP-Sprachbetrieb wird dadurch noch nicht nachgewiesen.
+
+## ELENA 8/8 DI/DO Erweiterung
+
+Acht Eingänge für **5–30 V**, acht geschützte Plus schaltende Ausgänge und LED-Signalisierung je Kanal. Die Ausgangsspannung ist **für jeden Ausgang einzeln auf 5, 12 oder 24 V wählbar**. Separates Hutschienenmodul für CombiNorm Control.
+
+| Unterlage | Link |
+|---|---|
+| Interaktive 3D-Ansicht und Explosion | [8/8 DI/DO](https://harzmann.github.io/elena_v1/?model=I) |
+| Stromlaufplan | [I/O-Board – A3-PDF](output/elena_v02/PDF/ELENA_IO_Board_Stromlauf_A3_V02.pdf) |
+| Board-Layout | [I/O-Board – A3-PDF](output/elena_v02/PDF/ELENA_IO_Board_Layout_A3_V02.pdf) |
+| Produktansichten | [Produktbild](output/elena_v02/Bilder/IO_Produktbild.png) · [Geöffnet](output/elena_v02/Bilder/IO_Offen.png) · [Ansichten als A3-PDF](output/elena_v02/PDF/ELENA_Produktbilder_Ansichten_A3.pdf) |
+| Quellen und Prüfstand | [KiCad](hardware/elena_v02/KiCad/I/) · [Routing V03 und Fertigungsvorgaben](hardware/elena_v02/STATUS.md) |
+
+Vollständig gerouteter konventioneller Sechslagenentwurf; native ERC/DRC ohne Fehler, Warnungen, offene Verbindungen oder Schaltplanabweichungen. Belastbarkeit und Schaltverhalten sind am Muster zu qualifizieren.
+
+## Pico Fahrstuhlsimulator
+
+Autonomer Simulator für fünf Haltestellen, Fahrten, Türzustände, Rufe, Last und Fehlerprofile. Aktuelles WLAN-Ziel ist **Pico 2 W / RP2350 mit Waveshare Pico-LCD-1.3**, SD-Karte und DS3231-RTC. V1.5 ergänzt direkte HTTPS-Telemetrie zur ELENA-Webzentrale, Windows-Konfiguration auf dem USB-SD-Datenträger sowie ELENA-Startbild und Programm-Icon. Das Pico-H-/SH1107-Ziel bleibt als getrennte Variante ohne WLAN erhalten.
+
+- [Quellen, Build und Bedienung](simulator_rp2040/README.md) · [Änderungen](simulator_rp2040/CHANGELOG.md)
+- [Pico-2-W-Verdrahtung](simulator_rp2040/docs/PICO2W_LCD.md) · [WLAN-/ELENA-Einrichtung](simulator_rp2040/docs/ELENA_WLAN.md)
+- [Vollständiges V1.5-Paket als ZIP](output/Aufzugssimulator_Pico2W_ELENA_V1_5_komplett.zip) – entpacken und `START_ELENA.html` öffnen.
+- [Anbindung an den Pilot](webzentrale/docs/PICO_ANBINDUNG.md)
+
+Das Paket enthält keine privaten Gerätezugänge; diese werden separat konfiguriert. Hosttests ersetzen keine reale Funk-, TLS-, SD-, RTC- oder LCD-Abnahme.
+
+## ELENA Webzentrale
+
+[**ELENA-Pilot öffnen**](https://elena.fleeton.info/) · [Quellen und Betrieb](webzentrale/README.md) · [Schnittstellen](webzentrale/docs/SCHNITTSTELLEN.md) · [Bereitstellungsstand](webzentrale/docs/DEPLOYMENT_STATUS.md)
+
+Pilot für bis zu zehn Kunden und insgesamt 25 Geräte mit Anlagenverwaltung, P100-Notrufbearbeitung, Browsertelefonie, Rollen und Servicefreigaben, Telemetrie und Anlagenanalysen. React/TypeScript im Browser, FastAPI und PostgreSQL im Backend; Asterisk, MQTT und OIDC/MFA ergänzen die Dienste. Anmeldung erfordert ein vom Betreiber eingerichtetes Konto. Zugangsdaten sind nicht Bestandteil dieses Repositorys.
+
+Der bereitgestellte Softwarestand ist ein Pilot. Standortanbindung, reale Audiowege/Headsets, längerer Last- und Ausfallbetrieb sowie externe Sicherung und Wiederherstellung sind entsprechend dem [Prüfstand](webzentrale/docs/PRUEFUNGEN.md) noch abzunehmen. Er ist nicht als alleinige produktive Notrufzentrale freigegeben.
+
+## ELENA Versuchsträger mit Waveshare Development Hardware
+
+Der Laboraufbau besteht aus einer **Waveshare ESP32-S3-Touch-LCD-4.3B-Zentrale** und zwei **ESP32-S3-Touch-AMOLED-1.32-Sprechstellen** für Fahrkorb und Maschinenraum. Die Laboranbindung erfolgt über WLAN; die SPE-Serienplatinen sind ein eigener Hardwarestand. Maschinenraum-Servicegespräch, Fahrkorb-Notruf, Halbduplex-PTT und AEC-abhängige Vollduplex-/Konferenzfunktionen sind im V09-Softwarestand dokumentiert.
+
+| Unterlage | Link |
+|---|---|
+| Aufbau Zentrale, Fahrkorb und Maschinenraum | [Aufbauanleitung V09 – PDF](output/elena_v02/Unterlagen/aufbau_touch_v09/Aufbauanleitung_NotrufLabor_V09.pdf) |
+| Software und Betriebsarten | [V09-Inbetriebnahme](docs/SOFTWARE_V09.md) · [Benutzerhandbuch – PDF](output/elena_v02/Unterlagen/software_handbuch_v09/Benutzerhandbuch_NotrufLabor_V09.pdf) |
+| Verdrahtung und Konzept | [Verdrahtungspläne – A3-PDF](output/elena_v02/Unterlagen/esp32s3_versuchsaufbau_v01/Verdrahtungsplaene_ESP32S3_A3.pdf) · [Kundenkonzept V09](output/elena_v02/Unterlagen/kundenkonzept_touch_v09/Kundenkonzept_NotrufLabor_V09.pdf) |
+| Quellen und Tests | [Firmware](firmware/) · [PC-Laborsoftware](pc/) · [Tests](tests/) · [Prüfumfang V09](docs/TESTUMFANG_V09.md) |
+
+Die neuere Firmware ergänzt ein optionales Standard-SIP-Profil für die Standortanbindung; Konfiguration und Grenzen sind in den [Schnittstellenhinweisen](webzentrale/docs/SCHNITTSTELLEN.md) beschrieben. Die veröffentlichten V09-Binärpakete sind anhand ihres jeweiligen Buildstands zu beurteilen. Reale Leitstellenkompatibilität und akustische Abnahme bleiben erforderlich.
+
+## Lizenzhinweis
+
+**Copyright © 2026 Jörg Harzmann. Jegliche kommerzielle Nutzung der eigenen ELENA-Materialien ist ohne vorherige ausdrückliche schriftliche Zustimmung von Jörg Harzmann untersagt.** Das betrifft insbesondere gewerbliche Fertigung, Verkauf, Vertrieb, Dienstleistungen und Integration in kommerzielle Systeme.
+
+Es gelten die [Nutzungsbedingungen](LICENSE) und der [Copyright-Hinweis](COPYRIGHT.md). Das Projekt wird unter projektspezifischen nichtkommerziellen Bedingungen veröffentlicht, nicht unter einer OSI-Open-Source-Lizenz. Drittbestandteile behalten ihre eigenen Rechte und Lizenzen: [Drittanbieterhinweise](THIRD_PARTY_NOTICES.md), [Webzentrale](webzentrale/THIRD_PARTY.md) und [Pico](simulator_rp2040/licenses/README.txt).
 
 Lizenz- und Zustimmungsanfragen: [GitHub-Profil harzmann](https://github.com/harzmann).

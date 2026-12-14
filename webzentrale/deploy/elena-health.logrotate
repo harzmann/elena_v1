@@ -1,0 +1,10 @@
+/var/log/elena-health.log {
+    daily
+    maxsize 1M
+    rotate 7
+    compress
+    delaycompress
+    missingok
+    notifempty
+    create 0640 elena elena
+}

@@ -1,6 +1,9 @@
 #include "storage_service.h"
 #include "storage_record.h"
 #include "rtcsync_payload.h"
+#include "config_payload.h"
+#include "elena_storage.h"
+#include "elena_sample.h"
 #include "time_protocol.h"
 #include "pico/util/queue.h"
 #include "pico/stdlib.h"
@@ -35,22 +38,34 @@ int main(int argc,char**argv){
  check(argc==2,"scenario");bool absent=!strcmp(argv[1],"missing"),blocked=!strcmp(argv[1],"writefail"),full=!strcmp(argv[1],"full"),blank=!strcmp(argv[1],"unformatted"),same=!strcmp(argv[1],"same"),recover=!strcmp(argv[1],"recover"),replace=!strcmp(argv[1],"replace");DWORD original_cluster=0;
  uint8_t work[4096];MKFS_PARM opt={};opt.fmt=FM_FAT|FM_SFD;
  if(!blank)check(f_mkfs("0:",&opt,work,sizeof work)==FR_OK,"format memory card");
- if(full||same||recover||replace){
+ bool network=!strcmp(argv[1],"network");
+ if(full||same||recover||replace||network){
   FATFS setup;check(f_mount(&setup,"0:",1)==FR_OK,"prepare existing card");FIL f;UINT n;
   auto put=[&](const char*path,const uint8_t*data,UINT len){check(f_open(&f,path,FA_CREATE_ALWAYS|FA_WRITE)==FR_OK,"create fixture");check(f_write(&f,data,len,&n)==FR_OK&&n==len,"write fixture");original_cluster=f.obj.sclust;check(f_close(&f)==FR_OK,"close fixture");};
   put("0:/USER.TXT",(const uint8_t*)"untouched",9);
+  if(network){const char*config="ELENA-PICO/1\r\nwifi=1\r\nssid=Labor\r\npassword=local-test-only\r\ntoken=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\r\ndevice_id=c2aa1012-4155-4fad-9050-e18c5a670017\r\nmode=2\r\nautostart=1\r\nseed=123\r\n";put("0:/ELENA.CFG",(const uint8_t*)config,strlen(config));}
   if(same||recover)put(recover?"0:/Aufzug-RTCSync.exe.bak":"0:/Aufzug-RTCSync.exe",rtc_tool_data,rtc_tool_size);
   if(recover)put("0:/Aufzug-RTCSync.exe.new",(const uint8_t*)"partial",7);
   if(replace)put("0:/Aufzug-RTCSync.exe",(const uint8_t*)"old-version",11);
   if(full){check(f_open(&f,"0:/FILL.BIN",FA_CREATE_ALWAYS|FA_WRITE)==FR_OK,"fill card");std::vector<uint8_t>chunk(1024*1024);do{check(f_write(&f,chunk.data(),chunk.size(),&n)==FR_OK,"fill until no free space");}while(n==chunk.size());check(f_close(&f)==FR_OK,"close full card");}
   check(f_mount(nullptr,"0:",0)==FR_OK,"close prepared card");
  }
- missing=absent;queue_init(&logqueue,sizeof(Record),256);storage_worker_init();
+ missing=absent;elena_storage_prepare();queue_init(&logqueue,sizeof(Record),256);storage_worker_init();
  if(blocked){Record r{};check(queue_try_add(&logqueue,&r),"enqueue before simulated write fault");fail_write=true;}
  check(!storage_usb_ready(),"never expose while firmware mounted");
  if(!absent&&!blocked&&!full&&!blank){
   auto v=storage_view();check(v.owner==lift::StorageOwner::Firmware&&v.space_valid&&v.tool_ready,"firmware stats and helper installed");check(v.free_mib<=v.total_mib&&v.total_mib>0,"valid free/total capacity");
   FIL f;UINT n;std::vector<uint8_t>b(rtc_tool_size);check(f_open(&f,"0:/Aufzug-RTCSync.exe",FA_READ)==FR_OK,"helper file exists");check(f_read(&f,b.data(),b.size(),&n)==FR_OK&&n==b.size()&&!memcmp(b.data(),rtc_tool_data,n),"exact embedded EXE copied");check(f_close(&f)==FR_OK,"helper closed");
+  b.resize(config_tool_size);check(f_open(&f,"0:/Aufzug-Konfiguration.exe",FA_READ)==FR_OK,"configuration tool installed");check(f_read(&f,b.data(),b.size(),&n)==FR_OK&&n==b.size()&&!memcmp(b.data(),config_tool_data,n),"configuration EXE bytes match flash");check(f_close(&f)==FR_OK,"configuration tool closed");
+  if(network){
+   lift::net::Config cfg;check(elena_storage_config(cfg)==2&&cfg.mode==2&&cfg.seed==123,"configuration read from actual FatFs");
+   lift::net::Message message,head;lift::Snapshot snapshot;
+   check(lift::net::sample(message,snapshot,"c2aa1012-4155-4fad-9050-e18c5a670018","c2aa1012-4155-4fad-9050-e18c5a670019",1,1797163200,0),"queue sample");
+   check(elena_storage_enqueue(message),"cross-core enqueue");storage_worker_poll();check(elena_storage_count()==1&&elena_storage_head(head)&&!strcmp(head.event,message.event),"persistent head delivered");
+   check(elena_storage_ack(head.event),"application receipt posted");storage_worker_poll();check(elena_storage_count()==0,"durable ACK advances queue");
+   check(elena_storage_enqueue(message),"requeue for USB persistence");storage_worker_poll();check(elena_storage_count()==1,"unacknowledged sample retained");
+   check(elena_storage_note("Firmware test\r\nPuffer: 1\r\n"),"status note queued");storage_worker_poll();
+  }
   if(same){check(f_open(&f,"0:/Aufzug-RTCSync.exe",FA_READ)==FR_OK,"inspect unchanged helper");check(f.obj.sclust==original_cluster,"identical helper not rewritten");check(f_close(&f)==FR_OK,"close unchanged helper");}
   if(same||recover||replace){uint8_t user[9];check(f_open(&f,"0:/USER.TXT",FA_READ)==FR_OK&&f_read(&f,user,9,&n)==FR_OK&&n==9&&!memcmp(user,"untouched",9),"unrelated files preserved");check(f_close(&f)==FR_OK,"close user file");FILINFO fi;check(f_stat("0:/Aufzug-RTCSync.exe.new",&fi)==FR_NO_FILE&&f_stat("0:/Aufzug-RTCSync.exe.bak",&fi)==FR_NO_FILE,"installer leaves no pending/backup files");}
   for(int i=0;i<5;i++){Record r{};r.s.seq=i+1;r.s.running=false;check(queue_try_add(&logqueue,&r),"enqueue final logs");}

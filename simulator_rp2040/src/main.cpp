@@ -18,6 +18,8 @@
 #include "usb_device.h"
 #include "storage_service.h"
 #include "time_protocol.h"
+#include "elena_storage.h"
+#include "elena_runtime.h"
 lift::LcdCanvas lcd_frame; // Static 115200-byte buffer; never allocate it on either stack.
 std::atomic<uint32_t> fat_epoch{0};
 LiftTimeProtocol time_protocol;
@@ -99,6 +101,7 @@ int main(){
  stdio_init_all();
 #ifdef SIM_PICO2W_LCD
  lcd_init();
+ lcd_splash(lcd_frame);lcd_show(lcd_frame.pixels);uint64_t splash_until=time_us_64()+1500000;
 #else
  oled_init();
 #endif
@@ -114,7 +117,7 @@ int main(){
  i2c_init(SIM_LINK_I2C,100000);gpio_set_function(SIM_LINK_SDA,GPIO_FUNC_I2C);gpio_set_function(SIM_LINK_SCL,GPIO_FUNC_I2C);gpio_pull_up(SIM_LINK_SDA);gpio_pull_up(SIM_LINK_SCL);
  queue_init(&logqueue,sizeof(Record),256);
 #ifdef SIM_PICO2W_LCD
- usb_device_init();multicore_launch_core1(storage_task);
+ elena_storage_prepare();usb_device_init();multicore_launch_core1(storage_task);
 #else
  multicore_launch_core1(logger);
 #endif
@@ -128,10 +131,16 @@ int main(){
   usb_device_poll();bool pc=usb_pc_connected();
   if(cdc_session!=usb_cdc_session()){cdc_session=usb_cdc_session();used=0;overflow=false;time_protocol.reset();}
   if(pc&&!storage_usb_requested()){
+   elena_runtime_note();
    sim.end_run();Record end{sim.s,time_us_64()/1000,clockchip.epoch(),dropped,lag,uint8_t(192|(clockchip.ok?1:0))};
    if(queue_try_add(&logqueue,&end))storage_request_usb();
   }
   if(pc){menu.open=false;menu.page=2;}
+  static bool settings_applied=false;lift::net::Config boot_config;unsigned config_state=elena_storage_config(boot_config);
+  if(!settings_applied&&config_state){
+   settings_applied=true;
+   if(config_state==2){sim.initial_seed=sim.rng=boot_config.seed;sim.mode(Mode(boot_config.mode));if(boot_config.autostart&&!pc){sim.begin_run();menu.open=false;}}
+  }
 #else
   bool pc=false;
 #endif
@@ -144,14 +153,17 @@ int main(){
   if(press.poll(now/1000)&&!pc&&menu.key1(sim)==UiAction::SdStop)stop_sd.store(true);
   if(keyx.poll(now/1000)&&!pc&&sim.s.running){sim.s.paused=!sim.s.paused;++sim.s.seq;}
   if(keyy.poll(now/1000)&&!pc)menu.key0(true);
-  if(left.poll(now/1000)&&!pc){menu.page=(menu.page+2)%3;menu.open=false;}
-  if(right.poll(now/1000)&&!pc){menu.page=(menu.page+1)%3;menu.open=false;}
+  if(left.poll(now/1000)&&!pc){menu.page=(menu.page+3)%4;menu.open=false;}
+  if(right.poll(now/1000)&&!pc){menu.page=(menu.page+1)%4;menu.open=false;}
   lcd_busy();fat_epoch.store(clockchip.epoch());
 #endif
   // Bounded console processing prevents a busy USB host starving simulation.
   for(int count=0;count<32;count++){int ch=getchar_timeout_us(0);if(ch==PICO_ERROR_TIMEOUT)break;if(ch=='\n'||ch=='\r'){if(overflow)puts("ERROR line too long");else if(used){input[used]=0;command(input);}used=0;overflow=false;}else if(ch>=32&&ch<127){if(used<sizeof(input)-1)input[used++]=char(ch);else overflow=true;}}
   if(now>=rtc_at){rtc_at=now+10000000;clockchip.refresh();}
   uint32_t lost=dropped+storage_lost.load();
+#ifdef SIM_PICO2W_LCD
+  elena_runtime_update(sim.s,clockchip.epoch(),lost,pc||stop_sd.load());
+#endif
   uint8_t health=uint8_t(sd_health.load())|(clockchip.ok?1:0)|(sim.s.paused?4:0)|(lost?8:0)|(lag?16:0)|(!sim.s.running?64:0)|(pc?128:0);
   uint8_t p[32];packet(sim.s,now/1000000,clockchip.epoch(),health,p);uint32_t irq=save_and_disable_interrupts();memcpy(published,p,32);restore_interrupts(irq);
   if((now>=log_at||sim.s.seq!=oldseq||health!=oldhealth)&&!stop_sd.load()&&!pc){
@@ -159,7 +171,7 @@ int main(){
    oldseq=sim.s.seq;oldhealth=health;log_at=now+1000000;
   }
 #ifdef SIM_PICO2W_LCD
-  if(now>=display_at&&!lcd_busy()){display_at=now+200000;if(pc||(!menu.open&&menu.page==2))lcd_storage(lcd_frame,storage_view(),clockchip.epoch(),health,lost,pc);else if(menu.open)lcd_render_menu(lcd_frame,sim.s,menu.selected);else lcd_render(lcd_frame,sim.s,menu.page,clockchip.epoch(),health,lost);lcd_show(lcd_frame.pixels);}
+  if(now>=splash_until&&now>=display_at&&!lcd_busy()){display_at=now+200000;if(pc||(!menu.open&&menu.page==2))lcd_storage(lcd_frame,storage_view(),clockchip.epoch(),health,lost,pc);else if(menu.open)lcd_render_menu(lcd_frame,sim.s,menu.selected);else if(menu.page==3)lcd_network(lcd_frame,elena_runtime_view());else lcd_render(lcd_frame,sim.s,menu.page,clockchip.epoch(),health,lost);lcd_show(lcd_frame.pixels);}
 #else
   if(now>=display_at){display_at=now+200000;if(menu.open)oled_show(render_menu(sim.s,menu.selected));else oled_show(render(sim.s,menu.page,clockchip.epoch(),health,lost));}
   gpio_put(25,(now/500000)&1);

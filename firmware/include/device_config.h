@@ -44,6 +44,7 @@ struct Config {
 #endif
 #ifdef LAB_DUPLEX_V09
     uint8_t duplex_mode,aec_enabled;uint16_t aec_ref_lead_ms;
+    uint8_t sip_profile; // 0: unchanged laboratory profile; 1: standard SIP over site VPN
 #endif
     uint32_t crc;
 };
@@ -53,7 +54,7 @@ inline Config defaults(){
     c.magic=0x4E380801;
 #endif
 #ifdef LAB_DUPLEX_V09
-    c.magic=0x4E390900;c.duplex_mode=0;c.aec_enabled=1;c.aec_ref_lead_ms=20;
+    c.magic=0x4E391001;c.duplex_mode=0;c.aec_enabled=1;c.aec_ref_lead_ms=20;c.sip_profile=0;
 #endif
     c.role=NODE_ROLE;
 #ifdef LAB_TOUCH_V08
@@ -69,6 +70,19 @@ inline void load(Config& c){
     if(p.begin(nvsName(),true)){ok=p.getBytesLength("config")==sizeof(loaded)&&p.getBytes("config",&loaded,sizeof(loaded))==sizeof(loaded);p.end();}
     if(ok&&loaded.magic==c.magic&&loaded.role==NODE_ROLE&&loaded.crc==lab::crc32(&loaded,offsetof(Config,crc))){c=loaded;return;}
 #ifdef LAB_DUPLEX_V09
+    struct LegacyV09 {
+        uint32_t magic;uint8_t role;char ssid[33],wifi_password[65],central_ip[16],pc_ip[16],link_key[65],p100_id[9];
+        uint16_t sip_port,pc_sip_port,rtp_port,station_port,tone_ms,gap_ms,max_call_s,test_interval_min;
+        uint8_t lcd_addr,mic_slot,sender_start,mirror_io;float mic_gain,speaker_gain;uint8_t touch_transform;
+        uint8_t duplex_mode,aec_enabled;uint16_t aec_ref_lead_ms;uint32_t crc;
+    } old09={};
+    if(p.begin("notruf-v09",true)){
+        bool valid=p.getBytesLength("config")==sizeof(old09)&&p.getBytes("config",&old09,sizeof(old09))==sizeof(old09);p.end();
+        if(valid&&old09.magic==0x4E390900&&old09.role==NODE_ROLE&&old09.crc==lab::crc32(&old09,offsetof(LegacyV09,crc))){
+            memcpy(&c,&old09,offsetof(LegacyV09,aec_ref_lead_ms)+sizeof(old09.aec_ref_lead_ms));
+            c.magic=0x4E391001;c.sip_profile=0;return;
+        }
+    }
     struct Legacy {
         uint32_t magic;uint8_t role;char ssid[33],wifi_password[65],central_ip[16],pc_ip[16],link_key[65],p100_id[9];
         uint16_t sip_port,pc_sip_port,rtp_port,station_port,tone_ms,gap_ms,max_call_s,test_interval_min;
@@ -77,7 +91,7 @@ inline void load(Config& c){
     if(p.begin("notruf-v08",true)){
         bool valid=p.getBytesLength("config")==sizeof(old)&&p.getBytes("config",&old,sizeof(old))==sizeof(old);p.end();
         if(valid&&old.magic==0x4E380801&&old.role==NODE_ROLE&&old.crc==lab::crc32(&old,offsetof(Legacy,crc))){
-            memcpy(&c,&old,offsetof(Legacy,touch_transform)+1);c.magic=0x4E390900;c.duplex_mode=0;c.aec_enabled=1;c.aec_ref_lead_ms=20;
+            memcpy(&c,&old,offsetof(Legacy,touch_transform)+1);c.magic=0x4E391001;c.duplex_mode=0;c.aec_enabled=1;c.aec_ref_lead_ms=20;c.sip_profile=0;
         }
     }
 #endif
@@ -92,6 +106,7 @@ inline void publicConfig(const Config& c,JsonObject o){
 #endif
 #ifdef LAB_DUPLEX_V09
     o["duplex_mode"]=c.duplex_mode?"full":"half";o["aec_enabled"]=bool(c.aec_enabled);o["aec_ref_lead_ms"]=c.aec_ref_lead_ms;
+    o["sip_profile"]=c.sip_profile?"standard_vpn":"lab_v09";
 #endif
     o["ssid"]=c.ssid;o["wifi_password_set"]=bool(c.wifi_password[0]);o["central_ip"]=c.central_ip;o["pc_ip"]=c.pc_ip;o["link_key_set"]=bool(c.link_key[0]);o["p100_id"]=c.p100_id;
     o["sip_port"]=c.sip_port;o["pc_sip_port"]=c.pc_sip_port;o["rtp_port"]=c.rtp_port;o["station_port"]=c.station_port;o["tone_ms"]=c.tone_ms;o["gap_ms"]=c.gap_ms;o["max_call_s"]=c.max_call_s;o["test_interval_min"]=c.test_interval_min;
@@ -116,6 +131,10 @@ inline bool patch(const Config& old,JsonObjectConst obj,Config& c,String& error)
         else if(k=="touch_transform"){ok=v.is<int>()&&v.as<int>()>=0&&v.as<int>()<=7;c.touch_transform=v.as<int>();}
 #endif
 #ifdef LAB_DUPLEX_V09
+        else if(k=="sip_profile"){
+            ok=NODE_ROLE==0&&v.is<const char*>()&&(String(v.as<const char*>())=="lab_v09"||String(v.as<const char*>())=="standard_vpn");
+            if(ok)c.sip_profile=String(v.as<const char*>())=="standard_vpn";
+        }
         else if(k=="duplex_mode"){
             ok=NODE_ROLE==0&&v.is<const char*>()&&(String(v.as<const char*>())=="half"||String(v.as<const char*>())=="full");
             if(ok)c.duplex_mode=String(v.as<const char*>())=="full";
@@ -130,6 +149,9 @@ inline bool patch(const Config& old,JsonObjectConst obj,Config& c,String& error)
         }else{error="unknown/read-only field: "+k;return false;}
         if(!ok){error="invalid field: "+k;return false;}
     }
+    #ifdef LAB_DUPLEX_V09
+    if(c.sip_profile)c.duplex_mode=1; // Standard peers have no proprietary push-to-talk control.
+    #endif
     const size_t pw=strlen(c.wifi_password);
     if(c.ssid[0]&&(pw<8||pw>64||(pw==64&&!hexKey(c.wifi_password))))error="wifi_password: 8..63 chars or 64 hex";
     else if(c.link_key[0]&&!hexKey(c.link_key))error="link_key: 64 hex characters required";

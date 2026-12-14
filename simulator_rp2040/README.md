@@ -1,4 +1,6 @@
-# Aufzugssimulator V1.4 - Pico 2 W und Pico-LCD-1.3
+# Aufzugssimulator V1.5 - Pico 2 W, WLAN und ELENA
+
+Neu: direkte HTTPS-Telemetrie zur ELENA-Webzentrale ohne Linux-Gateway, Windows-Konfiguration auf dem USB-SD-Datenträger, ELENA-Logo als Programm-Icon und LCD-Startbild. [WLAN-Einrichtung](docs/ELENA_WLAN.md). Die Verdrahtung von V1.4 bleibt gültig. Das Pico-H-Ziel bleibt bei V1.4 ohne WLAN.
 
 Aktuelles Hardwareziel: **Pico 2 W / RP2350 / 4 MB** mit **Waveshare Pico-LCD-1.3 / ST7789 / 240 x 240 RGB565**. Das bisherige Pico-H-/SH1107-Ziel bleibt als getrennte Buildvariante erhalten.
 
@@ -29,20 +31,21 @@ python tools/build_pico2w.py
 python -m pip install ziglang==0.13.0
 python tools/test.py --pico2w
 python tools/test_storage.py
+python tools/test_network.py
 ```
 
 Das Setup fixiert Pico SDK 2.2.0, TinyUSB, FatFs und offizielles picotool 2.2.0-a4. Der Download wird anhand des in dependencies.lock.json festgelegten SHA256 geprüft. Das SDK erzeugt die RP2350-UF2 samt Metadaten und zusätzlichem absoluten Block. Keine manuelle Umbenennung oder Änderung einer RP2040-UF2 verwenden.
 
-Der Build erzeugt außerdem den Windows-Zeithelfer mit dem C#-Compiler des .NET Framework 4 und bettet seine EXE in die Firmware ein. Lieferung im Arbeitsprojekt: `../output/aufzugssimulator_pico2w_v14/START_PICO2W.html`. UF2: `aufzug_sim_pico2_w.uf2`. Im entpackten Paket liegt die Startseite eine Ebene über Quellcode.
+Der Build erzeugt außerdem Konfigurationsprogramm und Windows-Zeithelfer mit dem C#-Compiler des .NET Framework 4 und bettet beide EXE-Dateien in die Firmware ein. Lieferung im Arbeitsprojekt: `../output/aufzugssimulator_pico2w_v15/START_ELENA.html`. UF2: `aufzug_sim_pico2_w.uf2`. Im entpackten Paket liegt die Startseite eine Ebene über Quellcode.
 
 Dokumente, Bilder und ZIP neu erzeugen:
 
 ```powershell
-python -m pip install reportlab pillow pypdf
-python tools/release_pico2w.py
+python -m pip install pillow
+python tools/release_wireless.py
 ```
 
-Poppler / pdftoppm muss im PATH stehen. Zuvor Build und Hosttests ausführen.
+Zuvor Build und Hosttests ausführen. Das alte Skript `release_pico2w.py` gehört zur archivierten V1.4-Dokumentation.
 
 ## USB und Daten
 

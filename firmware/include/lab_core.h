@@ -146,6 +146,7 @@ class P100Sender {
     void send(uint32_t now,bool prefix=false){if(++attempts_>3){state=PState::Failed;return;}auto s=frame_;if(corrupt_){s.back()=DIGITS[(value(s.back())+1)&15];corrupt_=false;}tone_.start((prefix?"D":"")+s,toneMs_,gapMs_);state=PState::Sending;deadline_=now+10000;}
 public:
     PState state=PState::Idle;
+    void directVoice(){reset();state=PState::Voice;} // Authenticated callback on the site VPN.
     unsigned attempts()const{return attempts_;}
     void reset(){state=PState::Idle;tone_.clear();frame_.clear();attempts_=0;}
     bool begin(int type,const std::string& data,uint32_t now,bool senderStart=false,int toneMs=100,int gapMs=100,bool corrupt=false){

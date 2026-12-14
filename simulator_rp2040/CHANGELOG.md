@@ -1,5 +1,13 @@
 # Änderungen
 
+## 2026-12-13 - V1.5.0: WLAN und ELENA-Webzentrale
+
+- Pico 2 W sendet simulierte Zustände direkt per WLAN/HTTPS an die ELENA-Webzentrale; Zugangsdaten werden separat konfiguriert.
+- Persistente SD-Warteschlange mit Ereignisidentitäten und Wiederholung; Hosttests für Antwortparser, Konfiguration und unterbrochene Schreibvorgänge.
+- Windows-Konfigurationsprogramm auf dem USB-SD-Datenträger mit Gerätezugangsimport und lesender Identitätsprüfung; ELENA-Icon und LCD-Startbild.
+- Verdrahtung des Pico-2-W-LCD-Profils V1.4 bleibt gültig; Pico H bleibt ohne WLAN.
+- Vollständiges V1.5-Lieferpaket erstellt, ohne private Gerätezugänge. Reale Funk-/TLS-/SD-/LCD-Abnahme weiterhin offen.
+
 ## 2026-12-12 - V1.4.0: SD-Kapazität, USB-Datenträger und RTCSync
 
 - Pico 2 W: freier und gesamter FAT-Datenbereich in MiB, Karten-/Logstatus und Tool-Status auf der Diagnoseseite; Aktualisierung alle zehn Sekunden, eingefrorener Wert im PC-Modus mit CA markiert.

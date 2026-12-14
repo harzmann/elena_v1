@@ -1,0 +1,41 @@
+{
+    admin off
+}
+{$DOMAIN} {
+    encode zstd gzip
+    header {
+        Strict-Transport-Security "max-age=31536000"
+        X-Content-Type-Options nosniff
+        Referrer-Policy same-origin
+        Permissions-Policy "camera=(), microphone=(self), geolocation=()"
+        -Server
+    }
+    @portal not path /auth/* /api/docs
+    @not_auth not path /auth/*
+    header @not_auth X-Frame-Options DENY
+    header @portal Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' wss:; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+    @internal path /internal/*
+    respond @internal 404
+    handle /api/* {
+        request_body {
+            max_size 3MB
+        }
+        header Cache-Control no-store
+        reverse_proxy api:8000
+    }
+    handle /health/ready {
+        reverse_proxy api:8000
+    }
+    handle /auth/* {
+        reverse_proxy keycloak:8080
+    }
+    handle /sip {
+        rewrite * /ws
+        reverse_proxy asterisk:8088
+    }
+    handle {
+        root * /srv
+        try_files {path} /index.html
+        file_server
+    }
+}

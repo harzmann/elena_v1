@@ -1,0 +1,3 @@
+# Install as /etc/cron.d/elena-health after deployment to /opt/elena.
+# Configure cron mail or external supervision for failed checks and host outages.
+* * * * * elena /usr/bin/python3 /opt/elena/tools/host_health.py --quiet >> /var/log/elena-health.log 2>&1

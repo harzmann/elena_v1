@@ -1,0 +1,7 @@
+# Use after the host migration, together with compose.yaml.
+# Requires Compose >=2.24.4 for !override. Existing Nginx keeps ports 80/443.
+services:
+  caddy:
+    ports: !override ["127.0.0.1:8089:80"]
+    volumes:
+      - ./deploy/Caddyfile.nginx:/etc/caddy/Caddyfile:ro

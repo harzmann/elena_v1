@@ -1,0 +1,10 @@
+user elena-ingest-worker
+topic read elena/v1/devices/+/telemetry
+topic read elena/v1/devices/+/results
+topic write elena/v1/devices/+/commands
+topic write elena/v1/devices/+/receipts
+
+pattern write elena/v1/devices/%u/telemetry
+pattern write elena/v1/devices/%u/results
+pattern read elena/v1/devices/%u/commands
+pattern read elena/v1/devices/%u/receipts

@@ -29,3 +29,6 @@ build/
 *.dump
 *.core
 *.key
+
+# Explicit public Pico release (no private credentials)
+!output/Aufzugssimulator_Pico2W_ELENA_V1_5_komplett.zip

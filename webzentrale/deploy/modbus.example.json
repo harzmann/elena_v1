@@ -1,0 +1,20 @@
+{
+  "device_id": "REGISTERED_DEVICE_UUID",
+  "source": "modbus",
+  "mqtt_host": "pilot.example.de",
+  "ca": "certs/ca.crt",
+  "cert": "certs/REGISTERED_DEVICE_UUID.crt",
+  "key": "certs/REGISTERED_DEVICE_UUID.key",
+  "spool_file": "modbus-outbox.db",
+  "modbus": {
+    "host": "192.168.10.50",
+    "port": 502,
+    "unit": 1,
+    "function": 4,
+    "registers": {
+      "load_pct": {"address": 0, "type": "uint16", "scale": 0.1},
+      "speed_mm_s": {"address": 1, "type": "int16"},
+      "trips": {"address": 2, "type": "uint32"}
+    }
+  }
+}

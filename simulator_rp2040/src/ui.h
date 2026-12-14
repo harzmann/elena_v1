@@ -15,7 +15,13 @@ struct Menu {
    case 0:if(sim.s.running){sim.end_run();open=true;}else{sim.begin_run();open=false;}page=0;selected=0;break;
    case 1:if(sim.s.running){sim.s.paused=!sim.s.paused;++sim.s.seq;open=false;}break;
    case 2:sim.mode(Mode((unsigned(sim.s.mode)+1)%3));sim.next_demo=sim.s.sim_ms+90000;if(sim.s.mode==Mode::Manual)sim.s.calls=0;break;
-   case 3:page=(page+1)%3;open=false;break;
+   case 3:
+#ifdef SIM_PICO2W_LCD
+    page=(page+1)%4;
+#else
+    page=(page+1)%3;
+#endif
+    open=false;break;
    case 4:page=2;open=false;return UiAction::SdStop;
    default:open=false;break;
   }

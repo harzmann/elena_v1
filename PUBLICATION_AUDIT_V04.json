@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-14",
+  "scope": "Final staged publication files and complete Pico V1.5 archive",
+  "files_scanned": 166,
+  "archive_entries_scanned": 177,
+  "known_private_values_checked": 10,
+  "credential_matches": 0,
+  "private_runtime_excluded": true,
+  "local_document_links_checked": 164,
+  "broken_local_document_links": 0
+}

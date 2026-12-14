@@ -20,12 +20,12 @@ struct Snapshot {
 // Monotonic, deterministic 20 ms plant model. No peripheral access here.
 class Simulator {
 public:
- Snapshot s; uint32_t rng=0x20405;
+ Snapshot s; uint32_t initial_seed=0x20405,rng=0x20405;
  float age=0,remain=0,origin=0,distance=0,ta=0,tc=0,peak=0;
  uint64_t next_call=8000,next_demo=90000; unsigned demo_index=0;
  bool auto_clear=false; uint64_t clear_at=0;
  bool inspection_journey=false;
- void reset_run(bool run){uint32_t seq=s.seq+1;Mode m=s.mode;*this=Simulator{};s.mode=m;s.seq=seq;s.running=run;}
+ void reset_run(bool run){uint32_t seq=s.seq+1,seed=initial_seed;Mode m=s.mode;*this=Simulator{};initial_seed=rng=seed;s.mode=m;s.seq=seq;s.running=run;}
  void begin_run(){if(!s.running)reset_run(true);}
  void end_run(){if(s.running)reset_run(false);}
  void state(State n) {if(s.state!=n){s.state=n;age=0;++s.seq;}}

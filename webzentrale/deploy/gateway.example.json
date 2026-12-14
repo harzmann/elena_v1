@@ -1,0 +1,11 @@
+{
+  "device_id": "REGISTERED_DEVICE_UUID",
+  "source": "elena_usb",
+  "serial_port": "COM8",
+  "mqtt_host": "pilot.example.de",
+  "mqtt_port": 8883,
+  "ca": "certs/ca.crt",
+  "cert": "certs/REGISTERED_DEVICE_UUID.crt",
+  "key": "certs/REGISTERED_DEVICE_UUID.key",
+  "spool_file": "elena-outbox.db"
+}

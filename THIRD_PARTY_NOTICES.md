@@ -18,3 +18,7 @@ Die zusätzlichen KiCad-Landpatterns sind in hardware/elena_sprechstelle_v01/eng
 ## COP-Sprechstellen COP-V01
 
 Die Landmusterherkunft wird in hardware/elena_cop_v01/engineering/Footprint_Lizenzen.json und Padzuordnung.csv zugeordnet. Ableitungen aus KiCad behalten CC-BY-SA-4.0 mit KiCad-Bibliotheksausnahme. Die rekonstruierten VOS618A-/MSD1048H-Landmuster, Testflächen, mechanischen Halter, Geometrien und Modelle sind eigene Entwürfe. Hersteller-PDFs/CAD werden nicht mitveröffentlicht. 2N und Modellbezeichnungen dienen nur zur Beschreibung des angestrebten Einbaus; proprietäre Firmware, Ansagen und Servicetools wurden nicht übernommen. Die Viewer enthalten Three.js/OrbitControls unter MIT mit vollständigem Text im HTML und LICENSES/ThreeJS_MIT.txt. Das Verbot kommerzieller Nutzung eigener ELENA-Bestandteile beschränkt keine gesonderten Rechte an diesen Drittbestandteilen.
+
+## Webzentrale und Pico V1.5
+
+Die Softwarekomponenten der Webzentrale sind unter [webzentrale/THIRD_PARTY.md](webzentrale/THIRD_PARTY.md) aufgeführt; die aufgelösten Versionen stehen in den Lock-Dateien. Für die WLAN-Anbindung gelten zusätzlich die mitgelieferten CYW43-, lwIP- und mbedTLS-Hinweise unter [simulator_rp2040/licenses](simulator_rp2040/licenses/). Die nichtkommerziellen Bedingungen eigener ELENA-Materialien ändern diese Fremdlizenzen nicht.

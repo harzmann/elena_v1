@@ -1,0 +1,3 @@
+# Install with an operator-specific wrapper exporting RESTIC_REPOSITORY and RESTIC_PASSWORD_FILE.
+# Every ten minutes leaves time for execution within the 15-minute RPO target.
+*/10 * * * * /opt/elena/deploy/backup-wrapper.sh >> /opt/elena/runtime/backup.log 2>&1

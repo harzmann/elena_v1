@@ -11,7 +11,7 @@ for tool in ('git','cmake','ninja','arm-none-eabi-gcc'):
 sdk=cache/'pico-sdk'
 if not sdk.exists():run('git','clone','--branch',lock['pico-sdk']['tag'],'--depth','1',lock['pico-sdk']['repository'],str(sdk))
 if revision(sdk)!=lock['pico-sdk']['revision']:raise SystemExit('SDK cache has another revision; use a separate SDK cache.')
-run('git','-c','safe.directory=*','submodule','update','--init','--depth','1','lib/tinyusb',cwd=sdk)
+run('git','-c','safe.directory=*','submodule','update','--init','--depth','1','lib/tinyusb','lib/cyw43-driver','lib/lwip','lib/mbedtls',cwd=sdk)
 if revision(sdk/'lib/tinyusb')!=lock['tinyusb']['revision']:raise SystemExit('TinyUSB revision mismatch')
 fat=ROOT/'vendor/fatfs'
 if not fat.exists():

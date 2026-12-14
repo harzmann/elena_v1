@@ -1,4 +1,6 @@
 #pragma once
+#include "elena_runtime.h"
+#include "elena_splash.h"
 #include <stdint.h>
 #include <stdio.h>
 #include <string.h>
@@ -20,6 +22,7 @@ struct LcdCanvas {
  void text(int x,int y,const char*t,int scale=2,uint16_t color=White){while(*t){unsigned c=(unsigned char)*t++;if(c<32||c>95)c=63;for(int col=0;col<5;col++)for(int row=0;row<7;row++)if(font[c-32][col]&(1<<row))fill(x+col*scale,y+row*scale,scale,scale,color);x+=6*scale;}}
 };
 inline int lcd_car_y(float pos){return 5+int(lroundf((1.f-std::max(0.f,std::min(12.f,pos))/12.f)*196.f));}
+inline void lcd_splash(LcdCanvas&c){elena_logo_draw(c.pixels);c.text(66,225,"PICO SIMULATOR 1.5",1,0x0107);}
 inline void lcd_storage(LcdCanvas&c,const StorageView&s,uint32_t epoch,uint8_t health,uint32_t lost,bool pc){
  c.clear();char b[64];
  if(pc){c.text(7,9,"USB / PC",2,LcdCanvas::Cyan);const char*state=s.owner==StorageOwner::Usb?"SD: PC-ZUGRIFF":s.owner==StorageOwner::Ejected?"SD AUSGEWORFEN":s.owner==StorageOwner::Error?"SD FEHLER":"SD FREIGABE ...";c.text(7,36,state,2,LcdCanvas::Amber);}
@@ -29,12 +32,12 @@ inline void lcd_storage(LcdCanvas&c,const StorageView&s,uint32_t epoch,uint8_t h
  if(s.space_valid)snprintf(b,sizeof b,"FREI %s%lu MIB",s.cached?"CA ":"",(unsigned long)s.free_mib);else snprintf(b,sizeof b,"FREI -- MIB");c.text(7,pc?92:88,b,2,LcdCanvas::Green);
  if(s.space_valid)snprintf(b,sizeof b,"GES %lu MIB",(unsigned long)s.total_mib);else snprintf(b,sizeof b,"GES -- MIB");c.text(7,pc?115:111,b,2);
  if(pc){
-  c.text(7,141,s.tool_ready?"RTCSYNC AUF SD":"RTCSYNC: AUS ZIP",2,s.tool_ready?LcdCanvas::Green:LcdCanvas::Amber);
-  c.text(7,165,"AUFZUG-RTCSYNC.EXE",2);c.text(7,188,"IM EXPLORER STARTEN",1,LcdCanvas::Muted);
+  c.text(7,141,s.tool_ready?"SETUP AUF SD":"SETUP: AUS ZIP",2,s.tool_ready?LcdCanvas::Green:LcdCanvas::Amber);
+  c.text(7,165,"AUFZUG-KONFIGURATION.EXE",1,LcdCanvas::Cyan);c.text(7,188,"IM EXPLORER STARTEN",1,LcdCanvas::Muted);
   c.text(7,205,"CA: STAND VOR USB-FREIGABE",1,LcdCanvas::Muted);c.text(7,220,"NACH USB: STROM NEU VERBINDEN",1,LcdCanvas::Muted);
  }else{
   if(s.space_valid&&s.total_mib){unsigned free=unsigned(uint64_t(s.free_mib)*226/s.total_mib);if(free>226)free=226;c.fill(7,133,226,5,LcdCanvas::Muted);c.fill(7,133,free,5,LcdCanvas::Green);}
-  c.text(7,153,s.tool_ready?"RTCSYNC TOOL OK":"RTCSYNC TOOL FEHLT",1,LcdCanvas::Muted);
+  c.text(7,153,s.tool_ready?"SETUP + RTC TOOL OK":"SETUP TOOL FEHLT",1,LcdCanvas::Muted);
   snprintf(b,sizeof b,"LOGVERLUST %lu",(unsigned long)lost);c.text(7,172,b,1,LcdCanvas::Muted);
   c.text(7,190,"I2C1:0X42 SDA26 SCL27",1,LcdCanvas::Cyan);c.text(7,209,(health&16)?"TIMING FEHLER":"TIMING OK",1,LcdCanvas::Muted);c.text(7,228,"A: MENUE  B: PAUSE",1,LcdCanvas::Muted);
  }
@@ -79,6 +82,15 @@ inline void lcd_render(LcdCanvas&c,const Snapshot&s,unsigned page,uint32_t epoch
   c.text(7,205,(health&16)?"TIMING FEHLER":"TIMING OK",2,(health&16)?LcdCanvas::Red:LcdCanvas::Green);
   c.text(7,228,"A: MENUE  B: PAUSE",1,LcdCanvas::Muted);
  }
+}
+inline void lcd_network(LcdCanvas&c,const ElenaView&s){
+ c.clear();char b[48];c.text(7,10,"WLAN / ELENA",2,LcdCanvas::Cyan);c.fill(7,35,226,1,LcdCanvas::Muted);
+ c.text(7,52,elena_state_name(s.state),2,s.state==11?LcdCanvas::Green:s.state==4||s.state==5?LcdCanvas::Cyan:LcdCanvas::Amber);
+ snprintf(b,sizeof b,"HTTP %d",s.http);c.text(7,83,b);
+ c.text(7,113,"PUFFER / MAX 10000",1,LcdCanvas::Muted);snprintf(b,sizeof b,"%lu",(unsigned long)s.pending);c.text(7,130,b,3);
+ snprintf(b,sizeof b,"BESTAETIGT %lu",(unsigned long)s.confirmed);c.text(7,174,b);
+ snprintf(b,sizeof b,"VERLUSTE %lu",(unsigned long)s.lost);c.text(7,202,b,1,s.lost?LcdCanvas::Amber:LcdCanvas::Muted);
+ c.text(7,228,"SETUP PER USB-DATENTRAEGER",1,LcdCanvas::Muted);
 }
 inline void lcd_render_menu(LcdCanvas&c,const Snapshot&s,unsigned selected){
  c.clear();c.text(7,9,"SIMULATOR",2,LcdCanvas::Cyan);c.text(165,10,!s.running?"STOPP":s.paused?"PAUSE":"LAUF",2,s.paused?LcdCanvas::Amber:LcdCanvas::Green);
