@@ -1,0 +1,23 @@
+﻿Test-ID;Soll-Ergebnis;Ist-Ergebnis;Bewertung;Datum;Prüfer
+F01;"Alle drei Rollen geflasht; richtige Rolle und Version 0.10.0";;offen;;
+L01;Beide Stationen online / central_link true;;offen;;
+L02;RTC plausibel / Stationszeit synchron;;offen;;
+L03;Lokaler Service in beiden Richtungen;;offen;;
+L04;Modellfahrt, Richtung, Etage und Fahrtzähler;;offen;;
+L05;Türzustand, Lastbalken und Überlast;;offen;;
+L06;Parallelbetrieb und lokale I/O;;offen;;
+L07;Pause/Fortsetzen und SD-Export;;offen;;
+W01;HTTPS HTTP 200 und bestätigte Meldungen;;offen;;
+W02;Richtiges Portalgerät Erreichbar / Simulierte Messwerte;;offen;;
+W03;Messdaten und Fahrtzähler stimmen zum Modell;;offen;;
+W04;Genau eine Auswertungsquelle je Anlage;;offen;;
+W05;Offline-Puffer und bestätigte Nachlieferung;;offen;;
+W06;Telemetrie-/Kontrollrufstatus getrennt bewertet;;offen;;
+P01;PC-SIP-Ziel und Ports eingerichtet;;offen;;
+P03;PC Typ-3-Kontrollruf positiv quittiert;;offen;;
+P05;PC Typ-1-Notruf, Audio und eingefrorener Modellzustand;;offen;;
+P06;Nach Rufende bewusstes Fortsetzen;;offen;;
+P07;Negativfälle und Störung geprüft;;offen;;
+E01;Portal-SIP-/VPN-/Arbeitsplatz eingerichtet;;offen;;
+E02;Portal empfängt Kontrollruf Typ 3;;offen;;
+E03;Vereinbarter Portal-Notruf und Sprache beidseitig;;offen;;
