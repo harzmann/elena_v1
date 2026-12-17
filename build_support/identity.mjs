@@ -25,7 +25,7 @@ export function walk(directory, relative = '') {
 }
 export function webIdentity(root) {
   const config = JSON.parse(fs.readFileSync(path.join(root, 'build_identity.json'), 'utf8'));
-  const names = new Set(['build_identity.json','build_support/__init__.py','build_support/binary_identity.py','build_support/identity.mjs',
+  const names = new Set(['build_identity.json','build_support/__init__.py','build_support/binary_identity.py','build_support/identity.mjs','build_support/pe_identity.py',
     ...['index.html','package.json','package-lock.json','tsconfig.json','vite.config.ts'].map(p => 'webzentrale/frontend/' + p)]);
   for (const folder of ['src','public','tools']) {
     const base = 'webzentrale/frontend/' + folder;

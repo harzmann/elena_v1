@@ -14,7 +14,7 @@ SUFFIX = ":END-ELENA-ID"
 RESOURCE_ID = 4242
 SKIP = {".git", ".pio", ".venv", "node_modules", "__pycache__", "dist", "build", ".pytest_cache", ".ruff_cache"}
 TEXT = {".py", ".h", ".c", ".cpp", ".ini", ".json", ".ts", ".tsx", ".mjs", ".js", ".html", ".css", ".txt", ".md", ".svg", ".csv", ".lock"}
-COMMON = ["build_identity.json", "build_support/__init__.py", "build_support/binary_identity.py", "build_support/identity.mjs"]
+COMMON = ["build_identity.json", "build_support/__init__.py", "build_support/binary_identity.py", "build_support/identity.mjs", "build_support/pe_identity.py"]
 
 
 def canonical(value):
@@ -33,13 +33,17 @@ def digest_file(path):
 def source_inventory(root, component):
     root = Path(root)
     names = set(COMMON)
-    directories = {"firmware": ["firmware/include", "firmware/src", "firmware/boards", "firmware/scripts"],
-                   "windows": ["pc"], "web": ["webzentrale/frontend/src", "webzentrale/frontend/public", "webzentrale/frontend/tools"]}[component]
+    directories = {"firmware": ["firmware/include", "firmware/src", "firmware/boards", "firmware/scripts", "simulator_rp2040/src", "simulator_rp2040/vendor", "simulator_rp2040/assets"],
+                   "windows": ["pc", "simulator_rp2040/tools/windows_config", "simulator_rp2040/tools/windows_rtcsync", "simulator_rp2040/tools/windows_shared", "simulator_rp2040/assets"], "web": ["webzentrale/frontend/src", "webzentrale/frontend/public", "webzentrale/frontend/tools"],
+                   "headless": ["simulator_headless"]}[component]
     explicit = {
-        "firmware": ["firmware/platformio.ini", "firmware/partitions.csv"],
-        "windows": ["tools/build_windows_v11.py", "tools/provenance_gate.py", "tools/verify_build_artifacts.py"],
+        "firmware": ["firmware/platformio.ini", "firmware/partitions.csv", "tools/build_firmware_v11.py", "tools/provenance_gate.py", "tools/verify_build_artifacts.py", "simulator_rp2040/CMakeLists.txt", "simulator_rp2040/dependencies.lock.json", "simulator_rp2040/tools/build_pico2w.py", "simulator_rp2040/tools/build_branding.py"],
+        "windows": ["tools/build_windows_v11.py", "tools/provenance_gate.py", "tools/verify_build_artifacts.py", "simulator_rp2040/tools/build_config.py", "simulator_rp2040/tools/build_rtcsync.py"],
         "web": ["webzentrale/frontend/index.html", "webzentrale/frontend/package.json", "webzentrale/frontend/package-lock.json",
                 "webzentrale/frontend/tsconfig.json", "webzentrale/frontend/vite.config.ts"],
+        "headless": ["tools/build_headless.py", "tools/provenance_gate.py", "tools/verify_build_artifacts.py",
+                     "simulator_rp2040/src/sim.h", "simulator_rp2040/src/people.h", "simulator_rp2040/src/people_types.h",
+                     "simulator_rp2040/src/calendar.h", "LICENSE", "COPYRIGHT.md"],
     }[component]
     names.update(explicit)
     for directory in directories:
@@ -133,6 +137,44 @@ def windows_record(path):
         return matches[0]
 
 
+def pico_record(artifact):
+    """Verify the final flash BIN and its SDK-generated RP2350 UF2 counterpart."""
+    data = artifact.read_bytes()
+    records = [r for r in extract(data) if r.get("component") == "firmware" and r.get("target") == "pico2_w"]
+    if len(records) != 1:
+        raise ValueError("Expected one retained Pico firmware identity in final BIN")
+    uf2 = artifact.with_suffix(".uf2")
+    raw = uf2.read_bytes()
+    if not raw or len(raw) % 512:
+        raise ValueError("Truncated Pico UF2")
+    chunks = {};families = {}
+    for at in range(0, len(raw), 512):
+        block = raw[at:at+512]
+        magic1, magic2, flags, address, size, number, total, family = struct.unpack_from("<8I", block)
+        if (magic1, magic2, struct.unpack_from("<I", block, 508)[0]) != (0x0a324655, 0x9e5d5157, 0x0ab16f30):
+            raise ValueError("Invalid UF2 block")
+        if family not in {0xe48bff59, 0xe48bff57}:
+            raise ValueError("Unexpected UF2 target family")
+        declared, numbers = families.setdefault(family, (total, set()))
+        if total != declared or number in numbers:
+            raise ValueError("UF2 block count/order mismatch")
+        numbers.add(number)
+        if family == 0xe48bff59:
+            if not flags & 0x2000 or size != 256 or address in chunks:
+                raise ValueError("Invalid or duplicated RP2350 UF2 payload")
+            chunks[address] = block[32:288]
+    # SDK/picotool prepends one RP2350 boot-ROM workaround block in the
+    # absolute family; it deliberately declares two blocks but emits only #0.
+    if families.get(0xe48bff59, (0, set()))[1] != set(range(families.get(0xe48bff59, (0, set()))[0])):
+        raise ValueError("Incomplete RP2350 UF2 family")
+    if 0xe48bff57 in families and families[0xe48bff57] != (2, {0}):
+        raise ValueError("Invalid SDK workaround UF2 block")
+    loaded = b"".join(chunks.get(0x10000000+i*256, b"") for i in range((len(data)+255)//256))
+    if len(chunks) != (len(data)+255)//256 or loaded[:len(data)] != data:
+        raise ValueError("Final UF2 does not reconstruct the complete final BIN")
+    return records[0], {artifact.name: digest(data), uf2.name: digest(raw)}
+
+
 def file_inventory(directory, exclude=()):
     directory = Path(directory)
     result = {}
@@ -183,21 +225,72 @@ def verify_web_files(files, expected):
 
 def verify(root, component, artifact, target=None):
     artifact = Path(artifact)
+    if component == "headless":
+        return verify_headless(root, artifact, target)
     target = target or {"windows": "windows-x64", "web": "web-production"}.get(component)
     if not target:
         raise ValueError("Firmware verification requires an explicit build target")
     expected = identity(root, component, target)
     if component == "firmware":
-        require_record(firmware_record(artifact.read_bytes()), expected)
-        return {"identity": expected, "files": {artifact.name: digest(artifact.read_bytes())}}
+        if target == "pico2_w":
+            actual, files = pico_record(artifact)
+        else:
+            actual, files = firmware_record(artifact.read_bytes()), {artifact.name: digest(artifact.read_bytes())}
+        require_record(actual, expected)
+        return {"identity": expected, "files": files}
     if component == "windows":
         require_record(windows_record(artifact), expected)
-        files = file_inventory(artifact.parent)
+        files = {artifact.name: digest_file(artifact)} if target in {"pico-config-windows", "pico-rtcsync-windows"} else file_inventory(artifact.parent)
         return {"identity": expected, "files": files, "executable": artifact.name}
     files = {path.relative_to(artifact).as_posix(): path.read_bytes() for path in artifact.rglob("*") if path.is_file()}
     if any(path.is_symlink() for path in artifact.rglob("*")):
         raise ValueError("Web artifacts must not contain symbolic links")
     return verify_web_files(files, expected)
+
+
+def verify_headless(root, artifact, target=None):
+    """Verify the final prepared Linux source ZIP, including native build inputs and UI."""
+    import importlib.util
+    import tempfile
+    import zipfile
+    expected = identity(root, "headless", target or "pi1-headless-source")
+    spec = importlib.util.spec_from_file_location("elena_headless_release_checker", Path(root) / "simulator_headless/verify_release.py")
+    checker = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(checker)
+    with tempfile.TemporaryDirectory(prefix="elena-headless-verify-") as temporary:
+        folder = Path(temporary)
+        with zipfile.ZipFile(artifact) as archive:
+            names = set()
+            total = 0
+            for entry in archive.infolist():
+                path = PurePosixPath(entry.filename)
+                total += entry.file_size
+                if (entry.is_dir() or path.is_absolute() or ".." in path.parts or "\\" in entry.filename
+                        or entry.filename in names or (entry.external_attr >> 16) & 0o170000 == 0o120000
+                        or total > 64 * 1024**2):
+                    raise ValueError("Unsafe/oversized headless archive entry")
+                names.add(entry.filename)
+                destination = folder / entry.filename
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                destination.write_bytes(archive.read(entry))
+        manifest = checker.verify(folder)
+        require_record(manifest["identity"], expected)
+        # A self-consistent manifest must still contain the exact current sources.
+        sources = {item["path"][len("simulator_headless/"):]: Path(root) / item["path"]
+                   for item in source_inventory(root, "headless") if item["path"].startswith("simulator_headless/")}
+        for name in ["sim.h", "people.h", "people_types.h", "calendar.h"]:
+            sources["core/" + name] = Path(root) / "simulator_rp2040/src" / name
+        # Headless maintains its own dependency notices as a canonical module input.
+        for name in ["LICENSE", "COPYRIGHT.md"]:
+            sources[name] = Path(root) / name
+        if set(manifest["files"]) != set(sources) | {"web/index.html", "web/app.js", "web/style.css"}:
+            raise ValueError("Headless release payload does not contain the complete canonical inputs")
+        for name, path in sources.items():
+            if (folder / name).read_bytes().replace(b"\r\n", b"\n") != path.read_bytes().replace(b"\r\n", b"\n"):
+                raise ValueError("Headless packaged source differs from current input: " + name)
+        files = file_inventory(folder)
+        files["@archive"] = digest_file(artifact)
+        return {"identity": expected, "files": files, "format": "linux-source-release"}
 
 
 def verify_web_image(root, archive, image):

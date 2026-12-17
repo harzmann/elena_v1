@@ -68,7 +68,9 @@ int main(int argc,char**argv){
   }
   if(same){check(f_open(&f,"0:/Aufzug-RTCSync.exe",FA_READ)==FR_OK,"inspect unchanged helper");check(f.obj.sclust==original_cluster,"identical helper not rewritten");check(f_close(&f)==FR_OK,"close unchanged helper");}
   if(same||recover||replace){uint8_t user[9];check(f_open(&f,"0:/USER.TXT",FA_READ)==FR_OK&&f_read(&f,user,9,&n)==FR_OK&&n==9&&!memcmp(user,"untouched",9),"unrelated files preserved");check(f_close(&f)==FR_OK,"close user file");FILINFO fi;check(f_stat("0:/Aufzug-RTCSync.exe.new",&fi)==FR_NO_FILE&&f_stat("0:/Aufzug-RTCSync.exe.bak",&fi)==FR_NO_FILE,"installer leaves no pending/backup files");}
-  for(int i=0;i<5;i++){Record r{};r.s.seq=i+1;r.s.running=false;check(queue_try_add(&logqueue,&r),"enqueue final logs");}
+  for(int i=0;i<5;i++){Record r{};r.s.seq=i+1;r.s.running=false;
+   if(!strcmp(argv[1],"persons")&&i==0){r.person_event=true;r.event.run=7;r.event.person=1;r.event.kind=lift::PersonEventKind::CarPress;r.event.target=4;}
+   check(queue_try_add(&logqueue,&r),"enqueue final logs");}
  }
  storage_request_usb();check(!tud_msc_test_unit_ready_cb(0),"MSC unavailable until drained");
  if(!absent&&!blocked&&!full&&!blank){for(int i=0;i<4;i++){storage_worker_poll();check(!storage_usb_ready(),"no early handover while logs queued");}}
@@ -77,6 +79,7 @@ int main(int argc,char**argv){
  check(tud_msc_test_unit_ready_cb(0)&&tud_msc_is_writable_cb(0),"MSC ready/writable after close/unmount");
  if(full||blank){auto v=storage_view();check(!v.tool_ready,"helper installation failure visible");if(full)check(v.space_valid&&v.free_mib==0,"full card accurately reported");else check(!v.space_valid,"unformatted capacity not invented");puts("PASS full/unformatted SD exposed exclusively for PC cleanup/format; no automatic formatting");return 0;}
  FILINFO fi;check(f_stat("0:/L0000001.CSV",&fi)==FR_NOT_ENABLED,"FatFs unmounted before raw host I/O");
+ if(!strcmp(argv[1],"persons")){FATFS host;FIL log;UINT n;char contents[1024]{};check(f_mount(&host,"0:",1)==FR_OK,"host mounts exclusively handed-over card");check(f_open(&log,"0:/P0000001.CSV",FA_READ)==FR_OK,"person event companion file exists");check(f_read(&log,contents,sizeof(contents)-1,&n)==FR_OK&&strstr(contents,"run,sequence")&&strstr(contents,"CAR_PRESS")&&strstr(contents,",7,"),"person log header, run and button event persisted before handover");check(f_close(&log)==FR_OK&&f_mount(nullptr,"0:",0)==FR_OK,"host inspection closes volume");}
  auto v=storage_view();check(v.cached&&v.space_valid,"capacity cached while host owns SD");uint32_t count;uint16_t size;tud_msc_capacity_cb(0,&count,&size);check(count==card.sectors&&size==512,"real SD sector capacity");
  uint8_t b[600],copy[600];for(unsigned i=0;i<sizeof b;i++)b[i]=uint8_t(i*17);
  uint32_t last=count-2;std::vector<uint8_t>before(media.end()-1024,media.end());

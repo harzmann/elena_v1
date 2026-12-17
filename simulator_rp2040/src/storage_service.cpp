@@ -20,7 +20,7 @@ namespace {
 std::atomic<bool> request{false},ready{false},space_ok{false},tool_ok{false};
 std::atomic<uint32_t> sectors{0},free_mib{0},total_mib{0};
 std::atomic<lift::StorageOwner> owner{lift::StorageOwner::Initializing};
-FATFS fs;FIL log_file;bool mounted=false,file_open=false,active=false,closed_clean=true,handed=false;
+FATFS fs;FIL log_file,people_file;bool mounted=false,file_open=false,people_open=false,active=false,closed_clean=true,handed=false;
 unsigned index=0;uint64_t sync_at=0,space_at=0;
 uint8_t sector_buffer[512]; // Only Core 0 uses this after the ownership handover.
 bool matches(const char*path,const uint8_t*data,unsigned size){
@@ -52,12 +52,22 @@ void space(){
  }else space_ok.store(false);
 }
 bool close_log(){
- if(!file_open)return closed_clean;
- bool ok=f_sync(&log_file)==FR_OK;ok=(f_close(&log_file)==FR_OK)&&ok;
+ bool ok=closed_clean;
+ if(file_open){ok=(f_sync(&log_file)==FR_OK)&&ok;ok=(f_close(&log_file)==FR_OK)&&ok;}
+ if(people_open){ok=(f_sync(&people_file)==FR_OK)&&ok;ok=(f_close(&people_file)==FR_OK)&&ok;people_open=false;}
  file_open=false;active=false;closed_clean=closed_clean&&ok;return ok;
 }
+bool write_person(const Record&r){
+ UINT n=0;if(!people_open){char path[32];snprintf(path,sizeof path,"0:/P%07u.CSV",index);
+  if(f_open(&people_file,path,FA_CREATE_NEW|FA_WRITE)!=FR_OK)return false;people_open=true;
+  const char*h="uptime_ms,utc_epoch,run,sequence,sim_ms,event,person,origin,target,floor,direction,weight_kg,onboard,load_kg,wait_ms,ride_ms\r\n";
+  if(f_write(&people_file,h,strlen(h),&n)!=FR_OK||n!=strlen(h)||f_sync(&people_file)!=FR_OK)return false;
+ }
+ const auto&e=r.event;char line[320];int len=snprintf(line,sizeof line,"%llu,%lu,%llu,%lu,%llu,%s,%lu,%d,%d,%d,%d,%u,%u,%u,%lu,%lu\r\n",(unsigned long long)r.uptime_ms,(unsigned long)r.epoch,(unsigned long long)e.run,(unsigned long)e.sequence,(unsigned long long)e.sim_ms,lift::event_name(e.kind),(unsigned long)e.person,e.origin,e.target,e.floor,e.direction,e.weight,e.onboard,e.kg,(unsigned long)e.wait_ms,(unsigned long)e.ride_ms);
+ return len>0&&len<int(sizeof line)&&f_write(&people_file,line,len,&n)==FR_OK&&n==unsigned(len);
+}
 bool create_log(){
- char path[32];FRESULT r;do{snprintf(path,sizeof path,"0:/L%07u.CSV",++index);r=f_open(&log_file,path,FA_WRITE|FA_CREATE_NEW);}while(r==FR_EXIST&&index<9999999);
+ char path[32];FRESULT r;do{FILINFO existing;snprintf(path,sizeof path,"0:/P%07u.CSV",++index);if(f_stat(path,&existing)==FR_OK){r=FR_EXIST;continue;}snprintf(path,sizeof path,"0:/L%07u.CSV",index);r=f_open(&log_file,path,FA_WRITE|FA_CREATE_NEW);}while(r==FR_EXIST&&index<9999999);
  if(r!=FR_OK)return false;file_open=true;
  const char*h="uptime_ms,utc_epoch,sim_ms,seq,state,floor,target,position_mm,speed_mm_s,door_pct,load_pct,calls,flags,fault,mode,trips,health,log_dropped,timing_overruns\r\n";UINT n;
  if(f_write(&log_file,h,strlen(h),&n)!=FR_OK||n!=strlen(h)||f_sync(&log_file)!=FR_OK){close_log();return false;}return true;
@@ -88,14 +98,15 @@ void storage_worker_poll(){
  elena_runtime_worker();elena_storage_poll();
  auto state=owner.load();if(handed||state==lift::StorageOwner::Usb||state==lift::StorageOwner::Ejected)return;
  Record r;if(queue_try_remove(&logqueue,&r)){
-  if(active){char line[384];int len=snprintf(line,sizeof line,"%llu,%lu,%llu,%lu,%s,%d,%d,%d,%d,%d,%u,%u,%u,%u,%u,%lu,%u,%lu,%lu\r\n",(unsigned long long)r.uptime_ms,(unsigned long)r.epoch,(unsigned long long)r.s.sim_ms,(unsigned long)r.s.seq,lift::name(r.s.state),r.s.floor,r.s.target,int(lroundf(r.s.pos*1000)),int(lroundf(r.s.vel*1000)),int(r.s.door),r.s.load,r.s.calls,lift::flags(r.s),unsigned(r.s.fault),unsigned(r.s.mode),(unsigned long)r.s.trips,r.health,(unsigned long)r.dropped,(unsigned long)r.lag);UINT n;
+  if(active&&r.person_event){if(!write_person(r)){storage_lost.fetch_add(1);close_log();owner.store(lift::StorageOwner::Error);sd_health.store(0);}}
+  else if(active){char line[384];int len=snprintf(line,sizeof line,"%llu,%lu,%llu,%lu,%s,%d,%d,%d,%d,%d,%u,%u,%u,%u,%u,%lu,%u,%lu,%lu\r\n",(unsigned long long)r.uptime_ms,(unsigned long)r.epoch,(unsigned long long)r.s.sim_ms,(unsigned long)r.s.seq,lift::name(r.s.state),r.s.floor,r.s.target,int(lroundf(r.s.pos*1000)),int(lroundf(r.s.vel*1000)),int(r.s.door),r.s.load,r.s.calls,lift::flags(r.s),unsigned(r.s.fault),unsigned(r.s.mode),(unsigned long)r.s.trips,r.health,(unsigned long)r.dropped,(unsigned long)r.lag);UINT n;
    if(len<0||len>=int(sizeof line)||f_write(&log_file,line,len,&n)!=FR_OK||n!=unsigned(len)){storage_lost.fetch_add(1);close_log();owner.store(lift::StorageOwner::Error);sd_health.store(0);}
   }else if(state!=lift::StorageOwner::Released)storage_lost.fetch_add(1);
  }
  if(request.load()&&queue_is_empty(&logqueue)){if(state!=lift::StorageOwner::Error||!ready.load())handover(true);return;}
  if(stop_sd.load()&&queue_is_empty(&logqueue)&&state!=lift::StorageOwner::Released){handover(false);return;}
- uint64_t now=time_us_64();if(active&&now>=sync_at){sync_at=now+1000000;if(f_sync(&log_file)!=FR_OK){close_log();owner.store(lift::StorageOwner::Error);sd_health.store(0);}}
- if(active&&f_size(&log_file)>=16*1024*1024){active=close_log()&&create_log();sd_health.store(active?2:0);}
+ uint64_t now=time_us_64();if(active&&now>=sync_at){sync_at=now+1000000;if(f_sync(&log_file)!=FR_OK||(people_open&&f_sync(&people_file)!=FR_OK)){close_log();owner.store(lift::StorageOwner::Error);sd_health.store(0);}}
+ if(active&&(f_size(&log_file)>=16*1024*1024||(people_open&&f_size(&people_file)>=16*1024*1024))){active=close_log()&&create_log();sd_health.store(active?2:0);}
  if(mounted&&now>=space_at){space_at=now+10000000;space();}
 }
 void storage_task(){storage_worker_init();while(true){storage_worker_poll();sleep_ms(1);}}

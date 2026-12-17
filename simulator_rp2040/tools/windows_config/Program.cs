@@ -10,11 +10,11 @@ using System.Collections.Generic;
 using System.Windows.Forms;
 [assembly:AssemblyTitle("Aufzug-Konfiguration")]
 [assembly:AssemblyCompany("eh-systemhaus e.K.")]
-[assembly:AssemblyVersion("1.5.0.0")]
-[assembly:AssemblyFileVersion("1.5.0.0")]
+[assembly:AssemblyVersion("1.6.0.0")]
+[assembly:AssemblyFileVersion("1.6.0.0")]
 namespace LiftConfig {
  public sealed class Window:Form {
-  readonly ComboBox drives=new ComboBox(),mode=new ComboBox();
+  readonly ComboBox drives=new ComboBox(),mode=new ComboBox(),trafficProfile=new ComboBox(),trafficClock=new ComboBox(),trafficIntensity=new ComboBox();
   readonly CheckBox wifi=new CheckBox(),autostart=new CheckBox(),show=new CheckBox();
   readonly TextBox ssid=new TextBox(),password=new TextBox(),device=new TextBox(),token=new TextBox(),diagnostics=new TextBox();
   readonly NumericUpDown seed=new NumericUpDown();
@@ -36,13 +36,18 @@ namespace LiftConfig {
    Font=new Font("Segoe UI",10);BackColor=Color.FromArgb(245,248,249);
    var root=new TableLayoutPanel{Dock=DockStyle.Fill,RowCount=5,ColumnCount=1,Padding=new Padding(18)};
    root.RowStyles.Add(new RowStyle(SizeType.Absolute,144));root.RowStyles.Add(new RowStyle(SizeType.Absolute,48));root.RowStyles.Add(new RowStyle(SizeType.Percent,100));root.RowStyles.Add(new RowStyle(SizeType.Absolute,56));root.RowStyles.Add(new RowStyle(SizeType.Absolute,54));Controls.Add(root);
-   root.Controls.Add(Elena.Branding.Header("PICO-SIMULATOR  |  KONFIGURATION 1.5","Simulator, WLAN und Gerätezugang lokal einrichten"),0,0);
+   root.Controls.Add(Elena.Branding.Header("PICO-SIMULATOR  |  KONFIGURATION 1.6","Simulator, WLAN und Gerätezugang lokal einrichten"),0,0);
    var driveRow=new FlowLayoutPanel{Dock=DockStyle.Fill};driveRow.Controls.Add(new Label{Text="Pico-Datenträger",AutoSize=true,Margin=new Padding(3,10,10,3)});
    drives.Width=375;drives.DropDownStyle=ComboBoxStyle.DropDownList;drives.SelectedIndexChanged+=(s,e)=>LoadDrive();driveRow.Controls.Add(drives);driveRow.Controls.Add(Button("Neu suchen",(s,e)=>Discover()));root.Controls.Add(driveRow,0,1);
    tabs.Dock=DockStyle.Fill;root.Controls.Add(tabs,0,2);
-   var simulation=Page("Simulator");mode.DropDownStyle=ComboBoxStyle.DropDownList;mode.Items.AddRange(new object[]{"Normalbetrieb","Demonstration mit Fehlerprofilen","Manueller Betrieb"});mode.SelectedIndex=0;
+   var simulation=Page("Simulator");mode.DropDownStyle=ComboBoxStyle.DropDownList;mode.Items.AddRange(new object[]{"Normalbetrieb","Demonstration mit Fehlerprofilen","Manueller Betrieb","Personenbetrieb (Richtungstasten)"});mode.SelectedIndex=0;
    Row(simulation,"Betriebsart beim Start",mode);autostart.Text="Simulation nach Einschalten starten";Row(simulation,"Startverhalten",autostart);
    seed.Minimum=1;seed.Maximum=UInt32.MaxValue;seed.Value=0x20405;Row(simulation,"Zufallsstartwert",seed);
+   trafficProfile.DropDownStyle=trafficClock.DropDownStyle=trafficIntensity.DropDownStyle=ComboBoxStyle.DropDownList;
+   trafficProfile.Items.AddRange(new object[]{"Gemischt","Wohnhaus","Büro"});trafficProfile.SelectedIndex=0;
+   trafficClock.Items.AddRange(new object[]{"Tagesverlauf (Europe/Berlin)","Dauerbetrieb (ohne Uhrzeit)"});trafficClock.SelectedIndex=0;
+   trafficIntensity.Items.AddRange(new object[]{"Ruhig (30 Personen/h)","Normal (120 Personen/h)","Stark (360 Personen/h)"});trafficIntensity.SelectedIndex=1;
+   Row(simulation,"Personen: Gebäudeprofil",trafficProfile);Row(simulation,"Personen: Zeitbasis",trafficClock);Row(simulation,"Personen: Auslastung",trafficIntensity);
    Row(simulation,"Anlagenmodell",new Label{Text="5 Haltestellen · Echtzeitmodell · bestehende LCD-/I²C-/CSV-Funktionen",AutoSize=true,MaximumSize=new Size(470,0)});
    Row(simulation,"Übernahme",new Label{Text="Änderungen gelten nach Auswerfen und erneutem Einschalten. Im USB-PC-Modus bleibt die Simulation gestoppt.",AutoSize=true,MaximumSize=new Size(470,0)});
    var network=Page("WLAN & ELENA");wifi.Text="Direkte WLAN-Übertragung aktivieren";Row(network,"Übertragung",wifi);
@@ -59,13 +64,13 @@ namespace LiftConfig {
    tabs.SelectedIndex=Math.Max(0,Math.Min(2,tab));
    var footer=new FlowLayoutPanel{Dock=DockStyle.Fill,FlowDirection=FlowDirection.RightToLeft};footer.Controls.Add(Button("Auf Pico speichern",Save));footer.Controls.Add(Button("Erneut laden",(s,e)=>LoadDrive()));footer.Controls.Add(Button("Webzentrale öffnen",(s,e)=>Process.Start("https://"+Settings.Host)));root.Controls.Add(footer,0,3);
    status.Dock=DockStyle.Fill;status.ForeColor=Color.FromArgb(36,78,87);status.Text="Pico über USB verbinden und den Simulator-Datenträger auswählen.";root.Controls.Add(status,0,4);
-   if(preview){drives.Items.Add("PICO-SIMULATOR (USB)");drives.SelectedIndex=0;status.Text="Vorschau · Zugangsdaten werden ausschließlich lokal auf dem Pico gespeichert.";diagnostics.Text="Firmware 1.5.0\r\nWLAN: verbunden\r\nHTTPS: bestätigt\r\nPuffer: 0 Messungen";}
+   if(preview){drives.Items.Add("PICO-SIMULATOR (USB)");drives.SelectedIndex=0;status.Text="Vorschau · Zugangsdaten werden ausschließlich lokal auf dem Pico gespeichert.";diagnostics.Text="Firmware 1.6.0\r\nWLAN: verbunden\r\nHTTPS: bestätigt\r\nPuffer: 0 Messungen";}
    else Shown+=(s,e)=>Discover();
   }
   void Guard(Action action){try{action();}catch(Exception ex){status.Text=ex.Message;MessageBox.Show(this,ex.Message,"Pico-Konfiguration",MessageBoxButtons.OK,MessageBoxIcon.Warning);}}
   string Drive(){if(drives.SelectedItem==null)throw new InvalidOperationException("Bitte einen Pico-Datenträger wählen.");string root=Convert.ToString(drives.SelectedItem);Settings.CheckDrive(root);return root;}
-  Settings Values(){Guid parsed;string identity=device.Text.Trim();if(Guid.TryParse(identity,out parsed))identity=parsed.ToString("D");return new Settings{Wifi=wifi.Checked,AutoStart=autostart.Checked,Mode=mode.SelectedIndex,Seed=(uint)seed.Value,Ssid=ssid.Text,Password=password.Text,Token=token.Text.Trim(),Device=identity};}
-  void Apply(Settings c){wifi.Checked=c.Wifi;autostart.Checked=c.AutoStart;mode.SelectedIndex=c.Mode;seed.Value=c.Seed;ssid.Text=c.Ssid;password.Text=c.Password;token.Text=c.Token;device.Text=c.Device;show.Checked=false;}
+  Settings Values(){Guid parsed;string identity=device.Text.Trim();if(Guid.TryParse(identity,out parsed))identity=parsed.ToString("D");return new Settings{Wifi=wifi.Checked,AutoStart=autostart.Checked,Mode=mode.SelectedIndex,TrafficProfile=trafficProfile.SelectedIndex,TrafficClock=trafficClock.SelectedIndex,TrafficIntensity=trafficIntensity.SelectedIndex,Seed=(uint)seed.Value,Ssid=ssid.Text,Password=password.Text,Token=token.Text.Trim(),Device=identity};}
+  void Apply(Settings c){wifi.Checked=c.Wifi;autostart.Checked=c.AutoStart;mode.SelectedIndex=c.Mode;trafficProfile.SelectedIndex=c.TrafficProfile;trafficClock.SelectedIndex=c.TrafficClock;trafficIntensity.SelectedIndex=c.TrafficIntensity;seed.Value=c.Seed;ssid.Text=c.Ssid;password.Text=c.Password;token.Text=c.Token;device.Text=c.Device;show.Checked=false;}
   void Discover(){Guard(()=>{
    drives.Items.Clear();
    foreach(var drive in DriveInfo.GetDrives())try{if(drive.DriveType!=DriveType.Network&&drive.IsReady){Settings.CheckDrive(drive.RootDirectory.FullName);drives.Items.Add(drive.RootDirectory.FullName);}}catch{}

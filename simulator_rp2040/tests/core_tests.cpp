@@ -66,7 +66,7 @@ int main(int argc,char**argv){
   s.call(4);while(!s.moving())s.tick();m.key0();m.key0();m.key1(s);check(s.s.paused&&!m.open);auto time=s.s.sim_ms;ticks(s,100);check(s.s.sim_ms==time);m.key1(s);check(!s.s.paused);
   m.key0();seq=s.s.seq;m.key1(s);check(m.open&&!s.s.running&&s.s.vel==0&&s.s.pos==0&&s.s.calls==0&&s.s.trips==0&&s.s.seq>seq);
   m.key0();m.key0();m.key1(s);check(s.s.mode==Mode::Demo&&m.open);m.selected=0;m.key1(s);check(s.s.running&&s.s.mode==Mode::Demo);
-  m.key0();m.selected=3;m.key1(s);check(!m.open&&m.page==1);m.key0();m.selected=5;m.key1(s);check(!m.open&&s.s.running);
+  m.key0();m.selected=3;m.key1(s);check(!m.open&&m.page==1);m.key0();m.selected=m.count()-1;m.key1(s);check(!m.open&&s.s.running);
   m.key0();m.selected=4;check(m.key1(s)==UiAction::SdStop&&m.page==2&&!m.open);
   for(bool running:{false,true})for(unsigned selected=0;selected<6;selected++){s.s.running=running;auto c=render_menu(s.s,selected);for(int x=0;x<64;x++)check(!c.lit(x,0)&&!c.lit(x,127));for(int y=0;y<128;y++)check(!c.lit(0,y)&&!c.lit(63,y));}
   puts("PASS button menu: stopped boot, start, pause/resume, end/reset, mode, pages, SD release, I2C stopped flag and black menu border");
@@ -116,6 +116,18 @@ int main(int argc,char**argv){
  pbm((out+"/screen_rufe.pbm").c_str(),render(a.s,1,1797079200,3,0));
  {Simulator s;s.end_run();pbm((out+"/screen_menue_start.pbm").c_str(),render_menu(s.s,0));s.begin_run();pbm((out+"/screen_menue_ende.pbm").c_str(),render_menu(s.s,0));s.s.paused=true;pbm((out+"/screen_menue_pause.pbm").c_str(),render_menu(s.s,1));}
 #ifdef SIM_PICO2W_LCD
+ {Simulator p;p.end_run();check(p.mode(Mode::People));Menu m;m.selected=5;m.key1(p);check(m.people_menu);m.selected=0;m.key1(p);check(p.people.settings.profile==TrafficProfile::Residential);m.selected=1;m.key1(p);check(p.people.settings.clock==TrafficClock::Continuous);m.selected=2;m.key1(p);check(p.people.settings.intensity==TrafficIntensity::Busy);
+  lcd_render_menu(lcd_test,p.s,0,WifiStatus::Off,true);ppm(out+"/raw_lcd/people_setup.ppm",lcd_test);
+  p.people.generate=false;p.begin_run();auto settings=p.people.settings;m.key1(p);check(m.blocked&&p.people.settings.intensity==settings.intensity);check(!p.mode(Mode::Normal));
+  for(int i=0;i<4;i++)p.people.add(0,4,75,p.s.sim_ms);p.people.add(2,0,80,p.s.sim_ms);bool board=false,ride=false;PersonEvent event;
+  for(unsigned i=0;i<15000;i++){p.tick();while(p.people.pop(event)){};if(!board&&p.s.traffic.onboard>=2&&p.s.door==100){lcd_render(lcd_test,p.s,0,1797332400,3,0);ppm(out+"/raw_lcd/people_boarding.ppm",lcd_test);board=true;}
+   if(!ride&&p.moving()&&p.s.pos>3){lcd_render(lcd_test,p.s,0,1797332400,3,0);ppm(out+"/raw_lcd/people_ride.ppm",lcd_test);lcd_render(lcd_test,p.s,1,1797332400,3,0);ppm(out+"/raw_lcd/people_calls.ppm",lcd_test);ride=true;}}
+  check(board&&ride);uint8_t packet_bytes[32];packet(p.s,1,0,0,packet_bytes);check(packet_bytes[27]==3&&packet_bytes[26]==p.s.calls&&packet_bytes[31]==crc8(packet_bytes,31));
+  for(unsigned page=0;page<4;page++){lcd_render(lcd_test,p.s,page,0,0,0);for(int x=0;x<240;x++)check(lcd_test.pixels[x]==0&&lcd_test.pixels[239*240+x]==0);for(int y=0;y<240;y++)check(lcd_test.pixels[y*240]==0&&lcd_test.pixels[y*240+239]==0);}
+  p.end_run();p.begin_run();for(int i=0;i<8;i++)p.people.add(0,4,95,0);bool overloaded=false;
+  for(int i=0;i<3000;i++){p.tick();while(p.people.pop(event)){};if(p.s.state==State::Overload){lcd_render(lcd_test,p.s,0,1797332400,3,0);ppm(out+"/raw_lcd/people_overload.ppm",lcd_test);overloaded=true;break;}}check(overloaded);
+  puts("PASS people mode/menu/profile settings, actual boarding/ride/overload LCD, black border and I2C mode 3");
+ }
  {Simulator s;s.end_run();lcd_render_menu(lcd_test,s.s,0);ppm(out+"/raw_lcd/menu_start.ppm",lcd_test);s.begin_run();lcd_render_menu(lcd_test,s.s,0);ppm(out+"/raw_lcd/menu_end.ppm",lcd_test);lcd_render(lcd_test,s.s,2,1797076800,3,0);ppm(out+"/raw_lcd/diagnose.ppm",lcd_test);s.s.fault=Fault::Overload;s.s.state=State::Overload;s.s.pos=6;s.s.floor=2;s.s.target=2;s.s.load=115;s.s.door=100;lcd_render(lcd_test,s.s,0,1797076800,3,0);ppm(out+"/raw_lcd/overload.ppm",lcd_test);}
  {lcd_splash(lcd_test);ppm(out+"/raw_lcd/elena_splash.ppm",lcd_test);ElenaView v;v.state=11;v.http=200;v.confirmed=12;v.wifi=WifiStatus::Connected;lcd_network(lcd_test,v);ppm(out+"/raw_lcd/elena_network.ppm",lcd_test);}
  {Simulator demo;demo.begin_run();demo.s.state=State::Open;demo.s.floor=2;demo.s.target=2;demo.s.pos=6;demo.s.door=100;demo.s.load=45;

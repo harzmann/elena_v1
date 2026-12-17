@@ -1,6 +1,12 @@
-﻿# ChangeLog
+# ChangeLog
 
 Die Baugruppen haben eigene Revisionsnummern. Dieses Protokoll beschreibt den gemeinsamen Veröffentlichungsstand; Details des Simulators stehen in [simulator_rp2040/CHANGELOG.md](simulator_rp2040/CHANGELOG.md).
+
+## 2026-12-17 – Headless-Simulatorquellen und gemeinsame Build-Unterstützung
+
+- Quellen des Raspberry-Pi-Headless-Simulators 1.6.5 mit Python-Dienst, nativer C++-Anbindung, React-Oberfläche, Protokolladaptern, Tests und Anleitungen ergänzt.
+- Zugehörige gemeinsame Pico-Quellen und Build-/Artefaktprüfwerkzeuge übernommen. Quellkopien bytegleich zum Arbeitsstand geprüft; Python-Dateien auf Syntax geprüft. 13 Zeitstempel-/Protokolltests unter Linux bestanden.
+- Veröffentlichung als Quellenstand. Keine neuen Firmware-, Windows- oder Web-Auslieferungsartefakte und kein Deployment.
 
 ## 2026-12-15 – Gemeinsamer Veröffentlichungs- und Auslieferungsstand
 

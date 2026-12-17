@@ -2,11 +2,13 @@
 #include <stdint.h>
 #include <math.h>
 #include <algorithm>
+#include "people_types.h"
 
 namespace lift {
 enum class State:uint8_t { Boot,Idle,Closing,Locking,Accelerating,Cruising,Braking,Leveling,Opening,Open,Obstruction,Overload,Emergency,PowerFail,Rescue,Fire,Inspection,Maintenance,DoorFault,SafetyStop };
 enum class Fault:uint8_t { None,Obstruction,Overload,Emergency,Power,Fire,Inspection,Maintenance,Door,Safety };
-enum class Mode:uint8_t { Normal,Demo,Manual };
+enum class Mode:uint8_t { Normal,Demo,Manual,People };
+inline const char* mode_name(Mode m){return m==Mode::People?"PERSONEN":m==Mode::Demo?"DEMO":m==Mode::Manual?"MANUELL":"NORMAL";}
 inline const char* name(State s) {
  static const char* n[]={"START","BEREIT","TUER ZU","VERRIEGELN","ANFAHREN","FAHRT","BREMSEN","BUENDIG","TUER AUF","OFFEN","LICHTSCHRANKE","UEBERLAST","NOTHALT","NETZAUSFALL","BEFREIUNG","BRANDFAHRT","INSPEKTION","WARTUNG","TUERFEHLER","SICHERHEIT"};
  return n[(unsigned)s];
@@ -16,7 +18,11 @@ struct Snapshot {
  float pos=0,vel=0,door=0; int8_t floor=0,target=0,dir=0; uint8_t load=0,calls=0;
  bool locked=false,power=true,safety=true,alarm=false,paused=false,running=true;
  uint32_t trips=0,seq=0; uint64_t sim_ms=0;
+ TrafficView traffic;
 };
+}
+#include "people.h"
+namespace lift {
 // Monotonic, deterministic 20 ms plant model. No peripheral access here.
 class Simulator {
 public:
@@ -25,15 +31,23 @@ public:
  uint64_t next_call=8000,next_demo=90000; unsigned demo_index=0;
  bool auto_clear=false; uint64_t clear_at=0;
  bool inspection_journey=false;
- void reset_run(bool run){uint32_t seq=s.seq+1,seed=initial_seed;Mode m=s.mode;*this=Simulator{};initial_seed=rng=seed;s.mode=m;s.seq=seq;s.running=run;}
+ People people;uint64_t generation=0;
+ void reset_run(bool run){uint32_t seq=s.seq+1;Mode m=s.mode;uint64_t now=s.sim_ms;
+  if(run)++generation;people.reset(generation,initial_seed,now,run&&m==Mode::People);
+  s=Snapshot{};s.mode=m;s.seq=seq;s.running=run;rng=initial_seed;
+  age=remain=origin=distance=ta=tc=peak=0;next_call=8000;next_demo=90000;demo_index=0;auto_clear=false;clear_at=0;inspection_journey=false;
+  if(m==Mode::People)people.publish(*this);
+ }
  void begin_run(){if(!s.running)reset_run(true);}
  void end_run(){if(s.running)reset_run(false);}
  void state(State n) {if(s.state!=n){s.state=n;age=0;++s.seq;}}
  bool at_floor()const{return fabsf(s.pos-roundf(s.pos/3.f)*3.f)<.015f;}
  void locate(){s.floor=at_floor()?int8_t(lroundf(s.pos/3.f)):-1;}
  uint32_t random(){rng^=rng<<13;rng^=rng>>17;rng^=rng<<5;return rng;}
- void call(unsigned f){if(s.running&&f<5){s.calls|=1u<<f;++s.seq;}}
- void mode(Mode m){s.mode=m;++s.seq;}
+ void call(unsigned f){if(s.mode!=Mode::People&&s.running&&f<5){s.calls|=1u<<f;++s.seq;}}
+ bool mode(Mode m){if(unsigned(m)>3||(s.running&&(m==Mode::People||s.mode==Mode::People)))return false;s.mode=m;if(m==Mode::People)people.publish(*this);++s.seq;return true;}
+ bool traffic(TrafficSettings v){if(s.running||unsigned(v.profile)>2||unsigned(v.clock)>1||unsigned(v.intensity)>2)return false;people.settings=v;people.publish(*this);++s.seq;return true;}
+ void traffic_clock(uint32_t epoch){people.clock(epoch,s.sim_ms);}
  bool moving()const{return fabsf(s.vel)>.0001f;}
  void inject(Fault f,bool timed=false){
   if(!s.running)return;
@@ -45,7 +59,7 @@ public:
   if(f==Fault::Obstruction || f==Fault::Overload || f==Fault::Door){
    // Passenger/door conditions are injected at a landing, never open a moving car.
    if(moving() || !at_floor()){s.fault=Fault::None;auto_clear=false;return;}
-   if(f==Fault::Overload){s.load=115;s.locked=false;state(State::Overload);}
+   if(f==Fault::Overload){if(s.mode!=Mode::People)s.load=115;s.locked=false;state(State::Overload);}
    if(f==Fault::Obstruction){s.locked=false;state(State::Obstruction);}
    if(f==Fault::Door){s.locked=false;state(State::DoorFault);}
   } else if(f==Fault::Fire){s.calls=1;state(moving()?s.state:State::Fire);}
@@ -64,8 +78,7 @@ public:
   if(moving())return;
   auto_clear=false;inspection_journey=false;
   s.fault=Fault::None;s.power=true;s.safety=true;s.alarm=false;
-  if(s.load>100)s.load=45;
-  s.calls=0;
+  if(s.mode!=Mode::People){if(s.load>100)s.load=45;s.calls=0;}
   if(!at_floor()){s.target=std::max(0,std::min(4,int(lroundf(s.pos/3.f))));s.locked=true;state(State::Rescue);}
   else {s.target=s.floor;s.locked=false;state(State::Opening);}
   ++s.seq;
@@ -81,6 +94,7 @@ public:
   if(!s.running||s.paused)return;
   const float dt=dt_ms*.001f; s.sim_ms+=dt_ms;age+=dt;
   if(auto_clear && s.sim_ms>=clear_at && !moving())clear();
+  if(s.mode==Mode::People){people.tick(*this,dt);return;}
   if(s.mode!=Mode::Manual && s.fault==Fault::None && s.sim_ms>=next_call){call(random()%5);next_call=s.sim_ms+8000+random()%17001;}
   if(s.mode==Mode::Demo && s.fault==Fault::None && s.sim_ms>=next_demo){
    Fault f=Fault(1+demo_index%9);
@@ -135,7 +149,8 @@ public:
   if(s.state==State::Locking && fabsf(s.target*3.f-s.pos)<.001f){s.locked=true;s.dir=0;state(State::Idle);}
  }
 };
-inline uint16_t flags(const Snapshot&s){return (s.door>=99?1:0)|(s.locked?2:0)|(fabsf(s.vel)>.0001f?4:0)|(s.dir>0?8:0)|(s.dir<0?16:0)|(s.safety?32:0)|(s.power?64:0)|(s.alarm?128:0)|(s.load>100?256:0)|(s.fault==Fault::Inspection?512:0)|(s.fault==Fault::Fire?1024:0)|(s.fault==Fault::Maintenance?2048:0)|(s.state==State::Leveling?4096:0)|(s.floor>=0?8192:0);}
+inline bool overloaded(const Snapshot&s){return s.load>100||(s.mode==Mode::People&&s.traffic.kg>630)||s.fault==Fault::Overload;}
+inline uint16_t flags(const Snapshot&s){return (s.door>=99?1:0)|(s.locked?2:0)|(fabsf(s.vel)>.0001f?4:0)|(s.dir>0?8:0)|(s.dir<0?16:0)|(s.safety?32:0)|(s.power?64:0)|(s.alarm?128:0)|(overloaded(s)?256:0)|(s.fault==Fault::Inspection?512:0)|(s.fault==Fault::Fire?1024:0)|(s.fault==Fault::Maintenance?2048:0)|(s.state==State::Leveling?4096:0)|(s.floor>=0?8192:0);}
 inline uint8_t crc8(const uint8_t*p,unsigned n){uint8_t c=0;while(n--){c^=*p++;for(int i=0;i<8;i++)c=(c&128)?uint8_t((c<<1)^7):uint8_t(c<<1);}return c;}
 inline void packet(const Snapshot&s,uint32_t uptime,uint32_t epoch,uint8_t health,uint8_t*b){
  auto w16=[&](int i,uint16_t v){b[i]=v;b[i+1]=v>>8;};auto w32=[&](int i,uint32_t v){w16(i,v);w16(i+2,v>>16);};

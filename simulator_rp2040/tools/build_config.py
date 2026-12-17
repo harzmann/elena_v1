@@ -4,9 +4,14 @@ import hashlib
 import json
 import os
 import subprocess
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT.parent if ROOT.name == "Quellcode" else ROOT.parent / "output/aufzugssimulator_pico2w_v15"
+if os.environ.get('ELENA_BUILD_ENTRY')!='1':raise SystemExit('Use python tools/build_windows_v11.py --pico-tools from the workspace root')
+sys.path.insert(0,str(ROOT.parent))
+from build_support.pe_identity import embed
+from tools.provenance_gate import require_artifact
+OUT = ROOT.parent if ROOT.name == "Quellcode" else ROOT.parent / "output/aufzugssimulator_pico2w_v16"
 OUT = Path(os.environ.get('LIFT_RELEASE_DIR', str(OUT)))
 OUT.mkdir(parents=True, exist_ok=True)
 compiler = Path(os.environ.get("WINDIR", "C:/Windows")) / "Microsoft.NET/Framework64/v4.0.30319/csc.exe"
@@ -19,6 +24,8 @@ subprocess.run([str(compiler), "/nologo", "/target:winexe", "/optimize+", "/code
                 "/win32manifest:" + str(ROOT / "tools/windows_shared/app.manifest"),
                 "/resource:" + str(ROOT / "assets/elena-logo.png") + ",ElenaLogo",
                 "/resource:" + str(ROOT / "assets/elena.ico") + ",ElenaIcon", *map(str, sources)], check=True)
+embed(ROOT.parent,exe,'pico-config-windows')
+require_artifact(ROOT.parent,'windows',exe,target='pico-config-windows')
 result = OUT / "Konfiguration_Selbsttest.txt"
 subprocess.run([str(exe), "--self-test", "--result", str(result)], check=True)
 assert result.read_text(encoding="utf-8-sig") == "SELFTEST OK"

@@ -1,0 +1,10 @@
+# Copyright (c) 2026 Jörg Harzmann.
+[Unit]
+Description=Watch constrained ELENA WLAN configuration requests
+
+[Path]
+PathExists=/var/lib/elena-simulator/ap-request.json
+Unit=elena-service-ap.service
+
+[Install]
+WantedBy=multi-user.target

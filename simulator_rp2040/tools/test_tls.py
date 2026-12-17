@@ -16,7 +16,7 @@ import time
 import ziglang
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT.parent if ROOT.name == 'Quellcode' else ROOT.parent/'output/aufzugssimulator_pico2w_v15'
+OUT = ROOT.parent if ROOT.name == 'Quellcode' else ROOT.parent/'output/aufzugssimulator_pico2w_v16'
 CACHE = Path(os.environ['USERPROFILE'])/'.cache/aufzug-sim'
 SDK = CACHE/'pico-sdk/lib/mbedtls'
 PROBE = CACHE/'tls-regression'

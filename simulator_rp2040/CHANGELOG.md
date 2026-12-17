@@ -1,5 +1,15 @@
 # Änderungen
 
+## 2026-12-15 - V1.6.0: Personenbetrieb und Richtungssammelsteuerung
+
+- Betriebsart PERSONEN (3) mit getrenntem Personenmodell und Dispatcher ohne Zugriff auf private Fahrtziele. Außenrufe aufwärts/abwärts, zeitversetzte Kabinentasten, richtungsbezogene Quittierung und sichere Zwischenhalte.
+- Statischer Pool mit 128 Personen, 8-Personen-/630-kg-Kabine, individuelle Gewichte und Durchgänge; Last aus tatsächlicher Belegung, Überlast-Rücktritt, keine Wiedereinstiegsschleife und keine verwaisten Rufe nach Einstieg bei offener Tür.
+- Gemischt/Wohnhaus/Büro, Tagesverlauf Europe/Berlin mit Sommerzeit oder Dauerbetrieb, 30/120/360 Personen pro Stunde und dokumentierte Tages-/Wochenendfaktoren.
+- LCD-Tastermenü und Windows-Konfiguration ergänzt, versioniertes CFG-Format 2 mit Leser für Version 1, I2C-Layout erhalten und Moduswert 3 dokumentiert. Keine Schemaänderung an der ELENA-Webzentrale oder Änderung des integrierten ESP32-Simulators.
+- Personenlog P*.CSV mit 64-Bit-Laufkennung und Warte-/Beförderungszeiten; asynchrones Schreiben, gemeinsames Schließen/Rotieren und sichere USB-Übergabe; Auswertungswerkzeug ergänzt.
+- Aktuelle Firmware-/Windows-Buildeinstiege um Pico und native PE-Ressourcen erweitert. Fertige BIN/UF2/EXE werden gegen aktuellen Quellstand geprüft; private Nachweise bleiben extern.
+- Benutzerhandbuch mit Bedienung, sämtlichen Parametern, tatsächlichen Displaybildern und Hitachi-/Curtin-/ILE-Quellen ergänzt. Host- und Regressionsprüfungen; Hardwareabnahme mangels angeschlossenem Pico offen.
+
 ## 2026-12-13 - V1.5.0: WLAN und ELENA-Webzentrale
 
 - Pico 2 W sendet simulierte Zustände direkt per WLAN/HTTPS an die ELENA-Webzentrale; Zugangsdaten werden separat konfiguriert.

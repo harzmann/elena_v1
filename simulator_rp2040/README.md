@@ -1,4 +1,8 @@
-# Aufzugssimulator V1.5.2 - Pico 2 W, WLAN und ELENA
+# Aufzugssimulator V1.6.0 - Pico 2 W mit Personenbetrieb
+
+Neu: **PERSONEN** als vierte Betriebsart. Virtuelle Fahrgäste drücken außen aufwärts/abwärts und wählen erst nach dem Einstieg ihre Zieletage. Richtungssensitive Vollsammelsteuerung, Zwischenhalte innerhalb des Bremswegs, tatsächliche Personenlast, Kapazitätsgrenze und Überlast-Rücktritt. Gebäudeprofile Gemischt/Wohnhaus/Büro, RTC-Tagesverlauf oder Dauerbetrieb, drei Auslastungen. Keine zufälligen Ziel-/Parkfahrten im Personenmodus.
+
+Die vollständige Bedienung, Modellparameter und fachlichen Quellen einschließlich Hitachi-Planungsleitfaden stehen in [docs/PERSONENBETRIEB.md](docs/PERSONENBETRIEB.md). Die Lieferung liegt unter `../output/aufzugssimulator_pico2w_v16`; PDF: `Benutzerhandbuch_Pico2W_V1_6.pdf`. Der integrierte ESP32-/ELENA-Simulator bleibt unverändert.
 
 Firmware 1.5.2 verwendet HTTPS-Verbindungen für mehrere Meldungen und begrenzt das Nachsenden auf maximal fünf Meldungen pro Sekunde. Nach jeder bestätigten Meldung bleibt die dauerhafte SD-Quittierung erhalten. Der tatsächliche Sendecode wird mit Verbindungs- und Antwortfehlern geprüft.
 
@@ -31,27 +35,30 @@ Windows, Python 3.11+, Git, CMake, Ninja und Arm GNU Toolchain (getestet: 14.2) 
 
 ```powershell
 python tools/setup_pico2w.py
-python tools/build_pico2w.py
+# Aus dem vollständigen ELENA-Arbeitsbaum:
+python ../tools/build_firmware_v11.py --pico2w
 python -m pip install ziglang==0.13.0
 python tools/test.py --pico2w
 python tools/test_storage.py
 python tools/test_network.py
 python tools/test_tls.py
 python tools/test_runtime_network.py
+python tools/test_people.py
 ```
 
 Das Setup fixiert Pico SDK 2.2.0, TinyUSB, FatFs und offizielles picotool 2.2.0-a4. Der Download wird anhand des in dependencies.lock.json festgelegten SHA256 geprüft. Das SDK erzeugt die RP2350-UF2 samt Metadaten und zusätzlichem absoluten Block. Keine manuelle Umbenennung oder Änderung einer RP2040-UF2 verwenden.
 
-Der Build erzeugt außerdem Konfigurationsprogramm und Windows-Zeithelfer mit dem C#-Compiler des .NET Framework 4 und bettet beide EXE-Dateien in die Firmware ein. Lieferung im Arbeitsprojekt: `../output/aufzugssimulator_pico2w_v15/START_ELENA.html`. UF2: `aufzug_sim_pico2_w.uf2`. Im entpackten Paket liegt die Startseite eine Ebene über Quellcode.
+Der aktuelle Einstieg baut die PC-Werkzeuge über `../tools/build_windows_v11.py --pico-tools`, prüft native PE-Ressourcen, bettet die EXE-Dateien ein und prüft fertige BIN und UF2. Öffentliche Herkunftskennungen bleiben unverändert, private Belege bleiben extern. Der vollständige ELENA-Arbeitsbaum und seine lokale Prüfkonfiguration werden zum Bauen benötigt. Die Projektquellen im ZIP werden in diesen Arbeitsbaum übernommen; private Prüfdaten sind bewusst nicht enthalten.
 
 Dokumente, Bilder und ZIP neu erzeugen:
 
 ```powershell
 python -m pip install pillow
-python tools/release_wireless.py
+python tools/manual_people.py
+python tools/release_people.py
 ```
 
-Zuvor Build und Hosttests ausführen. Das alte Skript `release_pico2w.py` gehört zur archivierten V1.4-Dokumentation.
+Zuvor aktuellen Build und Hosttests ausführen. Die älteren Releaseskripte sind keine Freigabeeinstiege für V1.6. Die neue Paketierung führt vor Seiteneffekten die Herkunftsprüfung und die Prüfung aller fertigen Auslieferungsartefakte aus.
 
 ## USB und Daten
 
@@ -67,7 +74,7 @@ Die Firmware installiert `Aufzug-RTCSync.exe` aus dem Flash in das Stammverzeich
 
 Die Diagnoseseite zeigt freien und gesamten SD-Speicher in MiB, Karten-/Logstatus und den Installationsstatus des Tools. Freier Platz wird beim Start und alle zehn Sekunden neu bestimmt. Im PC-Modus steht `CA` für den Stand vor der USB-Freigabe; den aktuellen Wert zeigt der Windows-Explorer. `SDINFO` liefert dieselben Diagnosewerte über CDC. Eine nicht lesbare oder fehlende Karte wird als Fehler/ohne Medium gemeldet; sie wird niemals automatisch formatiert.
 
-Im PC-Modus sind Simulations-Steuerbefehle und Taster gesperrt. HELP, STATUS, SDINFO, TIME und das abgesicherte LIFT-TIME-Protokoll bleiben nutzbar. I2C-Datenformat Version 1 und CSV bleiben kompatibel; Diagnosebyte 30 Bit 7 kennzeichnet zusätzlich den PC-Modus, Bit 6 gestoppt, Bit 2 Pause. Vor SD-Entnahme im autonomen Betrieb SD FREI wählen; am PC dessen Auswerfen-Funktion verwenden.
+Im PC-Modus sind Simulations-Steuerbefehle und Taster gesperrt. HELP, STATUS, SDINFO, TIME und das abgesicherte LIFT-TIME-Protokoll bleiben nutzbar. I2C-Datenformat Version 1 und Zustands-CSV bleiben erhalten; Modusbyte 27 kennt zusätzlich Wert 3 (Personen), Rufbyte 26 ist die Vereinigungsmaske. Diagnosebyte 30 Bit 7 kennzeichnet PC-Modus, Bit 6 gestoppt, Bit 2 Pause. Personenereignisse stehen zusätzlich in P0000001.CSV usw.; `tools/analyze_people.py` wertet Warte-/Beförderungszeiten aus. Vor SD-Entnahme im autonomen Betrieb SD FREI wählen; am PC dessen Auswerfen-Funktion verwenden.
 
 Übernahme aus Tiny DLTNG: Geräteerkennung, Zeitprotokoll und Selbsttests des Windows-Helfers, Installations-/Wiederherstellungsprinzip und exklusive MSC-Übergabe. Herkunft und Hashes stehen in `licenses/Tiny-DLTNG-Reuse.json`; das Originalprojekt bleibt unverändert. Die neuen USB-/RTCSync-Funktionen betreffen das Pico-2-W-Ziel.
 
@@ -82,6 +89,6 @@ Der Gegenbuild landet unter tmp/pico2w_port/legacy_build. Die bisherigen Werkzeu
 
 ## Nachweise
 
-Der gleiche C++-Kern wird für 24 simulierte Stunden Normalbetrieb und 40 Minuten Demo geprüft. Hinzu kommen RTC/FAT-Datum, Farbansicht, Rand, Tür-/Lastbereiche, Menü und unabhängige Paket-/CSV-Prüfung. Tatsächlicher FatFs-Code, Speicherdienst und MSC-Callbacks werden mit einer RAM-Karte geprüft: exklusiver Zugriff, Teilsektoren, Bereichsgrenzen, Auswerfen, Fehler, volle/fehlende/unformatierte Karten sowie Tool-Installation und Wiederherstellung. C#-Protokolltests prüfen Nonce, Version, UTC und Rückmeldungen. Das LCD nutzt einen statischen Bildpuffer und nicht blockierende SPI-DMA. WLAN/Bluetooth bleiben unbenutzt.
+Der gleiche C++-Kern wird für 24 simulierte Stunden Normalbetrieb und 40 Minuten Demo geprüft; zusätzlich drei 24-Stunden-Tagesläufe der Personenprofile. Hinzu kommen verdeckte Ziele, frühe/späte Zwischenrufe, getrennte Richtungsquittierung, Pool-/Kabinenkapazität, Überlast-Rücktritt, RTC/Sommerzeit, LCD, Menüs und I2C. Tatsächlicher FatFs-Code und MSC-Callbacks werden auf einer RAM-Karte einschließlich Personenlog geprüft. WLAN/TLS und der tatsächliche Sender werden auf dem Host mit Verbindungsfehlern geprüft. Bluetooth bleibt unbenutzt.
 
 Keine physische Hardwareabnahme erfolgt. Echte Farben/Ausrichtung, Taster, SD, RTC-Backup und I2C sind am aufgebauten Gerät noch zu prüfen. Das benachbarte Tiny-Projekt und die ESP32-Notruf-Firmware bleiben unverändert.

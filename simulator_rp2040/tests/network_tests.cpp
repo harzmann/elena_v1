@@ -34,6 +34,9 @@ void receipt(const std::string&body,int code,bool expect){
 int main(int argc,char**argv){
  const std::string config="ELENA-PICO/1\r\nwifi=1\r\nssid=Labor\r\npassword=local-test-only\r\ntoken=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\r\ndevice_id=c2aa1012-4155-4fad-9050-e18c5a670017\r\nmode=2\r\nautostart=1\r\nseed=123\r\n";
  Config c;check(parse_config(config.data(),config.size(),c),"Windows-compatible configuration");check(c.wifi&&c.autostart&&c.mode==2&&c.seed==123,"settings preserved");
+ std::string v2=config;v2.replace(0,12,"ELENA-PICO/2");v2.replace(v2.find("mode=2"),6,"mode=3");v2+="traffic_profile=2\ntraffic_clock=1\ntraffic_intensity=2\n";
+ check(parse_config(v2.data(),v2.size(),c)&&c.mode==3&&c.traffic.profile==lift::TrafficProfile::Office&&c.traffic.clock==lift::TrafficClock::Continuous&&c.traffic.intensity==lift::TrafficIntensity::Busy,"version 2 people config");
+ for(const std::string&bad:{v2+"traffic_clock=1\n",v2.substr(0,v2.find("traffic_profile")),config+"traffic_clock=1\n"})check(!parse_config(bad.data(),bad.size(),c),"strict cross-version field validation");
  for(const std::string&bad:{config+"wifi=1\n",config+"unknown=x\n",std::string(769,'x')})check(!parse_config(bad.data(),bad.size(),c),"strict config rejection");
  check(!uuid_valid("c2aa1012-4155-4fad-9050-e18c5a67001z"),"device identity validation");
  lift::Simulator simulator;simulator.end_run();simulator.initial_seed=123;simulator.begin_run();check(simulator.rng==123,"configured seed on start");simulator.end_run();simulator.begin_run();check(simulator.rng==123,"configured seed survives restart");

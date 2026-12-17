@@ -1,0 +1,15 @@
+# Copyright (c) 2026 Jörg Harzmann.
+[Unit]
+Description=Apply constrained ELENA WLAN configuration
+After=NetworkManager.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/elena-simulator/service_ap.py --process-request
+TimeoutStartSec=90
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/elena-simulator /etc/NetworkManager/system-connections

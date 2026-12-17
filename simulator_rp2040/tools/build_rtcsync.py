@@ -1,8 +1,13 @@
 """Build the portable Windows helper and embed its exact bytes in firmware flash."""
 from pathlib import Path
-import os,subprocess,hashlib,json
+import os,subprocess,hashlib,json,sys
 ROOT=Path(__file__).resolve().parents[1]
-OUT=ROOT.parent if ROOT.name=='Quellcode' else ROOT.parent/'output/aufzugssimulator_pico2w_v15'
+if os.environ.get('ELENA_BUILD_ENTRY')!='1':raise SystemExit('Use python tools/build_windows_v11.py --pico-tools from the workspace root')
+sys.path.insert(0,str(ROOT.parent))
+from build_support.pe_identity import embed
+from build_support.binary_identity import verify
+from tools.provenance_gate import require_artifact
+OUT=ROOT.parent if ROOT.name=='Quellcode' else ROOT.parent/'output/aufzugssimulator_pico2w_v16'
 OUT=Path(os.environ.get('LIFT_RELEASE_DIR',str(OUT)))
 OUT.mkdir(exist_ok=True,parents=True)
 compiler=Path(os.environ.get('WINDIR','C:/Windows'))/'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
@@ -14,10 +19,15 @@ source_hashes={s.relative_to(ROOT).as_posix():hashlib.sha256(s.read_bytes()).hex
 if proof.exists() and exe.exists() and payload.exists():
  old=json.loads(proof.read_text(encoding='utf-8'))
  if old.get('sources')==source_hashes and old.get('sha256')==hashlib.sha256(exe.read_bytes()).hexdigest() and old.get('payload_sha256')==hashlib.sha256(payload.read_bytes()).hexdigest():
-  print('RTCSync unchanged; verified cached EXE/payload');raise SystemExit(0)
+  try:verify(ROOT.parent,'windows',exe,'pico-rtcsync-windows')
+  except ValueError:pass
+  else:
+   require_artifact(ROOT.parent,'windows',exe,target='pico-rtcsync-windows');print('RTCSync unchanged; verified cached EXE/payload');raise SystemExit(0)
 subprocess.run([str(compiler),'/nologo','/target:winexe','/optimize+','/codepage:65001','/out:'+str(exe),'/r:System.Windows.Forms.dll','/r:System.Drawing.dll','/r:System.Management.dll',
  '/win32icon:'+str(ROOT/'assets/elena.ico'),'/win32manifest:'+str(ROOT/'tools/windows_shared/app.manifest'),
  '/resource:'+str(ROOT/'assets/elena-logo.png')+',ElenaLogo','/resource:'+str(ROOT/'assets/elena.ico')+',ElenaIcon']+list(map(str,sources)),check=True)
+embed(ROOT.parent,exe,'pico-rtcsync-windows')
+require_artifact(ROOT.parent,'windows',exe,target='pico-rtcsync-windows')
 result=OUT/'RTCSync_Selbsttest.txt'
 subprocess.run([str(exe),'--self-test','--result',str(result)],check=True)
 assert result.read_text(encoding='utf-8-sig').strip()=='SELFTEST OK'

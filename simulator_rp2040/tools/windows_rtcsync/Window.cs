@@ -13,7 +13,7 @@ namespace LiftTime {
   readonly Timer timer=new Timer {Interval=1000};bool busy;int ticks;DateTime next=DateTime.MinValue;
   public Window(bool preview=false){
    AutoScaleDimensions=new SizeF(96,96);AutoScaleMode=AutoScaleMode.Dpi;
-   Text="ELENA · Aufzug-RTCSync 1.5.0";Icon=Elena.Branding.AppIcon();ClientSize=new Size(660,525);Font=new Font("Segoe UI",9);FormBorderStyle=FormBorderStyle.FixedDialog;MaximizeBox=false;
+   Text="ELENA · Aufzug-RTCSync 1.6.0";Icon=Elena.Branding.AppIcon();ClientSize=new Size(660,525);Font=new Font("Segoe UI",9);FormBorderStyle=FormBorderStyle.FixedDialog;MaximizeBox=false;
    var panel=new FlowLayoutPanel {Dock=DockStyle.Fill,FlowDirection=FlowDirection.TopDown,WrapContents=false,Padding=new Padding(16)};
    var branding=Elena.Branding.Header("PICO-SIMULATOR  |  RTCSYNC 1.5","Datum und Uhrzeit synchronisieren");branding.Dock=DockStyle.None;branding.Width=620;branding.Height=144;panel.Controls.Add(branding);
    panel.Controls.Add(new Label {Text="PC-Datum und UTC-Zeit -> Pico 2 W / DS3231",AutoSize=true});panel.Controls.Add(clock);

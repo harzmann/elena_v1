@@ -10,9 +10,10 @@ namespace LiftConfig {
  public sealed class Settings {
   public bool Wifi, AutoStart;
   public int Mode;
+  public int TrafficProfile,TrafficClock,TrafficIntensity=1;
   public uint Seed=0x20405;
   public string Ssid="",Password="",Token="",Device="";
-  public const string Header="ELENA-PICO/1", Host="elena.fleeton.info";
+  public const string Header="ELENA-PICO/2", LegacyHeader="ELENA-PICO/1", Host="elena.fleeton.info";
   static readonly UTF8Encoding Utf8=new UTF8Encoding(false,true);
   static void Text(string value,int maximum,string label) {
    if(Utf8.GetByteCount(value)>maximum)throw new InvalidDataException(label+": zu lang.");
@@ -23,29 +24,30 @@ namespace LiftConfig {
    if(!Regex.IsMatch(Token,"\\A[A-Za-z0-9_.~-]{32,96}\\z"))throw new InvalidDataException("Gültiger individueller Gerätetoken benötigt.");
   }
   public void Validate() {
-   if(Mode<0||Mode>2||Seed==0)throw new InvalidDataException("Ungültiger Simulationsmodus oder Zufallsstartwert.");
+   if(Mode<0||Mode>3||Seed==0||TrafficProfile<0||TrafficProfile>2||TrafficClock<0||TrafficClock>1||TrafficIntensity<0||TrafficIntensity>2)throw new InvalidDataException("Ungültiger Simulationsmodus, Personenparameter oder Zufallsstartwert.");
    Text(Ssid,32,"WLAN-Name");Text(Password,63,"WLAN-Passwort");Text(Token,96,"Gerätetoken");Text(Device,36,"Geräte-ID");
    if(Wifi){if(Ssid.Length==0||Utf8.GetByteCount(Password)<8)throw new InvalidDataException("WLAN-Name und WPA2-Passwort (8–63 UTF-8-Bytes) benötigt.");ValidateIdentity();}
   }
   public string Serialize() {
-   Validate();return Header+"\r\nwifi="+(Wifi?"1":"0")+"\r\nssid="+Ssid+"\r\npassword="+Password+"\r\ntoken="+Token+"\r\ndevice_id="+Device+"\r\nmode="+Mode+"\r\nautostart="+(AutoStart?"1":"0")+"\r\nseed="+Seed.ToString(CultureInfo.InvariantCulture)+"\r\n";
+   Validate();return Header+"\r\nwifi="+(Wifi?"1":"0")+"\r\nssid="+Ssid+"\r\npassword="+Password+"\r\ntoken="+Token+"\r\ndevice_id="+Device+"\r\nmode="+Mode+"\r\nautostart="+(AutoStart?"1":"0")+"\r\nseed="+Seed.ToString(CultureInfo.InvariantCulture)+"\r\ntraffic_profile="+TrafficProfile+"\r\ntraffic_clock="+TrafficClock+"\r\ntraffic_intensity="+TrafficIntensity+"\r\n";
   }
   public static Settings Parse(string text) {
    if(Utf8.GetByteCount(text)>768||text.IndexOf('\0')>=0)throw new InvalidDataException("Konfigurationsdatei beschädigt oder zu groß.");
-   var lines=text.Replace("\r\n","\n").Split('\n');if(lines.Length==0||lines[0]!=Header)throw new InvalidDataException("Nicht unterstütztes Konfigurationsformat.");
+   var lines=text.Replace("\r\n","\n").Split('\n');if(lines.Length==0||(lines[0]!=Header&&lines[0]!=LegacyHeader))throw new InvalidDataException("Nicht unterstütztes Konfigurationsformat.");bool legacy=lines[0]==LegacyHeader;
    var values=new Dictionary<string,string>(StringComparer.Ordinal);
    for(int i=1;i<lines.Length;i++){if(lines[i].Length==0)continue;int p=lines[i].IndexOf('=');if(p<=0)throw new InvalidDataException("Ungültige Konfigurationszeile.");string key=lines[i].Substring(0,p);if(values.ContainsKey(key))throw new InvalidDataException("Doppeltes Konfigurationsfeld.");values.Add(key,lines[i].Substring(p+1));}
-   string[] keys={"wifi","ssid","password","token","device_id","mode","autostart","seed"};if(values.Count!=keys.Length)throw new InvalidDataException("Unvollständige oder unbekannte Konfigurationsfelder.");
+   string[] keys=legacy?new[]{"wifi","ssid","password","token","device_id","mode","autostart","seed"}:new[]{"wifi","ssid","password","token","device_id","mode","autostart","seed","traffic_profile","traffic_clock","traffic_intensity"};if(values.Count!=keys.Length)throw new InvalidDataException("Unvollständige oder unbekannte Konfigurationsfelder.");
    foreach(string key in keys)if(!values.ContainsKey(key))throw new InvalidDataException("Konfigurationsfeld fehlt: "+key);
-   if((values["wifi"]!="0"&&values["wifi"]!="1")||(values["autostart"]!="0"&&values["autostart"]!="1")||!Regex.IsMatch(values["mode"],"\\A[0-2]\\z")||!Regex.IsMatch(values["seed"],"\\A[0-9]{1,10}\\z"))throw new InvalidDataException("Ungültiger Einstellungswert.");
+   if((values["wifi"]!="0"&&values["wifi"]!="1")||(values["autostart"]!="0"&&values["autostart"]!="1")||!Regex.IsMatch(values["mode"],legacy?"\\A[0-2]\\z":"\\A[0-3]\\z")||!Regex.IsMatch(values["seed"],"\\A[0-9]{1,10}\\z"))throw new InvalidDataException("Ungültiger Einstellungswert.");
+   if(!legacy&&(!Regex.IsMatch(values["traffic_profile"],"\\A[0-2]\\z")||!Regex.IsMatch(values["traffic_clock"],"\\A[0-1]\\z")||!Regex.IsMatch(values["traffic_intensity"],"\\A[0-2]\\z")))throw new InvalidDataException("Ungültige Personenparameter.");
    uint seed;if(!UInt32.TryParse(values["seed"],NumberStyles.None,CultureInfo.InvariantCulture,out seed))throw new InvalidDataException("Ungültiger Zufallsstartwert.");
-   var c=new Settings{Wifi=values["wifi"]=="1",AutoStart=values["autostart"]=="1",Mode=Int32.Parse(values["mode"],CultureInfo.InvariantCulture),Seed=seed,Ssid=values["ssid"],Password=values["password"],Token=values["token"],Device=values["device_id"]};c.Validate();return c;
+   var c=new Settings{Wifi=values["wifi"]=="1",AutoStart=values["autostart"]=="1",Mode=Int32.Parse(values["mode"],CultureInfo.InvariantCulture),Seed=seed,Ssid=values["ssid"],Password=values["password"],Token=values["token"],Device=values["device_id"]};if(!legacy){c.TrafficProfile=Int32.Parse(values["traffic_profile"],CultureInfo.InvariantCulture);c.TrafficClock=Int32.Parse(values["traffic_clock"],CultureInfo.InvariantCulture);c.TrafficIntensity=Int32.Parse(values["traffic_intensity"],CultureInfo.InvariantCulture);}c.Validate();return c;
   }
   public static void CheckDrive(string root) {
    string marker=Path.Combine(root,"ELENADEV.TXT");
    if(!File.Exists(marker))throw new InvalidDataException("Bitte den Datenträger des Pico-Simulators wählen.");
    string text=File.ReadAllText(marker,Utf8);
-   if(text.Length>256||!text.StartsWith(Header+"\r\nboard=pico2_w\r\n",StringComparison.Ordinal))throw new InvalidDataException("Der Datenträger gehört nicht zum unterstützten Pico-Simulator.");
+   if(text.Length>256||(!text.StartsWith(Header+"\r\nboard=pico2_w\r\n",StringComparison.Ordinal)&&!text.StartsWith(LegacyHeader+"\r\nboard=pico2_w\r\n",StringComparison.Ordinal)))throw new InvalidDataException("Der Datenträger gehört nicht zum unterstützten Pico-Simulator.");
   }
   public static Settings Load(string root) {
    CheckDrive(root);string path=Path.Combine(root,"ELENA.CFG");if(!File.Exists(path))path=Path.Combine(root,"ELENA.BAK");
@@ -72,9 +74,11 @@ namespace LiftConfig {
   public static void SelfTest() {
    string root=Path.Combine(Path.GetTempPath(),"elena-config-test-"+Guid.NewGuid().ToString("N"));Directory.CreateDirectory(root);
    try {
-    File.WriteAllText(Path.Combine(root,"ELENADEV.TXT"),Header+"\r\nboard=pico2_w\r\nfirmware=1.5.0\r\n",Utf8);
+    File.WriteAllText(Path.Combine(root,"ELENADEV.TXT"),Header+"\r\nboard=pico2_w\r\nfirmware=1.6.0\r\n",Utf8);
     var a=new Settings{Wifi=true,Ssid="Labor ä",Password="local-test-only",Token=new string('x',48),Device="c2aa1012-4155-4fad-9050-e18c5a670017",Mode=2,AutoStart=true,Seed=123};a.Save(root);
     var b=Load(root);if(b.Ssid!=a.Ssid||b.Token!=a.Token||b.Mode!=2||b.Seed!=123||!b.AutoStart)throw new Exception("Round trip");
+    a.Mode=3;a.TrafficProfile=2;a.TrafficClock=1;a.TrafficIntensity=2;a.Save(root);b=Load(root);if(b.Mode!=3||b.TrafficProfile!=2||b.TrafficClock!=1||b.TrafficIntensity!=2)throw new Exception("People settings round trip");
+    string old=a.Serialize().Replace(Header,LegacyHeader).Replace("mode=3","mode=2");old=old.Substring(0,old.IndexOf("traffic_profile=",StringComparison.Ordinal));b=Parse(old);if(b.Mode!=2||b.TrafficProfile!=0||b.TrafficClock!=0||b.TrafficIntensity!=1)throw new Exception("Legacy settings defaults");
     a.Mode=1;a.Save(root);if(Load(root).Mode!=1||File.Exists(Path.Combine(root,"ELENA.BAK")))throw new Exception("Atomic replacement");
     bool rejected=false;try{Parse(a.Serialize()+"wifi=1\r\n");}catch(InvalidDataException){rejected=true;}if(!rejected)throw new Exception("Duplicate key");
     rejected=false;try{Parse(a.Serialize().Replace("wifi=1","wifi=true"));}catch(InvalidDataException){rejected=true;}if(!rejected)throw new Exception("Strict boolean");

@@ -20,6 +20,7 @@
 #include "time_protocol.h"
 #include "elena_storage.h"
 #include "elena_runtime.h"
+#include "pico/rand.h"
 lift::LcdCanvas lcd_frame; // Static 115200-byte buffer; never allocate it on either stack.
 std::atomic<uint32_t> fat_epoch{0};
 LiftTimeProtocol time_protocol;
@@ -73,6 +74,13 @@ struct Button {int pin;bool raw=false,stable=false,armed=false;uint64_t changed=
  int poll(uint64_t ms){bool b=!gpio_get(pin);if(b!=raw){raw=b;changed=ms;}if(ms-changed>=30&&stable!=raw){stable=raw;if(!stable&&!armed){armed=true;return 0;}if(stable){down=ms;}else if(armed)return ms-down>=1500?2:1;}if(!b&&!stable)armed=true;return 0;}
 };
 Menu menu;
+#ifdef SIM_PICO2W_LCD
+bool drain_people(){
+ PersonEvent e;for(unsigned i=0;i<128&&sim.people.peek(e);i++){Record r{};r.person_event=true;r.event=e;r.epoch=clockchip.epoch();r.uptime_ms=time_us_64()/1000;
+  if(!queue_try_add(&logqueue,&r))return false;sim.people.pop(e);
+ }return true;
+}
+#endif
 void command(const char*s){
 #ifdef SIM_PICO2W_LCD
  char answer[96];if(time_protocol.process(s,time_us_64()/1000,answer,sizeof answer,[](uint32_t t){return clockchip.set(t);})){puts(answer);return;}
@@ -108,6 +116,7 @@ int main(){
  clockchip.init();sim.end_run();
 #ifdef SIM_PICO2W_LCD
  fat_epoch.store(clockchip.epoch());
+ sim.generation=(uint64_t(get_rand_32())<<32)|get_rand_32();
  for(int pin:{2,3,16,18,19,20,21}){gpio_init(pin);gpio_set_dir(pin,GPIO_IN);gpio_pull_up(pin);}
 #endif
  for(int pin:{15,17}){gpio_init(pin);gpio_set_dir(pin,GPIO_IN);gpio_pull_up(pin);}
@@ -133,22 +142,26 @@ int main(){
   if(pc&&!storage_usb_requested()){
    elena_runtime_note();
    sim.end_run();Record end{sim.s,time_us_64()/1000,clockchip.epoch(),dropped,lag,uint8_t(192|(clockchip.ok?1:0))};
-   if(queue_try_add(&logqueue,&end))storage_request_usb();
+   if(drain_people()&&queue_try_add(&logqueue,&end))storage_request_usb();
   }
   if(pc){menu.open=false;menu.page=2;}
   static bool settings_applied=false;lift::net::Config boot_config;unsigned config_state=elena_storage_config(boot_config);
   if(!settings_applied&&config_state){
    settings_applied=true;
-   if(config_state==2){sim.initial_seed=sim.rng=boot_config.seed;sim.mode(Mode(boot_config.mode));if(boot_config.autostart&&!pc){sim.begin_run();menu.open=false;}}
+   if(config_state==2){sim.initial_seed=sim.rng=boot_config.seed;sim.traffic(boot_config.traffic);sim.mode(Mode(boot_config.mode));if(boot_config.autostart&&!pc){sim.begin_run();menu.open=false;}}
   }
 #else
   bool pc=false;
 #endif
-  uint64_t now=time_us_64();unsigned catchup=0;while(now>=next_tick&&catchup++<5){sim.tick();next_tick+=20000;}if(now>=next_tick){++lag;next_tick=now+20000;}
+  uint64_t now=time_us_64();
+#ifdef SIM_PICO2W_LCD
+  sim.traffic_clock(clockchip.epoch());
+#endif
+  unsigned catchup=0;while(now>=next_tick&&catchup++<5){sim.tick();next_tick+=20000;}if(now>=next_tick){++lag;next_tick=now+20000;}
   int a=key0.poll(now/1000),b=key1.poll(now/1000);if(a&&!pc)menu.key0(a==2);
   if(b&&!pc&&menu.key1(sim,b==2)==UiAction::SdStop)stop_sd.store(true);
 #ifdef SIM_PICO2W_LCD
-  if(up.poll(now/1000)&&!pc){if(!menu.open){menu.open=true;menu.selected=0;}else menu.selected=(menu.selected+5)%6;}
+  if(up.poll(now/1000)&&!pc)menu.previous();
   if(down.poll(now/1000)&&!pc)menu.key0();
   if(press.poll(now/1000)&&!pc&&menu.key1(sim)==UiAction::SdStop)stop_sd.store(true);
   if(keyx.poll(now/1000)&&!pc&&sim.s.running){sim.s.paused=!sim.s.paused;++sim.s.seq;}
@@ -162,6 +175,8 @@ int main(){
   if(now>=rtc_at){rtc_at=now+10000000;clockchip.refresh();}
   uint32_t lost=dropped+storage_lost.load();
 #ifdef SIM_PICO2W_LCD
+  lost+=sim.people.lost_events();
+  if(!pc&&!stop_sd.load())drain_people();
   elena_runtime_update(sim.s,clockchip.epoch(),lost,pc||stop_sd.load());
 #endif
   uint8_t health=uint8_t(sd_health.load())|(clockchip.ok?1:0)|(sim.s.paused?4:0)|(lost?8:0)|(lag?16:0)|(!sim.s.running?64:0)|(pc?128:0);
@@ -174,7 +189,7 @@ int main(){
   if(now>=splash_until&&now>=display_at&&!lcd_busy()){
    display_at=now+200000;auto network=elena_runtime_view();
    if(pc||(!menu.open&&menu.page==2))lcd_storage(lcd_frame,storage_view(),clockchip.epoch(),health,lost,pc,network.wifi);
-   else if(menu.open)lcd_render_menu(lcd_frame,sim.s,menu.selected,network.wifi);
+   else if(menu.open)lcd_render_menu(lcd_frame,sim.s,menu.selected,network.wifi,menu.people_menu,menu.blocked);
    else if(menu.page==3)lcd_network(lcd_frame,network);
    else lcd_render(lcd_frame,sim.s,menu.page,clockchip.epoch(),health,lost,network.wifi);
    lcd_show(lcd_frame.pixels);

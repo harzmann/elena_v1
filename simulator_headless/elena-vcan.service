@@ -1,0 +1,11 @@
+[Unit]
+Description=ELENA virtual CAN laboratory interfaces
+Before=elena-simulator.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/elena-simulator/setup_vcan.py
+RemainAfterExit=true
+
+[Install]
+WantedBy=multi-user.target
