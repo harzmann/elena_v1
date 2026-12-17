@@ -1,0 +1,18 @@
+{
+  "variant": "E",
+  "timestamp_utc": "2026-12-17T20:18:14Z",
+  "source_sha256": {
+    "ELENA_COP_E_V02.kicad_pcb": "1fc4d41d2fb84da895410315eeb4738afe0c804b377bfa701290d0c67d6e84ee",
+    "ELENA_COP_E_V02.kicad_sch": "02ae5a7436503c22fa0513c9ab5887a66cd35df22efc686864e0277aa820b570",
+    "ELENA_COP_E_V02.kicad_pro": "61f3c53f336da08e846a18d677e6bcda04b10bae0f78c34310bcab86d773bb26",
+    "ELENA_COP_E_V02.kicad_dru": "493e910e2c50797cef33eb074fb706452e6751c345d6252c1cf4888f7f28665c"
+  },
+  "counts": {
+    "ERC": 0,
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  },
+  "all_native_counts_zero": true,
+  "supplier_or_functional_release": false
+}

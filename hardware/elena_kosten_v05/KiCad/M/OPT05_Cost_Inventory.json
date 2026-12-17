@@ -1,0 +1,20 @@
+{
+  "variant": "M",
+  "pcb_sha256": "5b4632a323ed3bd9856212531699067a85249599c3519d052e60c122239f5162",
+  "populated_references": 50,
+  "unique_mpns": 23,
+  "mpns_counted_per_side": 23,
+  "unique_mpn_footprint_types": 23,
+  "types_counted_per_side": 23,
+  "populated_sides": {
+    "Top": 50
+  },
+  "smd_solder_lands_per_board": 278,
+  "xray_candidate_refs": [
+    "U20"
+  ],
+  "xray_count_is_estimate_until_standard_online_quote": true,
+  "individual_process_approval_required": false,
+  "off_board_or_post_smt": [],
+  "assembly_quantity": 25
+}

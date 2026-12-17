@@ -4,6 +4,25 @@
 
 Download offline HTML files and open them locally in a browser; their 3D resources are embedded.
 
+## PCB variants: Standard JLCPCB and Premium
+
+**Standard JLCPCB** is the current four-copper-layer OPT-05 revision for the central unit, COP-E, COP-XE and 4G/LTE. It uses mechanical vias starting at 0.30 mm drill, two-sided soldermask tenting and normal SMT assembly; individual process confirmation is not a design prerequisite. Both COP variants receive power centrally through SPE; the external 55 V converter is documented and included separately in the cost model.
+
+[Current A3 documents and manufacturing data](output/elena_kosten_v05/README.md) · [Complete ZIP package](output/elena_kosten_v05/ELENA_OPT05_Gesamtpaket.zip) · [Standard manufacturing parameters](output/elena_kosten_v05/Standardfertigung.md) · [Cost model for 25 assembled units each](output/elena_kosten_v05/Kalkulation/README.md) · [Native KiCad sources](hardware/elena_kosten_v05/KiCad/). The linked technical dossier is in German.
+
+**Premium** identifies the previous six-layer designs: PROTO-04 for the central unit and COP-XE, and SMT-04 for COP-E. I/O and BoTouch retain their respective existing revisions. Their own revision, power and manufacturing requirements still apply; these variants are not interchangeable fabrication sets. Linked enclosure images and 3D viewers show their stated earlier revisions and do not automatically represent OPT-05 component placement.
+
+| Component | Standard JLCPCB – four layers | Premium – previous six layers |
+|---|---|---|
+| Central unit | [A3 documents and manufacturing data](output/elena_kosten_v05/Zentrale/) | [PROTO-04: sources and verification](output/elena_prototyp_v04/Zentrale/Fertigungsdaten/Export_Audit.json) |
+| COP-E | [A3 documents and manufacturing data](output/elena_kosten_v05/COP-E/) | [SMT-04: KiCad](hardware/elena_smt_v04/KiCad/E/) |
+| COP-XE | [A3 documents and manufacturing data](output/elena_kosten_v05/COP-XE/) | [PROTO-04: sources and verification](output/elena_prototyp_v04/COP-XE/Fertigungsdaten/Export_Audit.json) |
+| 4G/LTE | [A3 documents and manufacturing data](output/elena_kosten_v05/4G-LTE/) | No six-layer version; [older four-layer design](hardware/elena_prototyp_v04/KiCad/M/) |
+| Standard intercom – BoTouch | No OPT-05 variant yet | [Six-layer main PCB and two-layer microphone PCB](hardware/elena_sprechstelle_v01/README.md) |
+| 8/8 DI/DO | No OPT-05 variant yet | [Six-layer design](hardware/elena_v02/KiCad/I/) |
+
+“Standard intercom” denotes the BoTouch form factor; “Standard JLCPCB” denotes the manufacturing variant. Native ERC/DRC, unconnected items and schematic parity each report zero findings for all four OPT-05 components. CAD checks do not replace functional and physical prototype qualification. Previous prototype and series revisions remain available below as archives.
+
 ## Project description
 
 ELENA is a development project for elevator emergency calls, voice communication, networking and installation analytics. It combines a central unit, intercom stations, optional I/O and cellular modules, a Pico elevator simulator and a web control centre. “Elevator Network Assistent” is the project's product name.
@@ -17,12 +36,12 @@ ESP32-based central unit with RJ45 Ethernet and the intended SIP emergency call 
 | Document | Link |
 |---|---|
 | Interactive 3D and exploded view | [Central unit in the browser](https://harzmann.github.io/elena_v1/?model=Z) · [Offline viewer](output/elena_v02/ELENA_Explosionszeichnung_Interaktiv.html?model=Z) |
-| Schematic | [Central unit – A3 PDF](output/elena_v02/PDF/ELENA_Zentrale_Stromlauf_A3_V02.pdf) |
-| PCB layout | [Central unit – A3 PDF](output/elena_v02/PDF/ELENA_Zentrale_Layout_A3_V02.pdf) |
+| Schematic | [Standard JLCPCB – 4 layers, A3](output/elena_kosten_v05/Zentrale/ELENA_Zentrale_Stromlaufplan_A3_OPT05.pdf) · [Premium – 6 layers, A3](output/elena_prototyp_v04/Zentrale/ELENA_Zentrale_Stromlaufplan_A3_PROTO04.pdf) |
+| PCB layout | [Standard JLCPCB – 4 layers, A3](output/elena_kosten_v05/Zentrale/ELENA_Zentrale_Layout_A3_OPT05.pdf) · [Premium – 6 layers, A3](output/elena_prototyp_v04/Zentrale/ELENA_Zentrale_Layout_A3_PROTO04.pdf) |
 | Product views | [Product image](output/elena_v02/Bilder/Zentrale_Produktbild.png) · [Connector detail](output/elena_v02/Bilder/Zentrale_Anschluesse_Detail.png) · [A3 product views](output/elena_v02/PDF/ELENA_Produktbilder_Ansichten_A3.pdf) |
-| Sources and verification | [KiCad](hardware/elena_v02/KiCad/Z/) · [Hardware status and manufacturing requirements](hardware/elena_v02/STATUS.md) |
+| Sources and verification | [Standard JLCPCB – KiCad](hardware/elena_kosten_v05/KiCad/Z/) · [Premium – KiCad PROTO-04](hardware/elena_prototyp_v04/KiCad/Z/) · [Premium – verification](output/elena_prototyp_v04/Zentrale/Fertigungsdaten/Export_Audit.json) |
 
-Routing revision V03 retains the V02 filenames: fully routed six-layer HDI prototype, with native ERC/DRC reporting no errors, warnings, unconnected items or schematic mismatches. Full COP and emergency-light loads still require the separate **Class 14 central-unit modification**; the existing Class 13 design is insufficient for this configuration.
+**Premium:** fully routed six-layer PROTO-04 revision with SPE Class 14. Its [fabrication data and verification reports](output/elena_prototyp_v04/Zentrale/Fertigungsdaten/Export_Audit.json) document that revision. Product and enclosure views above still show V02/V03.
 
 ## ELENA intercom stations
 
@@ -33,24 +52,24 @@ Intended to replace a 2N 919640E when used with the ELENA central unit. The micr
 | Document | Link |
 |---|---|
 | Interactive 3D and exploded view | [COP-E](https://harzmann.github.io/elena_v1/cop/e/) · [Installation view](https://harzmann.github.io/elena_v1/cop/e/?mode=installation) · [Offline file](output/elena_cop_v02/ELENA_COP_E_Interaktiv.html) |
-| Schematic | [COP-E – A3 PDF](output/elena_cop_v02/PDF/ELENA_COP_E_Stromlauf_A3_V02.pdf) |
-| PCB layout | [COP-E – A3 PDF](output/elena_cop_v02/PDF/ELENA_COP_E_Layout_A3_V02.pdf) |
+| Schematic | [Standard JLCPCB – 4 layers, A3](output/elena_kosten_v05/COP-E/ELENA_COP-E_Stromlaufplan_A3_OPT05.pdf) · [Premium – 6 layers, A3](output/elena_smt_v04/SMT4_PDF/ELENA_COP-E_Stromlaufplan_A3_SMT04.pdf) |
+| PCB layout | [Standard JLCPCB – 4 layers, A3](output/elena_kosten_v05/COP-E/ELENA_COP-E_Layout_A3_OPT05.pdf) · [Premium – 6 layers, A3](output/elena_smt_v04/SMT4_PDF/ELENA_COP-E_Layout_A3_SMT04.pdf) |
 | Product views | [Product image](output/elena_cop_v02/Bilder/E/Produktbild.png) · [Mechanical drawings, views and printable explosion – A3](output/elena_cop_v02/PDF/ELENA_COP_E_Mechanik_A3_V02.pdf) |
-| Sources and verification | [KiCad V02](hardware/elena_cop_v02/KiCad/E/) · [Verification status](hardware/elena_cop_v02/Pruefberichte/STATUS_E.json) · [Assembly and limitations](hardware/elena_cop_v02/README.md) |
+| Sources and verification | [Standard JLCPCB – KiCad](hardware/elena_kosten_v05/KiCad/E/) · [Premium – KiCad SMT-04](hardware/elena_smt_v04/KiCad/E/) · [Premium – verification](output/elena_smt_v04/SMT4_Release/Pruefuebersicht.json) · [V02 mechanics and limitations](hardware/elena_cop_v02/README.md) |
 
 ### COP-XE
 
-Intended to replace a 2N 919640XE. Its separate V02 PCB uses the same SPE connection and central power delivery as COP-E, with remotely connected speaker, microphone and LEDs. The external acoustic component positions shown are installation examples.
+Intended to replace a 2N 919640XE. Its previous Premium six-layer PCB uses the same SPE connection and central power delivery as COP-E, with remotely connected speaker, microphone and LEDs. The external acoustic component positions shown are installation examples.
 
 | Document | Link |
 |---|---|
 | Interactive 3D and exploded view | [COP-XE](https://harzmann.github.io/elena_v1/cop/xe/) · [Installation view](https://harzmann.github.io/elena_v1/cop/xe/?mode=installation) · [Offline file](output/elena_cop_v02/ELENA_COP_XE_Interaktiv.html) |
-| Schematic | [COP-XE – A3 PDF](output/elena_cop_v02/PDF/ELENA_COP_XE_Stromlauf_A3_V02.pdf) |
-| PCB layout | [COP-XE – A3 PDF](output/elena_cop_v02/PDF/ELENA_COP_XE_Layout_A3_V02.pdf) |
+| Schematic | [Standard JLCPCB – 4 layers, A3](output/elena_kosten_v05/COP-XE/ELENA_COP-XE_Stromlaufplan_A3_OPT05.pdf) · [Premium – 6 layers, A3](output/elena_prototyp_v04/COP-XE/ELENA_COP-XE_Stromlaufplan_A3_PROTO04.pdf) |
+| PCB layout | [Standard JLCPCB – 4 layers, A3](output/elena_kosten_v05/COP-XE/ELENA_COP-XE_Layout_A3_OPT05.pdf) · [Premium – 6 layers, A3](output/elena_prototyp_v04/COP-XE/ELENA_COP-XE_Layout_A3_PROTO04.pdf) |
 | Product views | [Product image](output/elena_cop_v02/Bilder/XE/Produktbild.png) · [Mechanical drawings, views and printable explosion – A3](output/elena_cop_v02/PDF/ELENA_COP_XE_Mechanik_A3_V02.pdf) |
-| Sources and verification | [KiCad V02](hardware/elena_cop_v02/KiCad/XE/) · [Verification status](hardware/elena_cop_v02/Pruefberichte/STATUS_XE.json) · [Assembly and limitations](hardware/elena_cop_v02/README.md) |
+| Sources and verification | [Standard JLCPCB – KiCad](hardware/elena_kosten_v05/KiCad/XE/) · [Premium – KiCad PROTO-04](hardware/elena_prototyp_v04/KiCad/XE/) · [Premium – verification](output/elena_prototyp_v04/COP-XE/Fertigungsdaten/Export_Audit.json) · [V02 mechanics and limitations](hardware/elena_cop_v02/README.md) |
 
-Both COP V02 PCBs are fully routed and pass ERC/DRC with 0 errors, 0 warnings, 0 unconnected items and 0 schematic mismatches. The nominal CAD module envelope is **65 × 130 × 23.6 mm**, within the 65 × 130 × 24 mm target. Mating connectors, cable bends, front light pipes and external XE acoustics require additional installation space. Confirmed direct replacement requires comparison with original hardware samples. [V01 archive](hardware/elena_cop_v01/).
+The Premium revisions are COP-E SMT-04 and COP-XE PROTO-04; their own verification reports apply. The illustrated V02 mechanical design has a nominal CAD module envelope of **65 × 130 × 23.6 mm**, within the 65 × 130 × 24 mm target. Mating connectors, cable bends, front light pipes and external XE acoustics require additional installation space. Confirmed direct replacement requires comparison with original hardware samples. [V01 archive](hardware/elena_cop_v01/).
 
 ### Standard – BOPLA BoTouch
 
@@ -59,8 +78,8 @@ Intercom station in the BOPLA 78010505.S2 enclosure, using a physical emergency 
 | Document | Link |
 |---|---|
 | Interactive 3D and exploded view | [Standard intercom station](https://harzmann.github.io/elena_v1/sprechstelle/) · [Offline file](output/elena_sprechstelle_v01/ELENA_Sprechstelle_Interaktiv.html) |
-| Schematic | [Standard station – A3 PDF](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Stromlauf_A3_V01.pdf) |
-| PCB layouts | [Main and microphone PCBs – A3 PDF](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Layout_A3_V01.pdf) |
+| Schematic | [Premium – Standard station – A3 PDF](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Stromlauf_A3_V01.pdf) |
+| PCB layouts | [Premium – Main and microphone PCBs – A3 PDF](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Layout_A3_V01.pdf) |
 | Product views | [Product image](output/elena_sprechstelle_v01/Bilder/Produktbild.png) · [A3 product views](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Produktbilder_A3_V01.pdf) · [Mechanics](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Mechanik_A3_V01.pdf) · [Printable explosion](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Explosion_A3_V01.pdf) |
 | Sources and verification | [KiCad, assembly and test reports](hardware/elena_sprechstelle_v01/) |
 
@@ -68,15 +87,15 @@ S-V01: both boards fully routed, with ERC/DRC reporting no errors, warnings, unc
 
 ## ELENA 4G/LTE gateway
 
-Optional SIM7600 expansion for cellular connectivity and the intended VoLTE call path over UART/PCM. The production module uses a separate DIN-rail enclosure. The additional ESP32 VoIP/cellular gateway for the laboratory setup is documented as a separate integration concept; its firmware status differs from the routed LTE PCB design.
+The current Standard JLCPCB OPT-05 expansion uses a Quectel EC200U-EU (LTE Cat 1, intended VoLTE call path) over UART/PCM. The earlier four-layer PROTO-04 revision remains linked as an archive. The production module uses a separate DIN-rail enclosure. The additional ESP32 VoIP/cellular gateway for the laboratory setup is documented as a separate integration concept; its firmware status differs from the routed LTE PCB design.
 
 | Document | Link |
 |---|---|
 | Interactive 3D and exploded view | [4G/LTE module](https://harzmann.github.io/elena_v1/?model=M) |
-| Schematic | [4G/LTE – A3 PDF](output/elena_v02/PDF/ELENA_4G_LTE_Board_Stromlauf_A3_V02.pdf) |
-| PCB layout | [4G/LTE – A3 PDF](output/elena_v02/PDF/ELENA_4G_LTE_Board_Layout_A3_V02.pdf) |
+| Schematic | [Standard JLCPCB – OPT-05, A3](output/elena_kosten_v05/4G-LTE/ELENA_4G-LTE_Stromlaufplan_A3_OPT05.pdf) · [Archive – previous 4 layers, A3](output/elena_prototyp_v04/4G-LTE/ELENA_4G-LTE_Stromlaufplan_A3_PROTO04.pdf) |
+| PCB layout | [Standard JLCPCB – OPT-05, A3](output/elena_kosten_v05/4G-LTE/ELENA_4G-LTE_Layout_A3_OPT05.pdf) · [Archive – previous 4 layers, A3](output/elena_prototyp_v04/4G-LTE/ELENA_4G-LTE_Layout_A3_PROTO04.pdf) |
 | Product views | [Product image](output/elena_v02/Bilder/LTE_Produktbild.png) · [Open enclosure](output/elena_v02/Bilder/LTE_Offen.png) · [A3 product views](output/elena_v02/PDF/ELENA_Produktbilder_Ansichten_A3.pdf) |
-| Sources and concept | [KiCad](hardware/elena_v02/KiCad/M/) · [Hardware status](hardware/elena_v02/STATUS.md) · [Laboratory gateway concept](docs/GATEWAY_KONZEPT_V01.md) |
+| Sources and concept | [Standard JLCPCB – KiCad](hardware/elena_kosten_v05/KiCad/M/) · [Archive – KiCad](hardware/elena_prototyp_v04/KiCad/M/) · [Archive – verification](output/elena_prototyp_v04/4G-LTE/Fertigungsdaten/Export_Audit.json) · [Laboratory gateway concept](docs/GATEWAY_KONZEPT_V01.md) |
 
 Native CAD checks document no errors or unconnected items. This alone does not demonstrate a working physical VoLTE/SIP voice connection.
 
@@ -87,8 +106,8 @@ Eight **5–30 V** inputs, eight protected high-side outputs and channel LEDs. *
 | Document | Link |
 |---|---|
 | Interactive 3D and exploded view | [8/8 DI/DO](https://harzmann.github.io/elena_v1/?model=I) |
-| Schematic | [I/O board – A3 PDF](output/elena_v02/PDF/ELENA_IO_Board_Stromlauf_A3_V02.pdf) |
-| PCB layout | [I/O board – A3 PDF](output/elena_v02/PDF/ELENA_IO_Board_Layout_A3_V02.pdf) |
+| Schematic | [Premium – I/O board – A3 PDF](output/elena_v02/PDF/ELENA_IO_Board_Stromlauf_A3_V02.pdf) |
+| PCB layout | [Premium – I/O board – A3 PDF](output/elena_v02/PDF/ELENA_IO_Board_Layout_A3_V02.pdf) |
 | Product views | [Product image](output/elena_v02/Bilder/IO_Produktbild.png) · [Open enclosure](output/elena_v02/Bilder/IO_Offen.png) · [A3 product views](output/elena_v02/PDF/ELENA_Produktbilder_Ansichten_A3.pdf) |
 | Sources and verification | [KiCad](hardware/elena_v02/KiCad/I/) · [Routing V03 and manufacturing requirements](hardware/elena_v02/STATUS.md) |
 

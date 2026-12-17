@@ -1,0 +1,48 @@
+{
+  "U40_pin8_via_mm": [
+    18.15,
+    52.95
+  ],
+  "U40_pin3_via_mm": [
+    10.5,
+    54.4
+  ],
+  "U40_pin4_via_mm": [
+    10.5,
+    53.45
+  ],
+  "diameter_mm": 0.5,
+  "drill_mm": 0.2,
+  "controller_supply_branch_width_mm": 0.2,
+  "protected_uuids": [
+    "fdd2afff-6447-4db4-86e8-b4e45e1b63ef",
+    "2ca3ae0c-a4bc-4951-bb0b-ca9d4b36776b",
+    "107bc334-1b81-4d42-ae65-a454af7792da",
+    "8f9ae8b9-89c3-4ecf-83ad-e8d161aff7b6",
+    "c1ef4ab1-e931-4208-88fe-ddd8dac29dd9",
+    "680e5a39-0b8b-4466-a524-d49d876cb5d4",
+    "fd7349a8-e2cc-4bf9-a440-7b62d2edae7a",
+    "eb533388-aad4-4086-adc9-1088714da46b",
+    "5061d082-98e8-45e2-a360-9c9b4de2162b",
+    "f5653735-a603-4b75-9dc7-a7cfb8956d55",
+    "47ebe429-8c05-44f3-b952-055670491c1e",
+    "ae585fe1-fc69-469f-b4e8-108534d48325",
+    "13a77223-a53b-4017-bcaa-e1cad7e8bfed"
+  ],
+  "C505_new_mm": [
+    10.5,
+    60.25
+  ],
+  "U40_pin2_via_mm": [
+    10.8,
+    56.6
+  ],
+  "U40_pin2_escape_width_mm": 0.2,
+  "clearance_rule_mm": 0.25,
+  "escape_geometric_min_guard_mm": 0.251,
+  "U40_pin9_via_mm": [
+    18.25,
+    54.85
+  ],
+  "U40_pin9_escape_width_mm": 0.2
+}

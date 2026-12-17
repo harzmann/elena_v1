@@ -1,0 +1,15 @@
+{
+  "pcb_sha256": "68cda6667a76207fbf13160836da456c540aa15cb3cc80554a6eac1b9f9beb14",
+  "THT_component_leads": [],
+  "thermal_via_pads": 44,
+  "all_vias_through": true,
+  "copper_layers": 6,
+  "board_thickness_mm": 1.2,
+  "via_dimensions_counts": {
+    "(0.3, 0.6)": 601,
+    "(0.2, 0.5)": 132
+  },
+  "paste_over_large_open_holes": [],
+  "PCB_process": "Conventional mechanically drilled; no blind, buried or laser vias. Fill/cap all plated vias <=0.5 mm and thermal SMD-land drills. NPTH pegs and mounting holes remain unfilled.",
+  "manual_assembly": "SMD wire lands, speaker mounting, harnesses and plug-in shunts are mechanical/manual operations, not THT soldering."
+}

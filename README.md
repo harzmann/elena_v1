@@ -4,6 +4,25 @@
 
 Offline-HTML-Dateien herunterladen und lokal im Browser öffnen; die 3D-Ressourcen sind eingebettet.
 
+## Platinenvarianten: Standard JLCPCB und Premium
+
+**Standard JLCPCB** bezeichnet den aktuellen OPT-05-Stand mit vier Kupferlagen für Zentrale, COP-E, COP-XE und 4G/LTE. Mechanische Vias ab 0,30 mm Bohrung, beidseitige Lötstoppabdeckung und normale SMT-Bestückung; eine individuelle Prozessbestätigung ist keine Designvoraussetzung. Beide COP-Varianten werden zentral über SPE versorgt; der externe 55-V-Wandler ist separat dokumentiert und kalkuliert.
+
+[Alle aktuellen A3-Unterlagen und Fertigungsdaten](output/elena_kosten_v05/README.md) · [Gesamtpaket ZIP](output/elena_kosten_v05/ELENA_OPT05_Gesamtpaket.zip) · [Standard-Fertigungsparameter](output/elena_kosten_v05/Standardfertigung.md) · [Kalkulation für je 25 Bestückungen](output/elena_kosten_v05/Kalkulation/README.md) · [Native KiCad-Quellen](hardware/elena_kosten_v05/KiCad/).
+
+**Premium** bezeichnet die bisherigen Sechslagen-Entwürfe: PROTO-04 für Zentrale und COP-XE, SMT-04 für COP-E. I/O und BoTouch behalten ihre bisherigen eigenen Revisionen. Ihre eigenen Revisions-, Versorgungs- und Fertigungsvorgaben bleiben maßgeblich; die Varianten sind keine austauschbaren Fertigungssätze. Die verlinkten Gehäusebilder und 3D-Ansichten zeigen die jeweils angegebene frühere Revision und bilden den OPT-05-Bestückungsstand nicht automatisch ab.
+
+| Baugruppe | Standard JLCPCB – vier Lagen | Premium – bisherige sechs Lagen |
+|---|---|---|
+| Zentrale | [A3-Unterlagen und Fertigungsdaten](output/elena_kosten_v05/Zentrale/) | [PROTO-04: Quellen und Prüfstand](output/elena_prototyp_v04/Zentrale/Fertigungsdaten/Export_Audit.json) |
+| COP-E | [A3-Unterlagen und Fertigungsdaten](output/elena_kosten_v05/COP-E/) | [SMT-04: KiCad](hardware/elena_smt_v04/KiCad/E/) |
+| COP-XE | [A3-Unterlagen und Fertigungsdaten](output/elena_kosten_v05/COP-XE/) | [PROTO-04: Quellen und Prüfstand](output/elena_prototyp_v04/COP-XE/Fertigungsdaten/Export_Audit.json) |
+| 4G/LTE | [A3-Unterlagen und Fertigungsdaten](output/elena_kosten_v05/4G-LTE/) | Keine Sechslagen-Version; [älterer Vierlagen-Entwurf](hardware/elena_prototyp_v04/KiCad/M/) |
+| Standard-Sprechstelle – BoTouch | Noch keine OPT-05-Variante | [Sechslagen-Hauptplatine und Zweilagen-Mikrofonplatine](hardware/elena_sprechstelle_v01/README.md) |
+| 8/8 DI/DO | Noch keine OPT-05-Variante | [Sechslagen-Entwurf](hardware/elena_v02/KiCad/I/) |
+
+„Standard-Sprechstelle“ bezeichnet die BoTouch-Bauform; „Standard JLCPCB“ bezeichnet die Fertigungsvariante. Native ERC/DRC einschließlich offener Verbindungen und Schaltplanparität sind für alle vier OPT-05-Baugruppen jeweils null. CAD-Prüfungen ersetzen die Funktions- und Musterqualifikation nicht. Frühere Prototypen- und Serienstände bleiben nachfolgend als Archiv erreichbar.
+
 ## Internet-Telefonie V0.11
 
 Die Zentrale kann sich mit individuellem ELENA-Gerätezugang direkt über HTTPS-Port 443 mit der Webzentrale verbinden. Am Standortrouter sind dafür keine VPN-Einstellungen oder Portfreigaben nötig. Alternativ steht ein registrierendes SIP-Konto für Telefonanlagen zur Verfügung (IPv4/PCMA, UDP/TCP/TLS; RTP, kein ESP32-SRTP). Die unterstützten Profile und Grenzen beschreibt [SOFTWARE V0.11](docs/SOFTWARE_V11.md).
@@ -23,12 +42,12 @@ ESP32-basierte Zentrale für RJ45-Ethernet und den vorgesehenen SIP-Rufweg zur N
 | Unterlage | Link |
 |---|---|
 | Interaktive 3D-Ansicht und Explosion | [Zentrale im Browser](https://harzmann.github.io/elena_v1/?model=Z) · [Offline-Ansicht](output/elena_v02/ELENA_Explosionszeichnung_Interaktiv.html?model=Z) |
-| Stromlaufplan | [Zentrale – A3-PDF](output/elena_v02/PDF/ELENA_Zentrale_Stromlauf_A3_V02.pdf) |
-| Board-Layout | [Zentrale – A3-PDF](output/elena_v02/PDF/ELENA_Zentrale_Layout_A3_V02.pdf) |
+| Stromlaufplan | [Standard JLCPCB – 4 Lagen, A3](output/elena_kosten_v05/Zentrale/ELENA_Zentrale_Stromlaufplan_A3_OPT05.pdf) · [Premium – 6 Lagen, A3](output/elena_prototyp_v04/Zentrale/ELENA_Zentrale_Stromlaufplan_A3_PROTO04.pdf) |
+| Board-Layout | [Standard JLCPCB – 4 Lagen, A3](output/elena_kosten_v05/Zentrale/ELENA_Zentrale_Layout_A3_OPT05.pdf) · [Premium – 6 Lagen, A3](output/elena_prototyp_v04/Zentrale/ELENA_Zentrale_Layout_A3_PROTO04.pdf) |
 | Produktansichten | [Produktbild](output/elena_v02/Bilder/Zentrale_Produktbild.png) · [Anschlussdetail](output/elena_v02/Bilder/Zentrale_Anschluesse_Detail.png) · [Ansichten als A3-PDF](output/elena_v02/PDF/ELENA_Produktbilder_Ansichten_A3.pdf) |
-| Quellen und Prüfstand | [KiCad](hardware/elena_v02/KiCad/Z/) · [Hardwarestatus und Fertigungsvorgaben](hardware/elena_v02/STATUS.md) |
+| Quellen und Prüfstand | [Standard JLCPCB – KiCad](hardware/elena_kosten_v05/KiCad/Z/) · [Premium – KiCad PROTO-04](hardware/elena_prototyp_v04/KiCad/Z/) · [Premium – Prüfstand](output/elena_prototyp_v04/Zentrale/Fertigungsdaten/Export_Audit.json) |
 
-Routingrevision V03, bei erhaltenen V02-Dateinamen: vollständig gerouteter Sechslagen-HDI-Entwurf, native ERC/DRC ohne Fehler, Warnungen, offene Verbindungen oder Schaltplanabweichungen. Der Vollausbau mit COP-Sprechstellen und Notlicht benötigt weiterhin die separate **Class-14-Anpassung der Zentrale**; der bestehende Class-13-Stand reicht dafür nicht aus.
+**Premium:** vollständig gerouteter Sechslagen-Stand PROTO-04 mit SPE-Klasse 14. [Eigene Fertigungsdaten und Prüfberichte](output/elena_prototyp_v04/Zentrale/Fertigungsdaten/Export_Audit.json) dokumentieren diese Revision. Die Produkt- und Gehäuseansichten oben stammen weiterhin aus V02/V03.
 
 ## ELENA Sprechstellen
 
@@ -39,24 +58,24 @@ Einbauziel ist der Ersatz einer 2N 919640E zusammen mit der ELENA-Zentrale. Mikr
 | Unterlage | Link |
 |---|---|
 | Interaktive 3D-Ansicht und Explosion | [COP-E](https://harzmann.github.io/elena_v1/cop/e/) · [Einbauansicht](https://harzmann.github.io/elena_v1/cop/e/?mode=installation) · [Offline-Datei](output/elena_cop_v02/ELENA_COP_E_Interaktiv.html) |
-| Stromlaufplan | [COP-E – A3-PDF](output/elena_cop_v02/PDF/ELENA_COP_E_Stromlauf_A3_V02.pdf) |
-| Board-Layout | [COP-E – A3-PDF](output/elena_cop_v02/PDF/ELENA_COP_E_Layout_A3_V02.pdf) |
+| Stromlaufplan | [Standard JLCPCB – 4 Lagen, A3](output/elena_kosten_v05/COP-E/ELENA_COP-E_Stromlaufplan_A3_OPT05.pdf) · [Premium – 6 Lagen, A3](output/elena_smt_v04/SMT4_PDF/ELENA_COP-E_Stromlaufplan_A3_SMT04.pdf) |
+| Board-Layout | [Standard JLCPCB – 4 Lagen, A3](output/elena_kosten_v05/COP-E/ELENA_COP-E_Layout_A3_OPT05.pdf) · [Premium – 6 Lagen, A3](output/elena_smt_v04/SMT4_PDF/ELENA_COP-E_Layout_A3_SMT04.pdf) |
 | Produktansichten | [Produktbild](output/elena_cop_v02/Bilder/E/Produktbild.png) · [Mechanik, Ansichten und druckbare Explosion – A3](output/elena_cop_v02/PDF/ELENA_COP_E_Mechanik_A3_V02.pdf) |
-| Quellen und Prüfstand | [KiCad V02](hardware/elena_cop_v02/KiCad/E/) · [Prüfstatus](hardware/elena_cop_v02/Pruefberichte/STATUS_E.json) · [Montage und Grenzen](hardware/elena_cop_v02/README.md) |
+| Quellen und Prüfstand | [Standard JLCPCB – KiCad](hardware/elena_kosten_v05/KiCad/E/) · [Premium – KiCad SMT-04](hardware/elena_smt_v04/KiCad/E/) · [Premium – Prüfstand](output/elena_smt_v04/SMT4_Release/Pruefuebersicht.json) · [V02-Mechanik und Grenzen](hardware/elena_cop_v02/README.md) |
 
 ### COP-XE
 
-Einbauziel ist der Ersatz einer 2N 919640XE. Die eigene V02-Platine verwendet dieselbe SPE-Anbindung und zentrale Versorgung wie COP-E; Lautsprecher, Mikrofon und LEDs sind abgesetzt angeschlossen. Die gezeigten externen Akustikpositionen sind Einbaubeispiele.
+Einbauziel ist der Ersatz einer 2N 919640XE. Die bisherige Premium-Sechslagen-Platine verwendet dieselbe SPE-Anbindung und zentrale Versorgung wie COP-E; Lautsprecher, Mikrofon und LEDs sind abgesetzt angeschlossen. Die gezeigten externen Akustikpositionen sind Einbaubeispiele.
 
 | Unterlage | Link |
 |---|---|
 | Interaktive 3D-Ansicht und Explosion | [COP-XE](https://harzmann.github.io/elena_v1/cop/xe/) · [Einbauansicht](https://harzmann.github.io/elena_v1/cop/xe/?mode=installation) · [Offline-Datei](output/elena_cop_v02/ELENA_COP_XE_Interaktiv.html) |
-| Stromlaufplan | [COP-XE – A3-PDF](output/elena_cop_v02/PDF/ELENA_COP_XE_Stromlauf_A3_V02.pdf) |
-| Board-Layout | [COP-XE – A3-PDF](output/elena_cop_v02/PDF/ELENA_COP_XE_Layout_A3_V02.pdf) |
+| Stromlaufplan | [Standard JLCPCB – 4 Lagen, A3](output/elena_kosten_v05/COP-XE/ELENA_COP-XE_Stromlaufplan_A3_OPT05.pdf) · [Premium – 6 Lagen, A3](output/elena_prototyp_v04/COP-XE/ELENA_COP-XE_Stromlaufplan_A3_PROTO04.pdf) |
+| Board-Layout | [Standard JLCPCB – 4 Lagen, A3](output/elena_kosten_v05/COP-XE/ELENA_COP-XE_Layout_A3_OPT05.pdf) · [Premium – 6 Lagen, A3](output/elena_prototyp_v04/COP-XE/ELENA_COP-XE_Layout_A3_PROTO04.pdf) |
 | Produktansichten | [Produktbild](output/elena_cop_v02/Bilder/XE/Produktbild.png) · [Mechanik, Ansichten und druckbare Explosion – A3](output/elena_cop_v02/PDF/ELENA_COP_XE_Mechanik_A3_V02.pdf) |
-| Quellen und Prüfstand | [KiCad V02](hardware/elena_cop_v02/KiCad/XE/) · [Prüfstatus](hardware/elena_cop_v02/Pruefberichte/STATUS_XE.json) · [Montage und Grenzen](hardware/elena_cop_v02/README.md) |
+| Quellen und Prüfstand | [Standard JLCPCB – KiCad](hardware/elena_kosten_v05/KiCad/XE/) · [Premium – KiCad PROTO-04](hardware/elena_prototyp_v04/KiCad/XE/) · [Premium – Prüfstand](output/elena_prototyp_v04/COP-XE/Fertigungsdaten/Export_Audit.json) · [V02-Mechanik und Grenzen](hardware/elena_cop_v02/README.md) |
 
-Beide COP-V02-PCBs sind vollständig geroutet und bestehen ERC/DRC mit jeweils 0 Fehlern, 0 Warnungen, 0 offenen Verbindungen und 0 Schaltplanabweichungen. Der CAD-Modulbauraum beträgt nominal **65 × 130 × 23,6 mm**, bei einer Zielgrenze von 65 × 130 × 24 mm. Gegenstecker, Kabelradien, frontseitige Lichtleiter und externe XE-Akustik brauchen zusätzlichen Einbauraum. Eine bestätigte 1:1-Austauschfreigabe setzt den Originalmustervergleich voraus. [V01-Archiv](hardware/elena_cop_v01/).
+Die Premium-Stände sind COP-E SMT-04 und COP-XE PROTO-04; ihre eigenen Prüfberichte sind maßgeblich. Die gezeigte V02-Mechanik hat einen CAD-Modulbauraum von nominal **65 × 130 × 23,6 mm**, bei einer Zielgrenze von 65 × 130 × 24 mm. Gegenstecker, Kabelradien, frontseitige Lichtleiter und externe XE-Akustik brauchen zusätzlichen Einbauraum. Eine bestätigte 1:1-Austauschfreigabe setzt den Originalmustervergleich voraus. [V01-Archiv](hardware/elena_cop_v01/).
 
 ### Standard – BOPLA BoTouch
 
@@ -65,8 +84,8 @@ Sprechstelle im BOPLA-Gehäuse 78010505.S2 mit physischem Notruftaster und klein
 | Unterlage | Link |
 |---|---|
 | Interaktive 3D-Ansicht und Explosion | [Standard-Sprechstelle](https://harzmann.github.io/elena_v1/sprechstelle/) · [Offline-Datei](output/elena_sprechstelle_v01/ELENA_Sprechstelle_Interaktiv.html) |
-| Stromlaufplan | [Standard-Sprechstelle – A3-PDF](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Stromlauf_A3_V01.pdf) |
-| Board-Layouts | [Haupt- und Mikrofonplatine – A3-PDF](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Layout_A3_V01.pdf) |
+| Stromlaufplan | [Premium – Standard-Sprechstelle – A3-PDF](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Stromlauf_A3_V01.pdf) |
+| Board-Layouts | [Premium – Haupt- und Mikrofonplatine – A3-PDF](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Layout_A3_V01.pdf) |
 | Produktansichten | [Produktbild](output/elena_sprechstelle_v01/Bilder/Produktbild.png) · [Produktansichten – A3](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Produktbilder_A3_V01.pdf) · [Mechanik](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Mechanik_A3_V01.pdf) · [Druckbare Explosion](output/elena_sprechstelle_v01/PDF/ELENA_Sprechstelle_Explosion_A3_V01.pdf) |
 | Quellen und Prüfstand | [KiCad, Montage und Prüfberichte](hardware/elena_sprechstelle_v01/) |
 
@@ -74,15 +93,15 @@ S-V01: beide Platinen vollständig geroutet, ERC/DRC jeweils ohne Fehler, Warnun
 
 ## ELENA 4G/LTE Gateway
 
-Optionale SIM7600-Erweiterung für Mobilfunk und den vorgesehenen VoLTE-Rufweg, angebunden über UART/PCM. Das Serienmodul ist ein separates Hutschienenmodul. Das zusätzliche ESP32-VoIP-/Mobilfunk-Gateway des Laboraufbaus ist als eigenes Integrationskonzept dokumentiert; sein Firmwarestand ist vom gerouteten LTE-Board zu unterscheiden.
+Die aktuelle Standard-JLCPCB-Erweiterung OPT-05 verwendet ein Quectel EC200U-EU (LTE Cat 1, vorgesehener VoLTE-Rufweg) und ist über UART/PCM angebunden. Die frühere Vierlagen-Revision PROTO-04 bleibt als Archiv verlinkt. Das Serienmodul ist ein separates Hutschienenmodul. Das zusätzliche ESP32-VoIP-/Mobilfunk-Gateway des Laboraufbaus ist als eigenes Integrationskonzept dokumentiert; sein Firmwarestand ist vom gerouteten LTE-Board zu unterscheiden.
 
 | Unterlage | Link |
 |---|---|
 | Interaktive 3D-Ansicht und Explosion | [4G/LTE-Modul](https://harzmann.github.io/elena_v1/?model=M) |
-| Stromlaufplan | [4G/LTE – A3-PDF](output/elena_v02/PDF/ELENA_4G_LTE_Board_Stromlauf_A3_V02.pdf) |
-| Board-Layout | [4G/LTE – A3-PDF](output/elena_v02/PDF/ELENA_4G_LTE_Board_Layout_A3_V02.pdf) |
+| Stromlaufplan | [Standard JLCPCB – OPT-05, A3](output/elena_kosten_v05/4G-LTE/ELENA_4G-LTE_Stromlaufplan_A3_OPT05.pdf) · [Archiv – bisherige 4 Lagen, A3](output/elena_prototyp_v04/4G-LTE/ELENA_4G-LTE_Stromlaufplan_A3_PROTO04.pdf) |
+| Board-Layout | [Standard JLCPCB – OPT-05, A3](output/elena_kosten_v05/4G-LTE/ELENA_4G-LTE_Layout_A3_OPT05.pdf) · [Archiv – bisherige 4 Lagen, A3](output/elena_prototyp_v04/4G-LTE/ELENA_4G-LTE_Layout_A3_PROTO04.pdf) |
 | Produktansichten | [Produktbild](output/elena_v02/Bilder/LTE_Produktbild.png) · [Geöffnet](output/elena_v02/Bilder/LTE_Offen.png) · [Ansichten als A3-PDF](output/elena_v02/PDF/ELENA_Produktbilder_Ansichten_A3.pdf) |
-| Quellen und Konzept | [KiCad](hardware/elena_v02/KiCad/M/) · [Hardwarestatus](hardware/elena_v02/STATUS.md) · [Labor-Gateway-Konzept](docs/GATEWAY_KONZEPT_V01.md) |
+| Quellen und Konzept | [Standard JLCPCB – KiCad](hardware/elena_kosten_v05/KiCad/M/) · [Archiv – KiCad](hardware/elena_prototyp_v04/KiCad/M/) · [Archiv – Prüfstand](output/elena_prototyp_v04/4G-LTE/Fertigungsdaten/Export_Audit.json) · [Labor-Gateway-Konzept](docs/GATEWAY_KONZEPT_V01.md) |
 
 Die native CAD-Prüfung ist ohne Fehler und offene Verbindungen dokumentiert. Ein realer VoLTE-/SIP-Sprachbetrieb wird dadurch noch nicht nachgewiesen.
 
@@ -93,8 +112,8 @@ Acht Eingänge für **5–30 V**, acht geschützte Plus schaltende Ausgänge und
 | Unterlage | Link |
 |---|---|
 | Interaktive 3D-Ansicht und Explosion | [8/8 DI/DO](https://harzmann.github.io/elena_v1/?model=I) |
-| Stromlaufplan | [I/O-Board – A3-PDF](output/elena_v02/PDF/ELENA_IO_Board_Stromlauf_A3_V02.pdf) |
-| Board-Layout | [I/O-Board – A3-PDF](output/elena_v02/PDF/ELENA_IO_Board_Layout_A3_V02.pdf) |
+| Stromlaufplan | [Premium – I/O-Board – A3-PDF](output/elena_v02/PDF/ELENA_IO_Board_Stromlauf_A3_V02.pdf) |
+| Board-Layout | [Premium – I/O-Board – A3-PDF](output/elena_v02/PDF/ELENA_IO_Board_Layout_A3_V02.pdf) |
 | Produktansichten | [Produktbild](output/elena_v02/Bilder/IO_Produktbild.png) · [Geöffnet](output/elena_v02/Bilder/IO_Offen.png) · [Ansichten als A3-PDF](output/elena_v02/PDF/ELENA_Produktbilder_Ansichten_A3.pdf) |
 | Quellen und Prüfstand | [KiCad](hardware/elena_v02/KiCad/I/) · [Routing V03 und Fertigungsvorgaben](hardware/elena_v02/STATUS.md) |
 

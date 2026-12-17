@@ -1,0 +1,22 @@
+{
+  "quantity_pcbs": 25,
+  "quantity_assembled": 25,
+  "layers": 4,
+  "board_thickness_nominal_mm": 1.2,
+  "material": "Standard FR-4",
+  "solder_mask": "Green",
+  "surface_finish": "ENIG",
+  "via_covering": "Tented",
+  "minimum_via_hole_mm": 0.3,
+  "maximum_via_hole_mm": 0.4,
+  "via_filling": "None",
+  "via_capping": "None",
+  "blind_buried_microvias": false,
+  "custom_lamination": false,
+  "custom_stencil_process": false,
+  "SMT_only": true,
+  "assembly_sides": 2,
+  "individual_process_confirmation_required": false,
+  "native_dielectric_values": "Nominal design reference, not a bespoke laminate order",
+  "ordered": false
+}

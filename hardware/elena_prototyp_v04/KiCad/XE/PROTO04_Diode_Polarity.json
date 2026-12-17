@@ -1,0 +1,82 @@
+[
+  {
+    "Reference": "D823",
+    "logical_anode_pin": "1",
+    "logical_cathode_pin": "2",
+    "anode_net": "Net-(U820-K)",
+    "cathode_net": "Net-(J820-PIN2)",
+    "native_rotation_deg": 90.0,
+    "logical_pad_positions_unchanged": true,
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2"
+  },
+  {
+    "Reference": "D800",
+    "logical_anode_pin": "1",
+    "logical_cathode_pin": "2",
+    "anode_net": "Net-(J800-PIN1)",
+    "cathode_net": "Net-(D800-Pad2)",
+    "native_rotation_deg": 90.0,
+    "logical_pad_positions_unchanged": true,
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2"
+  },
+  {
+    "Reference": "D821",
+    "logical_anode_pin": "1",
+    "logical_cathode_pin": "2",
+    "anode_net": "Net-(J820-PIN2)",
+    "cathode_net": "Net-(D820-Pad2)",
+    "native_rotation_deg": 180.0,
+    "logical_pad_positions_unchanged": true,
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2_D821"
+  },
+  {
+    "Reference": "D822",
+    "logical_anode_pin": "1",
+    "logical_cathode_pin": "2",
+    "anode_net": "Net-(U820-K)",
+    "cathode_net": "Net-(J820-PIN1)",
+    "native_rotation_deg": 90.0,
+    "logical_pad_positions_unchanged": true,
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2"
+  },
+  {
+    "Reference": "D820",
+    "logical_anode_pin": "1",
+    "logical_cathode_pin": "2",
+    "anode_net": "Net-(J820-PIN1)",
+    "cathode_net": "Net-(D820-Pad2)",
+    "native_rotation_deg": -90.0,
+    "logical_pad_positions_unchanged": true,
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2"
+  },
+  {
+    "Reference": "D801",
+    "logical_anode_pin": "1",
+    "logical_cathode_pin": "2",
+    "anode_net": "Net-(J800-PIN2)",
+    "cathode_net": "Net-(D800-Pad2)",
+    "native_rotation_deg": 0.0,
+    "logical_pad_positions_unchanged": true,
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2"
+  },
+  {
+    "Reference": "D803",
+    "logical_anode_pin": "1",
+    "logical_cathode_pin": "2",
+    "anode_net": "Net-(U800-K)",
+    "cathode_net": "Net-(J800-PIN2)",
+    "native_rotation_deg": 90.0,
+    "logical_pad_positions_unchanged": true,
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2"
+  },
+  {
+    "Reference": "D802",
+    "logical_anode_pin": "1",
+    "logical_cathode_pin": "2",
+    "anode_net": "Net-(U800-K)",
+    "cathode_net": "Net-(J800-PIN1)",
+    "native_rotation_deg": 0.0,
+    "logical_pad_positions_unchanged": true,
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2_D802"
+  }
+]

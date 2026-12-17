@@ -35,3 +35,7 @@ build/
 
 # Verified current Windows/firmware delivery
 !output/ELENA_Aktuell_20261215.zip
+
+# Checked Standard JLCPCB fabrication archives linked in README
+!output/elena_kosten_v05/*.zip
+!output/elena_kosten_v05/**/*.zip

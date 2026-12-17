@@ -1,0 +1,82 @@
+{
+  "variants": {
+    "Z": {
+      "variant": "Zentrale",
+      "counts": {
+        "ERC": 0,
+        "violations": 0,
+        "unconnected_items": 0,
+        "schematic_parity": 0
+      },
+      "pcb_sha256": "83bdf4dd8453fd1f608022ebe0e7dd0b0742029bf20c78639254ee84dffcb728",
+      "layers": 4,
+      "minimum_via_drill_mm": 0.3,
+      "process_geometry_passed": true,
+      "standard_process_geometry_passed": true,
+      "individual_process_approval_required": false,
+      "schematic_A3_pages": 3,
+      "layout_A3_pages": 6,
+      "supplier_or_functional_release": false
+    },
+    "E": {
+      "variant": "COP-E",
+      "counts": {
+        "ERC": 0,
+        "violations": 0,
+        "unconnected_items": 0,
+        "schematic_parity": 0
+      },
+      "pcb_sha256": "1fc4d41d2fb84da895410315eeb4738afe0c804b377bfa701290d0c67d6e84ee",
+      "layers": 4,
+      "minimum_via_drill_mm": 0.3,
+      "process_geometry_passed": true,
+      "standard_process_geometry_passed": true,
+      "individual_process_approval_required": false,
+      "schematic_A3_pages": 3,
+      "layout_A3_pages": 6,
+      "supplier_or_functional_release": false
+    },
+    "XE": {
+      "variant": "COP-XE",
+      "counts": {
+        "ERC": 0,
+        "violations": 0,
+        "unconnected_items": 0,
+        "schematic_parity": 0
+      },
+      "pcb_sha256": "317562423c0fb3ddee6dc1d6b6a47f20cb0468fda55ef46ba8895ba7ce737353",
+      "layers": 4,
+      "minimum_via_drill_mm": 0.3,
+      "process_geometry_passed": true,
+      "standard_process_geometry_passed": true,
+      "individual_process_approval_required": false,
+      "schematic_A3_pages": 3,
+      "layout_A3_pages": 6,
+      "supplier_or_functional_release": false
+    },
+    "M": {
+      "variant": "4G-LTE",
+      "counts": {
+        "ERC": 0,
+        "violations": 0,
+        "unconnected_items": 0,
+        "schematic_parity": 0
+      },
+      "pcb_sha256": "5b4632a323ed3bd9856212531699067a85249599c3519d052e60c122239f5162",
+      "layers": 4,
+      "minimum_via_drill_mm": 0.3,
+      "process_geometry_passed": true,
+      "standard_process_geometry_passed": true,
+      "individual_process_approval_required": false,
+      "schematic_A3_pages": 1,
+      "layout_A3_pages": 6,
+      "supplier_or_functional_release": false
+    }
+  },
+  "quantity_each": 25,
+  "total_net_planning_low": 11618.27,
+  "total_net_planning_high": 15119.11,
+  "ordered": false,
+  "uploaded": false,
+  "published": false
+}

@@ -1,0 +1,25 @@
+{
+  "pcb_sha256": "1fc4d41d2fb84da895410315eeb4738afe0c804b377bfa701290d0c67d6e84ee",
+  "standard_process_geometry_passed": true,
+  "individual_supplier_process_approval_required": false,
+  "copper_layers": 4,
+  "via_drill_range_mm": [
+    0.3,
+    0.3
+  ],
+  "via_type": "Mechanical through, tented both sides",
+  "minimum_mask_opening_to_hole_edge_mm": 0.0433,
+  "mask_registration_basis_mm": 0.02,
+  "green_soldermask": true,
+  "resin_filling": false,
+  "copper_capping": false,
+  "HDI": false,
+  "problems": [],
+  "manufacturer_sources": [
+    "https://jlcpcb.com/help/article/pcb-via-covering",
+    "https://jlcpcb.com/blog/how-to-avoid-pitfalls-in-pcb-design",
+    "https://jlcpcb.com/blog/basic-design-of-solder-mask",
+    "https://jlcpcb.com/blog/ultimate-guide-to-qfn-package"
+  ],
+  "functional_qualification_separate": true
+}

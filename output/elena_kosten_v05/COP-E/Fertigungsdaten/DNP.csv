@@ -1,0 +1,5 @@
+﻿Designator,Comment,Footprint,Manufacturer,MPN,LCSC Part #,Quantity,Side,Mounting
+J30,Lautsprecher8Ohm /BTL /max1W,COP:Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias,JST,SM02B-GHS-TB(LF)(SN),,1,Top,SMT
+J700,MIC /2-Draht Elektret / geschirmt,COP:Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias,JST,SM02B-GHS-TB(LF)(SN),,1,Top,SMT
+J900,LED gelb / externer SMD-Traeger,COP:Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias,JST,SM02B-GHS-TB(LF)(SN),,1,Top,SMT
+J910,LED gruen / externer SMD-Traeger,COP:Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias,JST,SM02B-GHS-TB(LF)(SN),,1,Top,SMT

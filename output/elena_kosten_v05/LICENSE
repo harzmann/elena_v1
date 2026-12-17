@@ -1,0 +1,60 @@
+ELENA – Nutzungsbedingungen für nichtkommerzielle Nutzung
+LicenseRef-ELENA-NC-1.0
+
+Copyright (c) 2026 Jörg Harzmann. Alle Rechte vorbehalten.
+
+1. Geltungsbereich
+Diese Bedingungen gelten für die von Jörg Harzmann bereitgestellten eigenen
+Quelltexte, Firmware, Schaltungen, Platinenentwürfe, CAD-/Gehäuseentwürfe,
+Zeichnungen, Konzepte, Dokumentationen und sonstigen eigenen Projektmaterialien
+in diesem Repository, einschließlich des Pico-Fahrstuhlsimulators.
+Ausdrücklich gekennzeichnete Drittbestandteile sind ausgenommen (siehe Ziffer 5).
+
+2. Nichtkommerzielle Nutzung
+Die Einsichtnahme, das Herunterladen, Kopieren, Untersuchen und Bearbeiten der
+eigenen Projektmaterialien ist für private, nichtkommerzielle Lern-, Forschungs-
+und Erprobungszwecke zulässig. Eine nichtkommerzielle Weitergabe unveränderter
+oder bearbeiteter Fassungen ist nur mit diesem vollständigen Hinweis, mit
+Urheberangabe und deutlicher Kennzeichnung eigener Änderungen gestattet.
+Für die ursprünglichen Projektmaterialien dürfen dabei keine weitergehenden
+Rechte eingeräumt werden.
+
+3. Kommerzielle Nutzung nur nach vorheriger Zustimmung
+JEGLICHE KOMMERZIELLE NUTZUNG IST OHNE VORHERIGE AUSDRÜCKLICHE SCHRIFTLICHE
+ZUSTIMMUNG VON JÖRG HARZMANN UNTERSAGT.
+Dies umfasst insbesondere Verkauf, entgeltliche Weitergabe, gewerbliche
+Herstellung oder Vermarktung, Einbindung in kommerzielle Produkte oder
+Dienstleistungen sowie einen gewerblichen Einsatz, der unmittelbar oder
+mittelbar auf einen geschäftlichen oder wirtschaftlichen Vorteil gerichtet ist.
+Eine kommerzielle Erlaubnis muss vor Beginn der betreffenden Nutzung gesondert
+vereinbart werden. Die öffentliche Verfügbarkeit dieses Repositorys ersetzt
+keine solche Zustimmung. Anfragen können an das GitHub-Konto harzmann gerichtet
+werden; eine Anfrage allein begründet keine Erlaubnis.
+
+4. Urhebervermerke und Kennzeichen
+Der Hinweis „Copyright (c) 2026 Jörg Harzmann“ und diese Nutzungsbedingungen
+müssen bei zulässiger Weitergabe erhalten bleiben. Die Verwendung des Namens
+ELENA und des Logos begründet keine Markenlizenz und darf keine Zustimmung,
+Freigabe oder Unterstützung durch Jörg Harzmann vortäuschen.
+
+5. Fremdbestandteile
+Für Drittsoftware, Bibliotheken, KiCad-Bibliotheksbestandteile und andere als
+fremd gekennzeichnete Inhalte gelten ausschließlich deren jeweilige Lizenzen
+und Rechteinhaberangaben. Diese Bedingungen schränken Rechte aus solchen
+Drittlizenzen nicht ein und erteilen dafür keine zusätzlichen Rechte.
+Lizenztexte und Zuordnungen stehen in THIRD_PARTY_NOTICES.md, LICENSES/ sowie
+in den jeweiligen Quellverzeichnissen. Datenblätter und Hersteller-CAD werden,
+soweit nicht mit entsprechender Erlaubnis enthalten, nur verlinkt.
+
+6. Entwicklungsstand und Haftung
+Die Materialien werden im vorhandenen Entwicklungsstand ohne Zusicherung
+einer bestimmten Eigenschaft oder Eignung bereitgestellt. Sie sind keine
+Freigabe für Herstellung, Serienbetrieb oder den sicherheitsbezogenen Einsatz
+in Aufzügen. Soweit gesetzlich zulässig, werden Gewährleistung und Haftung
+ausgeschlossen. Zwingende gesetzliche Rechte bleiben unberührt.
+
+7. Vorbehaltene Rechte
+Alle nicht ausdrücklich eingeräumten Rechte bleiben vorbehalten. Gesetzliche
+Ausnahmen und Rechte, die zwingend aus der Nutzung der GitHub-Plattform folgen,
+werden durch diese Bedingungen nicht eingeschränkt. Bei einem Verstoß endet
+die hier eingeräumte Nutzungserlaubnis für die eigenen Projektmaterialien.

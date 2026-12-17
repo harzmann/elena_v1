@@ -1,0 +1,19 @@
+﻿Variant,Block,EUR_per_board_low,EUR_per_board_high,EUR_for_25_low,EUR_for_25_high,Basis,Source
+Z,Material from exact native BOM: snapshots + explicit line allowances,106.9155,142.1335,2672.89,3553.34,"See Z_Materialpreise_25.csv; historical prices, upper includes 15% price uncertainty; not a current supplier quote",
+Z,4-layer conventional PCB / ENIG,2.5,5,62.5,125,Engineering allowance; standard online PCB price to be refreshed,
+Z,Procurement / attrition / consignment / transport allowance,6,10,150,250,Engineering allowance; not a confirmed upper bound,
+Z,Standard SMT assembly incl. setup / stencil / feeders / X-ray,13.6404,15.6501,341.01,391.25,"Calculated from native BOM and solder lands; high includes separate per-side feeders, second fixture, conditional handling and optional storage",https://jlcpcb.com/help/article/pcb-assembly-price
+E,Material from exact native BOM: snapshots + explicit line allowances,102.2024,131.7345,2555.06,3293.36,"See E_Materialpreise_25.csv; historical prices, upper includes 15% price uncertainty; not a current supplier quote",
+E,4-layer conventional PCB / ENIG,2,4,50,100,Engineering allowance; standard online PCB price to be refreshed,
+E,Procurement / attrition / consignment / transport allowance,5,9,125,225,Engineering allowance; not a confirmed upper bound,
+E,Standard SMT assembly incl. setup / stencil / feeders / X-ray,15.2056,18.1357,380.14,453.39,"Calculated from native BOM and solder lands; high includes separate per-side feeders, second fixture, conditional handling and optional storage",https://jlcpcb.com/help/article/pcb-assembly-price
+XE,Material from exact native BOM: snapshots + explicit line allowances,97.2734,126.1509,2431.84,3153.77,"See XE_Materialpreise_25.csv; historical prices, upper includes 15% price uncertainty; not a current supplier quote",
+XE,4-layer conventional PCB / ENIG,2,4,50,100,Engineering allowance; standard online PCB price to be refreshed,
+XE,Procurement / attrition / consignment / transport allowance,5,9,125,225,Engineering allowance; not a confirmed upper bound,
+XE,Standard SMT assembly incl. setup / stencil / feeders / X-ray,14.7348,17.7225,368.37,443.06,"Calculated from native BOM and solder lands; high includes separate per-side feeders, second fixture, conditional handling and optional storage",https://jlcpcb.com/help/article/pcb-assembly-price
+M,Material from exact native BOM: snapshots + explicit line allowances,23.895,32.4412,597.37,811.03,"See M_Materialpreise_25.csv; historical prices, upper includes 15% price uncertainty; not a current supplier quote",
+M,4-layer conventional PCB / ENIG,1.5,3,37.5,75,Engineering allowance; standard online PCB price to be refreshed,
+M,Procurement / attrition / consignment / transport allowance,2,4,50,100,Engineering allowance; not a confirmed upper bound,
+M,Standard SMT assembly incl. setup / stencil / feeders / X-ray,4.4705,5.4026,111.76,135.07,"Calculated from native BOM and solder lands; high includes separate per-side feeders, second fixture, conditional handling and optional storage",https://jlcpcb.com/help/article/pcb-assembly-price
+A2,Mean Well DDR-120B-48 adjusted to 55 V,52.3932,52.3932,1309.83,1309.83,"Public 25-tier, off-board DIN converter",https://www.digikey.de/en/products/detail/mean-well-usa-inc/DDR-120B-48/8591544
+A2,Independent UPS branch fuse / holder / wiring,8,15,200,375,"Engineering allowance; final fuse, conductor and cabinet temperature coordination required",

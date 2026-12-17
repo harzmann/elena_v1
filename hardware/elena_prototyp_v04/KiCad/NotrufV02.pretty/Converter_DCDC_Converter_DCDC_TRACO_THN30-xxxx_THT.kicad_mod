@@ -1,0 +1,292 @@
+(footprint "Converter_DCDC_Converter_DCDC_TRACO_THN30-xxxx_THT"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "DCDC-Converter TRACO THN 10 to 30W, Single or dual Output, (https://www.tracopower.com/sites/default/files/products/datasheets/thn30_datasheet.pdf)")
+	(tags "DCDC-Converter TRACO THN30 Generic")
+	(property "Reference" "REF**"
+		(at 5.08 -3.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a0290712-223a-433c-8e13-d665112b00f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "THN30-2411WI / 5V 6A"
+		(at 2.54 24 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "33d1fa7e-5b95-465e-8278-7a2fb820f883")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78d6c44c-7680-4b4f-ba73-f5348f4372b6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "14f0a791-ec3c-4dc2-a889-976a02762b3c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -10.31 -2.69)
+		(end -10.31 22.93)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2559bcf7-cc78-4348-bb03-04e759c808d5")
+	)
+	(fp_line
+		(start -10.31 -2.69)
+		(end 15.31 -2.69)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "84da6915-2044-4d70-9124-d7d939608595")
+	)
+	(fp_line
+		(start -10.31 22.93)
+		(end 15.31 22.93)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cd895931-a006-4351-b29f-f1cc7a3bcf5a")
+	)
+	(fp_line
+		(start -1.2 -3)
+		(end 1.2 -3)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "fe7a1bb3-44e4-4c52-be6c-82becd5d477d")
+	)
+	(fp_line
+		(start 15.31 22.93)
+		(end 15.31 -2.69)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "791e2737-ba20-44eb-8bf5-544058e885ac")
+	)
+	(fp_line
+		(start -10.45 -2.83)
+		(end -10.45 23.07)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "7eaf2387-73f4-47b7-87bb-7dc3eef9c5e0")
+	)
+	(fp_line
+		(start -10.45 -2.83)
+		(end 15.45 -2.83)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "04a771bc-5b95-4ade-a61a-47621c41d777")
+	)
+	(fp_line
+		(start -10.45 23.07)
+		(end 15.45 23.07)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "0e3130b5-37ae-4d7a-adff-7892a7766b71")
+	)
+	(fp_line
+		(start 15.45 -2.83)
+		(end 15.45 23.07)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "82b09b5e-2bf4-48b4-a484-2aaf6414870f")
+	)
+	(fp_line
+		(start -10.2 -2.58)
+		(end -10.2 22.82)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "c4ed7ce8-0a9d-4727-a2a2-089feba0ae37")
+	)
+	(fp_line
+		(start -10.2 -2.58)
+		(end -1 -2.58)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "1ef7a603-581c-46c6-9780-332e1a6f87f3")
+	)
+	(fp_line
+		(start -10.2 22.82)
+		(end 15.2 22.82)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "57e5b13b-6856-41ef-94ff-4bf519f5c4f0")
+	)
+	(fp_line
+		(start -1 -2.58)
+		(end 0 -1.58)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "1768af58-8d39-4347-a8c2-fcc8983506dd")
+	)
+	(fp_line
+		(start 1 -2.58)
+		(end 0 -1.58)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "4c2a0c00-d148-4969-be75-c02b4f058810")
+	)
+	(fp_line
+		(start 1 -2.58)
+		(end 15.2 -2.58)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "56f9d5b6-9541-4a5b-b792-c3a20498300a")
+	)
+	(fp_line
+		(start 15.2 -2.58)
+		(end 15.2 22.82)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "befdcd3b-27c2-4561-86c9-9f74b4e7ccc2")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.54 10.16 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d84d612d-f663-4667-8eb3-66fac99bdea4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 2 2)
+		(drill 1.24)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(uuid "87fa00ac-144b-4cbe-8d5a-b6fb064d1f79")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 0)
+		(size 2 2)
+		(drill 1.24)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "420d34ca-bec1-4cd4-9fe3-20195bc5203d")
+	)
+	(pad "3" thru_hole circle
+		(at -7.62 20.32)
+		(size 2 2)
+		(drill 1.24)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d578af7b-8f6e-4b7e-aae1-a8a0c8ee56c8")
+	)
+	(pad "4" thru_hole circle
+		(at 2.54 20.32)
+		(size 2 2)
+		(drill 1.24)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f0dd1ad3-690b-4737-a128-b3298503004b")
+	)
+	(pad "5" thru_hole circle
+		(at 12.7 20.32)
+		(size 2 2)
+		(drill 1.24)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9fe5c4f1-ea33-43d8-8ec9-a1636f0fa820")
+	)
+	(pad "6" thru_hole circle
+		(at 12.7 0)
+		(size 2 2)
+		(drill 1.24)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3587d183-c336-42cb-bd7b-500ef40504c3")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Converter_DCDC.3dshapes/Converter_DCDC_TRACO_THN30-xxxx_THT.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

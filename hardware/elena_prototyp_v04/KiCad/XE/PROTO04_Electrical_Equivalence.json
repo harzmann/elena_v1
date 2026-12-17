@@ -1,0 +1,8 @@
+{
+  "variant": "XE",
+  "old_to_new_connector_mapping": "J850 old1..4 ->J8501..4; old5..8 ->J8511..4",
+  "logical_net_membership_identical": true,
+  "net_count": 207,
+  "old_schematic_sha256": "2230ad810c8a8632d1bd8599028051c1b5132062eaef6cf141744e3d160af623",
+  "new_schematic_sha256": "0d6bdb120d2b82ee92cae99310cea087f0ed05fa996ebe220e038655d7d5f66c"
+}

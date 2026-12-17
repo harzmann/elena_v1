@@ -1,0 +1,523 @@
+(kicad_symbol_lib 
+(version 20231120) 
+(generator kicad_symbol_editor) 
+(symbol "HLK_20W" 
+(pin_names 
+(offset 0.508)) 
+(in_bom yes) 
+(on_board yes) 
+(property "Reference" "U" 
+(at 0 0 0) 
+(effects 
+(font 
+(size 1.5 1.5)))) 
+(property "Value" "URB4812LD-20WR3 / 20W / isoliert 12V" 
+(at 0 0 0) 
+(effects 
+(font 
+(size 1.3 1.3)))) 
+(symbol "HLK_20W_0_1" 
+(rectangle 
+(start -10 10) 
+(end 10 -6) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none)))) 
+(symbol "HLK_20W_1_1" 
+(pin power_in line 
+(at -13 6 0) 
+(length 3) 
+(name "VIN+" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "2" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin power_in line 
+(at -13 4 0) 
+(length 3) 
+(name "VIN-" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "1" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin power_out line 
+(at -13 2 0) 
+(length 3) 
+(name "VOUT+" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "3" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin input line 
+(at -13 0 0) 
+(length 3) 
+(name "TRIM" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "4" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin power_out line 
+(at -13 -2 0) 
+(length 3) 
+(name "VOUT-" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "5" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin input line 
+(at 13 6 180) 
+(length 3) 
+(name "REMOTE" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "6" 
+(effects 
+(font 
+(size 1.2 1.2))))))) 
+(symbol "COP_COMMON_SP1" 
+(pin_names hide) 
+(in_bom yes) 
+(on_board yes) 
+(property "Reference" "J" 
+(at 0 0 0) 
+(effects 
+(font 
+(size 1.5 1.5)))) 
+(property "Value" "LS8R / JST-PH" 
+(at 0 0 0) 
+(effects 
+(font 
+(size 1.3 1.3)))) 
+(symbol "COP_COMMON_SP1_0_1" 
+(rectangle 
+(start -8 8) 
+(end 8 -4) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(circle 
+(center -8 4) 
+(radius 0.45) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(circle 
+(center -8 2) 
+(radius 0.45) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none)))) 
+(symbol "COP_COMMON_SP1_1_1" 
+(pin passive line 
+(at -11 4 0) 
+(length 3) 
+(name "PIN1" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "1" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at -11 2 0) 
+(length 3) 
+(name "PIN2" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "2" 
+(effects 
+(font 
+(size 1.2 1.2))))))) 
+(symbol "COP_COMMON_MIC1" 
+(pin_names 
+(offset 0.508)) 
+(in_bom yes) 
+(on_board yes) 
+(property "Reference" "M" 
+(at 0 0 0) 
+(effects 
+(font 
+(size 1.5 1.5)))) 
+(property "Value" "CMA-4544PF-W /Elektret" 
+(at 0 0 0) 
+(effects 
+(font 
+(size 1.3 1.3)))) 
+(symbol "COP_COMMON_MIC1_0_1" 
+(circle 
+(center 0 0) 
+(radius 3.5) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy -7 2) 
+(xy -1 2)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy -7 -2) 
+(xy -1 -2)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy -1 -2) 
+(xy -1 2)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 0 -2) 
+(xy 0 2)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 4 2) 
+(xy 6 2)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 4 -2) 
+(xy 6 -2)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none)))) 
+(symbol "COP_COMMON_MIC1_1_1" 
+(pin passive line 
+(at -10 2 0) 
+(length 3) 
+(name "+" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "1" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at -10 -2 0) 
+(length 3) 
+(name "GND" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "2" 
+(effects 
+(font 
+(size 1.2 1.2))))))) 
+(symbol "COP_COMMON_D980" 
+(pin_names hide) 
+(pin_numbers hide) 
+(pin_names 
+(offset 0.508)) 
+(in_bom yes) 
+(on_board yes) 
+(property "Reference" "D" 
+(at 0 0 0) 
+(effects 
+(font 
+(size 1.5 1.5)))) 
+(property "Value" "LTST-C190KSKT" 
+(at 0 0 0) 
+(effects 
+(font 
+(size 1.3 1.3)))) 
+(symbol "COP_COMMON_D980_0_1" 
+(polyline 
+(pts 
+(xy -3 0) 
+(xy -2 0)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy -2 2) 
+(xy 2 0) 
+(xy -2 -2) 
+(xy -2 2)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 2 2) 
+(xy 2 -2)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 2 0) 
+(xy 3 0)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy -1 3) 
+(xy 1 4)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 1 4) 
+(xy 1 3)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 1 4) 
+(xy 0 4)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 1 3) 
+(xy 2 4)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 2 4) 
+(xy 2 3)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 2 4) 
+(xy 2 4)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none)))) 
+(symbol "COP_COMMON_D980_1_1" 
+(pin passive line 
+(at -6 0 0) 
+(length 3) 
+(name "~" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "2" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 6 0 180) 
+(length 3) 
+(name "~" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "1" 
+(effects 
+(font 
+(size 1.2 1.2))))))) 
+(symbol "COP_COMMON_D981" 
+(pin_names hide) 
+(pin_numbers hide) 
+(pin_names 
+(offset 0.508)) 
+(in_bom yes) 
+(on_board yes) 
+(property "Reference" "D" 
+(at 0 0 0) 
+(effects 
+(font 
+(size 1.5 1.5)))) 
+(property "Value" "LTST-C190KGKT" 
+(at 0 0 0) 
+(effects 
+(font 
+(size 1.3 1.3)))) 
+(symbol "COP_COMMON_D981_0_1" 
+(polyline 
+(pts 
+(xy -3 0) 
+(xy -2 0)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy -2 2) 
+(xy 2 0) 
+(xy -2 -2) 
+(xy -2 2)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 2 2) 
+(xy 2 -2)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 2 0) 
+(xy 3 0)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy -1 3) 
+(xy 1 4)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 1 4) 
+(xy 1 3)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 1 4) 
+(xy 0 4)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 1 3) 
+(xy 2 4)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 2 4) 
+(xy 2 3)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none))) 
+(polyline 
+(pts 
+(xy 2 4) 
+(xy 2 4)) 
+(stroke 
+(width 0.2) 
+(type default)) 
+(fill 
+(type none)))) 
+(symbol "COP_COMMON_D981_1_1" 
+(pin passive line 
+(at -6 0 0) 
+(length 3) 
+(name "~" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "2" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 6 0 180) 
+(length 3) 
+(name "~" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "1" 
+(effects 
+(font 
+(size 1.2 1.2))))))))

@@ -1,0 +1,37 @@
+{
+  "variant": "XE",
+  "pcb_sha256": "317562423c0fb3ddee6dc1d6b6a47f20cb0468fda55ef46ba8895ba7ce737353",
+  "populated_references": 256,
+  "unique_mpns": 115,
+  "mpns_counted_per_side": 140,
+  "unique_mpn_footprint_types": 134,
+  "types_counted_per_side": 164,
+  "populated_sides": {
+    "Top": 140,
+    "Bottom": 116
+  },
+  "smd_solder_lands_per_board": 799,
+  "xray_candidate_refs": [
+    "Q42",
+    "Q4000",
+    "U870",
+    "U700",
+    "U850",
+    "U10",
+    "Q45",
+    "U20",
+    "U880",
+    "U860",
+    "U40",
+    "Q41"
+  ],
+  "xray_count_is_estimate_until_standard_online_quote": true,
+  "individual_process_approval_required": false,
+  "off_board_or_post_smt": [
+    {
+      "ref": "SP1",
+      "reason": "External connectorized loudspeaker are separate from SMT PCB assembly."
+    }
+  ],
+  "assembly_quantity": 25
+}

@@ -1,0 +1,77 @@
+{
+  "produkt": "ELENA",
+  "revision": "OPT-05",
+  "datum": "2026-12-17",
+  "copyright": "Copyright 2026 Jörg Harzmann. Kommerzielle Nutzung nur mit vorheriger Zustimmung.",
+  "status": "Verbindliche Entwicklungsziele; Nachweise je Baugruppe erforderlich",
+  "baugruppen": [
+    "Zentrale",
+    "COP-E",
+    "COP-XE",
+    "4G-LTE"
+  ],
+  "bestueckte_platinen_je_baugruppe": 25,
+  "bestellung_erlaubt": false,
+  "kupferlagen_ziel": 4,
+  "via": {
+    "quelle": "Nutzervorgabe und JLCPCB-Screenshot: Min via hole size/diameter 0.3mm/(0.4/0.45mm)",
+    "fertige_bohrung_mm_min": 0.3,
+    "signalvia_kupferdurchmesser_mm_ziel": 0.45,
+    "signalvia_restring_mm_nominal": 0.075,
+    "alternative_kupferdurchmesser_mm": null,
+    "alternative_restring_mm_nominal": null,
+    "alternative_bedingung": "Keine kleinere Sonderalternative: 0,45 mm Kupferland bei 0,30 mm Bohrung bleibt verbindlich.",
+    "leistungs_und_waermevias_groesser_erlaubt": "Größere Kupferlands und parallele Vias; Bohrungen höchstens 0,40 mm.",
+    "via_typ_ziel": "Mechanische Durchkontaktierung durch alle vier Kupferlagen",
+    "keine_laser_blind_oder_buried_vias_geplant": true,
+    "via_in_pad_ziel": false,
+    "drc_nachweis_erforderlich": true,
+    "fertige_bohrung_mm_max": 0.4
+  },
+  "bestueckung": {
+    "einseitig_bevorzugt": true,
+    "entscheidung": "Nur wenn gleiche Gehäuseabmessungen, vier Lagen, Stromschleifen, Audiofunktion und Fertigbarkeit erhalten bleiben. Sonst beidseitige Bestückung separat kalkulieren.",
+    "elektrische_tht_bauteile_geplant": false
+  },
+  "versorgung": {
+    "hauptquelle": "Zentrale 24-V-SELV-USV",
+    "spe": "Zentraler 55-V-Wandler; Klasse 14; zwei getrennte Punkt-zu-Punkt-Ports",
+    "cop_lokalversorgung": false,
+    "cop_energie_und_daten_auf_gleichem_aderpaar": true,
+    "cop_audio_notlicht_und_nebenlasten_enthalten": true,
+    "notlicht_je_cop_w": 3,
+    "maximaler_kabelstrom_a_je_port": 0.6,
+    "pd_budget_w_je_cop": 20,
+    "io": "Eigenes 24-V-Netzteil"
+  },
+  "unterlagen": {
+    "format": "A3 Querformat",
+    "stromlaufplan_zielseiten_je_baugruppe": [
+      2,
+      3
+    ],
+    "layout_massstab": "1:1, ohne vergrößerte Detailansichten",
+    "layout_bestueckung_layer_stromlaufplan": "Gemeinsame Titelblöcke, Revisions- und Copyright-Angaben, Schriften, Layer-Reihenfolge, Seitenzählung und eindeutige Ansichts-/Spiegelungsangaben",
+    "layout_kontrollmass_mm": 50,
+    "freigabe": "Aktuelle ERC/DRC einschließlich offener Verbindungen und Schaltplanparität, geometrische Prüfung der dokumentierten Standardprozesse; Funktions-, Leistungs-, Isolations- und Temperaturprüfung am Prototyp separat."
+  },
+  "fertigungsverfahren": {
+    "ziel": "Ausschließlich dokumentierte JLCPCB-Standardoptionen; keine individuelle Prozessabstimmung oder Sonderfreigabe als Designvoraussetzung",
+    "lagen": 4,
+    "material": "Standard FR-4",
+    "maskenfarbe": "Grün",
+    "oberflaeche": "ENIG",
+    "via_abdeckung": "Tented, beidseitig in Gerberdaten vorgegeben",
+    "via_fuellung": "Keine",
+    "via_ueberkupferung": "Keine",
+    "laser_blind_buried": "Keine",
+    "stencil": "Normale lasergeschnittene SMT-Schablone mit den gelieferten Pastenöffnungen",
+    "tht_oder_selektivloeten": "Keine elektrischen THT-Bauteile",
+    "referenzen": [
+      "https://jlcpcb.com/help/article/pcb-via-covering",
+      "https://jlcpcb.com/blog/how-to-avoid-pitfalls-in-pcb-design",
+      "https://jlcpcb.com/blog/basic-design-of-solder-mask",
+      "https://jlcpcb.com/blog/ultimate-guide-to-qfn-package"
+    ]
+  }
+}

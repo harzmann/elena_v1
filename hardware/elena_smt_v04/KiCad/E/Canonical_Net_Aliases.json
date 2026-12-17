@@ -1,0 +1,6 @@
+{
+  "aliases": {
+    "/Leistungsstufe/ENABLE": "/Leistungsstufe{slash}ENABLE"
+  },
+  "electrical_members_unchanged": true
+}

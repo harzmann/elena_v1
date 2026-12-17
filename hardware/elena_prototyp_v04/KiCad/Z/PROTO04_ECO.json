@@ -1,0 +1,15 @@
+[
+  {
+    "Reference": "D4004",
+    "old_MPN": "BZT52C13-7-F",
+    "new_MPN": "BZT52B13",
+    "old_footprint": "SMT:D_SOD-123",
+    "footprint": "SMT:D_SOD-123",
+    "reason": "13V 500mW SOD123; tighter2% at5mA,12.74..13.26V; cathode pin1 unchanged.",
+    "position_mm": [
+      181.0,
+      73.0
+    ],
+    "rotation_deg": 0.0
+  }
+]

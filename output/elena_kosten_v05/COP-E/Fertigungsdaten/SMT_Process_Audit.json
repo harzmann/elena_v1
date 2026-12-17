@@ -1,0 +1,19 @@
+{
+  "pcb_sha256": "1fc4d41d2fb84da895410315eeb4738afe0c804b377bfa701290d0c67d6e84ee",
+  "copper_layers": 4,
+  "THT_component_leads": [],
+  "thermal_via_pads": [],
+  "paste_over_any_via_holes": [],
+  "untented_vias": [],
+  "all_vias_mechanical_through": true,
+  "minimum_via_drill_mm": 0.3,
+  "via_dimensions_counts": [
+    {
+      "drill_mm": 0.3,
+      "diameter_mm": 0.45,
+      "count": 565
+    }
+  ],
+  "PCB_process": "Four copper layers, mechanical through vias >=0.30 mm drill, signal lands >=0.45 mm; no blind/buried/laser vias, no via fill/cap requested; larger power/thermal vias allowed.",
+  "supplier_process_approved": false
+}

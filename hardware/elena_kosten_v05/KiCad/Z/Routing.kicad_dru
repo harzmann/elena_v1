@@ -1,0 +1,16 @@
+(version 1)
+(rule "PSE board separation" (condition "A.NetName != '' && B.NetName != '' && (A.NetClass == 'PSE_55V')") (constraint clearance (min 0.5mm)))
+(rule "Manufacturer U40 landpattern" (condition "A.NetName != '' && B.NetName != '' && (A.memberOfFootprint('U40') && B.memberOfFootprint('U40'))") (constraint clearance (min 0.25mm)))
+(rule "Manufacturer Q41 landpattern" (condition "A.NetName != '' && B.NetName != '' && (A.memberOfFootprint('Q41') && B.memberOfFootprint('Q41'))") (constraint clearance (min 0.25mm)))
+(rule "Manufacturer Q42 landpattern" (condition "A.NetName != '' && B.NetName != '' && (A.memberOfFootprint('Q42') && B.memberOfFootprint('Q42'))") (constraint clearance (min 0.25mm)))
+
+
+(rule "OPT05 conventional through annulus" (condition "A.NetName != '' && B.NetName != '' && (A.Via_Type == 'Through')") (constraint annular_width (min 0.075mm)) (constraint via_diameter (min 0.35mm)))
+
+(rule "SMT04 isolated primary boundary" (condition "A.NetName != '' && B.NetName != '' && ((A.NetClass == 'IsolatedPrimary' || A.NetClass == 'IsolatedPrimaryPower') && B.NetClass != 'IsolatedPrimary' && B.NetClass != 'IsolatedPrimaryPower' && B.NetName != '')") (constraint clearance (min 3mm)))
+
+(rule "LM76005 manufacturer WQFN land spacing" (condition "A.NetName != '' && B.NetName != '' && (A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U4000') && B.memberOfFootprint('U4000'))") (constraint clearance (min 0.20mm)))
+
+(rule "OPT05 JLC 0.30 0.45 through via" (condition "A.NetName != '' && B.NetName != '' && (A.Via_Type == 'Through')") (constraint annular_width (min 0.075mm)) (constraint via_diameter (min 0.45mm)) (constraint hole_size (min 0.3mm)))
+
+(rule "OPT05 U40 low-voltage pad margin" (condition "A.NetClass != 'PSE_55V' && B.NetClass != 'PSE_55V' && B.memberOfFootprint('U40')") (constraint clearance (min 0.25mm)))

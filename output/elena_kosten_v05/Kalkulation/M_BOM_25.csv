@@ -1,0 +1,51 @@
+﻿Designator,MPN,Manufacturer,LCSC,Footprint,Side,Quantity_per_board,Quantity_for_25,SMD_solder_lands
+C1,CL21B104KBCNNNC,Samsung Electro-Mechanics,C1711,NotrufV02:Capacitor_SMD_C_0805_2012Metric,Top,1,25,2
+C2,C1206C226M8PACTU,KEMET,,NotrufV02:Capacitor_SMD_C_1206_3216Metric,Top,1,25,2
+C20,CL21B104KBCNNNC,Samsung Electro-Mechanics,C1711,NotrufV02:Capacitor_SMD_C_0805_2012Metric,Top,1,25,2
+C21,CL21B104KBCNNNC,Samsung Electro-Mechanics,C1711,NotrufV02:Capacitor_SMD_C_0805_2012Metric,Top,1,25,2
+C22,CL21B104KBCNNNC,Samsung Electro-Mechanics,C1711,NotrufV02:Capacitor_SMD_C_0805_2012Metric,Top,1,25,2
+C23,CL21B104KBCNNNC,Samsung Electro-Mechanics,C1711,NotrufV02:Capacitor_SMD_C_0805_2012Metric,Top,1,25,2
+C3,C1206C226M8PACTU,KEMET,,NotrufV02:Capacitor_SMD_C_1206_3216Metric,Top,1,25,2
+C30,CL21B104KBCNNNC,Samsung Electro-Mechanics,C1711,NotrufV02:Capacitor_SMD_C_0805_2012Metric,Top,1,25,2
+C31,CL21B104KBCNNNC,Samsung Electro-Mechanics,C1711,NotrufV02:Capacitor_SMD_C_0805_2012Metric,Top,1,25,2
+C32,CL21B104KBCNNNC,Samsung Electro-Mechanics,C1711,NotrufV02:Capacitor_SMD_C_0805_2012Metric,Top,1,25,2
+C33,CL21B104KBCNNNC,Samsung Electro-Mechanics,C1711,NotrufV02:Capacitor_SMD_C_0805_2012Metric,Top,1,25,2
+C34,CL21B104KBCNNNC,Samsung Electro-Mechanics,C1711,NotrufV02:Capacitor_SMD_C_0805_2012Metric,Top,1,25,2
+C35,UWT0J101MCL1GB,Nichicon,,NotrufV02:Capacitor_SMD_CP_Elec_6.3x7.7,Top,1,25,2
+C36,GRM21BR71A225KA01L,Murata,,NotrufV02:Capacitor_SMD_C_0805_2012Metric,Top,1,25,2
+C4,C1206C226M8PACTU,KEMET,,NotrufV02:Capacitor_SMD_C_1206_3216Metric,Top,1,25,2
+C5,C1206C226M8PACTU,KEMET,,NotrufV02:Capacitor_SMD_C_1206_3216Metric,Top,1,25,2
+C6,6SVP470M,Panasonic,C128503,SMT:Panasonic_6SVP470M_E12_ELENA,Top,1,25,2
+C7,CL21B104KBCNNNC,Samsung Electro-Mechanics,C1711,NotrufV02:Capacitor_SMD_C_0805_2012Metric,Top,1,25,2
+D30,"PESD5V0U1BA,115",Nexperia,C552574,NotrufV02:Diode_SMD_D_SOD-323,Top,1,25,2
+D31,"PESD5V0U1BA,115",Nexperia,C552574,NotrufV02:Diode_SMD_D_SOD-323,Top,1,25,2
+D32,"PESD5V0U1BA,115",Nexperia,C552574,NotrufV02:Diode_SMD_D_SOD-323,Top,1,25,2
+D95,"PESD3V3U1UA,115",Nexperia,C403915,Series:D_SOD-323,Top,1,25,2
+J1,TSM-109-01-L-DV-P-TR,Samtec,,SMT:Samtec_TSM_109_DV,Top,1,25,18
+J20,SIM8060-6-0-14-00-A,GCT,,NotrufV02:Connector_Card_nanoSIM_GCT_SIM8060-6-0-14-00_V03alias,Top,1,25,10
+J21,U.FL-R-SMT-1(10),Hirose,,NotrufV02:Connector_Coaxial_U.FL_Hirose_U.FL-R-SMT-1_Vertical,Top,1,25,3
+J22,U.FL-R-SMT-1(10),Hirose,,NotrufV02:Connector_Coaxial_U.FL_Hirose_U.FL-R-SMT-1_Vertical,Top,1,25,3
+J23,TSM-104-01-L-SV-P-TR,Samtec,,SMT:PinHeader_1x04_P2.54mm_Vertical_SMD_Pin1Left,Top,1,25,4
+L1,SRN6045TA-4R7M,Bourns,C2044594,Series:L_Bourns_SRN6045TA,Top,1,25,2
+Q1,"2N7002,215",Nexperia,,NotrufV02:Package_TO_SOT_SMD_SOT-23,Top,1,25,3
+Q10,"BC847B,215",Nexperia,,NotrufV02:Package_TO_SOT_SMD_SOT-23,Top,1,25,3
+Q11,"BC847B,215",Nexperia,,NotrufV02:Package_TO_SOT_SMD_SOT-23,Top,1,25,3
+Q2,"2N7002,215",Nexperia,,NotrufV02:Package_TO_SOT_SMD_SOT-23,Top,1,25,3
+R1,RC0805JR-070RL,Yageo,,NotrufV02:Resistor_SMD_R_0805_2012Metric,Top,1,25,2
+R11,RC0805FR-07100KL,Yageo,,NotrufV02:Resistor_SMD_R_0805_2012Metric,Top,1,25,2
+R12,RC0805FR-07100KL,Yageo,,NotrufV02:Resistor_SMD_R_0805_2012Metric,Top,1,25,2
+R2,RC0805FR-0753K6L,Yageo,,NotrufV02:Resistor_SMD_R_0805_2012Metric,Top,1,25,2
+R20,0805W8F1002T5E,Uniroyal,C17414,NotrufV02:Resistor_SMD_R_0805_2012Metric,Top,1,25,2
+R21,RC0805FR-0722KL,Yageo,,NotrufV02:Resistor_SMD_R_0805_2012Metric,Top,1,25,2
+R22,RC0805FR-07100KL,Yageo,,NotrufV02:Resistor_SMD_R_0805_2012Metric,Top,1,25,2
+R23,0805W8F1002T5E,Uniroyal,C17414,NotrufV02:Resistor_SMD_R_0805_2012Metric,Top,1,25,2
+R24,RC0805FR-0722KL,Yageo,,NotrufV02:Resistor_SMD_R_0805_2012Metric,Top,1,25,2
+R25,RC0805FR-07100KL,Yageo,,NotrufV02:Resistor_SMD_R_0805_2012Metric,Top,1,25,2
+R3,0805W8F1002T5E,Uniroyal,C17414,NotrufV02:Resistor_SMD_R_0805_2012Metric,Top,1,25,2
+R30,RC0805FR-0722RL,Yageo,,NotrufV02:Resistor_SMD_R_0805_2012Metric,Top,1,25,2
+R31,RC0805FR-0722RL,Yageo,,NotrufV02:Resistor_SMD_R_0805_2012Metric,Top,1,25,2
+R32,RC0805FR-0722RL,Yageo,,NotrufV02:Resistor_SMD_R_0805_2012Metric,Top,1,25,2
+U1,TPS54302DDCR,Texas Instruments,,NotrufV02:Package_TO_SOT_SMD_SOT-23-6,Top,1,25,6
+U10,SN74AXC4T774PWR,Texas Instruments,,NotrufV02:Package_SO_TSSOP-16_4.4x5mm_P0.65mm,Top,1,25,16
+U11,SN74AXC4T774PWR,Texas Instruments,,NotrufV02:Package_SO_TSSOP-16_4.4x5mm_P0.65mm,Top,1,25,16
+U20,EC200UEUAA-N05-SGNSA,Quectel,C2942341,Series:Quectel_EC200U_LCC80_LGA64_31x28,Top,1,25,116

@@ -1,0 +1,299 @@
+[
+  {
+    "Reference": "D821",
+    "old_MPN": "BAS21H,115",
+    "new_MPN": "BAV21W-G RHG",
+    "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2_D821",
+    "reason": "200V continuous/250V peak,200mA,50ns,5pF input bridge. SOD123 landpattern adapted to preserved ELENA logical pin1=ANODE,pin2=CATHODE; native cathode marking and supplier orientation follow pad2. Logical pad positions and nets retained.",
+    "position_mm": [
+      52.0,
+      16.5
+    ],
+    "rotation_deg": 180.0
+  },
+  {
+    "Reference": "D820",
+    "old_MPN": "BAS21H,115",
+    "new_MPN": "BAV21W-G RHG",
+    "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2",
+    "reason": "200V continuous/250V peak,200mA,50ns,5pF input bridge. SOD123 landpattern adapted to preserved ELENA logical pin1=ANODE,pin2=CATHODE; native cathode marking and supplier orientation follow pad2. Logical pad positions and nets retained.",
+    "position_mm": [
+      45.5,
+      6.5
+    ],
+    "rotation_deg": -90.0
+  },
+  {
+    "Reference": "D803",
+    "old_MPN": "BAS21H,115",
+    "new_MPN": "BAV21W-G RHG",
+    "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2",
+    "reason": "200V continuous/250V peak,200mA,50ns,5pF input bridge. SOD123 landpattern adapted to preserved ELENA logical pin1=ANODE,pin2=CATHODE; native cathode marking and supplier orientation follow pad2. Logical pad positions and nets retained.",
+    "position_mm": [
+      39.5,
+      6.5
+    ],
+    "rotation_deg": 90.0
+  },
+  {
+    "Reference": "D800",
+    "old_MPN": "BAS21H,115",
+    "new_MPN": "BAV21W-G RHG",
+    "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2",
+    "reason": "200V continuous/250V peak,200mA,50ns,5pF input bridge. SOD123 landpattern adapted to preserved ELENA logical pin1=ANODE,pin2=CATHODE; native cathode marking and supplier orientation follow pad2. Logical pad positions and nets retained.",
+    "position_mm": [
+      38.0,
+      18.0
+    ],
+    "rotation_deg": 90.0
+  },
+  {
+    "Reference": "D823",
+    "old_MPN": "BAS21H,115",
+    "new_MPN": "BAV21W-G RHG",
+    "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2",
+    "reason": "200V continuous/250V peak,200mA,50ns,5pF input bridge. SOD123 landpattern adapted to preserved ELENA logical pin1=ANODE,pin2=CATHODE; native cathode marking and supplier orientation follow pad2. Logical pad positions and nets retained.",
+    "position_mm": [
+      51.0,
+      13.0
+    ],
+    "rotation_deg": 90.0
+  },
+  {
+    "Reference": "R991",
+    "old_MPN": "CRGH2010F953R",
+    "new_MPN": "CRCW2512953RFKEG",
+    "old_footprint": "COP:Resistor_SMD_R_2010_5025Metric",
+    "footprint": "SMT:R_2512_6332Metric",
+    "reason": "953ohm 1% 1W,100ppm/K retained; 2512 larger than 2010. At60V on three series resistors: .420W each, requires thermal prototype check.",
+    "position_mm": [
+      19.0,
+      43.0
+    ],
+    "rotation_deg": 0.0
+  },
+  {
+    "Reference": "D822",
+    "old_MPN": "BAS21H,115",
+    "new_MPN": "BAV21W-G RHG",
+    "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2",
+    "reason": "200V continuous/250V peak,200mA,50ns,5pF input bridge. SOD123 landpattern adapted to preserved ELENA logical pin1=ANODE,pin2=CATHODE; native cathode marking and supplier orientation follow pad2. Logical pad positions and nets retained.",
+    "position_mm": [
+      49.5,
+      6.5
+    ],
+    "rotation_deg": 90.0
+  },
+  {
+    "Reference": "D802",
+    "old_MPN": "BAS21H,115",
+    "new_MPN": "BAV21W-G RHG",
+    "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2_D802",
+    "reason": "200V continuous/250V peak,200mA,50ns,5pF input bridge. SOD123 landpattern adapted to preserved ELENA logical pin1=ANODE,pin2=CATHODE; native cathode marking and supplier orientation follow pad2. Logical pad positions and nets retained.",
+    "position_mm": [
+      39.0,
+      14.5
+    ],
+    "rotation_deg": 0.0
+  },
+  {
+    "Reference": "D801",
+    "old_MPN": "BAS21H,115",
+    "new_MPN": "BAV21W-G RHG",
+    "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+    "footprint": "SMT:TSC_BAV21W_SOD123_A1K2",
+    "reason": "200V continuous/250V peak,200mA,50ns,5pF input bridge. SOD123 landpattern adapted to preserved ELENA logical pin1=ANODE,pin2=CATHODE; native cathode marking and supplier orientation follow pad2. Logical pad positions and nets retained.",
+    "position_mm": [
+      34.0,
+      14.5
+    ],
+    "rotation_deg": 0.0
+  },
+  {
+    "Reference": "R992",
+    "old_MPN": "CRGH2010F953R",
+    "new_MPN": "CRCW2512953RFKEG",
+    "old_footprint": "COP:Resistor_SMD_R_2010_5025Metric",
+    "footprint": "SMT:R_2512_6332Metric",
+    "reason": "953ohm 1% 1W,100ppm/K retained; 2512 larger than 2010. At60V on three series resistors: .420W each, requires thermal prototype check.",
+    "position_mm": [
+      20.3,
+      49.0
+    ],
+    "rotation_deg": 180.0
+  },
+  {
+    "Reference": "DZ508",
+    "old_MPN": "BZT52C12-7-F",
+    "new_MPN": "BZT52B12",
+    "old_footprint": "COP:Diode_SMD_D_SOD-123_alias",
+    "footprint": "COP:Diode_SMD_D_SOD-123_alias",
+    "reason": "12V 500mW SOD123; tighter2% at5mA,11.76..12.24V; cathode pin1 unchanged.",
+    "position_mm": [
+      8.0,
+      60.5
+    ],
+    "rotation_deg": 90.0
+  },
+  {
+    "Reference": "R990",
+    "old_MPN": "CRGH2010F953R",
+    "new_MPN": "CRCW2512953RFKEG",
+    "old_footprint": "COP:Resistor_SMD_R_2010_5025Metric",
+    "footprint": "SMT:R_2512_6332Metric",
+    "reason": "953ohm 1% 1W,100ppm/K retained; 2512 larger than 2010. At60V on three series resistors: .420W each, requires thermal prototype check.",
+    "position_mm": [
+      22.0,
+      57.0
+    ],
+    "rotation_deg": 0.0
+  },
+  {
+    "Reference": "D4004",
+    "old_MPN": "BZT52C13-7-F",
+    "new_MPN": "BZT52B13",
+    "old_footprint": "SMT:D_SOD-123",
+    "footprint": "SMT:D_SOD-123",
+    "reason": "13V 500mW SOD123; tighter2% at5mA,12.74..13.26V; cathode pin1 unchanged.",
+    "position_mm": [
+      23.0,
+      80.0
+    ],
+    "rotation_deg": 0.0
+  },
+  {
+    "Reference": "U4000",
+    "old_MPN": "LT3748IMS#TRPBF",
+    "new_MPN": "LT3748HMS#TRPBF",
+    "old_footprint": "SMT:Analog_MSOP-12-16_3x4.039mm_P0.5mm",
+    "footprint": "SMT:Analog_MSOP-12-16_3x4.039mm_P0.5mm",
+    "reason": "Same16(12)-lead MSOP pinout/controller; H-grade -40..150C instead of I-grade -40..125C. C671365 external LCSC stock3 for COP net2; Z JLC stock separate and not reserved.",
+    "position_mm": [
+      11.0,
+      71.0
+    ],
+    "rotation_deg": 0.0
+  },
+  {
+    "Reference": "U40",
+    "old_MPN": "LTC9111RDE#PBF",
+    "new_MPN": "LTC9111RMSE#PBF",
+    "old_footprint": "COP:NotrufS_Package_DFN_QFN_DFN-12-1EP_3x4mm_P0.5mm_EP1.7x3.3mm",
+    "footprint": "SMT:MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm",
+    "reason": "Same LTC9111 R-grade and13-pin assignment; MSOP12 exposed pad instead of DFN. SPoE class14 configuration unchanged; EP13=PD_GND.",
+    "position_mm": [
+      14.0,
+      54.0
+    ],
+    "rotation_deg": 0.0
+  },
+  {
+    "Reference": "J850",
+    "old_MPN": "TBLH11-381-08BK",
+    "new_MPN": "TBLH11-381-04BK",
+    "footprint": "SMT:SameSky_TBLH11_381_04_FrontP",
+    "reason": "Split8-pole into2x4 with1mm extra seam. J850=old1..4; J851=old5..8 mapped1..4. Existing wire-entry direction retained.",
+    "position_mm": [
+      52.6,
+      84.42
+    ],
+    "rotation_deg": -90.0
+  },
+  {
+    "Reference": "J851",
+    "old_MPN": "TBLH11-381-08BK",
+    "new_MPN": "TBLH11-381-04BK",
+    "footprint": "SMT:SameSky_TBLH11_381_04_FrontP",
+    "reason": "Split8-pole into2x4 with1mm extra seam. J850=old1..4; J851=old5..8 mapped1..4. Existing wire-entry direction retained.",
+    "position_mm": [
+      52.6,
+      100.66
+    ],
+    "rotation_deg": -90.0
+  },
+  {
+    "Reference": "Q46",
+    "old_MPN": "DMN2056U-7",
+    "new_MPN": "DMN2056U-7",
+    "old_footprint": "COP:NotrufS_Package_TO_SOT_SMD_SOT-23",
+    "footprint": "COP:NotrufS_Package_TO_SOT_SMD_SOT-23",
+    "reason": "Local placement/routing clearance for replacement SPE controller, power resistors and split terminal; electrical function unchanged.",
+    "position_mm": [
+      20.0,
+      53.0
+    ],
+    "rotation_deg": 90.0
+  },
+  {
+    "Reference": "C505",
+    "old_MPN": "C1206C473K1RACTU",
+    "new_MPN": "C1206C473K1RACTU",
+    "old_footprint": "COP:NotrufS_Capacitor_SMD_C_1206_3216Metric",
+    "footprint": "COP:NotrufS_Capacitor_SMD_C_1206_3216Metric",
+    "reason": "Local placement/routing clearance for replacement SPE controller, power resistors and split terminal; electrical function unchanged.",
+    "position_mm": [
+      10.5,
+      60.25
+    ],
+    "rotation_deg": 90.0
+  },
+  {
+    "Reference": "Q45",
+    "old_MPN": "PSMN075-100MSEX",
+    "new_MPN": "PSMN075-100MSEX",
+    "old_footprint": "COP:NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias",
+    "footprint": "COP:NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias",
+    "reason": "Local placement/routing clearance for replacement SPE controller, power resistors and split terminal; electrical function unchanged.",
+    "position_mm": [
+      8.2,
+      51.0
+    ],
+    "rotation_deg": 0.0
+  },
+  {
+    "Reference": "R507",
+    "old_MPN": "RC0805FR-07220KL",
+    "new_MPN": "RC0805FR-07220KL",
+    "old_footprint": "COP:NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "footprint": "COP:NotrufS_Resistor_SMD_R_0805_2012Metric",
+    "reason": "Local placement/routing clearance for replacement SPE controller, power resistors and split terminal; electrical function unchanged.",
+    "position_mm": [
+      23.6,
+      54.0
+    ],
+    "rotation_deg": 0.0
+  },
+  {
+    "Reference": "TP1",
+    "old_MPN": "",
+    "new_MPN": "",
+    "old_footprint": "COP:NotrufV02_COP_Rail_Testpads_3",
+    "footprint": "COP:NotrufV02_COP_Rail_Testpads_3",
+    "reason": "Local placement/routing clearance for replacement SPE controller, power resistors and split terminal; electrical function unchanged.",
+    "position_mm": [
+      60.5,
+      78.0
+    ],
+    "rotation_deg": 0.0
+  },
+  {
+    "Reference": "Q41",
+    "old_MPN": "BUK9M120-100EX",
+    "new_MPN": "BUK9M120-100EX",
+    "old_footprint": "COP:NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias",
+    "footprint": "COP:NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias",
+    "reason": "Local placement/routing clearance for replacement SPE controller, power resistors and split terminal; electrical function unchanged.",
+    "position_mm": [
+      8.2,
+      55.5
+    ],
+    "rotation_deg": 90.0
+  }
+]

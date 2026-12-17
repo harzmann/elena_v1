@@ -1,0 +1,13 @@
+{
+  "reference": "JP640",
+  "old_MPN": "TSM-102-01-L-SV-P-TR",
+  "new_MPN": "M50-3630242R",
+  "shunt_MPN": "M50-1900005",
+  "pin_pitch_mm": 1.27,
+  "header_height_nominal_mm": 4.5,
+  "header_height_max_design_mm": 4.95,
+  "shunt_height_mm": 3,
+  "assembled_height_limit_mm": 5.2,
+  "electrical_nets_preserved": true,
+  "operation": "Shunt fitted = RUN; removed = service / watchdog disable. Fit shunt during final mechanical assembly."
+}

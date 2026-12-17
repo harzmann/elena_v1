@@ -1,0 +1,11 @@
+{
+  "variant": "Z",
+  "baseline_board_sha256": "d6d2b59307d9722a024a10851313806c154b6fe6e41fcbbeb50d9a1b4919a746",
+  "board_sha256": "45922246a2cdf55bea6733ed5fd4f7cb91027688c0f3f174ad4533121358e246",
+  "all_logical_pad_nets_preserved": true,
+  "geometry_changes": [],
+  "board_outline_bounds_unchanged": true,
+  "copper_layer_count": 6,
+  "unmodified_netclasses": true,
+  "clearance_rules_not_relaxed": true
+}

@@ -1,0 +1,10 @@
+{
+  "source_sha256": "60c5f746472b2d7e522350c3367d3e2af3c34af88e5e4b672d59576b832345d6",
+  "session_sha256": "f4f89ec44b47b550d9f6b32501612c14d4d82a675821b6a2705da7bd202eb536",
+  "protected_geometry_count": 225,
+  "all_protected_geometry_retained": true,
+  "exact_duplicate_items_removed": 0,
+  "SES_via_padstack_repairs": [],
+  "all_vias_conventional_through": true,
+  "status": "candidate - native DRC must pass"
+}

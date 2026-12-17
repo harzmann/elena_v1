@@ -1,0 +1,18 @@
+{
+  "variant": "M",
+  "timestamp_utc": "2026-12-17T20:44:36Z",
+  "source_sha256": {
+    "M_Layout_V02.kicad_pcb": "5b4632a323ed3bd9856212531699067a85249599c3519d052e60c122239f5162",
+    "M_Layout_V02.kicad_sch": "ec3dcf3538345565dd7c6eaa0a0b8bddcf707ef76ec1e04fa58475b8a180dd66",
+    "M_Layout_V02.kicad_pro": "aa82336f3022da0274b37cd326216e209afa60c38fe453d22bcb28adda1e19ce",
+    "M_Layout_V02.kicad_dru": "e52a4d3f3eb672f68e8ec7ac69f3a1304643fbc31b2a89821eb758153d1ebb9c"
+  },
+  "counts": {
+    "ERC": 0,
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  },
+  "all_native_counts_zero": true,
+  "supplier_or_functional_release": false
+}

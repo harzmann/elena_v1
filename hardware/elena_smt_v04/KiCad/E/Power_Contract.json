@@ -1,0 +1,2022 @@
+{
+  "variant": "E",
+  "input": "/PD_OUT",
+  "primary_ground": "PD_GND",
+  "output": "+12V_ISO",
+  "secondary_ground": "GND",
+  "enable": "Net-(Q47-C)",
+  "old_ref": "U41",
+  "parts": [
+    {
+      "ref": "U4000",
+      "value": "LT3748IMS#TRPBF",
+      "symbol": "LT3748",
+      "footprint": "Package_SO:Analog_MSOP-12-16_3x4.039mm_P0.5mm",
+      "mpn": "LT3748IMS#TRPBF",
+      "manufacturer": "Analog Devices",
+      "nets": {
+        "1": "/PD_OUT",
+        "3": "Net-(Q47-C)",
+        "5": "/PWR_INTVCC",
+        "6": "/PWR_GATE",
+        "7": "/PWR_SENSE_F",
+        "8": "PD_GND",
+        "9": "PD_GND",
+        "10": "/PWR_SS",
+        "11": "/PWR_VC",
+        "12": "/PWR_TC",
+        "14": "/PWR_RREF",
+        "16": "/PWR_FB"
+      },
+      "schematic_xy": [
+        95,
+        112
+      ],
+      "pcb_xy": [
+        22,
+        78
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "https://www.analog.com/media/en/technical-documentation/data-sheets/lt3748.pdf",
+      "height_mm": 1.1,
+      "uuid": "fb9ba736-1c66-5df3-b323-d87f685f2050",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/fb9ba736-1c66-5df3-b323-d87f685f2050"
+    },
+    {
+      "ref": "T4000",
+      "value": "750311607 / 14uH 2.5:1:0.83",
+      "symbol": "Transformer",
+      "footprint": "SMT:WE_FB_750311607",
+      "mpn": "750311607",
+      "manufacturer": "W\u00fcrth Elektronik",
+      "nets": {
+        "1": "/PD_OUT",
+        "2": "/PD_OUT",
+        "3": "/PWR_SW",
+        "4": "/PWR_SW",
+        "5": "PD_GND",
+        "6": "/PWR_AUX",
+        "7": "/PWR_SEC_A",
+        "8": "/PWR_SEC_A",
+        "9": "/PWR_SEC_A",
+        "10": "GND",
+        "11": "GND",
+        "12": "GND"
+      },
+      "schematic_xy": [
+        225,
+        70
+      ],
+      "pcb_xy": [
+        32.54,
+        79.96
+      ],
+      "side": "F",
+      "angle": 0,
+      "datasheet": "https://www.we-online.com/components/products/datasheet/750311607.pdf",
+      "height_mm": 11.43,
+      "uuid": "f2f88ccf-13b3-54da-a71a-b1ecef2824c2",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/f2f88ccf-13b3-54da-a71a-b1ecef2824c2"
+    },
+    {
+      "ref": "Q4000",
+      "value": "SI7464DP-T1-GE3",
+      "symbol": "NMOS",
+      "footprint": "Package_SO:PowerPAK_SO-8_Single",
+      "mpn": "SI7464DP-T1-GE3",
+      "manufacturer": "Vishay",
+      "nets": {
+        "1": "/PWR_CS",
+        "2": "/PWR_CS",
+        "3": "/PWR_CS",
+        "4": "/PWR_GATE_R",
+        "5": "/PWR_SW"
+      },
+      "schematic_xy": [
+        175,
+        112
+      ],
+      "pcb_xy": [
+        24,
+        88
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "https://www.vishay.com/docs/72052/si7464dp.pdf",
+      "height_mm": 1.1,
+      "uuid": "2c13918c-d43c-5e1b-881d-b0562efc805b",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/2c13918c-d43c-5e1b-881d-b0562efc805b"
+    },
+    {
+      "ref": "D4000",
+      "value": "SS5P10-M3/86A / 100V 5A",
+      "symbol": "Rect_AAK",
+      "footprint": "Package_TO_SOT_SMD:TO-277A",
+      "mpn": "SS5P10-M3/86A",
+      "manufacturer": "Vishay",
+      "nets": {
+        "1": "/PWR_SEC_A",
+        "2": "/PWR_SEC_A",
+        "3": "+12V_ISO"
+      },
+      "schematic_xy": [
+        265,
+        64
+      ],
+      "pcb_xy": [
+        46,
+        89
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "https://www.vishay.com/docs/88984/ss5p10.pdf",
+      "height_mm": 1.2,
+      "uuid": "01c5a73d-a898-5e63-ab81-2571f07783e2",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/01c5a73d-a898-5e63-ab81-2571f07783e2"
+    },
+    {
+      "ref": "D4001",
+      "value": "ES1D / 200V",
+      "symbol": "D",
+      "footprint": "Diode_SMD:D_SMA",
+      "mpn": "ES1D-13-F",
+      "manufacturer": "Diodes Incorporated",
+      "nets": {
+        "1": "/PWR_CLAMP",
+        "2": "/PWR_SW"
+      },
+      "schematic_xy": [
+        195,
+        38
+      ],
+      "pcb_xy": [
+        14,
+        89.5
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 2.7,
+      "uuid": "1ae4231c-5627-5767-b72f-2071f61bcbd6",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/1ae4231c-5627-5767-b72f-2071f61bcbd6"
+    },
+    {
+      "ref": "D4002",
+      "value": "SMBJ36A",
+      "symbol": "D_Zener",
+      "footprint": "Diode_SMD:D_SMB",
+      "mpn": "SMBJ36A-13-F",
+      "manufacturer": "Diodes Incorporated",
+      "nets": {
+        "1": "/PWR_CLAMP",
+        "2": "/PD_OUT"
+      },
+      "schematic_xy": [
+        175,
+        38
+      ],
+      "pcb_xy": [
+        12,
+        73
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 2.5,
+      "uuid": "eaac4e55-9b45-5f8d-8cbf-7f70835a672f",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/eaac4e55-9b45-5f8d-8cbf-7f70835a672f"
+    },
+    {
+      "ref": "D4003",
+      "value": "BAV21W-7-F / auxiliary",
+      "symbol": "D",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "mpn": "BAV21W-7-F",
+      "manufacturer": "Diodes Incorporated",
+      "nets": {
+        "1": "/PWR_AUX_RECT",
+        "2": "/PWR_AUX"
+      },
+      "schematic_xy": [
+        195,
+        87
+      ],
+      "pcb_xy": [
+        17,
+        97
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1.1,
+      "uuid": "47ff24d0-b93e-584a-9c5f-da9d6cced1e9",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/47ff24d0-b93e-584a-9c5f-da9d6cced1e9"
+    },
+    {
+      "ref": "D4004",
+      "value": "BZT52C13-7-F / 13V",
+      "symbol": "D_Zener",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "mpn": "BZT52C13-7-F",
+      "manufacturer": "Diodes Incorporated",
+      "nets": {
+        "1": "/PWR_INTVCC",
+        "2": "PD_GND"
+      },
+      "schematic_xy": [
+        130,
+        83
+      ],
+      "pcb_xy": [
+        13,
+        97
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1.1,
+      "uuid": "9c1e6f19-19b4-5210-a72c-4b8c8099ab6c",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/9c1e6f19-19b4-5210-a72c-4b8c8099ab6c"
+    },
+    {
+      "ref": "R4000",
+      "value": "6k04 /1%",
+      "symbol": "R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "mpn": "RC0603FR-076K04L",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PWR_RREF",
+        "2": "PD_GND"
+      },
+      "schematic_xy": [
+        70,
+        158
+      ],
+      "pcb_xy": [
+        10,
+        72
+      ],
+      "side": "F",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "f3b8aa8c-7969-5e9d-98e5-6949fe29377c",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/f3b8aa8c-7969-5e9d-98e5-6949fe29377c"
+    },
+    {
+      "ref": "R4001",
+      "value": "150k /1%",
+      "symbol": "R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric",
+      "mpn": "RC1206FR-07150KL",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PWR_SW",
+        "2": "/PWR_FB"
+      },
+      "schematic_xy": [
+        145,
+        102
+      ],
+      "pcb_xy": [
+        13,
+        79
+      ],
+      "side": "F",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "071539ca-196e-5a96-9e02-ba3ff9267da2",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/071539ca-196e-5a96-9e02-ba3ff9267da2"
+    },
+    {
+      "ref": "R4002",
+      "value": "63k4 /1%",
+      "symbol": "R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "mpn": "RC0603FR-0763K4L",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PWR_TC",
+        "2": "PD_GND"
+      },
+      "schematic_xy": [
+        45,
+        158
+      ],
+      "pcb_xy": [
+        14,
+        72
+      ],
+      "side": "F",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "2cd16927-6af9-5728-8a44-365a54f0e9e2",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/2cd16927-6af9-5728-8a44-365a54f0e9e2"
+    },
+    {
+      "ref": "R4003",
+      "value": "499k /1%",
+      "symbol": "R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric",
+      "mpn": "RC1206FR-07499KL",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PD_OUT",
+        "2": "Net-(Q47-C)"
+      },
+      "schematic_xy": [
+        35,
+        85
+      ],
+      "pcb_xy": [
+        10,
+        68
+      ],
+      "side": "F",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "62134755-3f66-5090-899d-cb9408e94997",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/62134755-3f66-5090-899d-cb9408e94997"
+    },
+    {
+      "ref": "R4004",
+      "value": "20k /1%",
+      "symbol": "R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "mpn": "RC0603FR-0720KL",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "Net-(Q47-C)",
+        "2": "PD_GND"
+      },
+      "schematic_xy": [
+        35,
+        115
+      ],
+      "pcb_xy": [
+        14,
+        68
+      ],
+      "side": "F",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "14ac673c-4db9-5b3e-8a8c-c9a947f8f9a5",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/14ac673c-4db9-5b3e-8a8c-c9a947f8f9a5"
+    },
+    {
+      "ref": "R4005",
+      "value": "12k1 / compensation",
+      "symbol": "R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "mpn": "RC0603FR-0712K1L",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PWR_VC",
+        "2": "/PWR_VC_C"
+      },
+      "schematic_xy": [
+        20,
+        158
+      ],
+      "pcb_xy": [
+        10,
+        82
+      ],
+      "side": "F",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "ba27c22f-f4d8-5269-9e98-dce90bfc28ef",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/ba27c22f-f4d8-5269-9e98-dce90bfc28ef"
+    },
+    {
+      "ref": "R4008",
+      "value": "100R / sense filter",
+      "symbol": "R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "mpn": "RC0603FR-07100RL",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PWR_CS",
+        "2": "/PWR_SENSE_F"
+      },
+      "schematic_xy": [
+        145,
+        124
+      ],
+      "pcb_xy": [
+        27,
+        91.5
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "edc54f5d-a255-5e92-831d-a8aad5b46bdc",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/edc54f5d-a255-5e92-831d-a8aad5b46bdc"
+    },
+    {
+      "ref": "R4009",
+      "value": "2R2 / gate",
+      "symbol": "R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "mpn": "RC0603FR-072R2L",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PWR_GATE",
+        "2": "/PWR_GATE_R"
+      },
+      "schematic_xy": [
+        145,
+        112
+      ],
+      "pcb_xy": [
+        25,
+        83
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "cb307cea-2825-5814-b422-10851365a4b9",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/cb307cea-2825-5814-b422-10851365a4b9"
+    },
+    {
+      "ref": "R4010",
+      "value": "30m /1% /1W",
+      "symbol": "R",
+      "footprint": "Resistor_SMD:R_2512_6332Metric",
+      "mpn": "WSLP2512R0300FEA",
+      "manufacturer": "Vishay",
+      "nets": {
+        "1": "/PWR_CS",
+        "2": "PD_GND"
+      },
+      "schematic_xy": [
+        175,
+        146
+      ],
+      "pcb_xy": [
+        22,
+        94
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 0.7,
+      "uuid": "5d42ca99-59a9-5be1-8b5b-b2bbeca4996a",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/5d42ca99-59a9-5be1-8b5b-b2bbeca4996a"
+    },
+    {
+      "ref": "R4011",
+      "value": "10R / auxiliary feed",
+      "symbol": "R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "mpn": "RC0603FR-0710RL",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PWR_AUX_RECT",
+        "2": "/PWR_INTVCC"
+      },
+      "schematic_xy": [
+        160,
+        87
+      ],
+      "pcb_xy": [
+        17,
+        92.5
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "2adeccb5-72b4-5c1b-be26-528318538868",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/2adeccb5-72b4-5c1b-be26-528318538868"
+    },
+    {
+      "ref": "C4000",
+      "value": "100n /100V",
+      "symbol": "C",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "mpn": "CC0805KRX7R0BB104",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PD_OUT",
+        "2": "PD_GND"
+      },
+      "schematic_xy": [
+        60,
+        49
+      ],
+      "pcb_xy": [
+        17,
+        77
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "87e2e9c1-c609-51a4-bf36-c97d1984d20e",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/87e2e9c1-c609-51a4-bf36-c97d1984d20e"
+    },
+    {
+      "ref": "C4001",
+      "value": "2u2 /100V",
+      "symbol": "C",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "mpn": "CC1210KKX7R0BB225",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PD_OUT",
+        "2": "PD_GND"
+      },
+      "schematic_xy": [
+        85,
+        49
+      ],
+      "pcb_xy": [
+        11,
+        79.5
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "84af4edc-4d5e-5de3-830d-a6017871ec4d",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/84af4edc-4d5e-5de3-830d-a6017871ec4d"
+    },
+    {
+      "ref": "C4002",
+      "value": "2u2 /100V",
+      "symbol": "C",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "mpn": "CC1210KKX7R0BB225",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PD_OUT",
+        "2": "PD_GND"
+      },
+      "schematic_xy": [
+        110,
+        49
+      ],
+      "pcb_xy": [
+        11,
+        85
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "2544ab2d-c7b5-5c8d-b87a-84b54337fb9c",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/2544ab2d-c7b5-5c8d-b87a-84b54337fb9c"
+    },
+    {
+      "ref": "C4003",
+      "value": "10u /25V",
+      "symbol": "C",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "mpn": "GRM31CR71E106KA12L",
+      "manufacturer": "Murata",
+      "nets": {
+        "1": "/PWR_INTVCC",
+        "2": "PD_GND"
+      },
+      "schematic_xy": [
+        110,
+        83
+      ],
+      "pcb_xy": [
+        17,
+        82
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "12330de5-b6c8-5492-9be0-dcd9923576e9",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/12330de5-b6c8-5492-9be0-dcd9923576e9"
+    },
+    {
+      "ref": "C4004",
+      "value": "220n /50V soft start",
+      "symbol": "C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "mpn": "CC0603KRX7R9BB224",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PWR_SS",
+        "2": "PD_GND"
+      },
+      "schematic_xy": [
+        95,
+        158
+      ],
+      "pcb_xy": [
+        10,
+        75
+      ],
+      "side": "F",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "443acaf3-a402-51a9-8e6f-aa10726bb068",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/443acaf3-a402-51a9-8e6f-aa10726bb068"
+    },
+    {
+      "ref": "C4005",
+      "value": "22n /50V compensation",
+      "symbol": "C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "mpn": "CC0603KRX7R9BB223",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PWR_VC_C",
+        "2": "PD_GND"
+      },
+      "schematic_xy": [
+        20,
+        178
+      ],
+      "pcb_xy": [
+        14,
+        75
+      ],
+      "side": "F",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "d030d889-008b-5398-a20f-424d3dba8f18",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/d030d889-008b-5398-a20f-424d3dba8f18"
+    },
+    {
+      "ref": "C4006",
+      "value": "470p C0G /50V",
+      "symbol": "C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "mpn": "CC0603JRNPO9BN471",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PWR_VC",
+        "2": "PD_GND"
+      },
+      "schematic_xy": [
+        45,
+        178
+      ],
+      "pcb_xy": [
+        14,
+        82
+      ],
+      "side": "F",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "911f0f0a-6961-513b-bbfa-abd6b4b4c80d",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/911f0f0a-6961-513b-bbfa-abd6b4b4c80d"
+    },
+    {
+      "ref": "C4007",
+      "value": "1n C0G /50V sense",
+      "symbol": "C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "mpn": "CC0603JRNPO9BN102",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PWR_SENSE_F",
+        "2": "PD_GND"
+      },
+      "schematic_xy": [
+        145,
+        146
+      ],
+      "pcb_xy": [
+        18.5,
+        90.5
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "7fc48497-2604-5187-9046-a6ad6d9a661f",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/7fc48497-2604-5187-9046-a6ad6d9a661f"
+    },
+    {
+      "ref": "C4008",
+      "value": "100u /25V polymer",
+      "symbol": "CP",
+      "footprint": "Capacitor_SMD:CP_Elec_8x6.9",
+      "mpn": "25SVPF100M",
+      "manufacturer": "Panasonic",
+      "nets": {
+        "1": "+12V_ISO",
+        "2": "GND"
+      },
+      "schematic_xy": [
+        285,
+        90
+      ],
+      "pcb_xy": [
+        40,
+        100
+      ],
+      "side": "F",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 7,
+      "uuid": "4a165e4c-b243-5bdc-9e51-f5e6d2369530",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/4a165e4c-b243-5bdc-9e51-f5e6d2369530"
+    },
+    {
+      "ref": "C4009",
+      "value": "100u /25V polymer",
+      "symbol": "CP",
+      "footprint": "Capacitor_SMD:CP_Elec_8x6.9",
+      "mpn": "25SVPF100M",
+      "manufacturer": "Panasonic",
+      "nets": {
+        "1": "+12V_ISO",
+        "2": "GND"
+      },
+      "schematic_xy": [
+        310,
+        90
+      ],
+      "pcb_xy": [
+        50,
+        100
+      ],
+      "side": "F",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 7,
+      "uuid": "dbd5033d-ff18-5f73-8660-70c26a2ae05b",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/dbd5033d-ff18-5f73-8660-70c26a2ae05b"
+    },
+    {
+      "ref": "U4001",
+      "value": "TL431AIDBZR / OVP",
+      "symbol": "TL431",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "mpn": "TL431AIDBZR",
+      "manufacturer": "Texas Instruments",
+      "nets": {
+        "2": "/PWR_OVP_REF",
+        "3": "GND",
+        "1": "/PWR_OVP_K"
+      },
+      "schematic_xy": [
+        265,
+        180
+      ],
+      "pcb_xy": [
+        42,
+        105
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "https://www.ti.com/lit/ds/symlink/tl431.pdf",
+      "height_mm": 1.1,
+      "uuid": "a63eb8f3-2498-5b32-bac5-bd87fb38db56",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/a63eb8f3-2498-5b32-bac5-bd87fb38db56"
+    },
+    {
+      "ref": "U4002",
+      "value": "VO617A-3X017T / OVP isolation",
+      "symbol": "Opto",
+      "footprint": "SMT:VO617A_Option7_Clearance8",
+      "mpn": "VO617A-3X017T",
+      "manufacturer": "Vishay",
+      "nets": {
+        "1": "/PWR_OVP_LED",
+        "2": "/PWR_OVP_K",
+        "3": "PD_GND",
+        "4": "Net-(Q47-C)"
+      },
+      "schematic_xy": [
+        200,
+        180
+      ],
+      "pcb_xy": [
+        31.5,
+        99
+      ],
+      "side": "B",
+      "angle": 180,
+      "datasheet": "",
+      "height_mm": 4.0,
+      "uuid": "319c6816-61b1-5654-a949-15fcff0e2109",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/319c6816-61b1-5654-a949-15fcff0e2109"
+    },
+    {
+      "ref": "R4014",
+      "value": "44k2 /1%",
+      "symbol": "R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "mpn": "RC0603FR-0744K2L",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "+12V_ISO",
+        "2": "/PWR_OVP_REF"
+      },
+      "schematic_xy": [
+        300,
+        158
+      ],
+      "pcb_xy": [
+        44,
+        107
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "7849ecc6-b0de-5af3-8585-bb5ed49e005c",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/7849ecc6-b0de-5af3-8585-bb5ed49e005c"
+    },
+    {
+      "ref": "R4015",
+      "value": "10k /1%",
+      "symbol": "R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "mpn": "RC0603FR-0710KL",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PWR_OVP_REF",
+        "2": "GND"
+      },
+      "schematic_xy": [
+        300,
+        184
+      ],
+      "pcb_xy": [
+        46,
+        107
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "f9df7873-11b9-54c0-bee9-33cc7f96063f",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/f9df7873-11b9-54c0-bee9-33cc7f96063f"
+    },
+    {
+      "ref": "R4016",
+      "value": "3k3 / OVP LED",
+      "symbol": "R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "mpn": "RC0603FR-073K3L",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "+12V_ISO",
+        "2": "/PWR_OVP_LED"
+      },
+      "schematic_xy": [
+        225,
+        150
+      ],
+      "pcb_xy": [
+        39,
+        105
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "a9cb2a82-7ae8-5334-9cf8-722c60f7279d",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/a9cb2a82-7ae8-5334-9cf8-722c60f7279d"
+    },
+    {
+      "ref": "C4011",
+      "value": "1n /50V",
+      "symbol": "C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "mpn": "CC0603KRX7R9BB102",
+      "manufacturer": "YAGEO",
+      "nets": {
+        "1": "/PWR_OVP_REF",
+        "2": "GND"
+      },
+      "schematic_xy": [
+        325,
+        184
+      ],
+      "pcb_xy": [
+        46,
+        105
+      ],
+      "side": "B",
+      "angle": 0,
+      "datasheet": "",
+      "height_mm": 1,
+      "uuid": "08299fe2-f7cb-55e9-8a37-f9d02547b78a",
+      "path": "/facc2ffd-d7da-5210-9c6e-02b25dac8843/b6a77ccf-ec2f-5312-aad3-96a15377e403/08299fe2-f7cb-55e9-8a37-f9d02547b78a"
+    }
+  ],
+  "requires_measured_qualification": true,
+  "pins": [
+    {
+      "ref": "U4000",
+      "pin": "5",
+      "net": "/PWR_INTVCC",
+      "xy": [
+        87,
+        106
+      ]
+    },
+    {
+      "ref": "U4000",
+      "pin": "3",
+      "net": "Net-(Q47-C)",
+      "xy": [
+        87,
+        110
+      ]
+    },
+    {
+      "ref": "U4000",
+      "pin": "11",
+      "net": "/PWR_VC",
+      "xy": [
+        87,
+        114
+      ]
+    },
+    {
+      "ref": "U4000",
+      "pin": "10",
+      "net": "/PWR_SS",
+      "xy": [
+        87,
+        116
+      ]
+    },
+    {
+      "ref": "U4000",
+      "pin": "12",
+      "net": "/PWR_TC",
+      "xy": [
+        87,
+        118
+      ]
+    },
+    {
+      "ref": "U4000",
+      "pin": "14",
+      "net": "/PWR_RREF",
+      "xy": [
+        87,
+        120
+      ]
+    },
+    {
+      "ref": "U4000",
+      "pin": "1",
+      "net": "/PD_OUT",
+      "xy": [
+        95,
+        100
+      ]
+    },
+    {
+      "ref": "U4000",
+      "pin": "8",
+      "net": "PD_GND",
+      "xy": [
+        95,
+        124
+      ]
+    },
+    {
+      "ref": "U4000",
+      "pin": "9",
+      "net": "PD_GND",
+      "xy": [
+        95,
+        124
+      ]
+    },
+    {
+      "ref": "U4000",
+      "pin": "16",
+      "net": "/PWR_FB",
+      "xy": [
+        103,
+        106
+      ]
+    },
+    {
+      "ref": "U4000",
+      "pin": "6",
+      "net": "/PWR_GATE",
+      "xy": [
+        103,
+        112
+      ]
+    },
+    {
+      "ref": "U4000",
+      "pin": "7",
+      "net": "/PWR_SENSE_F",
+      "xy": [
+        103,
+        118
+      ]
+    },
+    {
+      "ref": "T4000",
+      "pin": "1",
+      "net": "/PD_OUT",
+      "xy": [
+        217,
+        60
+      ]
+    },
+    {
+      "ref": "T4000",
+      "pin": "3",
+      "net": "/PWR_SW",
+      "xy": [
+        217,
+        68
+      ]
+    },
+    {
+      "ref": "T4000",
+      "pin": "5",
+      "net": "PD_GND",
+      "xy": [
+        217,
+        80
+      ]
+    },
+    {
+      "ref": "T4000",
+      "pin": "6",
+      "net": "/PWR_AUX",
+      "xy": [
+        217,
+        72
+      ]
+    },
+    {
+      "ref": "T4000",
+      "pin": "7",
+      "net": "/PWR_SEC_A",
+      "xy": [
+        233,
+        64
+      ]
+    },
+    {
+      "ref": "T4000",
+      "pin": "10",
+      "net": "GND",
+      "xy": [
+        233,
+        76
+      ]
+    },
+    {
+      "ref": "T4000",
+      "pin": "2",
+      "net": "/PD_OUT",
+      "xy": [
+        217,
+        60
+      ]
+    },
+    {
+      "ref": "T4000",
+      "pin": "4",
+      "net": "/PWR_SW",
+      "xy": [
+        217,
+        68
+      ]
+    },
+    {
+      "ref": "T4000",
+      "pin": "8",
+      "net": "/PWR_SEC_A",
+      "xy": [
+        233,
+        64
+      ]
+    },
+    {
+      "ref": "T4000",
+      "pin": "9",
+      "net": "/PWR_SEC_A",
+      "xy": [
+        233,
+        64
+      ]
+    },
+    {
+      "ref": "T4000",
+      "pin": "11",
+      "net": "GND",
+      "xy": [
+        233,
+        76
+      ]
+    },
+    {
+      "ref": "T4000",
+      "pin": "12",
+      "net": "GND",
+      "xy": [
+        233,
+        76
+      ]
+    },
+    {
+      "ref": "Q4000",
+      "pin": "4",
+      "net": "/PWR_GATE_R",
+      "xy": [
+        171,
+        112
+      ]
+    },
+    {
+      "ref": "Q4000",
+      "pin": "5",
+      "net": "/PWR_SW",
+      "xy": [
+        177,
+        108
+      ]
+    },
+    {
+      "ref": "Q4000",
+      "pin": "1",
+      "net": "/PWR_CS",
+      "xy": [
+        177,
+        116
+      ]
+    },
+    {
+      "ref": "Q4000",
+      "pin": "2",
+      "net": "/PWR_CS",
+      "xy": [
+        177,
+        116
+      ]
+    },
+    {
+      "ref": "Q4000",
+      "pin": "3",
+      "net": "/PWR_CS",
+      "xy": [
+        177,
+        116
+      ]
+    },
+    {
+      "ref": "D4000",
+      "pin": "3",
+      "net": "+12V_ISO",
+      "xy": [
+        268,
+        64
+      ]
+    },
+    {
+      "ref": "D4000",
+      "pin": "1",
+      "net": "/PWR_SEC_A",
+      "xy": [
+        262,
+        64
+      ]
+    },
+    {
+      "ref": "D4000",
+      "pin": "2",
+      "net": "/PWR_SEC_A",
+      "xy": [
+        262,
+        64
+      ]
+    },
+    {
+      "ref": "D4001",
+      "pin": "1",
+      "net": "/PWR_CLAMP",
+      "xy": [
+        192,
+        38
+      ]
+    },
+    {
+      "ref": "D4001",
+      "pin": "2",
+      "net": "/PWR_SW",
+      "xy": [
+        198,
+        38
+      ]
+    },
+    {
+      "ref": "D4002",
+      "pin": "1",
+      "net": "/PWR_CLAMP",
+      "xy": [
+        172,
+        38
+      ]
+    },
+    {
+      "ref": "D4002",
+      "pin": "2",
+      "net": "/PD_OUT",
+      "xy": [
+        178,
+        38
+      ]
+    },
+    {
+      "ref": "D4003",
+      "pin": "1",
+      "net": "/PWR_AUX_RECT",
+      "xy": [
+        192,
+        87
+      ]
+    },
+    {
+      "ref": "D4003",
+      "pin": "2",
+      "net": "/PWR_AUX",
+      "xy": [
+        198,
+        87
+      ]
+    },
+    {
+      "ref": "D4004",
+      "pin": "1",
+      "net": "/PWR_INTVCC",
+      "xy": [
+        127,
+        83
+      ]
+    },
+    {
+      "ref": "D4004",
+      "pin": "2",
+      "net": "PD_GND",
+      "xy": [
+        133,
+        83
+      ]
+    },
+    {
+      "ref": "R4000",
+      "pin": "1",
+      "net": "/PWR_RREF",
+      "xy": [
+        70,
+        155
+      ]
+    },
+    {
+      "ref": "R4000",
+      "pin": "2",
+      "net": "PD_GND",
+      "xy": [
+        70,
+        161
+      ]
+    },
+    {
+      "ref": "R4001",
+      "pin": "1",
+      "net": "/PWR_SW",
+      "xy": [
+        142,
+        102
+      ]
+    },
+    {
+      "ref": "R4001",
+      "pin": "2",
+      "net": "/PWR_FB",
+      "xy": [
+        148,
+        102
+      ]
+    },
+    {
+      "ref": "R4002",
+      "pin": "1",
+      "net": "/PWR_TC",
+      "xy": [
+        45,
+        155
+      ]
+    },
+    {
+      "ref": "R4002",
+      "pin": "2",
+      "net": "PD_GND",
+      "xy": [
+        45,
+        161
+      ]
+    },
+    {
+      "ref": "R4003",
+      "pin": "1",
+      "net": "/PD_OUT",
+      "xy": [
+        35,
+        82
+      ]
+    },
+    {
+      "ref": "R4003",
+      "pin": "2",
+      "net": "Net-(Q47-C)",
+      "xy": [
+        35,
+        88
+      ]
+    },
+    {
+      "ref": "R4004",
+      "pin": "1",
+      "net": "Net-(Q47-C)",
+      "xy": [
+        35,
+        112
+      ]
+    },
+    {
+      "ref": "R4004",
+      "pin": "2",
+      "net": "PD_GND",
+      "xy": [
+        35,
+        118
+      ]
+    },
+    {
+      "ref": "R4005",
+      "pin": "1",
+      "net": "/PWR_VC",
+      "xy": [
+        20,
+        155
+      ]
+    },
+    {
+      "ref": "R4005",
+      "pin": "2",
+      "net": "/PWR_VC_C",
+      "xy": [
+        20,
+        161
+      ]
+    },
+    {
+      "ref": "R4008",
+      "pin": "1",
+      "net": "/PWR_CS",
+      "xy": [
+        142,
+        124
+      ]
+    },
+    {
+      "ref": "R4008",
+      "pin": "2",
+      "net": "/PWR_SENSE_F",
+      "xy": [
+        148,
+        124
+      ]
+    },
+    {
+      "ref": "R4009",
+      "pin": "1",
+      "net": "/PWR_GATE",
+      "xy": [
+        142,
+        112
+      ]
+    },
+    {
+      "ref": "R4009",
+      "pin": "2",
+      "net": "/PWR_GATE_R",
+      "xy": [
+        148,
+        112
+      ]
+    },
+    {
+      "ref": "R4010",
+      "pin": "1",
+      "net": "/PWR_CS",
+      "xy": [
+        175,
+        143
+      ]
+    },
+    {
+      "ref": "R4010",
+      "pin": "2",
+      "net": "PD_GND",
+      "xy": [
+        175,
+        149
+      ]
+    },
+    {
+      "ref": "R4011",
+      "pin": "1",
+      "net": "/PWR_AUX_RECT",
+      "xy": [
+        157,
+        87
+      ]
+    },
+    {
+      "ref": "R4011",
+      "pin": "2",
+      "net": "/PWR_INTVCC",
+      "xy": [
+        163,
+        87
+      ]
+    },
+    {
+      "ref": "C4000",
+      "pin": "1",
+      "net": "/PD_OUT",
+      "xy": [
+        60,
+        46
+      ]
+    },
+    {
+      "ref": "C4000",
+      "pin": "2",
+      "net": "PD_GND",
+      "xy": [
+        60,
+        52
+      ]
+    },
+    {
+      "ref": "C4001",
+      "pin": "1",
+      "net": "/PD_OUT",
+      "xy": [
+        85,
+        46
+      ]
+    },
+    {
+      "ref": "C4001",
+      "pin": "2",
+      "net": "PD_GND",
+      "xy": [
+        85,
+        52
+      ]
+    },
+    {
+      "ref": "C4002",
+      "pin": "1",
+      "net": "/PD_OUT",
+      "xy": [
+        110,
+        46
+      ]
+    },
+    {
+      "ref": "C4002",
+      "pin": "2",
+      "net": "PD_GND",
+      "xy": [
+        110,
+        52
+      ]
+    },
+    {
+      "ref": "C4003",
+      "pin": "1",
+      "net": "/PWR_INTVCC",
+      "xy": [
+        110,
+        80
+      ]
+    },
+    {
+      "ref": "C4003",
+      "pin": "2",
+      "net": "PD_GND",
+      "xy": [
+        110,
+        86
+      ]
+    },
+    {
+      "ref": "C4004",
+      "pin": "1",
+      "net": "/PWR_SS",
+      "xy": [
+        95,
+        155
+      ]
+    },
+    {
+      "ref": "C4004",
+      "pin": "2",
+      "net": "PD_GND",
+      "xy": [
+        95,
+        161
+      ]
+    },
+    {
+      "ref": "C4005",
+      "pin": "1",
+      "net": "/PWR_VC_C",
+      "xy": [
+        20,
+        175
+      ]
+    },
+    {
+      "ref": "C4005",
+      "pin": "2",
+      "net": "PD_GND",
+      "xy": [
+        20,
+        181
+      ]
+    },
+    {
+      "ref": "C4006",
+      "pin": "1",
+      "net": "/PWR_VC",
+      "xy": [
+        45,
+        175
+      ]
+    },
+    {
+      "ref": "C4006",
+      "pin": "2",
+      "net": "PD_GND",
+      "xy": [
+        45,
+        181
+      ]
+    },
+    {
+      "ref": "C4007",
+      "pin": "1",
+      "net": "/PWR_SENSE_F",
+      "xy": [
+        145,
+        143
+      ]
+    },
+    {
+      "ref": "C4007",
+      "pin": "2",
+      "net": "PD_GND",
+      "xy": [
+        145,
+        149
+      ]
+    },
+    {
+      "ref": "C4008",
+      "pin": "1",
+      "net": "+12V_ISO",
+      "xy": [
+        285,
+        87
+      ]
+    },
+    {
+      "ref": "C4008",
+      "pin": "2",
+      "net": "GND",
+      "xy": [
+        285,
+        93
+      ]
+    },
+    {
+      "ref": "C4009",
+      "pin": "1",
+      "net": "+12V_ISO",
+      "xy": [
+        310,
+        87
+      ]
+    },
+    {
+      "ref": "C4009",
+      "pin": "2",
+      "net": "GND",
+      "xy": [
+        310,
+        93
+      ]
+    },
+    {
+      "ref": "U4001",
+      "pin": "3",
+      "net": "GND",
+      "xy": [
+        263,
+        180
+      ]
+    },
+    {
+      "ref": "U4001",
+      "pin": "2",
+      "net": "/PWR_OVP_REF",
+      "xy": [
+        265,
+        178
+      ]
+    },
+    {
+      "ref": "U4001",
+      "pin": "1",
+      "net": "/PWR_OVP_K",
+      "xy": [
+        267,
+        180
+      ]
+    },
+    {
+      "ref": "U4002",
+      "pin": "1",
+      "net": "/PWR_OVP_LED",
+      "xy": [
+        206,
+        178
+      ]
+    },
+    {
+      "ref": "U4002",
+      "pin": "2",
+      "net": "/PWR_OVP_K",
+      "xy": [
+        206,
+        182
+      ]
+    },
+    {
+      "ref": "U4002",
+      "pin": "4",
+      "net": "Net-(Q47-C)",
+      "xy": [
+        194,
+        178
+      ]
+    },
+    {
+      "ref": "U4002",
+      "pin": "3",
+      "net": "PD_GND",
+      "xy": [
+        194,
+        182
+      ]
+    },
+    {
+      "ref": "R4014",
+      "pin": "1",
+      "net": "+12V_ISO",
+      "xy": [
+        300,
+        155
+      ]
+    },
+    {
+      "ref": "R4014",
+      "pin": "2",
+      "net": "/PWR_OVP_REF",
+      "xy": [
+        300,
+        161
+      ]
+    },
+    {
+      "ref": "R4015",
+      "pin": "1",
+      "net": "/PWR_OVP_REF",
+      "xy": [
+        300,
+        181
+      ]
+    },
+    {
+      "ref": "R4015",
+      "pin": "2",
+      "net": "GND",
+      "xy": [
+        300,
+        187
+      ]
+    },
+    {
+      "ref": "R4016",
+      "pin": "1",
+      "net": "+12V_ISO",
+      "xy": [
+        222,
+        150
+      ]
+    },
+    {
+      "ref": "R4016",
+      "pin": "2",
+      "net": "/PWR_OVP_LED",
+      "xy": [
+        228,
+        150
+      ]
+    },
+    {
+      "ref": "C4011",
+      "pin": "1",
+      "net": "/PWR_OVP_REF",
+      "xy": [
+        325,
+        181
+      ]
+    },
+    {
+      "ref": "C4011",
+      "pin": "2",
+      "net": "GND",
+      "xy": [
+        325,
+        187
+      ]
+    }
+  ],
+  "bodies": [
+    [
+      88.8,
+      101.8,
+      101.2,
+      122.2,
+      "U4000"
+    ],
+    [
+      218.5,
+      58,
+      231.5,
+      82,
+      "T4000"
+    ],
+    [
+      172,
+      109,
+      178,
+      115,
+      "Q4000"
+    ],
+    [
+      262.6,
+      62.8,
+      267.4,
+      65.2,
+      "D4000"
+    ],
+    [
+      192.6,
+      36.8,
+      197.4,
+      39.2,
+      "D4001"
+    ],
+    [
+      172.6,
+      36.8,
+      177.4,
+      39.2,
+      "D4002"
+    ],
+    [
+      192.6,
+      85.8,
+      197.4,
+      88.2,
+      "D4003"
+    ],
+    [
+      127.6,
+      81.8,
+      132.4,
+      84.2,
+      "D4004"
+    ],
+    [
+      68.8,
+      155.6,
+      71.2,
+      160.4,
+      "R4000"
+    ],
+    [
+      142.6,
+      100.8,
+      147.4,
+      103.2,
+      "R4001"
+    ],
+    [
+      43.8,
+      155.6,
+      46.2,
+      160.4,
+      "R4002"
+    ],
+    [
+      33.8,
+      82.6,
+      36.2,
+      87.4,
+      "R4003"
+    ],
+    [
+      33.8,
+      112.6,
+      36.2,
+      117.4,
+      "R4004"
+    ],
+    [
+      18.8,
+      155.6,
+      21.2,
+      160.4,
+      "R4005"
+    ],
+    [
+      142.6,
+      122.8,
+      147.4,
+      125.2,
+      "R4008"
+    ],
+    [
+      142.6,
+      110.8,
+      147.4,
+      113.2,
+      "R4009"
+    ],
+    [
+      173.8,
+      143.6,
+      176.2,
+      148.4,
+      "R4010"
+    ],
+    [
+      157.6,
+      85.8,
+      162.4,
+      88.2,
+      "R4011"
+    ],
+    [
+      58.8,
+      46.6,
+      61.2,
+      51.4,
+      "C4000"
+    ],
+    [
+      83.8,
+      46.6,
+      86.2,
+      51.4,
+      "C4001"
+    ],
+    [
+      108.8,
+      46.6,
+      111.2,
+      51.4,
+      "C4002"
+    ],
+    [
+      108.8,
+      80.6,
+      111.2,
+      85.4,
+      "C4003"
+    ],
+    [
+      93.8,
+      155.6,
+      96.2,
+      160.4,
+      "C4004"
+    ],
+    [
+      18.8,
+      175.6,
+      21.2,
+      180.4,
+      "C4005"
+    ],
+    [
+      43.8,
+      175.6,
+      46.2,
+      180.4,
+      "C4006"
+    ],
+    [
+      143.8,
+      143.6,
+      146.2,
+      148.4,
+      "C4007"
+    ],
+    [
+      283.8,
+      87.6,
+      286.2,
+      92.4,
+      "C4008"
+    ],
+    [
+      308.8,
+      87.6,
+      311.2,
+      92.4,
+      "C4009"
+    ],
+    [
+      263.7,
+      178.7,
+      266.3,
+      181.3,
+      "U4001"
+    ],
+    [
+      195.7,
+      175.7,
+      204.3,
+      184.3,
+      "U4002"
+    ],
+    [
+      298.8,
+      155.6,
+      301.2,
+      160.4,
+      "R4014"
+    ],
+    [
+      298.8,
+      181.6,
+      301.2,
+      186.4,
+      "R4015"
+    ],
+    [
+      222.6,
+      148.8,
+      227.4,
+      151.2,
+      "R4016"
+    ],
+    [
+      323.8,
+      181.6,
+      326.2,
+      186.4,
+      "C4011"
+    ]
+  ],
+  "root": "facc2ffd-d7da-5210-9c6e-02b25dac8843",
+  "sheet_uuid": "b6a77ccf-ec2f-5312-aad3-96a15377e403"
+}

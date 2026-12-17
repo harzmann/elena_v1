@@ -1,0 +1,32 @@
+{
+  "concept_to_native": {
+    "/PD_OUT": "/PD_OUT",
+    "Net-(Q47-C)": "/Leistungsstufe/ENABLE",
+    "/PWR_INTVCC": "Net-(D4004-K)",
+    "/PWR_GATE": "Net-(U4000-GATE)",
+    "/PWR_SENSE_F": "Net-(U4000-SENSE)",
+    "PD_GND": "PD_GND",
+    "/PWR_SS": "Net-(U4000-SS)",
+    "/PWR_VC": "Net-(U4000-VC)",
+    "/PWR_TC": "Net-(U4000-TC)",
+    "/PWR_RREF": "Net-(U4000-RREF)",
+    "/PWR_FB": "Net-(U4000-RFB)",
+    "/PWR_SW": "Net-(D4001-A)",
+    "/PWR_AUX": "Net-(D4003-A)",
+    "/PWR_SEC_A": "Net-(D4000-A-Pad1)",
+    "GND": "GND",
+    "/PWR_CS": "Net-(Q4000-S-Pad1)",
+    "/PWR_GATE_R": "Net-(Q4000-G)",
+    "+12V_ISO": "+12V_ISO",
+    "/PWR_CLAMP": "Net-(D4001-K)",
+    "/PWR_AUX_RECT": "Net-(D4003-K)",
+    "/PWR_VC_C": "Net-(C4005-Pad1)",
+    "/PWR_OVP_REF": "Net-(U4001-REF)",
+    "/PWR_OVP_K": "Net-(U4001-K)",
+    "/PWR_OVP_LED": "Net-(R4016-Pad2)"
+  },
+  "new_components": 34,
+  "pin_contract_bijective": true,
+  "manufacturer_winding_revision": "W\u00fcrth rev2023, 1/2 dot; 3/4 undot; 5 aux dot; 6 aux undot; 10/11/12 secondary dot",
+  "manufacturing_release": false
+}

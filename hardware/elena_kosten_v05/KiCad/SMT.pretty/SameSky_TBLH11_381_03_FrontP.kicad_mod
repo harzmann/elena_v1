@@ -1,0 +1,119 @@
+(footprint "SameSky_TBLH11_381_03_FrontP"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Same Sky TBLH11 recommended PCB: two 1.6x4.0mm lands per pole, 9.3mm row spacing; no through leads or pegs. https://www.sameskydevices.com/product/resource/tblh11-381.pdf")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "0e11b4f2-d717-4275-8ca3-4026f9e6d55b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "eb9b6053-6ea0-4c56-9181-de76bd21a17e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a3b0942b-a254-495e-bf51-d29815cbd39d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "31c6159c-9275-44d5-bd7a-cf4f05ede578")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -2.35 -2.25)
+		(end 9.97 11.55)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2c39d204-737d-43a3-b528-7d7da8f3703c")
+	)
+	(fp_rect
+		(start -2.1 -0.9)
+		(end 9.72 10.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a31805a6-fefa-4fcd-b02c-f0f26023cd63")
+	)
+	(pad "1" smd rect
+		(at 0 0)
+		(size 1.6 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "50725e26-ffbe-4f0f-b4f5-bb2cd955470b")
+	)
+	(pad "1" smd rect
+		(at 0 9.3)
+		(size 1.6 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ecdfc719-25ec-4c3f-a1c5-3a105a7f18a0")
+	)
+	(pad "2" smd rect
+		(at 3.81 0)
+		(size 1.6 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "14aeeb40-9d92-4e05-b00d-8c201dae26f2")
+	)
+	(pad "2" smd rect
+		(at 3.81 9.3)
+		(size 1.6 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "3a7bc0cf-5560-41a8-a463-f7c3fc839641")
+	)
+	(pad "3" smd rect
+		(at 7.62 0)
+		(size 1.6 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c1f0f9e8-0fbe-42b3-9f5b-d6f601f7e1bc")
+	)
+	(pad "3" smd rect
+		(at 7.62 9.3)
+		(size 1.6 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "4b853b50-8f5a-4463-bef7-f993ceee5849")
+	)
+	(embedded_fonts no)
+)

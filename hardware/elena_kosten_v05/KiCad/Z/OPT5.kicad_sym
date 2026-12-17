@@ -1,0 +1,421 @@
+(kicad_symbol_lib 
+(version 20231120) 
+(generator kicad_symbol_editor) 
+(symbol "LM76005" 
+(exclude_from_sim no) 
+(in_bom yes) 
+(on_board yes) 
+(property "Reference" "U" 
+(at -9.398 18.796 0) 
+(effects 
+(font 
+(size 1.27 1.27)))) 
+(property "Value" "LM76002" 
+(at 6.096 18.796 0) 
+(effects 
+(font 
+(size 1.27 1.27)))) 
+(property "Footprint" "Package_DFN_QFN:Texas_RNP0030B_WQFN-30-1EP_4x6mm_P0.5mm_EP1.8x4.5mm_ThermalVias" 
+(at 47.752 -35.56 0) 
+(effects 
+(font 
+(size 1.27 1.27)) 
+(hide yes))) 
+(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm76005.pdf" 
+(at 27.686 -42.672 0) 
+(effects 
+(font 
+(size 1.27 1.27)) 
+(hide yes))) 
+(property "Description" "3.5-60 V, 5 A synchronous buck converter, WQFN-30 RNP with exposed pad" 
+(at 65.786 -39.624 0) 
+(effects 
+(font 
+(size 1.27 1.27)) 
+(hide yes))) 
+(property "ki_keywords" "texas switching step-down" 
+(at 0 0 0) 
+(effects 
+(font 
+(size 1.27 1.27)) 
+(hide yes))) 
+(property "ki_fp_filters" "Texas*RNP0030B*4x6mm*P0.5mm*EP1.8x4.5mm*" 
+(at 0 0 0) 
+(effects 
+(font 
+(size 1.27 1.27)) 
+(hide yes))) 
+(symbol "LM76005_0_0" 
+(pin power_in line 
+(at 12 1 180) 
+(length 2) 
+(name "BIAS" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "9" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin power_out line 
+(at 12 -1 180) 
+(length 2) 
+(name "SW" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "1" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(rectangle 
+(start -10 4) 
+(end 10 -4) 
+(stroke 
+(width .15) 
+(type default)) 
+(fill 
+(type background)))) 
+(symbol "LM76005_1_0" 
+(pin power_in line 
+(at -16 7 0) 
+(length 2) 
+(name "PVIN" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "20" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at -16 5 0) 
+(length 2) 
+(hide yes) 
+(name "PVIN" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "21" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at -16 3 0) 
+(length 2) 
+(hide yes) 
+(name "PVIN" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "22" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin input line 
+(at -16 1 0) 
+(length 2) 
+(name "EN" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "18" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin open_collector line 
+(at -16 -1 0) 
+(length 2) 
+(name "PGOOD" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "16" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin input line 
+(at -16 -3 0) 
+(length 2) 
+(name "RT" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "10" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin input line 
+(at -16 -5 0) 
+(length 2) 
+(name "SS/TRK" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "11" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin input line 
+(at -16 -7 0) 
+(length 2) 
+(name "SYNC/MODE" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "17" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at -11 -19 90) 
+(length 2) 
+(name "NC_{GND}" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "19" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at -9 -19 90) 
+(length 2) 
+(name "NC_{GND}" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "27" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at -7 -19 90) 
+(length 2) 
+(name "NC_{GND}" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "28" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at -5 -19 90) 
+(length 2) 
+(name "NC_{GND}" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "29" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at -3 -19 90) 
+(length 2) 
+(name "NC_{GND}" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "30" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin power_in line 
+(at -1 -19 90) 
+(length 2) 
+(name "AGND" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "13" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 1 -19 90) 
+(length 2) 
+(hide yes) 
+(name "AGND" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "14" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 3 -19 90) 
+(length 2) 
+(hide yes) 
+(name "AGND" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "15" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 5 -19 90) 
+(length 2) 
+(hide yes) 
+(name "AGND" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "31" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin power_in line 
+(at 7 -19 90) 
+(length 2) 
+(name "PGND" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "24" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 9 -19 90) 
+(length 2) 
+(hide yes) 
+(name "PGND" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "25" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 11 -19 90) 
+(length 2) 
+(hide yes) 
+(name "PGND" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "26" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin no_connect line 
+(at 16 6 180) 
+(length 2) 
+(hide yes) 
+(name "NC" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "7" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin no_connect line 
+(at 16 -4 180) 
+(length 2) 
+(hide yes) 
+(name "NC" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "23" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin input line 
+(at 16 8 180) 
+(length 2) 
+(name "BOOT" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "6" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 16 4 180) 
+(length 2) 
+(hide yes) 
+(name "SW" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "2" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 16 2 180) 
+(length 2) 
+(hide yes) 
+(name "SW" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "3" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 16 0 180) 
+(length 2) 
+(hide yes) 
+(name "SW" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "4" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 16 -2 180) 
+(length 2) 
+(hide yes) 
+(name "SW" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "5" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin input line 
+(at 16 -6 180) 
+(length 2) 
+(name "FB" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "12" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin power_out line 
+(at 16 -8 180) 
+(length 2) 
+(name "VCC" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "8" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(rectangle 
+(start -14 11) 
+(end 14 -17) 
+(stroke 
+(width .15) 
+(type default)) 
+(fill 
+(type background)))) 
+(symbol "LM76005_1_1") 
+(embedded_fonts no)))

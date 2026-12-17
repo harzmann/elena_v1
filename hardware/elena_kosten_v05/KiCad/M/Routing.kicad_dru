@@ -1,0 +1,3 @@
+(version 1)
+
+(rule "OPT05 JLC 0.30 0.45 through via" (condition "A.NetName != '' && B.NetName != '' && (A.Via_Type == 'Through')") (constraint annular_width (min 0.075mm)) (constraint via_diameter (min 0.45mm)) (constraint hole_size (min 0.3mm)))

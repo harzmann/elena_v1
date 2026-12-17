@@ -1,0 +1,14 @@
+[
+  {
+    "Reference": "J700",
+    "X_mm": 21.0,
+    "Y_mm": 125.0,
+    "Rotation_deg": 180
+  },
+  {
+    "Reference": "SP1",
+    "X_mm": 11.0,
+    "Y_mm": 124.5,
+    "Rotation_deg": 270
+  }
+]

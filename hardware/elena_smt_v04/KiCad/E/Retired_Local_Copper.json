@@ -1,0 +1,595 @@
+[
+  {
+    "uuid": "9eda4a01-7b15-46f5-a433-9dfb24ee669c",
+    "kind": "filled_capped_via",
+    "net": "/I2C_SCL",
+    "xy": [
+      31.6283,
+      106.987
+    ],
+    "drill_mm": 0.3,
+    "diameter_mm": 0.6,
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "6560733f-7376-4412-b07f-01604d2764d3",
+    "kind": "verified_fanout_track",
+    "net": "/LOOP_LINE",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      34.9517,
+      116.294
+    ],
+    "end": [
+      34.9517,
+      116.255
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "20ef874d-66fb-44c9-bbe3-36365c08d3fd",
+    "kind": "filled_capped_via",
+    "net": "/PHY_TXN",
+    "xy": [
+      37.25,
+      35.9
+    ],
+    "drill_mm": 0.2,
+    "diameter_mm": 0.5,
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "a79525e3-1f37-49a9-9b4a-fa6ad2dabdd5",
+    "kind": "verified_fanout_track",
+    "net": "/I2S_RX",
+    "width_mm": 0.15,
+    "layer": "B.Cu",
+    "start": [
+      31.5625,
+      113.25
+    ],
+    "end": [
+      28.2625,
+      113.35
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "7ab13fec-3c06-43c9-8f2b-593e2f4aa458",
+    "kind": "verified_fanout_track",
+    "net": "/I2S_WS",
+    "width_mm": 0.15,
+    "layer": "B.Cu",
+    "start": [
+      31.5625,
+      112.25
+    ],
+    "end": [
+      30.7625,
+      112.25
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "7341196e-86a4-4101-a8da-5a4ba174beea",
+    "kind": "filled_capped_via",
+    "net": "/I2S_WS",
+    "xy": [
+      30.7625,
+      112.25
+    ],
+    "drill_mm": 0.2,
+    "diameter_mm": 0.5,
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "148c09e8-d59b-4e77-9e50-1e5ca0a2082c",
+    "kind": "verified_fanout_track",
+    "net": "/I2C_SCL",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      31.6283,
+      106.987
+    ],
+    "end": [
+      31.7923,
+      106.987
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "f9067697-b3af-4193-b89f-b251ca647f51",
+    "kind": "verified_fanout_track",
+    "net": "/I2C_SCL",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      31.7923,
+      106.987
+    ],
+    "end": [
+      32.75,
+      107.945
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "5d317cad-797d-4073-816c-0ac3c135ef3c",
+    "kind": "verified_fanout_track",
+    "net": "/I2C_SCL",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      32.75,
+      107.945
+    ],
+    "end": [
+      32.75,
+      110.562
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "0ae62043-dec7-4671-8972-17a7a1cc5f49",
+    "kind": "verified_fanout_track",
+    "net": "Net-(U700-MIC1LP)",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      36.1307,
+      109.646
+    ],
+    "end": [
+      34.7084,
+      109.646
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "4137029f-f5fc-466e-92a4-ac52137c7cd8",
+    "kind": "verified_fanout_track",
+    "net": "Net-(U700-MIC1LP)",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      34.7084,
+      109.646
+    ],
+    "end": [
+      34.25,
+      110.104
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "3ad5c50a-5cb5-4750-a696-1b08980f5361",
+    "kind": "verified_fanout_track",
+    "net": "/LOOP_LINE",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      34.9517,
+      116.255
+    ],
+    "end": [
+      34.75,
+      116.053
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "775f8907-16ec-40fd-a383-1fde6a6f31c4",
+    "kind": "verified_fanout_track",
+    "net": "/LOOP_LINE",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      34.75,
+      116.053
+    ],
+    "end": [
+      34.75,
+      115.438
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "3f86397c-ed89-48ab-b1f2-b14987e8b6b1",
+    "kind": "verified_fanout_track",
+    "net": "Net-(U20-XTAL_I)",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      31.9664,
+      40.2145
+    ],
+    "end": [
+      32.2355,
+      40.2145
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "b749babb-9431-405c-b485-2a7f46ade62d",
+    "kind": "verified_fanout_track",
+    "net": "+3V3",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      41.3076,
+      46.0402
+    ],
+    "end": [
+      41.4234,
+      45.9244
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "dfeeeb81-43a5-4d7b-8eae-cafa4833d908",
+    "kind": "verified_fanout_track",
+    "net": "+3V3",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      39.6529,
+      46.0402
+    ],
+    "end": [
+      41.3076,
+      46.0402
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "2e699ffb-f7d6-4e81-9937-dd271d64864f",
+    "kind": "verified_fanout_track",
+    "net": "+3V3",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      38.9217,
+      45.309
+    ],
+    "end": [
+      39.6529,
+      46.0402
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "bebc6b0b-5730-4aef-9035-84663520e01f",
+    "kind": "verified_fanout_track",
+    "net": "+3V3",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      38.9217,
+      44.8108
+    ],
+    "end": [
+      38.9217,
+      45.309
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "c94e27a1-97cf-4b75-b760-9a0b44cc4b3b",
+    "kind": "verified_fanout_track",
+    "net": "+3V3",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      39.25,
+      44.4825
+    ],
+    "end": [
+      38.9217,
+      44.8108
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "6e4cab15-2c99-4ab9-819c-39feebd0eefb",
+    "kind": "verified_fanout_track",
+    "net": "+3V3",
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "start": [
+      39.25,
+      42.95
+    ],
+    "end": [
+      39.25,
+      44.4825
+    ],
+    "purpose": "SER02 local pin-to-through-via fanout",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "32130605-b794-4033-b2f8-cfa2b3b196e7",
+    "kind": "verified_fanout_track",
+    "net": "+3V3",
+    "width_mm": 0.15,
+    "layer": "B.Cu",
+    "start": [
+      34.25,
+      115.4375
+    ],
+    "end": [
+      34.15,
+      116.3
+    ],
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "3d2c7def-29dc-40a7-a4c2-2d89445c9476",
+    "kind": "filled_capped_via",
+    "net": "+3V3",
+    "xy": [
+      34.15,
+      116.3
+    ],
+    "drill_mm": 0.3,
+    "diameter_mm": 0.6,
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "2461f682-1e6c-453e-90c9-e760d52a5339",
+    "kind": "verified_fanout_track",
+    "net": "/LOOP_LINE",
+    "width_mm": 0.15,
+    "layer": "B.Cu",
+    "start": [
+      34.75,
+      115.4375
+    ],
+    "end": [
+      34.75,
+      116.0
+    ],
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "b71c0362-a762-45c5-b2fb-37c9afbaef53",
+    "kind": "verified_fanout_track",
+    "net": "/LOOP_LINE",
+    "width_mm": 0.15,
+    "layer": "B.Cu",
+    "start": [
+      34.75,
+      116.0
+    ],
+    "end": [
+      34.9,
+      116.8
+    ],
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "799e2af1-3794-4a30-87b0-21140ee3b9d3",
+    "kind": "verified_fanout_track",
+    "net": "/LOOP_LINE",
+    "width_mm": 0.15,
+    "layer": "B.Cu",
+    "start": [
+      34.9,
+      116.8
+    ],
+    "end": [
+      34.5,
+      117.4
+    ],
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "81f99ee8-0054-497c-9212-827baaaf711a",
+    "kind": "verified_fanout_track",
+    "net": "/LOOP_LINE",
+    "width_mm": 0.15,
+    "layer": "B.Cu",
+    "start": [
+      34.5,
+      117.4
+    ],
+    "end": [
+      33.75,
+      117.5
+    ],
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "db2ee568-a245-417c-a54a-4fa4616d9f9d",
+    "kind": "filled_capped_via",
+    "net": "/LOOP_LINE",
+    "xy": [
+      33.75,
+      117.5
+    ],
+    "drill_mm": 0.2,
+    "diameter_mm": 0.5,
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "28f15509-10e3-4991-a383-f11b9ab8a4fd",
+    "kind": "verified_fanout_track",
+    "net": "/I2C_SDA",
+    "width_mm": 0.15,
+    "layer": "B.Cu",
+    "start": [
+      32.25,
+      110.5625
+    ],
+    "end": [
+      32.25,
+      109.75
+    ],
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "d02f9e60-21e9-4ac7-84f2-e956470b3810",
+    "kind": "filled_capped_via",
+    "net": "/I2C_SDA",
+    "xy": [
+      31,
+      109.5
+    ],
+    "drill_mm": 0.2,
+    "diameter_mm": 0.5,
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "dbec9553-d3ae-493c-923b-4e7ce6334907",
+    "kind": "verified_fanout_track",
+    "net": "/PHY_RST_N",
+    "width_mm": 0.15,
+    "layer": "B.Cu",
+    "start": [
+      36.05,
+      40.25
+    ],
+    "end": [
+      34.95,
+      40.25
+    ],
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "094ec04e-6f7b-4393-aaae-6a85a658c6bc",
+    "kind": "filled_capped_via",
+    "net": "/PHY_RST_N",
+    "xy": [
+      34.95,
+      40.25
+    ],
+    "drill_mm": 0.2,
+    "diameter_mm": 0.5,
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "a6aa1fad-8ab8-4921-a2d8-4ce01f0d626f",
+    "kind": "verified_fanout_track",
+    "net": "Net-(U20-XTAL_I)",
+    "width_mm": 0.15,
+    "layer": "B.Cu",
+    "start": [
+      36.05,
+      38.75
+    ],
+    "end": [
+      34.95,
+      38.75
+    ],
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "7e39b743-6c13-4b4c-ab13-289d7474625c",
+    "kind": "filled_capped_via",
+    "net": "Net-(U20-XTAL_I)",
+    "xy": [
+      34.95,
+      38.75
+    ],
+    "drill_mm": 0.2,
+    "diameter_mm": 0.5,
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "605255d3-40c0-4c27-b08c-66d8e0669cf8",
+    "kind": "verified_fanout_track",
+    "net": "/PHY_TXN",
+    "width_mm": 0.15,
+    "layer": "B.Cu",
+    "start": [
+      37.25,
+      37.05
+    ],
+    "end": [
+      37.25,
+      35.9
+    ],
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "c3caf852-095a-4237-a8c2-b9eeef6ed08e",
+    "kind": "verified_fanout_track",
+    "net": "/I2C_SDA",
+    "width_mm": 0.15,
+    "layer": "B.Cu",
+    "start": [
+      32.25,
+      109.75
+    ],
+    "end": [
+      31,
+      109.5
+    ],
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "3178be68-7461-4faf-ad56-0abffbc55951",
+    "kind": "verified_fanout_track",
+    "net": "/SPI_MISO",
+    "width_mm": 0.15,
+    "layer": "B.Cu",
+    "start": [
+      36.05,
+      41.75
+    ],
+    "end": [
+      34.95,
+      41.75
+    ],
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  },
+  {
+    "uuid": "461d68d8-16af-4f1d-87da-2dd433cec123",
+    "kind": "filled_capped_via",
+    "net": "/SPI_MISO",
+    "xy": [
+      34.95,
+      41.75
+    ],
+    "drill_mm": 0.2,
+    "diameter_mm": 0.5,
+    "purpose": "SMT04 local fanout; native validation pending",
+    "reason": "Native dangling report; all electrical nets already closed"
+  }
+]

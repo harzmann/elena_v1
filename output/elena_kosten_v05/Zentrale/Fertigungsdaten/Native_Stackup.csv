@@ -1,0 +1,10 @@
+﻿Layer,type,thickness,material,epsilon_r,loss_tangent
+F.Mask,Top Solder Mask,0.01,,,
+F.Cu,copper,0.035,,,
+dielectric 1,prepreg,0.2,FR4,4.5,0.02
+In1.Cu,copper,0.018,,,
+dielectric 2,core,1.074,FR4,4.5,0.02
+In2.Cu,copper,0.018,,,
+dielectric 3,prepreg,0.2,FR4,4.5,0.02
+B.Cu,copper,0.035,,,
+B.Mask,Bottom Solder Mask,0.01,,,

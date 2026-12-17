@@ -1,0 +1,38 @@
+{
+  "variant": "E",
+  "pcb_sha256": "1fc4d41d2fb84da895410315eeb4738afe0c804b377bfa701290d0c67d6e84ee",
+  "populated_references": 257,
+  "unique_mpns": 118,
+  "mpns_counted_per_side": 142,
+  "unique_mpn_footprint_types": 137,
+  "types_counted_per_side": 166,
+  "populated_sides": {
+    "Top": 141,
+    "Bottom": 116
+  },
+  "smd_solder_lands_per_board": 791,
+  "xray_candidate_refs": [
+    "Q42",
+    "Q4000",
+    "U870",
+    "U40",
+    "U700",
+    "U850",
+    "U10",
+    "Q45",
+    "U20",
+    "MIC1",
+    "U880",
+    "U860",
+    "Q41"
+  ],
+  "xray_count_is_estimate_until_standard_online_quote": true,
+  "individual_process_approval_required": false,
+  "off_board_or_post_smt": [
+    {
+      "ref": "SP1",
+      "reason": "Mechanically integrated loudspeaker and wire attachment are separate from SMT PCB assembly."
+    }
+  ],
+  "assembly_quantity": 25
+}

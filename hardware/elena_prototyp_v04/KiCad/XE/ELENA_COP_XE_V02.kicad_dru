@@ -1,0 +1,12 @@
+(version 1)
+(rule "Primary isolation to secondary" (condition "A.NetClass == 'Primary' && B.NetClass != 'Primary' && B.NetClass != 'PrimaryPower' && B.NetClass != 'Field1' && B.NetClass != 'Field2'") (constraint clearance (min 3mm)))
+(rule "PrimaryPower isolation to secondary" (condition "A.NetClass == 'PrimaryPower' && B.NetClass != 'Primary' && B.NetClass != 'PrimaryPower' && B.NetClass != 'Field1' && B.NetClass != 'Field2'") (constraint clearance (min 3mm)))
+(rule "Field1 isolation to secondary" (condition "A.NetClass == 'Field1' && B.NetClass != 'Primary' && B.NetClass != 'PrimaryPower' && B.NetClass != 'Field1' && B.NetClass != 'Field2'") (constraint clearance (min 3mm)))
+(rule "Field2 isolation to secondary" (condition "A.NetClass == 'Field2' && B.NetClass != 'Primary' && B.NetClass != 'PrimaryPower' && B.NetClass != 'Field1' && B.NetClass != 'Field2'") (constraint clearance (min 3mm)))
+(rule "Primary to isolated field inputs" (condition "(A.NetClass == 'Primary' || A.NetClass == 'PrimaryPower') && (B.NetClass == 'Field1' || B.NetClass == 'Field2')") (constraint clearance (min 3mm)))
+(rule "Independent field input domains" (condition "A.NetClass == 'Field1' && B.NetClass == 'Field2'") (constraint clearance (min 2mm)))
+(rule "J1 CHASSIS land spacing" (condition "A.memberOfFootprint('J1') && B.memberOfFootprint('J1') && (A.NetName == 'CHASSIS' || B.NetName == 'CHASSIS')") (constraint clearance (min 2mm)))
+(rule "J1 SPE to shield conductor" (condition "A.NetName == 'CHASSIS' && (B.NetName == '/SPE_A' || B.NetName == '/SPE_B')") (constraint clearance (min 2mm)))
+(rule "HDI laser microvia annular ring 0.075mm" (condition "A.Via_Type == 'Micro'") (constraint annular_width (min 0.075mm)) (constraint via_diameter (min 0.25mm)))
+
+(rule "LT3748 manufacturer MSOP land spacing" (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U4000') && B.memberOfFootprint('U4000')") (constraint clearance (min 0.19mm)))

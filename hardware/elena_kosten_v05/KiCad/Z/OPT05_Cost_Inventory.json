@@ -1,0 +1,26 @@
+{
+  "variant": "Z",
+  "pcb_sha256": "83bdf4dd8453fd1f608022ebe0e7dd0b0742029bf20c78639254ee84dffcb728",
+  "populated_references": 240,
+  "unique_mpns": 111,
+  "mpns_counted_per_side": 119,
+  "unique_mpn_footprint_types": 113,
+  "types_counted_per_side": 120,
+  "populated_sides": {
+    "Top": 189,
+    "Bottom": 51
+  },
+  "smd_solder_lands_per_board": 860,
+  "xray_candidate_refs": [
+    "U10",
+    "Q41",
+    "U30",
+    "U40",
+    "U4000",
+    "Q42"
+  ],
+  "xray_count_is_estimate_until_standard_online_quote": true,
+  "individual_process_approval_required": false,
+  "off_board_or_post_smt": [],
+  "assembly_quantity": 25
+}

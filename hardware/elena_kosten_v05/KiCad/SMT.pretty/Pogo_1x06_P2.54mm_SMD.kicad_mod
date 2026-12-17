@@ -1,0 +1,90 @@
+(footprint "Pogo_1x06_P2.54mm_SMD"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "7daf5c8d-d754-4c13-8e4b-12569fc5c9ec")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "7af3410b-e0fe-42fb-b90a-a71deaa46ee4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "35bcb50a-9b8b-4a6f-b04a-c6f489535c2f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fd75245a-dce5-41a3-a4b1-e164601e2880")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 1.8 1.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "32d5fd37-8d56-4b59-837d-1ef3f6ad453b")
+	)
+	(pad "2" smd circle
+		(at 0 2.54)
+		(size 1.8 1.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "755e74c7-e89b-4b5c-acbf-2c39b847b53d")
+	)
+	(pad "3" smd circle
+		(at 0 5.08)
+		(size 1.8 1.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "c98f0ab6-8a32-40d8-8f36-f4b64d7700af")
+	)
+	(pad "4" smd circle
+		(at 0 7.62)
+		(size 1.8 1.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "72eed3a3-ba53-454c-a0b0-5f0f346533d6")
+	)
+	(pad "5" smd circle
+		(at 0 10.16)
+		(size 1.8 1.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "41c2dedc-4e15-4ff2-bb37-f95e9ee4ab67")
+	)
+	(pad "6" smd circle
+		(at 0 12.7)
+		(size 1.8 1.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "366c2d31-9cb4-49ef-bb0b-ec119024afd7")
+	)
+	(embedded_fonts no)
+)

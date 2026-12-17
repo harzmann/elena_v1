@@ -8,3 +8,11 @@
 *.webp binary
 *.uf2 binary
 *.bin binary
+
+# Preserve exact bytes of hash-bound CAD and manufacturing dossiers
+hardware/elena_kosten_v05/** -text !eol
+hardware/elena_prototyp_v04/** -text !eol
+hardware/elena_smt_v04/** -text !eol
+output/elena_kosten_v05/** -text !eol
+output/elena_prototyp_v04/** -text !eol
+output/elena_smt_v04/** -text !eol

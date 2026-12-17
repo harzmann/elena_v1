@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-17",
+  "quantity_each": 25,
+  "currency": "EUR",
+  "net": true,
+  "planning_EUR_per_USD": 0.94,
+  "FX_is_assumption_not_live_quote": true,
+  "public_sources": {
+    "jlc_fees": "https://jlcpcb.com/help/article/pcb-assembly-price",
+    "ltc4296": "https://www.digikey.de/en/products/detail/analog-devices-inc/LTC4296AUK-1-PBF/18587613",
+    "adin2111": "https://www.digikey.be/en/products/detail/analog-devices-inc/ADIN2111BCPZ-R7/15906312",
+    "adin1110": "https://www.digikey.de/de/products/detail/analog-devices-inc/ADIN1110BCPZ-R7/14290681",
+    "ltc9111": "https://www.digikey.de/en/products/detail/analog-devices-inc/LTC9111RMSE-PBF/17154251",
+    "lt3748": "https://www.digikey.it/en/products/detail/analog-devices-inc/LT3748HMS-TRPBF/2440857",
+    "ddr120": "https://www.digikey.de/en/products/detail/mean-well-usa-inc/DDR-120B-48/8591544",
+    "ddr_spec": "https://www.meanwell.com/Upload/PDF/DDR-120/DDR-120-SPEC.PDF",
+    "ec200": "https://jlcpcb.com/partdetail/Quectel-EC200UEUAA_N05SGNSA/C2942341",
+    "lm76005": "https://www.digikey.de/en/products/detail/texas-instruments/LM76005RNPR/13174053",
+    "inductor": "https://www.digikey.de/de/products/detail/bourns-inc/SRP1265A-6R8M/4876631"
+  },
+  "native_assembly_inventory": {
+    "Z": {
+      "variant": "Z",
+      "pcb_sha256": "83bdf4dd8453fd1f608022ebe0e7dd0b0742029bf20c78639254ee84dffcb728",
+      "populated_references": 240,
+      "unique_mpns": 111,
+      "mpns_counted_per_side": 119,
+      "unique_mpn_footprint_types": 113,
+      "types_counted_per_side": 120,
+      "populated_sides": {
+        "Top": 189,
+        "Bottom": 51
+      },
+      "smd_solder_lands_per_board": 860,
+      "xray_candidate_refs": [
+        "U10",
+        "Q41",
+        "U30",
+        "U40",
+        "U4000",
+        "Q42"
+      ],
+      "xray_count_is_estimate_until_standard_online_quote": true,
+      "individual_process_approval_required": false,
+      "off_board_or_post_smt": [],
+      "assembly_quantity": 25
+    },
+    "E": {
+      "variant": "E",
+      "pcb_sha256": "1fc4d41d2fb84da895410315eeb4738afe0c804b377bfa701290d0c67d6e84ee",
+      "populated_references": 257,
+      "unique_mpns": 118,
+      "mpns_counted_per_side": 142,
+      "unique_mpn_footprint_types": 137,
+      "types_counted_per_side": 166,
+      "populated_sides": {
+        "Top": 141,
+        "Bottom": 116
+      },
+      "smd_solder_lands_per_board": 791,
+      "xray_candidate_refs": [
+        "Q42",
+        "Q4000",
+        "U870",
+        "U40",
+        "U700",
+        "U850",
+        "U10",
+        "Q45",
+        "U20",
+        "MIC1",
+        "U880",
+        "U860",
+        "Q41"
+      ],
+      "xray_count_is_estimate_until_standard_online_quote": true,
+      "individual_process_approval_required": false,
+      "off_board_or_post_smt": [
+        {
+          "ref": "SP1",
+          "reason": "Mechanically integrated loudspeaker and wire attachment are separate from SMT PCB assembly."
+        }
+      ],
+      "assembly_quantity": 25
+    },
+    "XE": {
+      "variant": "XE",
+      "pcb_sha256": "317562423c0fb3ddee6dc1d6b6a47f20cb0468fda55ef46ba8895ba7ce737353",
+      "populated_references": 256,
+      "unique_mpns": 115,
+      "mpns_counted_per_side": 140,
+      "unique_mpn_footprint_types": 134,
+      "types_counted_per_side": 164,
+      "populated_sides": {
+        "Top": 140,
+        "Bottom": 116
+      },
+      "smd_solder_lands_per_board": 799,
+      "xray_candidate_refs": [
+        "Q42",
+        "Q4000",
+        "U870",
+        "U700",
+        "U850",
+        "U10",
+        "Q45",
+        "U20",
+        "U880",
+        "U860",
+        "U40",
+        "Q41"
+      ],
+      "xray_count_is_estimate_until_standard_online_quote": true,
+      "individual_process_approval_required": false,
+      "off_board_or_post_smt": [
+        {
+          "ref": "SP1",
+          "reason": "External connectorized loudspeaker are separate from SMT PCB assembly."
+        }
+      ],
+      "assembly_quantity": 25
+    },
+    "M": {
+      "variant": "M",
+      "pcb_sha256": "5b4632a323ed3bd9856212531699067a85249599c3519d052e60c122239f5162",
+      "populated_references": 50,
+      "unique_mpns": 23,
+      "mpns_counted_per_side": 23,
+      "unique_mpn_footprint_types": 23,
+      "types_counted_per_side": 23,
+      "populated_sides": {
+        "Top": 50
+      },
+      "smd_solder_lands_per_board": 278,
+      "xray_candidate_refs": [
+        "U20"
+      ],
+      "xray_count_is_estimate_until_standard_online_quote": true,
+      "individual_process_approval_required": false,
+      "off_board_or_post_smt": [],
+      "assembly_quantity": 25
+    }
+  },
+  "summary": [
+    {
+      "Variant": "Z",
+      "Scope": "Bestückte Platine",
+      "Per_unit_low": 129.06,
+      "Per_unit_high": 172.78,
+      "Lot_25_low": 3226.4,
+      "Lot_25_high": 4319.59
+    },
+    {
+      "Variant": "E",
+      "Scope": "Bestückte Platine",
+      "Per_unit_low": 124.41,
+      "Per_unit_high": 162.87,
+      "Lot_25_low": 3110.2,
+      "Lot_25_high": 4071.76
+    },
+    {
+      "Variant": "XE",
+      "Scope": "Bestückte Platine",
+      "Per_unit_low": 119.01,
+      "Per_unit_high": 156.87,
+      "Lot_25_low": 2975.2,
+      "Lot_25_high": 3921.83
+    },
+    {
+      "Variant": "M",
+      "Scope": "Bestückte Platine",
+      "Per_unit_low": 31.87,
+      "Per_unit_high": 44.84,
+      "Lot_25_low": 796.64,
+      "Lot_25_high": 1121.1
+    },
+    {
+      "Variant": "Z+A2",
+      "Scope": "Zentrale + 55-V-Wandler + Absicherung",
+      "Per_unit_low": 189.45,
+      "Per_unit_high": 240.17,
+      "Lot_25_low": 4736.23,
+      "Lot_25_high": 6004.42
+    }
+  ],
+  "material_price_coverage": {
+    "Z": {
+      "low": 106.91547399999996,
+      "high": 142.133546,
+      "mpn_groups": 111,
+      "snapshot_groups": 93,
+      "estimated_groups": 18,
+      "all_lines_have_nonzero_price_or_named_allowance": true,
+      "confirmed_current_supplier_quote": false
+    },
+    "E": {
+      "low": 102.20235199999989,
+      "high": 131.73445199999995,
+      "mpn_groups": 118,
+      "snapshot_groups": 108,
+      "estimated_groups": 10,
+      "all_lines_have_nonzero_price_or_named_allowance": true,
+      "confirmed_current_supplier_quote": false
+    },
+    "XE": {
+      "low": 97.27341599999993,
+      "high": 126.15092399999995,
+      "mpn_groups": 115,
+      "snapshot_groups": 99,
+      "estimated_groups": 16,
+      "all_lines_have_nonzero_price_or_named_allowance": true,
+      "confirmed_current_supplier_quote": false
+    },
+    "M": {
+      "low": 23.89496,
+      "high": 32.441202999999994,
+      "mpn_groups": 23,
+      "snapshot_groups": 20,
+      "estimated_groups": 3,
+      "all_lines_have_nonzero_price_or_named_allowance": true,
+      "confirmed_current_supplier_quote": false
+    }
+  },
+  "price_quality": "Every native BOM group has a documented historical price or explicit nonzero estimate; not a current fully quoted BOM or binding JLC quotation",
+  "supplier_stock_allocated": false,
+  "ordered": false,
+  "excluded": [
+    "VAT",
+    "Existing 24-V UPS and cabinet",
+    "Speaker mechanical mounting / external microphone and speaker / light guides",
+    "Enclosures, antennas, SIM, emergency lights and field harnesses",
+    "Firmware flashing and end-of-line functional test",
+    "Development, certification and EMC tests"
+  ],
+  "remaining_quote_items": [
+    "All BOM line prices and actual shared procurement quantities / overage",
+    "JLC consignment receiving, packaging, tube/tray feeding and attrition",
+    "Standard online PCB parameters and panel quantity / price",
+    "Standard online component mapping / polarity / rotation and X-ray price",
+    "Freight, import treatment and final FX",
+    "Functional-test fixture and programming quote"
+  ]
+}

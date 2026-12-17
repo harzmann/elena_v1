@@ -1,0 +1,160 @@
+(kicad_symbol_lib 
+(version 20231120) 
+(generator kicad_symbol_editor) 
+(symbol "ETH_WE7498011211_SMT" 
+(pin_names 
+(offset .5)) 
+(in_bom yes) 
+(on_board yes) 
+(property "Reference" "U" 
+(at 0 0 0) 
+(effects 
+(font 
+(size 1.2 1.2)))) 
+(property "Value" "7498011211 / SMT RJ45 Magnetics" 
+(at 0 0 0) 
+(effects 
+(font 
+(size 1.1 1.1)))) 
+(symbol "ETH_WE7498011211_SMT_0_1") 
+(symbol "ETH_WE7498011211_SMT_1_1" 
+(pin passive line 
+(at -12 4 0) 
+(length 2) 
+(name "TD+" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "3" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 12 6 180) 
+(length 2) 
+(name "TCT" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "4" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at -12 2 0) 
+(length 2) 
+(name "TD-" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "5" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at -12 0 0) 
+(length 2) 
+(name "RD+" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "6" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at -12 -2 0) 
+(length 2) 
+(name "RCT" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "7" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at -12 -4 0) 
+(length 2) 
+(name "RD-" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "8" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 12 4 180) 
+(length 2) 
+(name "GRN-" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "10" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 12 2 180) 
+(length 2) 
+(name "GRN+" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "9" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 12 0 180) 
+(length 2) 
+(name "YEL-" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "2" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 12 -2 180) 
+(length 2) 
+(name "YEL+" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "1" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 12 -4 180) 
+(length 2) 
+(name "SH1" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "11" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(pin passive line 
+(at 12 -6 180) 
+(length 2) 
+(name "SH2" 
+(effects 
+(font 
+(size 1.25 1.25)))) 
+(number "12" 
+(effects 
+(font 
+(size 1.2 1.2))))) 
+(rectangle 
+(start -10 9) 
+(end 10 -9) 
+(stroke 
+(width .15) 
+(type default)) 
+(fill 
+(type background))))))

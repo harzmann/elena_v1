@@ -1,0 +1,14 @@
+(version 1)
+(rule "PSE board separation" (condition "A.NetClass == 'PSE_55V'") (constraint clearance (min 0.5mm)))
+(rule "Manufacturer U40 landpattern" (condition "A.intersectsCourtyard('U40') && B.intersectsCourtyard('U40')") (constraint clearance (min 0.25mm)))
+(rule "Manufacturer Q41 landpattern" (condition "A.intersectsCourtyard('Q41') && B.intersectsCourtyard('Q41')") (constraint clearance (min 0.25mm)))
+(rule "Manufacturer Q42 landpattern" (condition "A.intersectsCourtyard('Q42') && B.intersectsCourtyard('Q42')") (constraint clearance (min 0.25mm)))
+
+
+(rule "OPT05 conventional through annulus" (condition "A.Via_Type == 'Through'") (constraint annular_width (min 0.075mm)) (constraint via_diameter (min 0.35mm)))
+
+(rule "SMT04 isolated primary boundary" (condition "(A.NetClass == 'IsolatedPrimary' || A.NetClass == 'IsolatedPrimaryPower') && B.NetClass != 'IsolatedPrimary' && B.NetClass != 'IsolatedPrimaryPower' && B.NetName != ''") (constraint clearance (min 3mm)))
+
+(rule "LM76005 manufacturer WQFN land spacing" (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U4000') && B.memberOfFootprint('U4000')") (constraint clearance (min 0.20mm)))
+
+(rule "OPT05 JLC 0.30 0.45 through via" (condition "A.Via_Type == 'Through'") (constraint annular_width (min 0.075mm)) (constraint via_diameter (min 0.45mm)) (constraint hole_size (min 0.3mm)))

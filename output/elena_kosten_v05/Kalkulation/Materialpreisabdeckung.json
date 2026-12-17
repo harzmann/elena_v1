@@ -1,0 +1,38 @@
+{
+  "Z": {
+    "low": 106.91547399999996,
+    "high": 142.133546,
+    "mpn_groups": 111,
+    "snapshot_groups": 93,
+    "estimated_groups": 18,
+    "all_lines_have_nonzero_price_or_named_allowance": true,
+    "confirmed_current_supplier_quote": false
+  },
+  "E": {
+    "low": 102.20235199999989,
+    "high": 131.73445199999995,
+    "mpn_groups": 118,
+    "snapshot_groups": 108,
+    "estimated_groups": 10,
+    "all_lines_have_nonzero_price_or_named_allowance": true,
+    "confirmed_current_supplier_quote": false
+  },
+  "XE": {
+    "low": 97.27341599999993,
+    "high": 126.15092399999995,
+    "mpn_groups": 115,
+    "snapshot_groups": 99,
+    "estimated_groups": 16,
+    "all_lines_have_nonzero_price_or_named_allowance": true,
+    "confirmed_current_supplier_quote": false
+  },
+  "M": {
+    "low": 23.89496,
+    "high": 32.441202999999994,
+    "mpn_groups": 23,
+    "snapshot_groups": 20,
+    "estimated_groups": 3,
+    "all_lines_have_nonzero_price_or_named_allowance": true,
+    "confirmed_current_supplier_quote": false
+  }
+}

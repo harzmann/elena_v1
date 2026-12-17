@@ -1,0 +1,296 @@
+[
+  {
+    "uuid": "03c27b87-7afb-474c-80a2-1d46994287d6",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 25,
+    "unconnected": 0
+  },
+  {
+    "uuid": "e93a9917-815a-4261-89f9-334ea0acb2ea",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 25,
+    "unconnected": 0
+  },
+  {
+    "uuid": "44b1f512-33f9-431d-9225-616603a8fbb8",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 25,
+    "unconnected": 0
+  },
+  {
+    "uuid": "08c7e404-502a-41ca-9303-cf58b16bb6b9",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 24,
+    "unconnected": 0
+  },
+  {
+    "uuid": "3010a473-8857-4ca2-b4ae-f51e8165a72d",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 24,
+    "unconnected": 0
+  },
+  {
+    "uuid": "03d970b0-4233-4c20-a3dc-c89620813a26",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 23,
+    "unconnected": 0
+  },
+  {
+    "uuid": "cab0ada6-1691-457c-bc68-67c9e6e46fd7",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 22,
+    "unconnected": 0
+  },
+  {
+    "uuid": "37d2c985-0482-4c7c-a1b1-5582d070e019",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 21,
+    "unconnected": 0
+  },
+  {
+    "uuid": "8f4334d8-60be-42df-af56-aa1e4b52bf38",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 20,
+    "unconnected": 0
+  },
+  {
+    "uuid": "9eda4a01-7b15-46f5-a433-9dfb24ee669c",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 20,
+    "unconnected": 0
+  },
+  {
+    "uuid": "148c09e8-d59b-4e77-9e50-1e5ca0a2082c",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 19,
+    "unconnected": 0
+  },
+  {
+    "uuid": "8ee3ff41-e1de-4876-8d05-a8abfb063ab4",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 18,
+    "unconnected": 0
+  },
+  {
+    "uuid": "e979f7b0-b98a-498c-90ad-6aa39fe3d581",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 18,
+    "unconnected": 0
+  },
+  {
+    "uuid": "103d8b5f-eacd-496e-a9c6-48117af66d50",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 18,
+    "unconnected": 0
+  },
+  {
+    "uuid": "0fa6e077-d1df-4a7a-9eb4-91f8ce5693b2",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 17,
+    "unconnected": 0
+  },
+  {
+    "uuid": "6560733f-7376-4412-b07f-01604d2764d3",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 17,
+    "unconnected": 0
+  },
+  {
+    "uuid": "3ad5c50a-5cb5-4750-a696-1b08980f5361",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 16,
+    "unconnected": 0
+  },
+  {
+    "uuid": "2dfd5719-3c3c-476c-ba4d-ae9516b21220",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 16,
+    "unconnected": 0
+  },
+  {
+    "uuid": "451edaec-3366-4316-84d6-b939ace183dc",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 16,
+    "unconnected": 0
+  },
+  {
+    "uuid": "4519b704-bbda-43cd-a6b4-249b7058ce87",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 16,
+    "unconnected": 0
+  },
+  {
+    "uuid": "7bfdc8f3-bb60-4250-8ae5-b719995fab61",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 16,
+    "unconnected": 0
+  },
+  {
+    "uuid": "5cd8d011-8b44-40d5-8c98-147b9bd96672",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 15,
+    "unconnected": 0
+  },
+  {
+    "uuid": "dc66763f-926d-4f7a-963e-8ea362afa620",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 14,
+    "unconnected": 0
+  },
+  {
+    "uuid": "796d622d-012d-4962-80e8-b5bbad18d536",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 14,
+    "unconnected": 0
+  },
+  {
+    "uuid": "44126c8e-0f6a-47ea-84bd-2ae9ace1c4a2",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 13,
+    "unconnected": 0
+  },
+  {
+    "uuid": "50c233d8-afbf-461e-ab1a-a3a3d5ebc1c4",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 12,
+    "unconnected": 0
+  },
+  {
+    "uuid": "a101429f-50ff-4bb6-891c-326f9ac1c20f",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 12,
+    "unconnected": 0
+  },
+  {
+    "uuid": "cd6b3e8c-18b2-4c42-a808-211080641887",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 11,
+    "unconnected": 0
+  },
+  {
+    "uuid": "3c65440a-cef6-4166-8167-631df0b778b2",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 11,
+    "unconnected": 0
+  },
+  {
+    "uuid": "71dcdf53-d3d3-446e-98fb-f3b78d1a8a73",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 10,
+    "unconnected": 0
+  },
+  {
+    "uuid": "20ef874d-66fb-44c9-bbe3-36365c08d3fd",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 10,
+    "unconnected": 0
+  },
+  {
+    "uuid": "5f877a55-7203-46e9-ac83-936c0716c78f",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 9,
+    "unconnected": 0
+  },
+  {
+    "uuid": "605255d3-40c0-4c27-b08c-66d8e0669cf8",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 8,
+    "unconnected": 0
+  },
+  {
+    "uuid": "186656c1-05b2-4b66-8fb7-0b600694e647",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 7,
+    "unconnected": 0
+  },
+  {
+    "uuid": "8792141b-e6c6-42e7-83f3-363db7948e4a",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 6,
+    "unconnected": 0
+  },
+  {
+    "uuid": "dfa2df36-7205-4b35-92db-98465c599e51",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 5,
+    "unconnected": 0
+  },
+  {
+    "uuid": "a1b58ad3-5c95-43b0-9b46-3ee5495f77d4",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 5,
+    "unconnected": 0
+  },
+  {
+    "uuid": "ed255d5b-5ac7-417d-905d-1946a802ba50",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 4,
+    "unconnected": 0
+  },
+  {
+    "uuid": "871576bb-1815-4432-b8b8-1d8542a3820e",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 3,
+    "unconnected": 0
+  },
+  {
+    "uuid": "6964be03-cee9-4593-b80b-9dccadf50782",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 2,
+    "unconnected": 0
+  },
+  {
+    "uuid": "3ea94820-4da5-4090-be40-37bbe49453b7",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 1,
+    "unconnected": 0
+  },
+  {
+    "uuid": "221b28a6-be28-4aa8-9840-f1ea6e08038e",
+    "mode": "delete",
+    "accepted": true,
+    "violations": 0,
+    "unconnected": 0
+  }
+]

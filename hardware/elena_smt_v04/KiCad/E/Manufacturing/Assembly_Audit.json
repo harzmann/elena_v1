@@ -1,0 +1,23 @@
+{
+  "pcb_sha256": "68cda6667a76207fbf13160836da456c540aa15cb3cc80554a6eac1b9f9beb14",
+  "quantity_pcbs": 25,
+  "quantity_assembled": 25,
+  "BOM_CPL_reference_bijection": true,
+  "populated_references": 257,
+  "THT_component_leads": 0,
+  "centroid_corrected_references": [
+    "J1",
+    "J10",
+    "J750",
+    "J760",
+    "J770",
+    "J800",
+    "J820",
+    "J850",
+    "J940",
+    "J950",
+    "J970"
+  ],
+  "supplier_model_alignment_approved": false,
+  "note": "No supplier catalogue match, purchase or order approval is implied."
+}

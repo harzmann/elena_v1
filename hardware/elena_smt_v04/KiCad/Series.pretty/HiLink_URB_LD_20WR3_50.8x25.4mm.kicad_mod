@@ -1,0 +1,185 @@
+(footprint "HiLink_URB_LD_20WR3_50.8x25.4mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "U41"
+		(at 0 -14 0)
+		(layer "F.Fab")
+		(uuid "c8e01927-dcdb-411f-8aaf-fce4357bd2cf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "URB4812LD-20WR3 / 20W / isoliert 12V"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "27077df1-b2f0-4fdc-beb5-c35470b9c936")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://drive.google.com/file/d/1kHF7Eb2GVtsTaLGQm-xPpbknbLLNvZgd/view"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "62a978a4-5810-4ee0-a519-a1fe6a3ad7e5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b6b00f9a-0f72-443e-8934-4c7b6002c200")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Hi-Link"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "fc610e38-7af9-4bf8-a9d6-15b72b7c5769")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "URB4812LD-20WR3"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "320b4136-0142-4fed-874f-fb6c3dfc7b2b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "af2a4992-0913-4775-8a15-0a0d4351d000")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Procurement" "Exact manufacturer required; no cross-vendor pin-compatible assumption"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3fb8fa3a-d4e3-4e7f-a2f3-971262156433")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -25.65 -12.95)
+		(end 25.65 12.95)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0185ec7d-3d73-4454-8430-00e46a97ba34")
+	)
+	(fp_rect
+		(start -25.52 -12.82)
+		(end 25.52 12.82)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9cae36a7-6dbe-4960-822c-05df1e5ec050")
+	)
+	(fp_rect
+		(start -25.4 -12.7)
+		(end 25.4 12.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "89437075-f608-48ae-9c1a-afc36c978913")
+	)
+	(pad "1" thru_hole rect
+		(at -10.16 -2.54)
+		(size 2.6 2.6)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "76e9904d-a77e-4096-bc4f-36e23cedb710")
+	)
+	(pad "2" thru_hole circle
+		(at -10.16 2.54)
+		(size 2.6 2.6)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a4aee33e-c2c2-45ba-aa59-f74bc1e9d1fe")
+	)
+	(pad "3" thru_hole circle
+		(at 10.16 10.16)
+		(size 2.6 2.6)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7fa4e5aa-4fcd-48e5-923c-bafebc44a63c")
+	)
+	(pad "4" thru_hole circle
+		(at 10.16 0)
+		(size 2.6 2.6)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5f9d45d8-1f13-4902-9479-318f679dcac8")
+	)
+	(pad "5" thru_hole circle
+		(at 10.16 -10.16)
+		(size 2.6 2.6)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "31eb1a88-07ad-4850-8814-bcd260441703")
+	)
+	(pad "6" thru_hole circle
+		(at -10.16 -10.16)
+		(size 2.6 2.6)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "431929b9-8189-41fa-a6c9-36429e492246")
+	)
+	(embedded_fonts no)
+)

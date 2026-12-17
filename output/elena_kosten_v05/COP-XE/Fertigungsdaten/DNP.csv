@@ -1,0 +1,6 @@
+﻿Designator,Comment,Footprint,Manufacturer,MPN,LCSC Part #,Quantity,Side,Mounting
+D980,LTST-C190KSKT,SMT:LED_LTST_C190_Lightpipe_Keepout4p5,Lite-On,LTST-C190KSKT,C125095,1,Top,SMT
+D981,LTST-C190KGKT,SMT:LED_LTST_C190_Lightpipe_Keepout4p5,Lite-On,LTST-C190KGKT,C125094,1,Top,SMT
+J30,OPTION BTL / DNP,COP:Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias,JST,SM02B-GHS-TB(LF)(SN),,1,Top,SMT
+J900,LED gelb / externer SMD-Traeger,COP:Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias,JST,SM02B-GHS-TB(LF)(SN),,1,Top,SMT
+J910,LED gruen / externer SMD-Traeger,COP:Connector_JST_JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal_alias,JST,SM02B-GHS-TB(LF)(SN),,1,Top,SMT

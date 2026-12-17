@@ -1,0 +1,415 @@
+{
+  "variant": "XE",
+  "baseline_board_sha256": "f0a8ce8130ad361514878eaa736fceea18bd9eebee3ced08fc4c126dbee446a3",
+  "board_sha256": "921e868cd13b793edea895008222e1851b23a95ac5958d6d75da2b0733495b59",
+  "all_logical_pad_nets_preserved": true,
+  "geometry_changes": [
+    {
+      "Reference": "R991",
+      "old_position_mm": [
+        19.0,
+        43.0
+      ],
+      "new_position_mm": [
+        19.0,
+        43.0
+      ],
+      "old_rotation_deg": 0.0,
+      "new_rotation_deg": 0.0,
+      "old_footprint": "COP:Resistor_SMD_R_2010_5025Metric",
+      "new_footprint": "SMT:R_2512_6332Metric",
+      "pad_nets": {
+        "1": "Net-(R990-Pad2)",
+        "2": "Net-(R991-Pad2)"
+      }
+    },
+    {
+      "Reference": "D823",
+      "old_position_mm": [
+        51.0,
+        13.0
+      ],
+      "new_position_mm": [
+        51.0,
+        13.0
+      ],
+      "old_rotation_deg": 90.0,
+      "new_rotation_deg": 90.0,
+      "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+      "new_footprint": "SMT:TSC_BAV21W_SOD123_A1K2",
+      "pad_nets": {
+        "1": "Net-(U820-K)",
+        "2": "Net-(J820-PIN2)"
+      }
+    },
+    {
+      "Reference": "D800",
+      "old_position_mm": [
+        38.0,
+        18.0
+      ],
+      "new_position_mm": [
+        38.0,
+        18.0
+      ],
+      "old_rotation_deg": 90.0,
+      "new_rotation_deg": 90.0,
+      "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+      "new_footprint": "SMT:TSC_BAV21W_SOD123_A1K2",
+      "pad_nets": {
+        "1": "Net-(J800-PIN1)",
+        "2": "Net-(D800-Pad2)"
+      }
+    },
+    {
+      "Reference": "D821",
+      "old_position_mm": [
+        52.0,
+        16.5
+      ],
+      "new_position_mm": [
+        52.0,
+        16.5
+      ],
+      "old_rotation_deg": 180.0,
+      "new_rotation_deg": 180.0,
+      "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+      "new_footprint": "SMT:TSC_BAV21W_SOD123_A1K2_D821",
+      "pad_nets": {
+        "1": "Net-(J820-PIN2)",
+        "2": "Net-(D820-Pad2)"
+      }
+    },
+    {
+      "Reference": "D822",
+      "old_position_mm": [
+        49.5,
+        6.5
+      ],
+      "new_position_mm": [
+        49.5,
+        6.5
+      ],
+      "old_rotation_deg": 90.0,
+      "new_rotation_deg": 90.0,
+      "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+      "new_footprint": "SMT:TSC_BAV21W_SOD123_A1K2",
+      "pad_nets": {
+        "1": "Net-(U820-K)",
+        "2": "Net-(J820-PIN1)"
+      }
+    },
+    {
+      "Reference": "D820",
+      "old_position_mm": [
+        45.5,
+        6.5
+      ],
+      "new_position_mm": [
+        45.5,
+        6.5
+      ],
+      "old_rotation_deg": -90.0,
+      "new_rotation_deg": -90.0,
+      "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+      "new_footprint": "SMT:TSC_BAV21W_SOD123_A1K2",
+      "pad_nets": {
+        "1": "Net-(J820-PIN1)",
+        "2": "Net-(D820-Pad2)"
+      }
+    },
+    {
+      "Reference": "D801",
+      "old_position_mm": [
+        34.0,
+        14.5
+      ],
+      "new_position_mm": [
+        34.0,
+        14.5
+      ],
+      "old_rotation_deg": 0.0,
+      "new_rotation_deg": 0.0,
+      "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+      "new_footprint": "SMT:TSC_BAV21W_SOD123_A1K2",
+      "pad_nets": {
+        "1": "Net-(J800-PIN2)",
+        "2": "Net-(D800-Pad2)"
+      }
+    },
+    {
+      "Reference": "D803",
+      "old_position_mm": [
+        39.5,
+        6.5
+      ],
+      "new_position_mm": [
+        39.5,
+        6.5
+      ],
+      "old_rotation_deg": 90.0,
+      "new_rotation_deg": 90.0,
+      "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+      "new_footprint": "SMT:TSC_BAV21W_SOD123_A1K2",
+      "pad_nets": {
+        "1": "Net-(U800-K)",
+        "2": "Net-(J800-PIN2)"
+      }
+    },
+    {
+      "Reference": "D802",
+      "old_position_mm": [
+        39.0,
+        14.5
+      ],
+      "new_position_mm": [
+        39.0,
+        14.5
+      ],
+      "old_rotation_deg": 0.0,
+      "new_rotation_deg": 0.0,
+      "old_footprint": "COP:Diode_SMD_D_SOD-123F_alias",
+      "new_footprint": "SMT:TSC_BAV21W_SOD123_A1K2_D802",
+      "pad_nets": {
+        "1": "Net-(U800-K)",
+        "2": "Net-(J800-PIN1)"
+      }
+    },
+    {
+      "Reference": "Q46",
+      "old_position_mm": [
+        18.5,
+        53.0
+      ],
+      "new_position_mm": [
+        20.0,
+        53.0
+      ],
+      "old_rotation_deg": 90.0,
+      "new_rotation_deg": 90.0,
+      "old_footprint": "COP:NotrufS_Package_TO_SOT_SMD_SOT-23",
+      "new_footprint": "COP:NotrufS_Package_TO_SOT_SMD_SOT-23",
+      "pad_nets": {
+        "1": "Net-(Q46-G)",
+        "2": "PD_GND",
+        "3": "/PD_INV"
+      }
+    },
+    {
+      "Reference": "R992",
+      "old_position_mm": [
+        19.0,
+        49.0
+      ],
+      "new_position_mm": [
+        20.3,
+        49.0
+      ],
+      "old_rotation_deg": 180.0,
+      "new_rotation_deg": 180.0,
+      "old_footprint": "COP:Resistor_SMD_R_2010_5025Metric",
+      "new_footprint": "SMT:R_2512_6332Metric",
+      "pad_nets": {
+        "1": "Net-(R991-Pad2)",
+        "2": "PD_GND"
+      }
+    },
+    {
+      "Reference": "C505",
+      "old_position_mm": [
+        5.5,
+        56.0
+      ],
+      "new_position_mm": [
+        10.5,
+        60.25
+      ],
+      "old_rotation_deg": 90.0,
+      "new_rotation_deg": 90.0,
+      "old_footprint": "COP:NotrufS_Capacitor_SMD_C_1206_3216Metric",
+      "new_footprint": "COP:NotrufS_Capacitor_SMD_C_1206_3216Metric",
+      "pad_nets": {
+        "1": "Net-(C505-Pad1)",
+        "2": "/PD_SNS2"
+      }
+    },
+    {
+      "Reference": "Q45",
+      "old_position_mm": [
+        9.0,
+        51.0
+      ],
+      "new_position_mm": [
+        8.2,
+        51.0
+      ],
+      "old_rotation_deg": 0.0,
+      "new_rotation_deg": 0.0,
+      "old_footprint": "COP:NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias",
+      "new_footprint": "COP:NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias",
+      "pad_nets": {
+        "": "",
+        "1": "/PD_OUT",
+        "2": "/PD_OUT",
+        "3": "/PD_OUT",
+        "4": "Net-(Q45-G)",
+        "mb": "Net-(Q45-D)"
+      }
+    },
+    {
+      "Reference": "J851",
+      "old_position_mm": null,
+      "new_position_mm": [
+        52.6,
+        100.66
+      ],
+      "old_rotation_deg": null,
+      "new_rotation_deg": -90.0,
+      "old_footprint": null,
+      "new_footprint": "SMT:SameSky_TBLH11_381_04_FrontP",
+      "pad_nets": {
+        "1": "PICTO_G",
+        "2": "GND",
+        "3": "AUX_12V",
+        "4": "GND"
+      }
+    },
+    {
+      "Reference": "R507",
+      "old_position_mm": [
+        22.5,
+        54.0
+      ],
+      "new_position_mm": [
+        23.6,
+        54.0
+      ],
+      "old_rotation_deg": 0.0,
+      "new_rotation_deg": 0.0,
+      "old_footprint": "COP:NotrufS_Resistor_SMD_R_0805_2012Metric",
+      "new_footprint": "COP:NotrufS_Resistor_SMD_R_0805_2012Metric",
+      "pad_nets": {
+        "1": "/PD_OUT",
+        "2": "/PD_INV"
+      }
+    },
+    {
+      "Reference": "J850",
+      "old_position_mm": [
+        52.6,
+        85.42
+      ],
+      "new_position_mm": [
+        52.6,
+        84.42
+      ],
+      "old_rotation_deg": -90.0,
+      "new_rotation_deg": -90.0,
+      "old_footprint": "SMT:SameSky_TBLH11_381_08_FrontP",
+      "new_footprint": "SMT:SameSky_TBLH11_381_04_FrontP",
+      "pad_nets": {
+        "1": "LIGHT_12V",
+        "2": "GND",
+        "3": "PICTO_Y",
+        "4": "GND"
+      }
+    },
+    {
+      "Reference": "R990",
+      "old_position_mm": [
+        20.0,
+        57.0
+      ],
+      "new_position_mm": [
+        22.0,
+        57.0
+      ],
+      "old_rotation_deg": 0.0,
+      "new_rotation_deg": 0.0,
+      "old_footprint": "COP:Resistor_SMD_R_2010_5025Metric",
+      "new_footprint": "SMT:R_2512_6332Metric",
+      "pad_nets": {
+        "1": "/PD_OUT",
+        "2": "Net-(R990-Pad2)"
+      }
+    },
+    {
+      "Reference": "TP1",
+      "old_position_mm": [
+        56.5,
+        80.7
+      ],
+      "new_position_mm": [
+        60.5,
+        78.0
+      ],
+      "old_rotation_deg": 0.0,
+      "new_rotation_deg": 0.0,
+      "old_footprint": "COP:NotrufV02_COP_Rail_Testpads_3",
+      "new_footprint": "COP:NotrufV02_COP_Rail_Testpads_3",
+      "pad_nets": {
+        "1": "+5V",
+        "2": "+3V3",
+        "3": "GND"
+      }
+    },
+    {
+      "Reference": "U40",
+      "old_position_mm": [
+        14.0,
+        54.0
+      ],
+      "new_position_mm": [
+        14.0,
+        54.0
+      ],
+      "old_rotation_deg": 0.0,
+      "new_rotation_deg": 0.0,
+      "old_footprint": "COP:NotrufS_Package_DFN_QFN_DFN-12-1EP_3x4mm_P0.5mm_EP1.7x3.3mm",
+      "new_footprint": "SMT:MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm",
+      "pad_nets": {
+        "": "",
+        "1": "/PD_SNS1",
+        "2": "/PD_SNS2",
+        "3": "Net-(Q45-D)",
+        "4": "Net-(U40-CLASSV)",
+        "5": "Net-(U40-CLASSV)",
+        "6": "Net-(U40-EN)",
+        "7": "Net-(Q43-G)",
+        "8": "Net-(Q42-G)",
+        "9": "Net-(Q41-G)",
+        "10": "unconnected-(U40-CLASSC-Pad10)",
+        "11": "/PD_OUT",
+        "12": "Net-(Q45-G)",
+        "13": "PD_GND"
+      }
+    },
+    {
+      "Reference": "Q41",
+      "old_position_mm": [
+        9.5,
+        55.5
+      ],
+      "new_position_mm": [
+        8.2,
+        55.5
+      ],
+      "old_rotation_deg": 90.0,
+      "new_rotation_deg": 90.0,
+      "old_footprint": "COP:NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias",
+      "new_footprint": "COP:NotrufS_Package_TO_SOT_SMD_LFPAK33_V03alias",
+      "pad_nets": {
+        "": "",
+        "1": "PD_GND",
+        "2": "PD_GND",
+        "3": "PD_GND",
+        "4": "Net-(Q41-G)",
+        "mb": "/PD_SNS1"
+      }
+    }
+  ],
+  "board_outline_bounds_unchanged": true,
+  "copper_layer_count": 6,
+  "unmodified_netclasses": true,
+  "clearance_rules_not_relaxed": true
+}

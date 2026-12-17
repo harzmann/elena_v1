@@ -1,0 +1,104 @@
+(footprint "Phoenix_SPT_SMD_1_5_2P_P3.81_FrontP"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "5128b756-8bec-478d-8900-b75d29962595")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d69616d4-5c25-4e32-b455-f48075343f9c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "715d4727-2863-40a4-9cd2-9f05d41b6b5a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e3bdec4a-9b86-4093-9e5c-246e178cd27c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -2.25 -2.25)
+		(end 6.06 12.45)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "fcd0c9e3-ea52-44ae-895c-7b8534a7d22f")
+	)
+	(fp_rect
+		(start -2 -1.4)
+		(end 5.81 12.2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "96208f7a-347e-4075-b355-ec48fa600fbd")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 7)
+		(size 1.1 1.1)
+		(drill 1.1)
+		(layers "*.Cu")
+		(uuid "58ec80f4-01de-44ff-9010-3116e8a90c04")
+	)
+	(pad "" np_thru_hole circle
+		(at 3.81 7)
+		(size 1.1 1.1)
+		(drill 1.1)
+		(layers "*.Cu")
+		(uuid "baea1c3d-4306-4666-bb5b-bc53993ca24d")
+	)
+	(pad "1" smd rect
+		(at 0 0)
+		(size 1.6 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "3e6b1447-b55a-4fbe-a134-a8d23ab9c3ca")
+	)
+	(pad "2" smd rect
+		(at 3.81 0)
+		(size 1.6 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c90e4038-af57-4e11-91a1-126e3ca3bd9f")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,8 @@
+{
+  "variant": "M",
+  "old_to_new_connector_mapping": "unchanged",
+  "logical_net_membership_identical": true,
+  "net_count": 122,
+  "old_schematic_sha256": "b5913466e651e0fe849d17738a893bc228fecd7777cf28c0475b946042919150",
+  "new_schematic_sha256": "93a8c70e98d3627693a4b2ab55f50e7541ce41ace53f64bd15f573972a140018"
+}

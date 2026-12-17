@@ -1,0 +1,82 @@
+{
+  "pcb_sha256": "5b4632a323ed3bd9856212531699067a85249599c3519d052e60c122239f5162",
+  "units": "mm",
+  "board_thickness_mm": 1.6,
+  "explicit_native_stackup": true,
+  "layers": [
+    {
+      "Layer": "F.Mask",
+      "type": "Top Solder Mask",
+      "thickness": "0.01",
+      "material": "",
+      "epsilon_r": "",
+      "loss_tangent": ""
+    },
+    {
+      "Layer": "F.Cu",
+      "type": "copper",
+      "thickness": "0.035",
+      "material": "",
+      "epsilon_r": "",
+      "loss_tangent": ""
+    },
+    {
+      "Layer": "dielectric 1",
+      "type": "prepreg",
+      "thickness": "0.2",
+      "material": "FR4",
+      "epsilon_r": "4.5",
+      "loss_tangent": "0.02"
+    },
+    {
+      "Layer": "In1.Cu",
+      "type": "copper",
+      "thickness": "0.018",
+      "material": "",
+      "epsilon_r": "",
+      "loss_tangent": ""
+    },
+    {
+      "Layer": "dielectric 2",
+      "type": "core",
+      "thickness": "1.074",
+      "material": "FR4",
+      "epsilon_r": "4.5",
+      "loss_tangent": "0.02"
+    },
+    {
+      "Layer": "In2.Cu",
+      "type": "copper",
+      "thickness": "0.018",
+      "material": "",
+      "epsilon_r": "",
+      "loss_tangent": ""
+    },
+    {
+      "Layer": "dielectric 3",
+      "type": "prepreg",
+      "thickness": "0.2",
+      "material": "FR4",
+      "epsilon_r": "4.5",
+      "loss_tangent": "0.02"
+    },
+    {
+      "Layer": "B.Cu",
+      "type": "copper",
+      "thickness": "0.035",
+      "material": "",
+      "epsilon_r": "",
+      "loss_tangent": ""
+    },
+    {
+      "Layer": "B.Mask",
+      "type": "Bottom Solder Mask",
+      "thickness": "0.01",
+      "material": "",
+      "epsilon_r": "",
+      "loss_tangent": ""
+    }
+  ],
+  "supplier_stackup_approved": false,
+  "note": "Nominal KiCad design reference. Order standard FR-4 at the specified overall thickness, four copper layers, ENIG and green solder mask. Mechanical through vias are tented both sides, outside open solderable areas. No custom laminate, filling, capping or individual process approval specified."
+}

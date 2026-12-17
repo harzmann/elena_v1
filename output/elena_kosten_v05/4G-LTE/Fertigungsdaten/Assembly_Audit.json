@@ -1,0 +1,14 @@
+{
+  "pcb_sha256": "5b4632a323ed3bd9856212531699067a85249599c3519d052e60c122239f5162",
+  "quantity_pcbs": 25,
+  "quantity_assembled": 25,
+  "BOM_CPL_reference_bijection": true,
+  "populated_references": 50,
+  "THT_component_leads": 0,
+  "centroid_corrected_references": [
+    "J21",
+    "J22"
+  ],
+  "supplier_model_alignment_approved": false,
+  "note": "No supplier catalogue match, purchase or order approval is implied."
+}

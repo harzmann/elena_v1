@@ -1,0 +1,2917 @@
+{
+  "status": "native DRC pending",
+  "technology": "0.3 mm plated through vias, epoxy filled and copper capped where in paste lands; no laser or buried vias",
+  "protected_items": [
+    {
+      "uuid": "6f4e699c-11f6-4e94-b059-e6de425b37bc",
+      "kind": "filled_capped_via",
+      "xy": [
+        18.48,
+        72.16
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "a675d9a0-4a3f-4720-84df-a97b7f1b18ac",
+      "kind": "filled_capped_via",
+      "xy": [
+        18.48,
+        72.75999999999999
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "d845a362-e4cb-4da8-9fcc-bcd2e2b77250",
+      "kind": "filled_capped_via",
+      "xy": [
+        19.28,
+        72.16
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "d46183ff-4f2f-4e0a-86e4-2704492ec459",
+      "kind": "filled_capped_via",
+      "xy": [
+        19.28,
+        72.75999999999999
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "71152a1f-904a-42c8-b276-a645235ba954",
+      "kind": "filled_capped_via",
+      "xy": [
+        20.080000000000002,
+        72.16
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "a11967e1-c787-46e3-b8e4-aeb275b97ba1",
+      "kind": "filled_capped_via",
+      "xy": [
+        20.080000000000002,
+        72.75999999999999
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "fc1c269e-0fd0-40b8-a502-795ca0863e70",
+      "kind": "filled_capped_via",
+      "xy": [
+        18.48,
+        75.16
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "658c0f01-eb9f-4d74-9abd-5e6d1987e966",
+      "kind": "filled_capped_via",
+      "xy": [
+        18.48,
+        75.75999999999999
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "d1f31302-6386-4148-ad06-3a0a847f74aa",
+      "kind": "filled_capped_via",
+      "xy": [
+        19.28,
+        75.16
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "2c4ea551-8700-40be-a7ae-db5201333abb",
+      "kind": "filled_capped_via",
+      "xy": [
+        19.28,
+        75.75999999999999
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "895ea8e0-be81-406c-9231-54efa9c85721",
+      "kind": "filled_capped_via",
+      "xy": [
+        20.080000000000002,
+        75.16
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "68a0254d-5731-42a4-892e-919fce8906a6",
+      "kind": "filled_capped_via",
+      "xy": [
+        20.080000000000002,
+        75.75999999999999
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "b8acd478-4cd6-4c6e-9f51-5568d7bb0bda",
+      "kind": "filled_capped_via",
+      "xy": [
+        18.48,
+        78.16
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "7ec7760e-cb0a-46d7-a163-d20a201cb790",
+      "kind": "filled_capped_via",
+      "xy": [
+        18.48,
+        78.75999999999999
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "91b3c28d-7cd9-4a2e-9704-f42efd16f37f",
+      "kind": "filled_capped_via",
+      "xy": [
+        19.28,
+        78.16
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "4ef05704-5dea-4e5f-8516-16ef9e731997",
+      "kind": "filled_capped_via",
+      "xy": [
+        19.28,
+        78.75999999999999
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "5132a40c-7781-40d4-8db1-ca15152dd325",
+      "kind": "filled_capped_via",
+      "xy": [
+        20.080000000000002,
+        78.16
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "6aa3a3ed-2675-490a-9e20-4dad6ebccb30",
+      "kind": "filled_capped_via",
+      "xy": [
+        20.080000000000002,
+        78.75999999999999
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "89d55c02-9d41-4f79-9540-d68859b7b319",
+      "kind": "filled_capped_via",
+      "xy": [
+        18.48,
+        81.16
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "848ff204-e10f-4056-901a-1b51ae18023d",
+      "kind": "filled_capped_via",
+      "xy": [
+        18.48,
+        81.75999999999999
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "fb0109a7-bc39-4b94-85c7-d10ab910852e",
+      "kind": "filled_capped_via",
+      "xy": [
+        19.28,
+        81.16
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "d4fffb18-7563-40f4-a1b0-99bd65580624",
+      "kind": "filled_capped_via",
+      "xy": [
+        19.28,
+        81.75999999999999
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "a5d752f7-d229-40e8-8b4e-f5d346fc4084",
+      "kind": "filled_capped_via",
+      "xy": [
+        20.080000000000002,
+        81.16
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "90b5529f-5600-4641-8961-1644fe3385ab",
+      "kind": "filled_capped_via",
+      "xy": [
+        20.080000000000002,
+        81.75999999999999
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "95dc9a05-0ba1-4f67-9497-9a116a177dc2",
+      "kind": "filled_capped_via",
+      "xy": [
+        18.48,
+        84.16
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "38f53a1c-cb52-4a34-a2bb-3aa920ce54b1",
+      "kind": "filled_capped_via",
+      "xy": [
+        18.48,
+        84.75999999999999
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "da77e5cb-3e5a-4099-90c3-3b657fc1d5c3",
+      "kind": "filled_capped_via",
+      "xy": [
+        19.28,
+        84.16
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "018c3256-1599-48ca-9bf6-025d67d5aadb",
+      "kind": "filled_capped_via",
+      "xy": [
+        19.28,
+        84.75999999999999
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "95e3de98-1ba7-457c-9c03-47b32a8501be",
+      "kind": "filled_capped_via",
+      "xy": [
+        20.080000000000002,
+        84.16
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "2f419644-a379-4cdf-89f0-74d1359e2522",
+      "kind": "filled_capped_via",
+      "xy": [
+        20.080000000000002,
+        84.75999999999999
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "edf32ec9-0a78-4c00-914c-0571fd99705d",
+      "kind": "filled_capped_via",
+      "xy": [
+        18.48,
+        87.46
+      ],
+      "net": "Net-(D4003-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "8e0cf351-908d-45fc-b2c9-54845d5c9edb",
+      "kind": "filled_capped_via",
+      "xy": [
+        19.28,
+        87.46
+      ],
+      "net": "Net-(D4003-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "cc9c2d87-b73a-4c72-ae46-c02dac133a8f",
+      "kind": "filled_capped_via",
+      "xy": [
+        20.080000000000002,
+        87.46
+      ],
+      "net": "Net-(D4003-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "2e3cd949-d535-4be9-92ce-da20c8607f7a",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.0,
+        87.16
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "35cd6ac6-a5ca-406c-9a9a-3f038fe4253f",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.0,
+        87.75999999999999
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "dcc65792-114a-42a6-829e-443ffc30f95d",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.8,
+        87.16
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "8c537d7a-b6fc-4c6d-afb8-1f7d82797ca9",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.8,
+        87.75999999999999
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "15fbb537-5a16-4bd9-92bb-28edd704921e",
+      "kind": "filled_capped_via",
+      "xy": [
+        46.599999999999994,
+        87.16
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "bb5ffac3-b0d9-48f1-9afe-161425f95432",
+      "kind": "filled_capped_via",
+      "xy": [
+        46.599999999999994,
+        87.75999999999999
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "3f94d4c1-08fc-412e-9d92-60a00349371a",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.0,
+        84.16
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "f540b9d2-f51c-4491-8f22-b1899d79070b",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.0,
+        84.75999999999999
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "75f46f38-122f-4b82-a830-8a748ca78c8b",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.8,
+        84.16
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "6ef7153b-d75c-4531-bf84-542e2977c985",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.8,
+        84.75999999999999
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "38205ab0-6158-4880-932e-a7bacb990aab",
+      "kind": "filled_capped_via",
+      "xy": [
+        46.599999999999994,
+        84.16
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "f68cd099-1226-43f3-98ae-aa93954e631d",
+      "kind": "filled_capped_via",
+      "xy": [
+        46.599999999999994,
+        84.75999999999999
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "697b0516-bc81-45dc-a874-2c24e1c48856",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.0,
+        81.16
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "c8051707-dad1-47c6-bc71-19aa0e2cd646",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.0,
+        81.75999999999999
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "fcb4063a-6c38-4761-b38e-9a9ff56f7534",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.8,
+        81.16
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "5755de1b-7b7c-4383-9651-2e3068d505cd",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.8,
+        81.75999999999999
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "cd7b1946-589f-4b14-894e-33cde7b832fd",
+      "kind": "filled_capped_via",
+      "xy": [
+        46.599999999999994,
+        81.16
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "4d95060f-c992-4462-9286-8caaac5116a6",
+      "kind": "filled_capped_via",
+      "xy": [
+        46.599999999999994,
+        81.75999999999999
+      ],
+      "net": "Net-(D4000-A-Pad1)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "3c248728-706a-434d-b494-f77b5066539c",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.0,
+        78.16
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "410a334f-a00f-46c6-9471-8d5da9a037b0",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.0,
+        78.75999999999999
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "770bc9bf-c7f2-41aa-9798-5c04ca18acce",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.8,
+        78.16
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "7a0f25b6-224d-4833-9947-16437fb432ff",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.8,
+        78.75999999999999
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "6413ea51-f6b8-48c4-a533-f721d2d6c0de",
+      "kind": "filled_capped_via",
+      "xy": [
+        46.599999999999994,
+        78.16
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "438d724b-8253-4627-a5ee-961e2e49b895",
+      "kind": "filled_capped_via",
+      "xy": [
+        46.599999999999994,
+        78.75999999999999
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "f0835118-16ee-4716-98c8-57c26fd5b1e8",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.0,
+        75.16
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "31d4dae8-f3e5-448f-9c5a-b8939203025a",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.0,
+        75.75999999999999
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "08b5fdbc-4402-4443-a895-26f384395c00",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.8,
+        75.16
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "1c5259da-8fb4-416e-8960-7adbc416c5cc",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.8,
+        75.75999999999999
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "f1e8286a-e2a7-4ba0-a811-f2e749a9a62c",
+      "kind": "filled_capped_via",
+      "xy": [
+        46.599999999999994,
+        75.16
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "9e421e34-465e-4138-a51f-f4ca807f727c",
+      "kind": "filled_capped_via",
+      "xy": [
+        46.599999999999994,
+        75.75999999999999
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "f4307598-6923-4e6f-88ad-2ee7e590de3b",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.0,
+        72.16
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "98b2787c-cef5-4530-a9ac-99478fa98dfe",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.0,
+        72.75999999999999
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "955ed2f1-e8bd-4589-871c-b677c104d52b",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.8,
+        72.16
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "e758f3eb-d017-4867-b716-21f3bfd6fbae",
+      "kind": "filled_capped_via",
+      "xy": [
+        45.8,
+        72.75999999999999
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "215d7f5a-0f6c-43dd-bd3c-1572219b4887",
+      "kind": "filled_capped_via",
+      "xy": [
+        46.599999999999994,
+        72.16
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "9e5000bf-4e17-45a8-ba8e-37ae0e0fb290",
+      "kind": "filled_capped_via",
+      "xy": [
+        46.599999999999994,
+        72.75999999999999
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "1d0159d4-6916-42cd-b244-a2c878979fee",
+      "kind": "filled_capped_via",
+      "xy": [
+        13.1,
+        78.41
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "6dbd50fb-48e9-4d16-bc02-88219d001a80",
+      "kind": "filled_capped_via",
+      "xy": [
+        13.1,
+        79.31
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "2e8807a6-eda7-4b2f-a529-78add312c881",
+      "kind": "filled_capped_via",
+      "xy": [
+        13.1,
+        80.21000000000001
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "cc64ac78-37fd-4c61-88f9-e7331f8baf5b",
+      "kind": "filled_capped_via",
+      "xy": [
+        14.0,
+        78.41
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "680b9ead-d3b9-4414-9749-cc623c907a4f",
+      "kind": "filled_capped_via",
+      "xy": [
+        14.0,
+        79.31
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "786f5648-fe5e-430d-8f62-f109c172a29e",
+      "kind": "filled_capped_via",
+      "xy": [
+        14.0,
+        80.21000000000001
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "87badb75-91ee-4dba-ae6a-8529c80dc78c",
+      "kind": "filled_capped_via",
+      "xy": [
+        14.9,
+        78.41
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "7d005b85-e8a8-4da3-a48e-0ee9a475a85a",
+      "kind": "filled_capped_via",
+      "xy": [
+        14.9,
+        79.31
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "7e9411cb-5435-4fed-8188-bae0d0384da5",
+      "kind": "filled_capped_via",
+      "xy": [
+        14.9,
+        80.21000000000001
+      ],
+      "net": "Net-(D4001-A)",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "f68bf66f-0e01-4e88-a8b9-bc4cd4c99522",
+      "kind": "filled_capped_via",
+      "xy": [
+        34.324999999999996,
+        99.7
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "ba2fd8e6-8879-4bf1-a2c0-9e3df93264e4",
+      "kind": "filled_capped_via",
+      "xy": [
+        34.324999999999996,
+        100.3
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "33b70693-bdc5-4354-9855-336c7c27a9cc",
+      "kind": "filled_capped_via",
+      "xy": [
+        35.125,
+        99.7
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "66b71280-ab24-400c-9f6c-c773f0ea237b",
+      "kind": "filled_capped_via",
+      "xy": [
+        35.125,
+        100.3
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "a5187f53-22b2-43aa-91bd-7a3db1106c69",
+      "kind": "filled_capped_via",
+      "xy": [
+        35.925,
+        99.7
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "c61e2c6f-1437-4626-ac74-3c746ab0c966",
+      "kind": "filled_capped_via",
+      "xy": [
+        35.925,
+        100.3
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "5951f9fe-338a-4c6a-af01-83cd1a7aa032",
+      "kind": "filled_capped_via",
+      "xy": [
+        36.725,
+        99.7
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "335a209b-04e2-4198-9a46-aafdc1755ae6",
+      "kind": "filled_capped_via",
+      "xy": [
+        36.725,
+        100.3
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "804d7f4c-21e3-4a78-a9ce-de720640fa32",
+      "kind": "filled_capped_via",
+      "xy": [
+        41.275,
+        99.7
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "3557830e-34d5-499f-9e11-15350a2ddf3d",
+      "kind": "filled_capped_via",
+      "xy": [
+        41.275,
+        100.3
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "52cb2963-1e91-4082-baf7-807b395358c7",
+      "kind": "filled_capped_via",
+      "xy": [
+        42.075,
+        99.7
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "fcd12e4c-62ed-4a75-a172-d828829a005f",
+      "kind": "filled_capped_via",
+      "xy": [
+        42.075,
+        100.3
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "84c4a4eb-ea11-4976-9849-32061d2d26a8",
+      "kind": "filled_capped_via",
+      "xy": [
+        42.875,
+        99.7
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "4a75d261-b60a-4496-9634-e6fc6221a940",
+      "kind": "filled_capped_via",
+      "xy": [
+        42.875,
+        100.3
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "f2121ec4-db46-4dc0-8c00-a248c574efa3",
+      "kind": "filled_capped_via",
+      "xy": [
+        43.675000000000004,
+        99.7
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "df4abc8f-45a2-45e2-a82f-dc02dd9e6077",
+      "kind": "filled_capped_via",
+      "xy": [
+        43.675000000000004,
+        100.3
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "b7d4aa41-55e2-466f-bd97-e497070034a2",
+      "kind": "filled_capped_via",
+      "xy": [
+        47.324999999999996,
+        99.7
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "74a8425c-93e8-41ee-8b95-76c09b2393c3",
+      "kind": "filled_capped_via",
+      "xy": [
+        47.324999999999996,
+        100.3
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "eb3e84e4-cc5f-4cc1-a55a-cf20a1a621ae",
+      "kind": "filled_capped_via",
+      "xy": [
+        48.125,
+        99.7
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "1f14ddb7-1e88-49e1-8da9-fd598ff43a80",
+      "kind": "filled_capped_via",
+      "xy": [
+        48.125,
+        100.3
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "f16520a1-451c-467d-a1b2-2c5111c8ddcc",
+      "kind": "filled_capped_via",
+      "xy": [
+        48.925,
+        99.7
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "97e4c290-1fdf-4dde-a195-741808769726",
+      "kind": "filled_capped_via",
+      "xy": [
+        48.925,
+        100.3
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "cf2c4efc-fd6a-4b00-993a-1cf977998446",
+      "kind": "filled_capped_via",
+      "xy": [
+        49.725,
+        99.7
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "86172213-6a6b-4fa6-9e89-c0f410a65363",
+      "kind": "filled_capped_via",
+      "xy": [
+        49.725,
+        100.3
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "eff96112-a4ee-4b42-a050-19957ca2f7d4",
+      "kind": "filled_capped_via",
+      "xy": [
+        55.875,
+        99.7
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "17ff099d-f404-4b64-b53a-b0a176dfad44",
+      "kind": "filled_capped_via",
+      "xy": [
+        55.875,
+        100.3
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "543f01e3-956b-4e5d-b9c1-f9f55781759e",
+      "kind": "filled_capped_via",
+      "xy": [
+        56.675000000000004,
+        99.7
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "b9a4a97b-d929-4fef-b851-1c4b9c56b68e",
+      "kind": "filled_capped_via",
+      "xy": [
+        56.675000000000004,
+        100.3
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "78df35cc-1591-446a-be82-8ee3195f1854",
+      "kind": "filled_capped_via",
+      "xy": [
+        57.475,
+        99.7
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "6cb369fa-f6a2-4934-b4b8-7a31ecbe820d",
+      "kind": "filled_capped_via",
+      "xy": [
+        57.475,
+        100.3
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "b3fc8a4a-00c3-45c7-8727-db0656b61b41",
+      "kind": "filled_capped_via",
+      "xy": [
+        58.275000000000006,
+        99.7
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "80e26d5d-51c4-4179-96ed-bd17460a6a43",
+      "kind": "filled_capped_via",
+      "xy": [
+        58.275000000000006,
+        100.3
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "92b0ba7c-e121-468d-999a-95f9947ba07d",
+      "kind": "filled_capped_via",
+      "xy": [
+        4.025,
+        67.3
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "1570ae23-0fe0-4069-ab45-289063220588",
+      "kind": "filled_capped_via",
+      "xy": [
+        4.025,
+        68.0
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "088f88cd-3544-4554-a021-198d7c32f313",
+      "kind": "filled_capped_via",
+      "xy": [
+        4.025,
+        68.7
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "f24b73b4-983c-411a-94ab-64db68cafe30",
+      "kind": "filled_capped_via",
+      "xy": [
+        6.975,
+        67.3
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "ad7fc76b-5f7d-4b28-8e9f-26db5e625f1f",
+      "kind": "filled_capped_via",
+      "xy": [
+        6.975,
+        68.0
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "a3ddd73a-1642-40a7-8360-03d0ed3259da",
+      "kind": "filled_capped_via",
+      "xy": [
+        6.975,
+        68.7
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "2ff713be-6626-4ec8-8bf6-33b8a6cc3263",
+      "kind": "filled_capped_via",
+      "xy": [
+        4.025,
+        73.3
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "abcac32d-4eec-4a86-b8bc-8ffb2ad7ed38",
+      "kind": "filled_capped_via",
+      "xy": [
+        4.025,
+        74.0
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "1e083854-9bbc-4727-a593-0b767b062b17",
+      "kind": "filled_capped_via",
+      "xy": [
+        4.025,
+        74.7
+      ],
+      "net": "/PD_OUT",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "cc849a64-6a4e-4461-bcbf-355c9a9f121f",
+      "kind": "filled_capped_via",
+      "xy": [
+        6.975,
+        73.3
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "a791d326-77ee-4d83-b244-ebd6843e63be",
+      "kind": "filled_capped_via",
+      "xy": [
+        6.975,
+        74.0
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "6276f1c6-03b2-4b6f-a4ed-1248cd53154a",
+      "kind": "filled_capped_via",
+      "xy": [
+        6.975,
+        74.7
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "61a5d779-d261-4710-9d86-a77a8927e5a0",
+      "kind": "filled_capped_via",
+      "xy": [
+        7.95,
+        79.0375
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "877fc52b-1d29-43ba-9c2f-29eb1224a3c1",
+      "kind": "filled_capped_via",
+      "xy": [
+        8.65,
+        79.0375
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "ac566711-a74b-465b-8890-43f23cdb70f0",
+      "kind": "filled_capped_via",
+      "xy": [
+        9.35,
+        79.0375
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "f5f3a20e-f04b-414c-92ec-e4c0a6ae4de2",
+      "kind": "filled_capped_via",
+      "xy": [
+        10.05,
+        79.0375
+      ],
+      "net": "PD_GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "3bd98243-a093-469d-b018-3a96a8945b7e",
+      "kind": "filled_capped_via",
+      "xy": [
+        54.6,
+        82.4
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "e0f1eac0-6d2f-429a-a73c-337c17255297",
+      "kind": "filled_capped_via",
+      "xy": [
+        54.6,
+        83.0
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "0362a789-9e1f-44d8-b0e2-564282a79cc5",
+      "kind": "filled_capped_via",
+      "xy": [
+        54.6,
+        83.6
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "53f355b6-2e9d-4641-818a-7f263ce2e10e",
+      "kind": "filled_capped_via",
+      "xy": [
+        55.25,
+        82.4
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "01f1ce47-e2d1-42c8-9822-2aeddd8675db",
+      "kind": "filled_capped_via",
+      "xy": [
+        55.25,
+        83.0
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "54f1fa05-3edf-434c-aa23-d1f6fdc7a27f",
+      "kind": "filled_capped_via",
+      "xy": [
+        55.25,
+        83.6
+      ],
+      "net": "+12V_ISO",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6
+    },
+    {
+      "uuid": "234eeebc-42e9-419e-8b2e-66a11cb532e9",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 1.2,
+      "layer": "F.Cu",
+      "start": [
+        45.8,
+        81.46
+      ],
+      "end": [
+        45.8,
+        87.46
+      ]
+    },
+    {
+      "uuid": "e46f81da-c29b-48ee-a6c3-7f3fc19aea00",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 1.2,
+      "layer": "F.Cu",
+      "start": [
+        45.8,
+        87.46
+      ],
+      "end": [
+        52.46,
+        87.46
+      ]
+    },
+    {
+      "uuid": "bb540531-d3f7-4bf0-bf23-33db6d2ddd61",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 1.2,
+      "layer": "F.Cu",
+      "start": [
+        52.46,
+        87.46
+      ],
+      "end": [
+        52.46,
+        87.765
+      ]
+    },
+    {
+      "uuid": "e1a95e6c-19cc-4770-8926-d173db0bad4b",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 1.2,
+      "layer": "F.Cu",
+      "start": [
+        52.46,
+        87.765
+      ],
+      "end": [
+        54.54,
+        87.765
+      ]
+    },
+    {
+      "uuid": "c6864304-b4d3-4853-8f45-4c51a39e92bc",
+      "kind": "power_track",
+      "net": "+12V_ISO",
+      "width_mm": 1.5,
+      "layer": "In2.Cu",
+      "start": [
+        55.25,
+        83
+      ],
+      "end": [
+        55.25,
+        96
+      ]
+    },
+    {
+      "uuid": "72b3e03a-1553-4522-99e0-878020188d91",
+      "kind": "power_track",
+      "net": "+12V_ISO",
+      "width_mm": 1.5,
+      "layer": "In2.Cu",
+      "start": [
+        55.25,
+        96
+      ],
+      "end": [
+        48.525,
+        103
+      ]
+    },
+    {
+      "uuid": "f4e5648e-3282-444b-87cc-f51c91e25f8d",
+      "kind": "power_track",
+      "net": "+12V_ISO",
+      "width_mm": 1.5,
+      "layer": "In2.Cu",
+      "start": [
+        48.525,
+        103
+      ],
+      "end": [
+        35.525,
+        103
+      ]
+    },
+    {
+      "uuid": "2435744a-5cc8-491c-a8e0-ebf9fda38204",
+      "kind": "power_track",
+      "net": "+12V_ISO",
+      "width_mm": 1.5,
+      "layer": "In2.Cu",
+      "start": [
+        35.525,
+        103
+      ],
+      "end": [
+        35.525,
+        100
+      ]
+    },
+    {
+      "uuid": "b3e8c468-c66e-48ab-842f-a4210b2bea4c",
+      "kind": "power_track",
+      "net": "+12V_ISO",
+      "width_mm": 1.5,
+      "layer": "In2.Cu",
+      "start": [
+        48.525,
+        103
+      ],
+      "end": [
+        48.525,
+        100
+      ]
+    },
+    {
+      "uuid": "1e5a24a4-840a-4754-9303-6c68c7ff7c86",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 1.2,
+      "layer": "In4.Cu",
+      "start": [
+        19.28,
+        78.46
+      ],
+      "end": [
+        19.28,
+        81.46
+      ]
+    },
+    {
+      "uuid": "b541786b-44c6-4e7b-8af7-ba944036d854",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 1.2,
+      "layer": "In4.Cu",
+      "start": [
+        19.28,
+        81.46
+      ],
+      "end": [
+        17.3,
+        79.31
+      ]
+    },
+    {
+      "uuid": "84af9683-1ffb-4ae7-9a29-63eb41968ec1",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 1.2,
+      "layer": "In4.Cu",
+      "start": [
+        17.3,
+        79.31
+      ],
+      "end": [
+        14,
+        79.31
+      ]
+    },
+    {
+      "uuid": "3eb1ec21-28b6-4107-9ff2-87d38581d794",
+      "kind": "power_track",
+      "net": "Net-(Q4000-S-Pad1)",
+      "width_mm": 0.9,
+      "layer": "B.Cu",
+      "start": [
+        13.365,
+        82.67
+      ],
+      "end": [
+        15.905,
+        82.67
+      ]
+    },
+    {
+      "uuid": "752ff660-9720-4637-9ac0-7da5ee13c754",
+      "kind": "power_track",
+      "net": "Net-(Q4000-S-Pad1)",
+      "width_mm": 0.9,
+      "layer": "B.Cu",
+      "start": [
+        15.905,
+        82.67
+      ],
+      "end": [
+        17,
+        84
+      ]
+    },
+    {
+      "uuid": "dc947e48-72e0-4267-9c87-8877acde8114",
+      "kind": "power_track",
+      "net": "Net-(Q4000-S-Pad1)",
+      "width_mm": 0.9,
+      "layer": "B.Cu",
+      "start": [
+        17,
+        84
+      ],
+      "end": [
+        17,
+        86.5
+      ]
+    },
+    {
+      "uuid": "60046893-7622-442c-a465-cd07700d147a",
+      "kind": "power_track",
+      "net": "Net-(Q4000-S-Pad1)",
+      "width_mm": 0.9,
+      "layer": "B.Cu",
+      "start": [
+        17,
+        86.5
+      ],
+      "end": [
+        9,
+        86.5
+      ]
+    },
+    {
+      "uuid": "3a7b71e1-d381-4c07-8527-131d84640f2b",
+      "kind": "power_track",
+      "net": "Net-(Q4000-S-Pad1)",
+      "width_mm": 0.9,
+      "layer": "B.Cu",
+      "start": [
+        9,
+        86.5
+      ],
+      "end": [
+        9,
+        84.9625
+      ]
+    },
+    {
+      "uuid": "fa65012c-fc6f-48f0-bd4e-97eebe4a44d2",
+      "kind": "power_track",
+      "net": "/PD_OUT",
+      "width_mm": 1.2,
+      "layer": "In2.Cu",
+      "start": [
+        19.28,
+        72.46
+      ],
+      "end": [
+        19.28,
+        75.46
+      ]
+    },
+    {
+      "uuid": "41c09016-9d9b-477b-937d-898fc004c1c3",
+      "kind": "power_track",
+      "net": "/PD_OUT",
+      "width_mm": 1.2,
+      "layer": "In2.Cu",
+      "start": [
+        19.28,
+        72.46
+      ],
+      "end": [
+        16,
+        72.46
+      ]
+    },
+    {
+      "uuid": "14d01ca4-be88-4c67-b266-96ee585768cb",
+      "kind": "power_track",
+      "net": "/PD_OUT",
+      "width_mm": 1.2,
+      "layer": "In2.Cu",
+      "start": [
+        16,
+        72.46
+      ],
+      "end": [
+        16,
+        66
+      ]
+    },
+    {
+      "uuid": "b2296e3c-b94e-48d1-ab2b-6d9e9eec8d90",
+      "kind": "power_track",
+      "net": "/PD_OUT",
+      "width_mm": 1.2,
+      "layer": "In2.Cu",
+      "start": [
+        16,
+        66
+      ],
+      "end": [
+        4.025,
+        66
+      ]
+    },
+    {
+      "uuid": "a49bac63-6d23-4447-b81b-9a6bfcd09419",
+      "kind": "power_track",
+      "net": "/PD_OUT",
+      "width_mm": 1.2,
+      "layer": "In2.Cu",
+      "start": [
+        4.025,
+        66
+      ],
+      "end": [
+        4.025,
+        74
+      ]
+    },
+    {
+      "uuid": "0b6fb7bc-7bdb-450e-9eb5-d067c616248d",
+      "kind": "filled_capped_via",
+      "xy": [
+        32.5,
+        123.0
+      ],
+      "net": "/MIC_RAW",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6,
+      "purpose": "concentric microphone escape"
+    },
+    {
+      "uuid": "9393271a-d9b6-4bc8-a76f-1f9a98549ddb",
+      "kind": "filled_capped_via",
+      "xy": [
+        33.65,
+        123.0
+      ],
+      "net": "GND",
+      "drill_mm": 0.3,
+      "diameter_mm": 0.6,
+      "purpose": "concentric microphone escape"
+    },
+    {
+      "uuid": "46b0c565-11ec-4fd5-b3c2-41498d25f359",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        87.16
+      ],
+      "end": [
+        45.0,
+        87.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "1c2248a8-280b-446e-b36c-4a6b1347272e",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        87.16
+      ],
+      "end": [
+        45.8,
+        87.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "afd081ae-bc46-4db1-b4d2-da0d121fa92b",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        87.16
+      ],
+      "end": [
+        45.8,
+        87.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "f9df4d56-afbd-43e4-980a-3e6fc41dd806",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        87.75999999999999
+      ],
+      "end": [
+        45.8,
+        87.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "d807358b-bebd-4946-86da-0519bd28e286",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        87.75999999999999
+      ],
+      "end": [
+        45.8,
+        87.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "c50bc3ba-e22e-4c27-969f-a1e9872d930a",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        87.16
+      ],
+      "end": [
+        45.8,
+        87.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "81b3ad2f-d027-4f45-987e-23ca4b4429aa",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        87.16
+      ],
+      "end": [
+        46.599999999999994,
+        87.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "bf9528d4-f5d2-40fb-87fe-8b080eeec1b4",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        87.16
+      ],
+      "end": [
+        46.599999999999994,
+        87.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "f42a23f5-ca1e-40fb-8460-1f30e00a3224",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        87.75999999999999
+      ],
+      "end": [
+        46.599999999999994,
+        87.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "63e83dae-9159-4440-b29e-00499902e332",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        87.75999999999999
+      ],
+      "end": [
+        46.599999999999994,
+        87.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "39bee4a3-71a3-47b9-a9c5-d78be30bcff4",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        46.599999999999994,
+        87.16
+      ],
+      "end": [
+        46.599999999999994,
+        87.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "9574c7e7-bfea-46ad-97f8-a7e01f232978",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        84.16
+      ],
+      "end": [
+        45.0,
+        84.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "bf8a0c8d-f9d3-4b30-a1f0-4a9fb3ed4a21",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        84.16
+      ],
+      "end": [
+        45.8,
+        84.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "27917254-0bfa-4364-a2bd-d193faa1921f",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        84.16
+      ],
+      "end": [
+        45.8,
+        84.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "40e1ccf6-f55f-4968-8d8a-fb9aac6d706e",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        84.75999999999999
+      ],
+      "end": [
+        45.8,
+        84.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "59588c33-537c-4bb4-86e4-93ab09cdc67f",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        84.75999999999999
+      ],
+      "end": [
+        45.8,
+        84.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "d3a20ff5-b82b-4a55-a16b-cca62d9f239a",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        84.16
+      ],
+      "end": [
+        45.8,
+        84.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "9c9fd78f-8f7d-4000-8d54-ae8712816b27",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        84.16
+      ],
+      "end": [
+        46.599999999999994,
+        84.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "2a9fa031-952a-441f-8e2f-1c9537d3c1ae",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        84.16
+      ],
+      "end": [
+        46.599999999999994,
+        84.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "f7574275-38d6-4b51-b6fb-7ebe32d5f127",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        84.75999999999999
+      ],
+      "end": [
+        46.599999999999994,
+        84.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "15cd4325-f090-4dab-bd16-a64cbfdf72f8",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        84.75999999999999
+      ],
+      "end": [
+        46.599999999999994,
+        84.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "aed78b56-8e11-45cf-8ab9-c8f5734a3d02",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        46.599999999999994,
+        84.16
+      ],
+      "end": [
+        46.599999999999994,
+        84.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "7c026987-bf83-4729-8005-a7479a340db3",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        81.16
+      ],
+      "end": [
+        45.0,
+        81.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "df6a5bcd-45dd-4c88-972a-6199de6059f8",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        81.16
+      ],
+      "end": [
+        45.8,
+        81.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "23b29956-b274-443c-8a76-81a817e23d0e",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        81.16
+      ],
+      "end": [
+        45.8,
+        81.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "b38e272f-202d-4606-82d2-eb06ce25c965",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        81.75999999999999
+      ],
+      "end": [
+        45.8,
+        81.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "54ec470b-b7d0-4518-b36e-9d84ac2264e2",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.0,
+        81.75999999999999
+      ],
+      "end": [
+        45.8,
+        81.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "15543033-5ec5-4b20-9b9f-06cb4346f596",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        81.16
+      ],
+      "end": [
+        45.8,
+        81.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "1781c6f7-4b1d-4820-9ad1-49226c215f8d",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        81.16
+      ],
+      "end": [
+        46.599999999999994,
+        81.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "ae6a7480-4ce2-41a4-8f6a-647074a050ba",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        81.16
+      ],
+      "end": [
+        46.599999999999994,
+        81.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "1eb0ca9a-e6b2-4e5b-b5d1-f54921e2a1b0",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        81.75999999999999
+      ],
+      "end": [
+        46.599999999999994,
+        81.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "bfe1b9fd-382f-4df9-8a8c-14e11552c626",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        45.8,
+        81.75999999999999
+      ],
+      "end": [
+        46.599999999999994,
+        81.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "78f12b50-70da-4f96-b1b1-ee413c202a3e",
+      "kind": "power_track",
+      "net": "Net-(D4000-A-Pad1)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        46.599999999999994,
+        81.16
+      ],
+      "end": [
+        46.599999999999994,
+        81.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "e5b02882-bd5d-40e7-9c0e-8921899e0c3d",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        18.48,
+        78.16
+      ],
+      "end": [
+        18.48,
+        78.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "2ac8fc4e-a9da-4f50-baca-cf70462324ea",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        18.48,
+        78.16
+      ],
+      "end": [
+        19.28,
+        78.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "a8a4be2e-bd13-4742-b874-47a1291d30d7",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        18.48,
+        78.16
+      ],
+      "end": [
+        19.28,
+        78.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "aaee32d0-fd7e-4b2e-8326-2db0cfd18aaf",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        18.48,
+        78.75999999999999
+      ],
+      "end": [
+        19.28,
+        78.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "6158aaf2-d7b1-479b-a99a-d3b8c94dcc10",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        18.48,
+        78.75999999999999
+      ],
+      "end": [
+        19.28,
+        78.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "dadc9a14-507a-4f55-96e5-d980bc807991",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        19.28,
+        78.16
+      ],
+      "end": [
+        19.28,
+        78.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "5ba67bd8-9f4a-4327-8c19-c57f3c2a514c",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        19.28,
+        78.16
+      ],
+      "end": [
+        20.080000000000002,
+        78.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "f116dd50-04c4-49f6-8622-cf254b01a15e",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        19.28,
+        78.16
+      ],
+      "end": [
+        20.080000000000002,
+        78.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "b35a89aa-33b8-40fc-9e8a-c1c35e871c45",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        19.28,
+        78.75999999999999
+      ],
+      "end": [
+        20.080000000000002,
+        78.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "6c61bd71-ee94-428a-acfa-4bb62c9d1314",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        19.28,
+        78.75999999999999
+      ],
+      "end": [
+        20.080000000000002,
+        78.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "466ef67e-dc30-40fc-843d-2642a794e838",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        20.080000000000002,
+        78.16
+      ],
+      "end": [
+        20.080000000000002,
+        78.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "1e656ca7-2f3b-4276-83ea-15c40f784945",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        18.48,
+        81.16
+      ],
+      "end": [
+        18.48,
+        81.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "45ecfe46-8345-4988-8c63-8a6a9c81c4a6",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        18.48,
+        81.16
+      ],
+      "end": [
+        19.28,
+        81.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "37ddd05a-79c3-419e-861f-aac1d05ebe0f",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        18.48,
+        81.16
+      ],
+      "end": [
+        19.28,
+        81.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "704f0b22-ca84-43f5-a080-39a2b9f36022",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        18.48,
+        81.75999999999999
+      ],
+      "end": [
+        19.28,
+        81.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "b7aae9b2-c818-4c08-9bd3-f20d542b519e",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        18.48,
+        81.75999999999999
+      ],
+      "end": [
+        19.28,
+        81.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "a5007e38-ce53-45cf-a91b-7e933f6286b7",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        19.28,
+        81.16
+      ],
+      "end": [
+        19.28,
+        81.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "7a81c898-8670-48e9-bcea-857d99bddc35",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        19.28,
+        81.16
+      ],
+      "end": [
+        20.080000000000002,
+        81.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "4611e51c-02f4-467e-b59c-d86a5bafac52",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        19.28,
+        81.16
+      ],
+      "end": [
+        20.080000000000002,
+        81.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "18266d0f-77e3-450b-bb37-f7054305c69f",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        19.28,
+        81.75999999999999
+      ],
+      "end": [
+        20.080000000000002,
+        81.16
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "8e1383e9-fa7d-48ba-908e-c49acd757469",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        19.28,
+        81.75999999999999
+      ],
+      "end": [
+        20.080000000000002,
+        81.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "b89d54b0-48d1-4c3f-a7cc-516a5039c610",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        20.080000000000002,
+        81.16
+      ],
+      "end": [
+        20.080000000000002,
+        81.75999999999999
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "cdec3a91-3301-40d2-90a4-6e808c9c49dc",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        13.1,
+        78.41
+      ],
+      "end": [
+        13.1,
+        79.31
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "cfd2d58c-7919-4bf2-a1ab-0f8ffb3c3ed5",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        13.1,
+        78.41
+      ],
+      "end": [
+        14.0,
+        78.41
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "62a75702-628c-4974-83b9-c4f2ef3c4171",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        13.1,
+        79.31
+      ],
+      "end": [
+        13.1,
+        80.21000000000001
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "ca4ca5cd-3395-45d0-ba13-3646fcf409d8",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        13.1,
+        79.31
+      ],
+      "end": [
+        14.0,
+        79.31
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "372ff72f-833f-4c46-ab42-4aefe1a0e24a",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        13.1,
+        80.21000000000001
+      ],
+      "end": [
+        14.0,
+        80.21000000000001
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "526a9d63-6f61-4cfe-a21e-5b2ba077af18",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        14.0,
+        78.41
+      ],
+      "end": [
+        14.0,
+        79.31
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "1218bab8-76f8-4fd0-b61f-d3a013dc1b43",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        14.0,
+        78.41
+      ],
+      "end": [
+        14.9,
+        78.41
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "4b3b4600-fe4c-446e-aea0-82e502b6a47c",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        14.0,
+        79.31
+      ],
+      "end": [
+        14.0,
+        80.21000000000001
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "3dd37aed-3c3d-448a-8869-b258dec10639",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        14.0,
+        79.31
+      ],
+      "end": [
+        14.9,
+        79.31
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "4350eba4-85c4-4736-8f3b-b96469adb8bc",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        14.0,
+        80.21000000000001
+      ],
+      "end": [
+        14.9,
+        80.21000000000001
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "e9c06c40-3197-450d-a1e2-3fbf5a172e96",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        14.9,
+        78.41
+      ],
+      "end": [
+        14.9,
+        79.31
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "578f19ae-f25d-4002-84da-a5c20efd112f",
+      "kind": "power_track",
+      "net": "Net-(D4001-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        14.9,
+        79.31
+      ],
+      "end": [
+        14.9,
+        80.21000000000001
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "9a699bca-4760-4630-8c05-7eb5dd978302",
+      "kind": "power_track",
+      "net": "Net-(D4003-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        18.48,
+        87.46
+      ],
+      "end": [
+        19.28,
+        87.46
+      ],
+      "purpose": "power array mesh"
+    },
+    {
+      "uuid": "aabe8272-9011-45d3-afba-00c22428ad01",
+      "kind": "power_track",
+      "net": "Net-(D4003-A)",
+      "width_mm": 0.6,
+      "layer": "In4.Cu",
+      "start": [
+        19.28,
+        87.46
+      ],
+      "end": [
+        20.080000000000002,
+        87.46
+      ],
+      "purpose": "power array mesh"
+    }
+  ],
+  "microphone_escape_added": true
+}

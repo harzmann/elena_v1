@@ -1,0 +1,88 @@
+(footprint "Speaker_Wirepads_P3.50"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "7be9d451-9d17-42d8-9c1e-28758d48d912")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Speaker_Wirepads_P3.50"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "2ee4d9b6-605d-45f6-977b-f198922eaecf")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "826c9c3b-3f81-49a7-987c-58ec3024ca9f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c634c05a-dfa6-4a61-8dfe-bc94413dbe8b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom)
+	(fp_rect
+		(start -3.25 -1.5)
+		(end 3.25 1.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b3426ecf-fde5-4fba-95c9-77b597c6c926")
+	)
+	(fp_rect
+		(start -3.25 -1.5)
+		(end 3.25 1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a6a1d9a7-0b6c-4464-a56c-54672bf7dae4")
+	)
+	(pad "1" smd circle
+		(at -1.75 0)
+		(size 2 2)
+		(layers "F.Cu" "F.Mask")
+		(uuid "f25a9382-531b-4da7-8a9c-20a7e7b44b5c")
+	)
+	(pad "2" smd circle
+		(at 1.75 0)
+		(size 2 2)
+		(layers "F.Cu" "F.Mask")
+		(uuid "6a56bfcc-9784-43d8-8b24-c7707dfc99c9")
+	)
+	(embedded_fonts no)
+)
