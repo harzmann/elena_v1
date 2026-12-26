@@ -16,9 +16,11 @@ HELP+='\nGRAFISCHE SIMULATION: Schacht, Fahrkorb, Türöffnung und Last laufen p
 
 HELP+='\nUSB-KONFIGURATION: Die gemeinsame Schaltfläche „Speichern + Neustart“ steht\noben neben „Trennen“, oberhalb der Einstellungs-Tabs. Sie überträgt alle\nEinstellungen aus Gerät / Audio, Netzwerk und – bei einer Zentrale –\nSimulator / ELENA zusammen. Danach startet das Gerät neu; erneut verbinden.\n'
 
+HELP+='\nVERBUNDSCHLÜSSEL: Der Hinweis am Feld zeigt, ob im verbundenen Gerät bereits\nein Schlüssel gespeichert ist. Eine neue Eingabe bleibt bis zum Speichern\nvorgemerkt; leere Eingaben behalten den gespeicherten Schlüssel bei.\nPC-IP: Bei „ELENA über Internet“ ist dieses Feld deaktiviert. Ein vorhandener\nWert bleibt für einen späteren Wechsel zum lokalen PC-Betrieb erhalten.\n'
+
 class App:
     def __init__(self,root):
-        self.root=root;self.root.title('ELENA Labor V0.11.5 – P100-Simulator und USB-Konfiguration');root.geometry('1240x920');root.minsize(1050,760)
+        self.root=root;self.root.title('ELENA Labor V0.11.10 – P100-Simulator und USB-Konfiguration');root.geometry('1240x920');root.minsize(1050,760)
         self.work=queue.Queue();self.sim=None;self.usb=USBDevice();self.role='';self.busy=False;self.config={};self.talking=False
         self.central_addresses=CentralAddress()
         style=ttk.Style();style.theme_use('clam');style.configure('TButton',padding=7);style.configure('TLabelframe',padding=10);style.configure('Title.TLabel',font=('Segoe UI',19,'bold'),foreground='#15364a')
@@ -32,7 +34,7 @@ class App:
         self.logo_label=ttk.Label(header,image=self.app_logo,padding=4)
         self.logo_label.pack(side='left',padx=(0,18));configure_window(root,assets/'elena.ico')
         title=ttk.Frame(header);title.pack(side='left',fill='x',expand=True)
-        ttk.Label(title,text='ELENA  |  Notruf-Labor V0.11.5',style='Title.TLabel').pack(anchor='w')
+        ttk.Label(title,text='ELENA  |  Notruf-Labor V0.11.10',style='Title.TLabel').pack(anchor='w')
         ttk.Label(title,text='USB-Konfiguration · DHCP / feste IP · Pico-Modell · Webzentrale · SIP/P100').pack(anchor='w',pady=(6,0))
         book=ttk.Notebook(root);book.pack(fill='both',expand=True,padx=15,pady=5)
         self.simtab=ttk.Frame(book,padding=12);self.usbtab=ttk.Frame(book,padding=12);self.logtab=ttk.Frame(book,padding=12);self.helptab=ttk.Frame(book,padding=12)
@@ -41,8 +43,12 @@ class App:
         helpview=scrolledtext.ScrolledText(self.helptab,font=('Consolas',11),wrap='word');helpview.pack(fill='both',expand=True);helpview.insert('end',HELP);helpview.configure(state='disabled')
         self.footer=tk.StringVar(value='Bereit. Simulator lauscht erst nach „Starten“.');ttk.Label(root,textvariable=self.footer).pack(anchor='w',padx=20,pady=10)
         self.root.protocol('WM_DELETE_WINDOW',self.close);self.root.bind('<FocusOut>',self._focus_out);self.root.after(100,self.poll)
-    def _field(self,parent,row,col,label,var,width=23,show=None):
+    def _field(self,parent,row,col,label,var,width=23,show=None,hint=None):
         ttk.Label(parent,text=label).grid(row=row,column=col,sticky='w',padx=5,pady=4)
+        if hint is not None:
+            box=ttk.Frame(parent);box.grid(row=row,column=col+1,sticky='ew',padx=5,pady=4)
+            e=ttk.Entry(box,textvariable=var,width=width,show=show or '');e.pack(fill='x')
+            ttk.Label(box,textvariable=hint,wraplength=310,font=('Segoe UI',9)).pack(anchor='w',pady=(2,0));return e
         e=ttk.Entry(parent,textvariable=var,width=width,show=show or '');e.grid(row=row,column=col+1,sticky='ew',padx=5,pady=4);return e
     def _sim_ui(self):
         net=ttk.LabelFrame(self.simtab,text='1 · Netzwerk und Gegenstelle');net.pack(fill='x')
@@ -86,9 +92,12 @@ class App:
         cfg=ttk.LabelFrame(body,text='Konfiguration · leere Passwortfelder behalten gespeicherte Geheimnisse');cfg.pack(fill='x')
         self.fields={k:tk.StringVar() for k in ['ssid','wifi_password','link_key','central_ip','pc_ip','p100_id','sip_port','pc_sip_port','rtp_port','station_port','touch_transform','mic_gain','speaker_gain','mic_slot','tone_ms','gap_ms','max_call_s','test_interval_min','aec_ref_lead_ms']}
         rows=[('SSID','ssid','WPA2-Schlüssel','wifi_password'),('Verbundschlüssel (64 Hex)','link_key','Zentralen-IP (Sprechstelle)','central_ip'),('PC-IP (Zentrale)','pc_ip','P100-ID (8 Ziffern)','p100_id'),('Eigener SIP-Port','sip_port','PC-SIP-Port','pc_sip_port'),('Eigener RTP-Port','rtp_port','Stations-UDP-Port','station_port'),('Touch-Korrektur 0..7','touch_transform','Mikrofonverstärkung','mic_gain'),('Lautsprecherpegel 0..1','speaker_gain','Mikrofonslot 0/1','mic_slot'),('DTMF-Ton / ms','tone_ms','DTMF-Pause / ms','gap_ms'),('Max. Gespräch / s','max_call_s','Testintervall / min (0=aus)','test_interval_min')]
-        self.field_entries={}
+        self.field_entries={};self.link_key_stored=None
+        self.link_key_status=tk.StringVar(value='Kein Gerät verbunden');self.pc_ip_hint=tk.StringVar()
         for i,(l,k,l2,k2) in enumerate(rows):
-            self.field_entries[k]=self._field(cfg,i,0,l,self.fields[k],27,'*' if k=='link_key' else None);self.field_entries[k2]=self._field(cfg,i,2,l2,self.fields[k2],27,'*' if k2=='wifi_password' else None)
+            hint=self.link_key_status if k=='link_key' else self.pc_ip_hint if k=='pc_ip' else None
+            self.field_entries[k]=self._field(cfg,i,0,l,self.fields[k],27,'*' if k=='link_key' else None,hint=hint);self.field_entries[k2]=self._field(cfg,i,2,l2,self.fields[k2],27,'*' if k2=='wifi_password' else None)
+        self.fields['link_key'].trace_add('write',lambda *_:self.device_key_state())
         self.duplex=tk.StringVar(value='half');self.aec=tk.BooleanVar(value=True)
         ttk.Label(cfg,text='Zentrale: Betriebsart').grid(row=9,column=0,sticky='w',padx=5)
         ttk.Combobox(cfg,textvariable=self.duplex,values=['half','full'],state='readonly',width=24).grid(row=9,column=1)
@@ -176,6 +185,7 @@ class App:
             if self.sip_profile.get()=='sip_account':self.pbx_frame.pack(fill='x',pady=8,before=self.voice_anchor)
             else:self.pbx_frame.pack_forget()
         self.voice_choice.trace_add('write',mode_changed)
+        self.sip_profile.trace_add('write',self.pc_ip_state);self.pc_ip_state()
         ttk.Label(parent,text='ELENA über Internet: Gerätezugang importieren, RTC prüfen und speichern. Sprache und P100 laufen\nverschlüsselt über Port 443; keine VPN-Einrichtung oder Portfreigaben am Router.\nVoIP-Telefonanlage: eigenes SIP-Konto und Rufziel eintragen. Telemetrie ersetzt keinen Kontrollruf.',wraplength=1050).pack(anchor='w',pady=8)
     def import_elena(self):
         path=filedialog.askopenfilename(filetypes=[('ELENA-Gerätezugang','*.json')])
@@ -250,12 +260,15 @@ class App:
         if self.talking:
             self.root.after_idle(lambda:self.talk(False) if self.talking and self.root.focus_displayof() is None else None)
     def connect_usb(self):
+        if self.busy:self.notice('USB-/Flash-Aktion läuft noch.');return
         port=self.port_map.get(self.com.get())
         if not port:return
+        self.clear_usb_device()
         def connect():
             hello=self.usb.connect(port);config=self.usb.request('config_get')['config'];return hello,config
         def done(result):
             h,c=result;self.config=c;self.role=h['status']['role'];self.role_label.set('Gerät: '+self.role+' · '+h['status']['ip'])
+            self.link_key_stored=c.get('link_key_set') if isinstance(c.get('link_key_set'),bool) else None
             for k,v in self.fields.items():
                 if k in ('wifi_password','link_key'):continue
                 value=c.get(k,'');v.set(hex(value) if k=='lcd_addr' and isinstance(value,int) else str(value))
@@ -270,11 +283,26 @@ class App:
                 for key,var in self.elena_fields.items():
                     if key!='elena_token':var.set(str(c.get(key,10 if key=='elena_interval_s' else '')))
                 self.elena_fields['elena_token'].set('')
-            self.mirror.set(c['mirror_io']);self.sender_start.set(c['sender_start']);self.central_ip_state(h['status'],allow_prefill=True);self.notice('USB-Konfiguration gelesen; gespeicherte Geheimnisse bleiben ausgeblendet.')
+            self.mirror.set(c['mirror_io']);self.sender_start.set(c['sender_start']);self.central_ip_state(h['status'],allow_prefill=True);self.pc_ip_state();self.device_key_state();self.notice('USB-Konfiguration gelesen; gespeicherte Geheimnisse bleiben ausgeblendet.')
         self.background(connect,done)
     def disconnect_usb(self):
         if self.busy:return
-        self.usb.close();self.role='';self.central_ip_state();self.role_label.set('Gerät: nicht verbunden');self.notice('USB getrennt.')
+        self.usb.close();self.clear_usb_device();self.notice('USB getrennt.')
+    def clear_usb_device(self):
+        self.role='';self.config={};self.link_key_stored=None;self.central_ip_state();self.pc_ip_state();self.device_key_state();self.role_label.set('Gerät: nicht verbunden')
+    def pc_ip_state(self,*_):
+        cloud=self.sip_profile.get()=='elena_cloud';central=self.role=='ZENTRALE'
+        self.field_entries['pc_ip'].configure(state='normal' if central and not cloud else 'disabled')
+        self.pc_ip_hint.set('Bei ELENA über Internet nicht benötigt.' if central and cloud else 'Zieladresse für den lokalen PC-/VPN-Betrieb.' if central else 'Nur für den PC-/VPN-Betrieb der Zentrale.')
+    def device_key_state(self,stored=None):
+        if isinstance(stored,bool):self.link_key_stored=stored
+        if not self.role:
+            self.link_key_stored=None;message='Kein Gerät verbunden'
+        elif self.link_key_stored is True:message='Im Gerät gespeichert: ja'
+        elif self.link_key_stored is False:message='Im Gerät gespeichert: nein'
+        else:message='Speicherstatus im Gerät: unbekannt'
+        if self.fields['link_key'].get().strip():message+='\nFeldeingabe wird beim Speichern übertragen.'
+        self.link_key_status.set(message)
     def central_ip_state(self,status=None,allow_prefill=False):
         if status:self.central_addresses.observe(status)
         station=self.role in ('FAHRKORB','MASCHINENRAUM');address=self.central_addresses.last_ip
@@ -292,6 +320,7 @@ class App:
     def usb_result(self,result):
         if isinstance(result.get('status'),dict):
             status=result['status'];self.central_ip_state(status)
+            diagnostics=status.get('wifi_diagnostics');self.device_key_state(diagnostics.get('link_key_set') if isinstance(diagnostics,dict) else None)
             self.role_label.set('Gerät: '+self.role+' · '+status.get('ip','0.0.0.0'))
         self.notice(json.dumps(result,ensure_ascii=False))
     def generate_key(self):self.fields['link_key'].set(secrets.token_hex(32));self.notice('Neuer Verbundschlüssel erzeugt. Denselben Schlüssel an allen drei Geräten speichern.')
@@ -304,6 +333,7 @@ class App:
         try:
             for k,v in self.fields.items():
                 if k=='central_ip' and self.role=='ZENTRALE':continue
+                if k=='pc_ip' and (self.role!='ZENTRALE' or self.sip_profile.get()=='elena_cloud'):continue
                 s=v.get() if k in ('ssid','wifi_password') else v.get().strip()
                 if k in ('wifi_password','link_key'):
                     if s:patch[k]=s
@@ -331,7 +361,9 @@ class App:
         except ValueError:messagebox.showerror('Konfiguration','Zahlenfelder prüfen.');return
         def save():
             r=self.usb.request('config_set',config=patch);self.usb.request('reboot');self.usb.close();return r
-        self.background(save,lambda r:self.notice('Gespeichert. Gerät startet neu; anschließend erneut verbinden.'))
+        def saved(result):
+            self.clear_usb_device();self.notice('Gespeichert. Gerät startet neu; anschließend erneut verbinden, um den Speicherstatus zu prüfen.')
+        self.background(save,saved)
     def usb_cmd(self,cmd,**args):
         if self.role and self.role!='ZENTRALE':
             if cmd in ('time_set','i2c_scan','outputs','corrupt_next','hangup','log_read','conference','lift_simulator','elena_queue_reset','wifi_diagnose') or cmd=='call' and args.get('type')!=1:
@@ -355,7 +387,7 @@ class App:
         port=self.port_map.get(self.com.get());role=self.flash_role.get()
         if not port:return
         if not messagebox.askyesno('Firmware flashen',f'{role.upper()} ({"4.3B / 16MB" if role=="zentrale" else "AMOLED 1.32 / 8MB"}) auf {port} schreiben?\nNur das gewünschte ESP32-S3-Board anschließen. Externe Versorgung trennen.\nNormales Flashen erhält den NVS-Konfigurationsbereich.'):return
-        self.usb.close()
+        self.usb.close();self.clear_usb_device()
         def run():
             from .flash import program
             return program(port,role,lambda line:self.work.put(('flash_line',line)))

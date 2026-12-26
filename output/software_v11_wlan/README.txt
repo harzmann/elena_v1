@@ -1,3 +1,6 @@
+ARCHIVIERTE TESTVERSION - Firmware dieses historischen Pakets ist nicht aktuell freigegeben.
+Aktuelle Mini-Beta: Pi107f Ethernet; siehe output/firmware_beta/README.md und FIRMWARE_STATUS.json.
+
 ﻿ELENA Labor V0.11.2 – WLAN-Symbol und Zentralen-IP-Vorschlag
 
 ZIP vollständig in einen neuen Ordner entpacken. Windows-Programm:

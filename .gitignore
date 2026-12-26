@@ -39,3 +39,7 @@ build/
 # Checked Standard JLCPCB fabrication archives linked in README
 !output/elena_kosten_v05/*.zip
 !output/elena_kosten_v05/**/*.zip
+
+!output/firmware_beta/*.zip
+
+!output/archive/firmware_tests/*.zip

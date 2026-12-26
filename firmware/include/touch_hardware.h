@@ -101,6 +101,9 @@ inline void peripheralTask(void*){
         if(out!=lastOut){busOK=board08::outputs(out)&&busOK;if(busOK)lastOut=out;}
         if(now-lastRtc>=1000){lastRtc=now;rtcOK=rtcRead(epoch);}
 #endif
+#if defined(ELENA_DIRECT_CABIN98) && NODE_ROLE != 0
+        if(now-lastRtc>=1000){lastRtc=now;rtcOK=rtcRead(epoch);}
+#endif
         display08::tick();
         portENTER_CRITICAL(&mux);status.lcd=lcdOK;status.mcp=busOK;status.rtc=rtcOK;status.inputs=stable;status.outputs=busOK?(lastOut&3):0;if(rtcOK){status.epoch=epoch;status.epochAt=lastRtc;}portEXIT_CRITICAL(&mux);
         vTaskDelay(pdMS_TO_TICKS(20));

@@ -1,0 +1,18 @@
+# Copyright (c) 2026 Joerg Harzmann. Ordered receive processing before the voice service starts.
+[Unit]
+Description=ELENA stable network receive CPU
+After=network.target
+Before=elena-central.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/elena-simulator/voice/central_receive_setup.py
+Nice=19
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=full
+RestrictAddressFamilies=AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

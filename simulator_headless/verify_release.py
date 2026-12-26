@@ -44,7 +44,7 @@ def verify(root):
     root = Path(root).resolve()
     manifest = json.loads((root / "release-manifest.json").read_text(encoding="utf-8"))
     record = manifest["identity"]
-    if record.get("component") != "headless" or record.get("target") != "pi1-headless-source":
+    if record.get("component") != "headless" or record.get("target") not in ("pi1-headless-source", "pi3b-central82"):
         raise ValueError("Falsches Releaseziel")
     required = {"elena-service-ap.service", "elena-service-ap.path", "app.py", "storage.py", "sniffer.py", "service_ap.py", "install.py", "build_native.py", "verify_release.py", "elena-simulator.service",
                 "acquisition.py", "protocols/model.py", "protocols/modbus.py", "protocols/bacnet.py", "protocols/canopen.py", "setup_vcan.py", "elena-vcan.service",
@@ -52,6 +52,8 @@ def verify(root):
                 "web/index.html", "web/app.js", "web/style.css", "LICENSE", "INSTALLATION.md"}
     if not required.issubset(manifest["files"]):
         raise ValueError("Unvollständige Releaseeingaben")
+    if record['target']=='pi3b-central82' and not {'voice/central.py','voice/central_core.py','voice/central_bridge.cpp','voice/central_web.py','voice/central_network.py','voice/elena-central.service','frontend/src/Central.jsx'}.issubset(manifest['files']):
+        raise ValueError('Unvollstaendige Zentralenfunktionen')
     for name, expected in manifest["files"].items():
         p = PurePosixPath(name)
         if p.is_absolute() or ".." in p.parts or "\\" in name:

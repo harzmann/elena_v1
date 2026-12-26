@@ -1,0 +1,23 @@
+# Copyright (c) 2026 Joerg Harzmann. Disabled until private test setup.
+[Unit]
+Description=ELENA private cloud voice transport reference
+After=network-online.target time-sync.target
+Wants=network-online.target
+ConditionPathExists=/etc/elena-voice-lab.json
+
+[Service]
+User=elena-voice-lab
+Group=elena-voice-lab
+ExecStart=/usr/bin/python3 /opt/elena-simulator/voice/probe.py --seconds 86400
+Restart=on-failure
+RestartSec=10
+Nice=-5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/elena-voice-lab
+
+[Install]
+WantedBy=multi-user.target

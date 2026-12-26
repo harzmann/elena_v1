@@ -16,6 +16,11 @@ x-app-env: &app-env
   ELENA_TURN_URL: turn:${DOMAIN}:3478?transport=udp
   ELENA_TURN_SECRET: ${TURN_SECRET:?Required}
   ELENA_DISK_PATH: /app
+  ELENA_RAW_DAYS: ${RAW_DAYS:-30}
+  ELENA_IDENTITY_DAYS: ${IDENTITY_DAYS:-30}
+  ELENA_INGEST_MAX_AGE_DAYS: ${INGEST_MAX_AGE_DAYS:-30}
+  ELENA_ARCHIVE_72H_ENABLED: ${ARCHIVE_72H_ENABLED:-false}
+  ELENA_MEASUREMENT_HOT_COMPACTION_ENABLED: ${MEASUREMENT_HOT_COMPACTION_ENABLED:-false}
 services:
   postgres:
     image: postgres:17.12-bookworm
@@ -50,11 +55,27 @@ services:
       ELENA_SIP_SECRET_KEY: ${SIP_SECRET_KEY:?Run sip_management.py}
       ELENA_SIP_AMI_PASSWORD: ${SIP_AMI_PASSWORD:?Run sip_management.py}
       ELENA_SIP_PUBLIC_ADDRESS: ${PUBLIC_IP:?Required}
+      ELENA_TELEPHONY_CONTROL_URL: http://telephony-control:8002
     volumes: [./runtime/operator-secrets:/operator-secrets:ro, ./runtime/asterisk/portal:/sip-config:rw]
     depends_on: {migrate: {condition: service_completed_successfully}}
-    networks: {private: {ipv4_address: 172.30.88.20}}
+    networks: {private: {ipv4_address: 172.30.88.19}}
     mem_limit: 320m
     cpu_shares: 512
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+    logging: *logging
+  telephony-control:
+    image: elena-api:0.12.0
+    command: [uvicorn, elena.telephony_host:app, --host, 0.0.0.0, --port, "8002", --workers, "1", --no-access-log]
+    # The Docker socket is host-privileged. Keep it out of the public API service.
+    user: "0:0"
+    environment:
+      <<: *app-env
+      ELENA_COMPOSE_PROJECT: ${COMPOSE_PROJECT_NAME:-elena-pilot}
+    volumes: [/var/run/docker.sock:/var/run/docker.sock]
+    networks: [private]
+    mem_limit: 128m
     cap_drop: [ALL]
     security_opt: [no-new-privileges:true]
     restart: unless-stopped
@@ -77,10 +98,14 @@ services:
     logging: *logging
   protocol:
     image: elena-api:0.12.0
-    command: [uvicorn, elena.protocol.server:app, --host, 0.0.0.0, --port, "8001", --no-access-log]
-    environment: *app-env
+    command: [uvicorn, elena.protocol.server:app, --host, 0.0.0.0, --port, "8001", --workers, "1", --no-access-log, --proxy-headers, --forwarded-allow-ips, "172.30.88.2", --ws-max-size, "9000", --ws-max-queue, "8"]
+    environment:
+      <<: *app-env
+      ELENA_VOICE_RELAY_ENABLED: "true"
+      ELENA_DATABASE_POOL_SIZE: "1"
+      ELENA_DATABASE_MAX_OVERFLOW: "1"
     depends_on: {api: {condition: service_started}}
-    networks: [private]
+    networks: {private: {ipv4_address: 172.30.88.20}}
     mem_limit: 256m
     cpu_shares: 2048
     cap_drop: [ALL]
@@ -121,6 +146,7 @@ services:
     restart: unless-stopped
     logging: *logging
   asterisk:
+    hostname: elena-pbx
     image: elena-asterisk:22.12.0
     build: {context: ./deploy/asterisk}
     volumes: [./runtime/asterisk:/etc/asterisk:ro]
@@ -142,7 +168,7 @@ services:
     environment: {DOMAIN: "${DOMAIN}", GOMEMLIMIT: "96MiB"}
     ports: ["80:80", "443:443"]
     volumes: [caddydata:/data, caddyconfig:/config]
-    depends_on: [api, keycloak]
+    depends_on: [api, protocol, keycloak]
     networks: {private: {ipv4_address: 172.30.88.2}, public: {}}
     mem_limit: 128m
     restart: unless-stopped

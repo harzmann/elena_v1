@@ -71,6 +71,12 @@ class ProtocolTests(unittest.TestCase):
         for frequency in [1000,6000]:
             data=(10000*np.sin(np.arange(320*30)*2*np.pi*frequency/16000)).astype(np.int16);out=np.empty(160*30,dtype=np.int16);self.c.core_down(data.ctypes.data,out.ctypes.data,30);rms.append(float(np.sqrt(np.mean(out[160:].astype(float)**2))))
         self.assertGreater(rms[0],6500);self.assertLess(rms[1],rms[0]/100)
+    def test_resampler_matches_independent_float64_fir(self):
+        data=np.clip(np.random.default_rng(2026).normal(0,8000,320*50),-32768,32767).astype(np.int16)
+        out=np.empty(len(data)//2,dtype=np.int16);self.c.core_down(data.ctypes.data,out.ctypes.data,50)
+        j=np.arange(31)-15;coeff=.425*np.sinc(.425*j)*np.hamming(31);coeff/=coeff.sum()
+        expected=np.trunc(np.clip(np.convolve(data.astype(np.float64),coeff)[:len(data):2],-32768,32767)).astype(np.int16)
+        self.assertLessEqual(int(np.max(np.abs(out.astype(np.int32)-expected))),1)
     def test_rtp_extensions_padding_and_wrap(self):
         base=dsp.rtp(np.zeros(160,dtype=np.int16),65535,1234,11);pt,seq,stamp,ssrc,p=dsp.parse_rtp(base)
         self.assertEqual((pt,seq,stamp,ssrc,len(p)),(8,65535,1234,11,160))
@@ -80,7 +86,7 @@ class ProtocolTests(unittest.TestCase):
             with self.assertRaises(ValueError):dsp.parse_rtp(bad)
         j=dsp.Jitter()
         for q in [65535,1,0]:j.push(dsp.rtp(np.full(160,1000,dtype=np.int16),q,0,11))
-        for _ in range(5):j.pop()
+        for _ in range(j.prefill_frames+2):j.pop()
         self.assertEqual(j.lost,0);self.assertFalse(j.push(base));self.assertGreater(j.late,0)
     def test_sip_bounds_content_lengths(self):
         m=b'OPTIONS sip:x@127.0.0.1 SIP/2.0\r\nVia: SIP/2.0/UDP 127.0.0.1;branch=z9hG4bK1\r\nFrom: <sip:a>;tag=1\r\nTo: <sip:b>\r\nCall-ID: test\r\nCSeq: 1 OPTIONS\r\nContent-Length: 0\r\n\r\n'

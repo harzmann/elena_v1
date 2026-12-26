@@ -27,11 +27,11 @@ class Base(DeclarativeBase):
     pass
 
 
-def make_engine(url):
+def make_engine(url, *, pool_size=5, max_overflow=3):
     kw = (
         {"connect_args": {"check_same_thread": False}}
         if url.startswith("sqlite")
-        else {"pool_size": 5, "max_overflow": 3, "pool_pre_ping": True}
+        else {"pool_size": pool_size, "max_overflow": max_overflow, "pool_pre_ping": True}
     )
     engine = create_engine(url, **kw)
     if engine.dialect.name == "sqlite":
@@ -50,7 +50,9 @@ _factory = None
 def factory():
     global _engine, _factory
     if _factory is None:
-        _engine = make_engine(settings().database_url)
+        cfg = settings()
+        _engine = make_engine(cfg.database_url, pool_size=cfg.database_pool_size,
+                              max_overflow=cfg.database_max_overflow)
         _factory = sessionmaker(_engine, expire_on_commit=False)
     return _factory
 

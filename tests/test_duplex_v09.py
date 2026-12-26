@@ -87,18 +87,18 @@ class WireTests(unittest.TestCase):
         def sign(p,n,out):C.memmove(out,hmac.digest(self.key,C.string_at(p,n),'sha256'),32);return True
         self.sign=sign
     def packet(self,payload=b'abcd'):
-        out=C.create_string_buffer(682);n=self.c.wire_encode(5,1,123,456,789,payload,len(payload),out,len(out),self.sign);return out.raw[:n]
+        out=C.create_string_buffer(202);n=self.c.wire_encode(5,1,123,456,789,payload,len(payload),out,len(out),self.sign);return out.raw[:n]
     def test_independent_wire_vector_and_hmac(self):
-        raw=self.packet();head=b'N9A1'+bytes([2,5,1,0])+struct.pack('!IIIHH',123,456,789,4,0)+b'abcd'
-        self.assertEqual(raw,head+hmac.digest(self.key,head,'sha256')[:16]);out=C.create_string_buffer(642);self.assertEqual(self.c.wire_decode(raw,len(raw),out,self.sign),4);self.assertEqual(out.raw[:4],b'abcd')
+        raw=self.packet();head=b'N9A1'+bytes([3,5,1,0])+struct.pack('!IIIHH',123,456,789,4,0)+b'abcd'
+        self.assertEqual(raw,head+hmac.digest(self.key,head,'sha256')[:16]);out=C.create_string_buffer(162);self.assertEqual(self.c.wire_decode(raw,len(raw),out,self.sign),4);self.assertEqual(out.raw[:4],b'abcd')
     def test_every_single_byte_tamper_rejected(self):
-        raw=self.packet(bytes(range(256))*2)
+        raw=self.packet(bytes(range(160)))
         for index in range(len(raw)):
-            bad=bytearray(raw);bad[index]^=1;out=C.create_string_buffer(642);self.assertLess(self.c.wire_decode(bytes(bad),len(bad),out,self.sign),0,index)
+            bad=bytearray(raw);bad[index]^=1;out=C.create_string_buffer(162);self.assertLess(self.c.wire_decode(bytes(bad),len(bad),out,self.sign),0,index)
     def test_bounds_and_epoch_payload(self):
-        pcm=struct.pack('!H',42)+np.full(320,1234,dtype='<i2').tobytes();raw=self.packet(pcm);self.assertEqual(len(raw),682)
-        for n in (0,10,39,681):self.assertLess(self.c.wire_decode(raw,n,C.create_string_buffer(642),self.sign),0)
-        out=C.create_string_buffer(700);self.assertEqual(self.c.wire_encode(5,1,1,2,3,b'x'*643,643,out,700,self.sign),0)
+        pcm=struct.pack('!H',42)+bytes([0xd5])*160;raw=self.packet(pcm);self.assertEqual(len(raw),202)
+        for n in (0,10,39,201):self.assertLess(self.c.wire_decode(raw,n,C.create_string_buffer(162),self.sign),0)
+        out=C.create_string_buffer(700);self.assertEqual(self.c.wire_encode(5,1,1,2,3,b'x'*163,163,out,700,self.sign),0)
     def test_replay_session_boot_and_sequence_wrap(self):
         prev=C.c_uint(10)
         for b,s,q in ((1,2,10),(1,2,9),(9,2,11),(1,9,11)):self.assertFalse(self.c.wire_accept(b,s,q,1,2,C.byref(prev)))

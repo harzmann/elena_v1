@@ -244,7 +244,12 @@ def test_call_end_does_not_close_incident(client, db, dataset):
     assert db.get(m.Incident, result["incident_id"]).status == "new"
 
 
-def test_rescue_required_and_assignment_exclusive(client, dataset):
+def test_rescue_required_and_assignment_exclusive(client, dataset, monkeypatch):
+    import elena.api as api
+    async def hangup(payload):
+        assert payload['action']=='hangup'
+        return {'accepted':True}
+    monkeypatch.setattr(api,'protocol_control',hangup)
     identity = p100(client).json()["incident_id"]
     path = f"/api/v1/incidents/{identity}/status"
     assert client.post(path, headers=headers(), json={"status": "closed", "reason": "x"}).status_code == 409
@@ -256,7 +261,7 @@ def test_rescue_required_and_assignment_exclusive(client, dataset):
         == 200
     )
     assert (
-        client.post(path, headers=headers(), json={"status": "closed", "reason": "Einsatz beendet"}).status_code == 200
+        client.post(path, headers=headers(), json={"status": "closed", "reason": "Einsatz beendet"}).status_code == 409
     )
 
 
@@ -376,7 +381,9 @@ def test_retention_preserves_open_incidents(db, dataset):
     db.add(m.Incident(asset_id=dataset["aa"].id, title="Closed old", created_at=old, status="closed", closed_at=old))
     db.commit()
     retention(db)
-    assert [x.title for x in db.scalars(select(m.Incident))] == ["Open old"]
+    # Source-history collection is held until the independent archive and its
+    # references have passed the retention release, including closed legacy cases.
+    assert {x.title for x in db.scalars(select(m.Incident))} == {"Open old", "Closed old"}
 
 
 def test_expired_membership_rejected(client, db, dataset):

@@ -1,3 +1,6 @@
+ARCHIVIERTE TESTVERSION - Firmware dieses historischen Pakets ist nicht aktuell freigegeben.
+Aktuelle Mini-Beta: Pi107f Ethernet; siehe output/firmware_beta/README.md und FIRMWARE_STATUS.json.
+
 # Notruf-Labor V0.7
 
 Firmware für drei ESP32-S3 N16R8 und Windows-Anwendung für den WLAN-Versuchsaufbau der Aufbauanleitung V0.7. Das ursprüngliche Kundenkonzept V0.2 bleibt unverändert. Die Serienplanung mit Zweidraht, USV und 12/24-V-I/O bleibt ein separates Entwicklungsziel.

@@ -1,3 +1,6 @@
+ARCHIVIERTE TESTVERSION - Firmware dieses historischen Pakets ist nicht aktuell freigegeben.
+Aktuelle Mini-Beta: Pi107f Ethernet; siehe output/firmware_beta/README.md und FIRMWARE_STATUS.json.
+
 ﻿ELENA Labor: Zentrale V0.11.8 / Sprechstellen V0.11.7
 
 Windows-Konfiguration: kompatible V0.11.5, mit aktualisierten Firmwaredateien.

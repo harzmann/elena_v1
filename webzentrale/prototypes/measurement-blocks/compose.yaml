@@ -1,0 +1,64 @@
+name: elena-block-prototype
+services:
+  postgres:
+    image: postgres:17.12-bookworm
+    environment:
+      POSTGRES_USER: elena
+      POSTGRES_PASSWORD: local-block-test-only
+      POSTGRES_DB: elena_block_prototype
+    command: [postgres, -c, shared_buffers=64MB, -c, work_mem=4MB, -c, max_wal_size=128MB, -c, min_wal_size=32MB, -c, checkpoint_timeout=30s]
+    mem_limit: 768m
+    cpus: 1
+    pids_limit: 128
+    volumes: [prototype-data:/var/lib/postgresql/data]
+    networks: [prototype]
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U elena -d elena_block_prototype]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+  runner:
+    image: elena-block-prototype:local-test
+    build:
+      context: ${ELENA_BLOCK_BUILD_CONTEXT:?Set build context using the prototype runner}
+    mem_limit: 256m
+    cpus: 1
+    pids_limit: 64
+    read_only: true
+    tmpfs: [/tmp:size=32m]
+    environment:
+      ELENA_BLOCK_TEST_DATABASE: postgresql+psycopg://elena:local-block-test-only@postgres/elena_block_prototype
+      PYTHONDONTWRITEBYTECODE: '1'
+    volumes:
+      - type: bind
+        source: ${ELENA_BLOCK_SOURCE_FILE:?Set private read-only source fixture}
+        target: /input/sample.jsonl.gz
+        read_only: true
+      - type: bind
+        source: ${ELENA_BLOCK_OUTPUT_DIR:?Set private output directory}
+        target: /output
+    networks: [prototype]
+    depends_on:
+      postgres: {condition: service_healthy}
+  restore:
+    image: postgres:17.12-bookworm
+    profiles: [restore]
+    environment:
+      POSTGRES_USER: elena
+      POSTGRES_PASSWORD: local-block-test-only
+      POSTGRES_DB: elena_block_prototype
+    mem_limit: 768m
+    cpus: 1
+    pids_limit: 128
+    volumes: [restore-data:/var/lib/postgresql/data]
+    networks: [prototype]
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U elena -d elena_block_prototype]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+networks:
+  prototype: {internal: true}
+volumes:
+  prototype-data:
+  restore-data:

@@ -1,0 +1,28 @@
+# Copyright (c) 2026 Joerg Harzmann. Bounded low-priority web UI.
+[Unit]
+Description=ELENA Pi central web configuration
+After=elena-central.service
+Wants=elena-central.service
+
+[Service]
+User=elena-central-web
+Group=elena-central
+ExecStart=/usr/bin/python3 /opt/elena-simulator/voice/central_web.py
+Restart=on-failure
+RestartSec=3
+Nice=10
+CPUWeight=50
+CPUQuota=50%
+MemoryMax=128M
+TasksMax=24
+RuntimeDirectory=elena-central-web
+RuntimeDirectoryMode=0770
+UMask=0007
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/elena-central-web
+
+[Install]
+WantedBy=multi-user.target

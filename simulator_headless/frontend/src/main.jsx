@@ -4,6 +4,7 @@ import {createRoot} from 'react-dom/client';
 import './style.css';
 import {Sniffer, ServiceAP} from './Sniffer';
 import elenaLogo from './assets/elena-logo.png?inline';
+import {CentralApp} from './Central';
 
 const modes = ['Normal', 'Demo', 'Manuell', 'Personen'];
 const profiles = ['Gemischt', 'Wohnhaus', 'Büro'];
@@ -209,4 +210,4 @@ function App() {
     </>}</main><div className="copyright">Copyright © 2026 Jörg Harzmann · ELENA Aufzugslabor</div></div></div>;
 }
 
-createRoot(document.getElementById('root')).render(<App/>);
+createRoot(document.getElementById('root')).render(window.location.pathname.startsWith('/central')?<CentralApp/>:<App/>);

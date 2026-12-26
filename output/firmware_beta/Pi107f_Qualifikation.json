@@ -1,0 +1,618 @@
+{
+  "test": "Pi107f",
+  "scope": "synthetic Mini/W5500 -> Pi LAN -> Hetzner, PCMA64; no acoustic/AEC acceptance",
+  "phases": {
+    "deadline_regression": {
+      "windows": 1,
+      "reference_seconds": 30,
+      "source_frames": 1500,
+      "source_all_contiguous": true,
+      "core": {
+        "rtp_lost": 0,
+        "rtp_late": 0,
+        "rtp_overflow": 0,
+        "rtp_resync": 0,
+        "mic_empty": 0,
+        "local_audio_missing": 0,
+        "local_audio_late": 0,
+        "local_audio_duplicates": 0,
+        "local_audio_overflow": 0,
+        "local_audio_invalid": 0,
+        "local_plc_frames": 0,
+        "local_plc_muted_frames": 0,
+        "external_plc_frames": 0,
+        "external_plc_muted_frames": 0,
+        "local_resyncs": 0,
+        "local_late_resyncs": 0,
+        "local_stale_rejected": 0
+      },
+      "cabin": {
+        "timeline_missing": 0,
+        "timeline_late": 0,
+        "timeline_duplicate": 0,
+        "timeline_overflow": 0,
+        "timeline_invalid": 0,
+        "plc_frames": 0,
+        "plc_muted_frames": 0,
+        "empty": 0,
+        "timeline_resyncs": 0,
+        "timeline_late_resyncs": 0,
+        "timeline_stale_rejected": 0
+      },
+      "processing": {
+        "station_sequence_gaps": 0,
+        "station_sequence_rejected": 0,
+        "station_invalid": 0,
+        "station_tx_errors": 0,
+        "station_audio_gate_rejected": 0,
+        "mic_overflow": 0,
+        "media_schedule_missed": 0,
+        "cloud_queue_full": 0,
+        "cloud_stale_tx": 0
+      },
+      "station_tx": {
+        "submit_errors": 0,
+        "audio_rejected": 0,
+        "encode_errors": 0,
+        "unavailable": 0
+      },
+      "station_rx": {
+        "queue_drops": 0,
+        "oversize_drops": 0,
+        "stale_generation_drops": 0
+      },
+      "station_egress": {
+        "attempt_errors": 0,
+        "recovered": 0,
+        "expired": 0,
+        "queue_full": 0,
+        "cancelled": 0
+      },
+      "hardware": {
+        "rx_errors": null,
+        "tx_errors": null,
+        "mic_drops": 0,
+        "play_drops": 0,
+        "link_audio_sequence_rejects": 0,
+        "link_audio_gate_rejects": 0,
+        "bad_packets": 0,
+        "link_auth_errors": 0,
+        "link_sequence_rejects": 0
+      },
+      "source_missed_slots": 0,
+      "driver": {
+        "tx_errors": 0,
+        "overlapping_tx": 0,
+        "spi_errors": 0,
+        "phy_changes": 0,
+        "first_fault_events": 0,
+        "late_ack_accepted": 2
+      },
+      "unexpected_handshakes": 0,
+      "source_max_gap_ms": 24.307080078870058,
+      "weighted_queue_residence_ms": {
+        "rtp": 416.2258179391351,
+        "cabin": 321.3379914575547
+      },
+      "max_total_backward_shift_frames": {
+        "pi": 0,
+        "cabin": 0
+      },
+      "station_internal_free_bytes": {
+        "min": 225672,
+        "max": 225672,
+        "lowest_recorded_watermark": 224512,
+        "min_largest_block": 184308
+      },
+      "station_wifi_disconnect_events": 0,
+      "station_rssi_dbm": null,
+      "ethernet_all_link_up": true,
+      "ethernet_speed_mbps": [
+        100
+      ],
+      "station_power_save_off": null,
+      "station_wifi_off": true,
+      "station_plc_max_work_us": 108,
+      "aec_all_ready": null,
+      "aec_measured": false,
+      "full_duplex_synthetic_source_all_ready": true,
+      "no_unexpected_uptime_reset": true
+    },
+    "endurance": {
+      "windows": 24,
+      "reference_seconds": 7200,
+      "source_frames": 360000,
+      "source_all_contiguous": true,
+      "core": {
+        "rtp_lost": 0,
+        "rtp_late": 0,
+        "rtp_overflow": 0,
+        "rtp_resync": 0,
+        "mic_empty": 0,
+        "local_audio_missing": 0,
+        "local_audio_late": 0,
+        "local_audio_duplicates": 0,
+        "local_audio_overflow": 0,
+        "local_audio_invalid": 0,
+        "local_plc_frames": 0,
+        "local_plc_muted_frames": 0,
+        "external_plc_frames": 0,
+        "external_plc_muted_frames": 0,
+        "local_resyncs": 0,
+        "local_late_resyncs": 0,
+        "local_stale_rejected": 0
+      },
+      "cabin": {
+        "timeline_missing": 0,
+        "timeline_late": 0,
+        "timeline_duplicate": 0,
+        "timeline_overflow": 0,
+        "timeline_invalid": 0,
+        "plc_frames": 0,
+        "plc_muted_frames": 0,
+        "empty": 0,
+        "timeline_resyncs": 0,
+        "timeline_late_resyncs": 0,
+        "timeline_stale_rejected": 0
+      },
+      "processing": {
+        "station_sequence_gaps": 0,
+        "station_sequence_rejected": 0,
+        "station_invalid": 0,
+        "station_tx_errors": 0,
+        "station_audio_gate_rejected": 0,
+        "mic_overflow": 0,
+        "media_schedule_missed": 0,
+        "cloud_queue_full": 0,
+        "cloud_stale_tx": 0
+      },
+      "station_tx": {
+        "submit_errors": 0,
+        "audio_rejected": 0,
+        "encode_errors": 0,
+        "unavailable": 0
+      },
+      "station_rx": {
+        "queue_drops": 0,
+        "oversize_drops": 0,
+        "stale_generation_drops": 0
+      },
+      "station_egress": {
+        "attempt_errors": 0,
+        "recovered": 0,
+        "expired": 0,
+        "queue_full": 0,
+        "cancelled": 0
+      },
+      "hardware": {
+        "rx_errors": null,
+        "tx_errors": null,
+        "mic_drops": 0,
+        "play_drops": 0,
+        "link_audio_sequence_rejects": 0,
+        "link_audio_gate_rejects": 0,
+        "bad_packets": 0,
+        "link_auth_errors": 0,
+        "link_sequence_rejects": 0
+      },
+      "source_missed_slots": 0,
+      "driver": {
+        "tx_errors": 0,
+        "overlapping_tx": 0,
+        "spi_errors": 0,
+        "phy_changes": 0,
+        "first_fault_events": 0,
+        "late_ack_accepted": 4419
+      },
+      "unexpected_handshakes": 0,
+      "source_max_gap_ms": 157.58493798784912,
+      "weighted_queue_residence_ms": {
+        "rtp": 408.22715753898024,
+        "cabin": 323.37100117895125
+      },
+      "max_total_backward_shift_frames": {
+        "pi": 0,
+        "cabin": 0
+      },
+      "station_internal_free_bytes": {
+        "min": 225308,
+        "max": 225672,
+        "lowest_recorded_watermark": 223728,
+        "min_largest_block": 184308
+      },
+      "station_wifi_disconnect_events": 0,
+      "station_rssi_dbm": null,
+      "ethernet_all_link_up": true,
+      "ethernet_speed_mbps": [
+        100
+      ],
+      "station_power_save_off": null,
+      "station_wifi_off": true,
+      "station_plc_max_work_us": 151,
+      "aec_all_ready": null,
+      "aec_measured": false,
+      "full_duplex_synthetic_source_all_ready": true,
+      "no_unexpected_uptime_reset": true
+    },
+    "long_540s": {
+      "windows": 1,
+      "reference_seconds": 540,
+      "source_frames": 27000,
+      "source_all_contiguous": true,
+      "core": {
+        "rtp_lost": 0,
+        "rtp_late": 0,
+        "rtp_overflow": 0,
+        "rtp_resync": 0,
+        "mic_empty": 0,
+        "local_audio_missing": 0,
+        "local_audio_late": 0,
+        "local_audio_duplicates": 0,
+        "local_audio_overflow": 0,
+        "local_audio_invalid": 0,
+        "local_plc_frames": 0,
+        "local_plc_muted_frames": 0,
+        "external_plc_frames": 0,
+        "external_plc_muted_frames": 0,
+        "local_resyncs": 0,
+        "local_late_resyncs": 0,
+        "local_stale_rejected": 0
+      },
+      "cabin": {
+        "timeline_missing": 0,
+        "timeline_late": 0,
+        "timeline_duplicate": 0,
+        "timeline_overflow": 0,
+        "timeline_invalid": 0,
+        "plc_frames": 0,
+        "plc_muted_frames": 0,
+        "empty": 0,
+        "timeline_resyncs": 0,
+        "timeline_late_resyncs": 0,
+        "timeline_stale_rejected": 0
+      },
+      "processing": {
+        "station_sequence_gaps": 0,
+        "station_sequence_rejected": 0,
+        "station_invalid": 0,
+        "station_tx_errors": 0,
+        "station_audio_gate_rejected": 0,
+        "mic_overflow": 0,
+        "media_schedule_missed": 0,
+        "cloud_queue_full": 0,
+        "cloud_stale_tx": 0
+      },
+      "station_tx": {
+        "submit_errors": 0,
+        "audio_rejected": 0,
+        "encode_errors": 0,
+        "unavailable": 0
+      },
+      "station_rx": {
+        "queue_drops": 0,
+        "oversize_drops": 0,
+        "stale_generation_drops": 0
+      },
+      "station_egress": {
+        "attempt_errors": 0,
+        "recovered": 0,
+        "expired": 0,
+        "queue_full": 0,
+        "cancelled": 0
+      },
+      "hardware": {
+        "rx_errors": null,
+        "tx_errors": null,
+        "mic_drops": 0,
+        "play_drops": 0,
+        "link_audio_sequence_rejects": 0,
+        "link_audio_gate_rejects": 0,
+        "bad_packets": 0,
+        "link_auth_errors": 0,
+        "link_sequence_rejects": 0
+      },
+      "source_missed_slots": 0,
+      "driver": {
+        "tx_errors": 0,
+        "overlapping_tx": 0,
+        "spi_errors": 0,
+        "phy_changes": 0,
+        "first_fault_events": 0,
+        "late_ack_accepted": 640
+      },
+      "unexpected_handshakes": 0,
+      "source_max_gap_ms": 64.12292108871043,
+      "weighted_queue_residence_ms": {
+        "rtp": 414.322552398645,
+        "cabin": 330.7169574561084
+      },
+      "max_total_backward_shift_frames": {
+        "pi": 0,
+        "cabin": 0
+      },
+      "station_internal_free_bytes": {
+        "min": 225308,
+        "max": 225672,
+        "lowest_recorded_watermark": 223728,
+        "min_largest_block": 184308
+      },
+      "station_wifi_disconnect_events": 0,
+      "station_rssi_dbm": null,
+      "ethernet_all_link_up": true,
+      "ethernet_speed_mbps": [
+        100
+      ],
+      "station_power_save_off": null,
+      "station_wifi_off": true,
+      "station_plc_max_work_us": 151,
+      "aec_all_ready": null,
+      "aec_measured": false,
+      "full_duplex_synthetic_source_all_ready": true,
+      "no_unexpected_uptime_reset": true
+    },
+    "post_restart": {
+      "windows": 1,
+      "reference_seconds": 300,
+      "source_frames": 15000,
+      "source_all_contiguous": true,
+      "core": {
+        "rtp_lost": 0,
+        "rtp_late": 0,
+        "rtp_overflow": 0,
+        "rtp_resync": 0,
+        "mic_empty": 0,
+        "local_audio_missing": 0,
+        "local_audio_late": 0,
+        "local_audio_duplicates": 0,
+        "local_audio_overflow": 0,
+        "local_audio_invalid": 0,
+        "local_plc_frames": 0,
+        "local_plc_muted_frames": 0,
+        "external_plc_frames": 0,
+        "external_plc_muted_frames": 0,
+        "local_resyncs": 0,
+        "local_late_resyncs": 0,
+        "local_stale_rejected": 0
+      },
+      "cabin": {
+        "timeline_missing": 0,
+        "timeline_late": 0,
+        "timeline_duplicate": 0,
+        "timeline_overflow": 0,
+        "timeline_invalid": 0,
+        "plc_frames": 0,
+        "plc_muted_frames": 0,
+        "empty": 0,
+        "timeline_resyncs": 0,
+        "timeline_late_resyncs": 0,
+        "timeline_stale_rejected": 0
+      },
+      "processing": {
+        "station_sequence_gaps": 0,
+        "station_sequence_rejected": 0,
+        "station_invalid": 0,
+        "station_tx_errors": 0,
+        "station_audio_gate_rejected": 0,
+        "mic_overflow": 0,
+        "media_schedule_missed": 0,
+        "cloud_queue_full": 0,
+        "cloud_stale_tx": 0
+      },
+      "station_tx": {
+        "submit_errors": 0,
+        "audio_rejected": 0,
+        "encode_errors": 0,
+        "unavailable": 0
+      },
+      "station_rx": {
+        "queue_drops": 0,
+        "oversize_drops": 0,
+        "stale_generation_drops": 0
+      },
+      "station_egress": {
+        "attempt_errors": 0,
+        "recovered": 0,
+        "expired": 0,
+        "queue_full": 0,
+        "cancelled": 0
+      },
+      "hardware": {
+        "rx_errors": null,
+        "tx_errors": null,
+        "mic_drops": 0,
+        "play_drops": 0,
+        "link_audio_sequence_rejects": 0,
+        "link_audio_gate_rejects": 0,
+        "bad_packets": 0,
+        "link_auth_errors": 0,
+        "link_sequence_rejects": 0
+      },
+      "source_missed_slots": 0,
+      "driver": {
+        "tx_errors": 0,
+        "overlapping_tx": 0,
+        "spi_errors": 0,
+        "phy_changes": 0,
+        "first_fault_events": 0,
+        "late_ack_accepted": 161
+      },
+      "unexpected_handshakes": 0,
+      "source_max_gap_ms": 78.01024499349296,
+      "weighted_queue_residence_ms": {
+        "rtp": 413.6934811780768,
+        "cabin": 333.32040283466614
+      },
+      "max_total_backward_shift_frames": {
+        "pi": 0,
+        "cabin": 0
+      },
+      "station_internal_free_bytes": {
+        "min": 225296,
+        "max": 225660,
+        "lowest_recorded_watermark": 224340,
+        "min_largest_block": 184308
+      },
+      "station_wifi_disconnect_events": 0,
+      "station_rssi_dbm": null,
+      "ethernet_all_link_up": true,
+      "ethernet_speed_mbps": [
+        100
+      ],
+      "station_power_save_off": null,
+      "station_wifi_off": true,
+      "station_plc_max_work_us": 85,
+      "aec_all_ready": null,
+      "aec_measured": false,
+      "full_duplex_synthetic_source_all_ready": true,
+      "no_unexpected_uptime_reset": true
+    },
+    "smoke": {
+      "windows": 1,
+      "reference_seconds": 30,
+      "source_frames": 1500,
+      "source_all_contiguous": true,
+      "core": {
+        "rtp_lost": 0,
+        "rtp_late": 0,
+        "rtp_overflow": 0,
+        "rtp_resync": 0,
+        "mic_empty": 0,
+        "local_audio_missing": 0,
+        "local_audio_late": 0,
+        "local_audio_duplicates": 0,
+        "local_audio_overflow": 0,
+        "local_audio_invalid": 0,
+        "local_plc_frames": 0,
+        "local_plc_muted_frames": 0,
+        "external_plc_frames": 0,
+        "external_plc_muted_frames": 0,
+        "local_resyncs": 0,
+        "local_late_resyncs": 0,
+        "local_stale_rejected": 0
+      },
+      "cabin": {
+        "timeline_missing": 0,
+        "timeline_late": 0,
+        "timeline_duplicate": 0,
+        "timeline_overflow": 0,
+        "timeline_invalid": 0,
+        "plc_frames": 0,
+        "plc_muted_frames": 0,
+        "empty": 0,
+        "timeline_resyncs": 0,
+        "timeline_late_resyncs": 0,
+        "timeline_stale_rejected": 0
+      },
+      "processing": {
+        "station_sequence_gaps": 0,
+        "station_sequence_rejected": 0,
+        "station_invalid": 0,
+        "station_tx_errors": 0,
+        "station_audio_gate_rejected": 0,
+        "mic_overflow": 0,
+        "media_schedule_missed": 0,
+        "cloud_queue_full": 0,
+        "cloud_stale_tx": 0
+      },
+      "station_tx": {
+        "submit_errors": 0,
+        "audio_rejected": 0,
+        "encode_errors": 0,
+        "unavailable": 0
+      },
+      "station_rx": {
+        "queue_drops": 0,
+        "oversize_drops": 0,
+        "stale_generation_drops": 0
+      },
+      "station_egress": {
+        "attempt_errors": 0,
+        "recovered": 0,
+        "expired": 0,
+        "queue_full": 0,
+        "cancelled": 0
+      },
+      "hardware": {
+        "rx_errors": null,
+        "tx_errors": null,
+        "mic_drops": 0,
+        "play_drops": 0,
+        "link_audio_sequence_rejects": 0,
+        "link_audio_gate_rejects": 0,
+        "bad_packets": 0,
+        "link_auth_errors": 0,
+        "link_sequence_rejects": 0
+      },
+      "source_missed_slots": 0,
+      "driver": {
+        "tx_errors": 0,
+        "overlapping_tx": 0,
+        "spi_errors": 0,
+        "phy_changes": 0,
+        "first_fault_events": 0,
+        "late_ack_accepted": 7
+      },
+      "unexpected_handshakes": 0,
+      "source_max_gap_ms": 32.70763298496604,
+      "weighted_queue_residence_ms": {
+        "rtp": 413.98771197411,
+        "cabin": 321.3732339622641
+      },
+      "max_total_backward_shift_frames": {
+        "pi": 0,
+        "cabin": 0
+      },
+      "station_internal_free_bytes": {
+        "min": 225672,
+        "max": 225672,
+        "lowest_recorded_watermark": 224512,
+        "min_largest_block": 184308
+      },
+      "station_wifi_disconnect_events": 0,
+      "station_rssi_dbm": null,
+      "ethernet_all_link_up": true,
+      "ethernet_speed_mbps": [
+        100
+      ],
+      "station_power_save_off": null,
+      "station_wifi_off": true,
+      "station_plc_max_work_us": 108,
+      "aec_all_ready": null,
+      "aec_measured": false,
+      "full_duplex_synthetic_source_all_ready": true,
+      "no_unexpected_uptime_reset": true
+    }
+  },
+  "p100_controls": [
+    {
+      "label": "before-endurance",
+      "success": true,
+      "attempts": 1
+    },
+    {
+      "label": "after-endurance",
+      "success": true,
+      "attempts": 1
+    },
+    {
+      "label": "after-restarts",
+      "success": true,
+      "attempts": 1
+    },
+    {
+      "label": "final",
+      "success": true,
+      "attempts": 1
+    }
+  ],
+  "restarts": [
+    {
+      "kind": "Pi OS restart",
+      "verified": true
+    },
+    {
+      "kind": "Fahrkorb restart",
+      "verified": true
+    }
+  ]
+}

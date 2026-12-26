@@ -8,6 +8,20 @@ constexpr uint8_t F=1,M=2,PC=4;
 enum class Mode:uint8_t {Half=0,Full=1};
 enum Reason:uint8_t {None=0,FahrkorbAEC=1,MaschinenraumAEC=2,PCUnsupported=4,Negotiation=8};
 enum Feature:uint8_t {Full=1,Conference=2,AECRequired=4,JoinReady=8,Fallback=16,MediaReady=32};
+constexpr uint8_t CentralSpeaking=2; // CONTROL byte 12; bit 0 retains duplex preference.
+class SpeechActivity {
+    bool active_=false;uint32_t until_=0;
+public:
+    bool active()const{return active_;}
+    bool update(const int16_t* samples,size_t n,uint32_t now,bool enabled){
+        bool before=active_;int64_t energy=0;
+        if(enabled&&samples)for(size_t i=0;i<n;i++)energy+=int32_t(samples[i])*int32_t(samples[i]);
+        if(!enabled)active_=false;
+        else if(n&&energy>=int64_t(n)*250*250){active_=true;until_=now+400;}
+        else if(active_&&int32_t(now-until_)>=0)active_=false;
+        return before!=active_;
+    }
+};
 struct Peer {bool online=false,audio=false,aec=false;uint16_t ack=0;};
 struct Context {
     uint32_t now=0;Mode requested=Mode::Half;

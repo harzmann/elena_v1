@@ -1,0 +1,12 @@
+# Copyright (c) 2026 Joerg Harzmann. Retry deferred hotplug setup only when call control permits it.
+[Unit]
+Description=ELENA receive CPU recovery check
+
+[Timer]
+OnBootSec=30s
+OnUnitInactiveSec=30s
+AccuracySec=1s
+Unit=elena-central-rx.service
+
+[Install]
+WantedBy=timers.target

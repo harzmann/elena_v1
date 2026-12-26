@@ -1,3 +1,6 @@
+ARCHIVIERTE TESTVERSION - Firmware dieses historischen Pakets ist nicht aktuell freigegeben.
+Aktuelle Mini-Beta: Pi107f Ethernet; siehe output/firmware_beta/README.md und FIRMWARE_STATUS.json.
+
 # Notruf-Labor V0.8.2 - aktueller Touch-Versuchsträger
 
 Zentrale: **Waveshare ESP32-S3-Touch-LCD-4.3B / 16 MB**.

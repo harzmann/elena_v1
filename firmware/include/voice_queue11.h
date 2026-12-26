@@ -12,6 +12,9 @@ inline Packet* packet(uint8_t kind,uint16_t port,const void* bytes,size_t size){
 struct Queues {
     QueueHandle_t txSip=nullptr,txRtp=nullptr,rxSip=nullptr,rxRtp=nullptr;
     std::atomic<bool> ready{false};std::atomic<uint32_t> generation{0},drops{0};
+#ifdef ELENA_DIRECT_CABIN98
+    std::atomic<uint32_t> txMediaSent{0},txMediaExpired{0},writeErrors{0};
+#endif
     void begin(){txSip=xQueueCreate(12,sizeof(Packet*));rxSip=xQueueCreate(12,sizeof(Packet*));txRtp=xQueueCreate(8,sizeof(Packet*));rxRtp=xQueueCreate(8,sizeof(Packet*));}
     bool push(QueueHandle_t q,Packet* p,bool media){
         if(!p||!q){if(p)free(p);drops++;return false;}

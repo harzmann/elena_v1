@@ -1,4 +1,5 @@
 import { UserManager, WebStorageStateStore } from "oidc-client-ts";
+import { getLanguage, type Language } from "./i18n";
 
 export interface Config {
   pilot: boolean;
@@ -13,12 +14,33 @@ export interface Me {
   roles: string[];
   asset_ids: string[];
   display_name: string;
+  language: Language;
 }
 export interface Customer {
   id: string;
   name: string;
   contact: string;
+  customer_number?: string | null;
+  address?: CustomerAddress;
+  billing_address?: CustomerAddress | null;
+  phone?: string;
+  email?: string;
+  website?: string;
+  vat_id?: string;
+  contacts?: CustomerContact[];
+  notes?: string;
+  revision?: number;
+  created_at?: string;
+  updated_at?: string;
+  archived_at?: string | null;
+  archived_by?: string;
+  archive_reason?: string;
+  can_edit?: boolean;
+  can_archive?: boolean;
+  can_view_internal?: boolean;
 }
+export interface CustomerAddress { street:string; additional:string; postal_code:string; city:string; country:string }
+export interface CustomerContact { id:string; name:string; position:string; department:string; phone:string; mobile:string; email:string; preferred_channel:"none"|"phone"|"email"; primary:boolean; remark:string }
 export interface Asset {
   id: string;
   customer_id: string;
@@ -30,11 +52,38 @@ export interface Asset {
   rescue_instructions?: string;
   commissioned_year?: number;
   rated_load_kg?: number;
+  latitude?: number | null;
+  longitude?: number | null;
+  revision?: number;
+  updated_at?: string | null;
+  archived_at?: string | null;
+  archived_by?: string;
+  archive_reason?: string;
+  can_edit?: boolean;
+  can_archive?: boolean;
+  can_edit_rescue?: boolean;
 }
 export interface Device {
   id: string;
   asset_id: string;
   name: string;
+  manufacturer?: string;
+  model?: string;
+  serial_number?: string;
+  installation_location?: string;
+  notes?: string;
+  revision?: number;
+  updated_at?: string | null;
+  archived_at?: string | null;
+  archived_by?: string;
+  archive_reason?: string;
+  can_edit?: boolean;
+  can_archive?: boolean;
+  check_interval_minutes?: number;
+  data_interface?: string | null;
+  voice_interfaces?: string[];
+  enabled?: boolean;
+  check_grace_minutes?: number;
   kind: string;
   analytics_primary: boolean;
   p100_id?: string;
@@ -47,6 +96,9 @@ export interface Device {
   last_check?: string;
   last_seen?: string;
   latest?: {
+    schema_version?: number;
+    acquisition?: { protocol: string; origin: string; profile: string; revision: string; connection: string };
+    points?: Record<string, { status: string; method: string; age_ms: number }>;
     metrics: Record<string, number | string | boolean>;
     quality: string[];
     source: string;
@@ -84,6 +136,7 @@ export interface Note {
 }
 export interface IncidentDetail extends Incident {
   notes: Note[];
+  history?: (Note & {action: string; author_name: string})[];
   calls: Call[];
 }
 export interface AssetReport {
@@ -151,7 +204,7 @@ export async function authInit(config: Config) {
   }
   return Boolean(token);
 }
-export const login = () => manager?.signinRedirect();
+export const login = () => manager?.signinRedirect({ extraQueryParams: { ui_locales: getLanguage() } });
 export async function logout() {
   clearToken();
   const current = manager;

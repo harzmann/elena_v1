@@ -7,11 +7,23 @@
 #include "voice_queue11.h"
 #include "device_config.h"
 #include "lift/elena_ca.h"
+#include "operator_message22.h"
+#include "media_qos24.h"
+#include "loop_timing26.h"
+#include "cloud_priority36.h"
 namespace cloud11 {
 inline device::Config config;
 inline voice11::Queues io;
 inline uint16_t localSip=0,localRtp=0;
 inline std::atomic<int> phase{0}; // off, connecting, ready, auth/TLS/protocol error
+inline std::atomic<int> voicePriority{-1};
+inline priority36::Selection prioritySelection;
+// Caller owns the control loop and must reject pending/active calls first.
+inline bool requestPriority(int value){
+    if(!priority36::valid(value))return false;
+    if(prioritySelection.value()!=value){io.ready=false;return prioritySelection.select(value);}
+    return true;
+}
 inline bool readExact(NetworkClientSecure& tls,uint8_t* out,size_t n,uint32_t timeout=2000){
     uint32_t started=millis();while(n){int count=tls.read(out,n);if(count>0){n-=count;out+=count;started=millis();}
         else if(!tls.connected()||millis()-started>timeout)return false;else vTaskDelay(1);}return true;
@@ -20,13 +32,15 @@ inline bool frame(NetworkClientSecure& tls,uint8_t opcode,const uint8_t* bytes,s
     if(size>8195)return false;uint8_t header[8]={uint8_t(0x80|opcode),uint8_t(0x80|(size<126?size:126))};size_t n=2;
     if(size>=126){header[n++]=size>>8;header[n++]=size;}
     uint8_t mask[4];esp_fill_random(mask,4);memcpy(header+n,mask,4);n+=4;
-    if(tls.write(header,n)!=n)return false;uint8_t chunk[512];size_t at=0;
-    while(at<size){size_t count=std::min(sizeof(chunk),size-at);for(size_t i=0;i<count;i++)chunk[i]=bytes[at+i]^mask[(at+i)&3];if(tls.write(chunk,count)!=count)return false;at+=count;}return true;
+    // Send short audio frames in one TLS write, including the WS header.
+    uint8_t chunk[520];memcpy(chunk,header,n);size_t at=0,prefix=n;
+    do{size_t count=std::min(size_t(512),size-at);for(size_t i=0;i<count;i++)chunk[prefix+i]=bytes[at+i]^mask[(at+i)&3];if(tls.write(chunk,prefix+count)!=prefix+count)return false;at+=count;prefix=0;}while(at<size);return true;
 }
 inline bool upgrade(NetworkClientSecure& tls){
     uint8_t nonce[16];esp_fill_random(nonce,sizeof(nonce));unsigned char key[32];size_t length=0;
     if(mbedtls_base64_encode(key,sizeof(key)-1,&length,nonce,sizeof(nonce)))return false;key[length]=0;
     String request=String("GET /api/v1/ingest/voice HTTP/1.1\r\nHost: ")+config.elena_host+"\r\nUpgrade: websocket\r\nConnection: Upgrade\r\nSec-WebSocket-Version: 13\r\nSec-WebSocket-Key: "+(char*)key+"\r\nSec-WebSocket-Protocol: elena-voice-v1\r\nAuthorization: Bearer "+config.elena_token+"\r\nX-ELENA-Device-Id: "+config.elena_device_id+"\r\n\r\n";
+    request.replace("X-ELENA-Device-Id: ","X-ELENA-Voice-Features: operator-state-v1\r\nX-ELENA-Device-Id: ");
     if(tls.print(request)!=request.length())return false;
     String response;uint32_t started=millis();while(!response.endsWith("\r\n\r\n")){
         if(response.length()>=4096||millis()-started>8000||!tls.connected())return false;
@@ -55,6 +69,9 @@ inline bool receive(NetworkClientSecure& tls,bool& hello,uint32_t& lastRx){
             int sip=d["sip_port"]|0,rtp=d["rtp_port"]|0;
             ok=ok&&sip>=24002&&sip<=24050&&!(sip&1)&&rtp==sip+1;
             if(ok){localSip=sip;localRtp=rtp;hello=true;io.generation++;io.ready=true;phase=2;}
+        }else if(opcode==1&&hello&&n<=512){
+            ok=operator22::validMessage(bytes,n);
+            if(ok)ok=io.push(io.rxSip,voice11::packet(3,0,bytes,n),false);
         }else if(opcode==2&&hello&&n>=3){
             uint8_t kind=bytes[0];uint16_t port=(unsigned(bytes[1])<<8)|bytes[2];
             if(kind==0)ok=n==3&&port==0;
@@ -68,19 +85,35 @@ inline void task(void*){
     for(;;){
         io.ready=false;io.clear();phase=1;
         while(WiFi.status()!=WL_CONNECTED||uint32_t(WiFi.localIP())==0||time(nullptr)<1700000000)vTaskDelay(pdMS_TO_TICKS(250));
+        const uint32_t selectedGeneration=prioritySelection.generation();
+        const int requestedPriority=prioritySelection.value();voicePriority=-1;
         NetworkClientSecure tls;tls.setCACert(elena_ca);tls.setHandshakeTimeout(5);tls.setTimeout(2000);
-        bool connected=tls.connect(config.elena_host,443,5000)&&upgrade(tls),hello=false;
-        if(connected){uint32_t lastRx=millis(),heartbeat=0,started=millis();
-            while(tls.connected()){
-                if(tls.available()&&!receive(tls,hello,lastRx))break;
+        bool connected=tls.connect(config.elena_host,443,5000),hello=false;
+        if(connected&&prioritySelection.generation()!=selectedGeneration)connected=false;
+        if(connected){voicePriority=media24::prioritizeSocket(tls.fd(),requestedPriority);tls.setNoDelay(true);connected=upgrade(tls);}
+        if(connected){uint32_t lastRx=millis(),heartbeat=0,started=millis(),lastLoop=0;
+            while(tls.connected()&&prioritySelection.generation()==selectedGeneration){
+                uint32_t at=micros();if(lastLoop)timing26::maximum(timing26::cloudLoopUs,uint32_t(at-lastLoop));lastLoop=at;
+                bool receiveOK=!tls.available()||receive(tls,hello,lastRx);timing26::maximum(timing26::cloudRxUs,uint32_t(micros()-at));if(!receiveOK)break;
                 if(!hello&&millis()-started>8000)break;
                 if(hello&&!io.ready)break;
                 if(hello){
                     backoff=1;voice11::Packet* p=io.take(io.txSip);if(!p)p=io.take(io.txRtp);
-                    if(p){bool ok=true;if(p->kind!=2||millis()-p->at<160){
+                    if(p){uint32_t writeAt=micros();bool ok=true;
+#ifdef ELENA_DIRECT_CABIN98
+                        bool expired=p->kind==2&&millis()-p->at>=160;
+                        if(!expired){
+#else
+                        if(p->kind!=2||millis()-p->at<160){
+#endif
                         uint8_t* b=(uint8_t*)heap_caps_malloc(p->size+3,MALLOC_CAP_SPIRAM|MALLOC_CAP_8BIT);
                         if(b){b[0]=p->kind;b[1]=p->port>>8;b[2]=p->port;memcpy(b+3,p->data,p->size);ok=frame(tls,2,b,p->size+3);free(b);}else ok=false;
-                    }free(p);if(!ok)break;}
+                    }
+#ifdef ELENA_DIRECT_CABIN98
+                    if(p->kind==2){if(expired)io.txMediaExpired++;else if(ok)io.txMediaSent++;}
+                    if(!ok)io.writeErrors++;
+#endif
+                    free(p);timing26::maximum(timing26::cloudTxUs,uint32_t(micros()-writeAt));if(!ok)break;}
                     if(millis()-heartbeat>10000){const uint8_t ping[3]={};if(!frame(tls,2,ping,3))break;heartbeat=millis();}
                 }
                 if(millis()-lastRx>25000)break;vTaskDelay(1);

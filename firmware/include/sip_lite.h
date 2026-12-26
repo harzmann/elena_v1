@@ -77,6 +77,7 @@ class SipClient {
         return method+" "+destination+" SIP/2.0\r\nVia: SIP/2.0/"+(account.enabled?account.protocol:"UDP")+" "+local_+":"+std::to_string(localPort_)+";branch="+branch+";rport\r\nMax-Forwards: "+(account.enabled?"70":"1")+"\r\nFrom: "+from_+"\r\nTo: "+to_+"\r\nCall-ID: "+call_+"\r\nCSeq: "+std::to_string(number)+" "+method+"\r\nContact: "+(account.enabled?account.contact():"<sip:zentrale@"+local_+":"+std::to_string(localPort_)+">")+"\r\n"+route+(account.enabled?account.auth(method,destination):"")+(method=="INVITE"?"X-Notruf-Station: "+std::to_string(sourceStation)+"\r\n":"")+(ct.empty()?"":"Content-Type: "+ct+"\r\n")+"Content-Length: "+std::to_string(body.size())+"\r\n\r\n"+body;
     }
 public:
+    const std::string& dialogId()const{return call_;}
     SipAccount11 account;std::string remoteMediaHost;
     SipState state=SipState::Idle;uint16_t remoteRtp=0;uint32_t lastOptionsOk=0;std::string infoBody,error;bool gotInfo=false;int sourceStation=0;
     bool extendedMedia=false,peerDuplex=false,peerFull=false,mediaFailed=false;

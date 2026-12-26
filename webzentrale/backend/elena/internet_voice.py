@@ -7,6 +7,7 @@ another device's slot, endpoint or destination. Secrets stay in HTTP headers.
 
 import asyncio
 import httpx
+import logging
 import re
 import struct
 import time
@@ -20,6 +21,7 @@ from .db import factory
 from .settings import settings
 
 router = APIRouter()
+voice_router = APIRouter()
 SLOT_COUNT = 25
 BASE_PORT = 24000
 AST_SIP_PORT = 5060
@@ -134,6 +136,8 @@ class Session:
         self.sip, self.media = asyncio.Queue(12), asyncio.Queue(8)
         self.available, self.failed = asyncio.Event(), asyncio.Event()
         self.transports = []
+        self.operator_states = False
+        self.state_sequence = 0
 
     async def open(self, slot):
         loop = asyncio.get_running_loop()
@@ -159,6 +163,9 @@ class Session:
             while not self.sip.empty() or not self.media.empty():
                 queue = self.sip if not self.sip.empty() else self.media
                 at, frame = queue.get_nowait()
+                if isinstance(frame,dict):
+                    await asyncio.wait_for(websocket.send_json(frame),2)
+                    continue
                 if frame[0] == 2 and time.monotonic() - at > 0.16:
                     continue
                 await asyncio.wait_for(websocket.send_bytes(frame), 2)
@@ -166,15 +173,34 @@ class Session:
 
 active = {}
 auth_attempts = OrderedDict()
+log = logging.getLogger("elena.internet_voice")
+
+
+def publish_call_state(endpoint, dialog, state):
+    slot=slot_of(endpoint)
+    session=active.get(slot)
+    if not session:
+        return
+    if not session.operator_states or not dialog:
+        log.warning("Operator state omitted for %s: negotiated=%s, dialog_present=%s", endpoint,session.operator_states,bool(dialog))
+        return
+    session.state_sequence+=1
+    frame={"event":"operator_state","sip_call_id":dialog,"sequence":session.state_sequence,"state":state}
+    try:
+        session.sip.put_nowait((time.monotonic(),frame))
+        session.available.set()
+    except asyncio.QueueFull:
+        session.failed.set()  # A lost state must never leave a false speaking indicator.
 
 
 def authenticated(identity, credential_hash, endpoint=None):
     with factory()() as db:
-        device = db.scalar(
-            select(m.Device).where(
+        # Authentication never needs the potentially large latest telemetry JSON.
+        device = db.execute(
+            select(m.Device.kind, m.Device.sip_endpoint, m.Device.p100_id).where(
                 m.Device.id == identity, m.Device.enabled, m.Device.credential_hash == credential_hash
             )
-        )
+        ).one_or_none()
         if (
             not device
             or device.kind != "elena"
@@ -207,7 +233,7 @@ def profile(
     }
 
 
-@router.websocket("/api/v1/ingest/voice")
+@voice_router.websocket("/api/v1/ingest/voice")
 async def voice(websocket: WebSocket):
     cfg = settings()
     if not cfg.voice_relay_enabled:
@@ -246,6 +272,7 @@ async def voice(websocket: WebSocket):
         await websocket.close(code=1013)
         return
     session = Session()
+    session.operator_states = websocket.headers.get("x-elena-voice-features", "") == "operator-state-v1"
     active[slot] = session  # No await between reservation and duplicate check.
     sender = None
     try:

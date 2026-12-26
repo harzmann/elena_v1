@@ -1,0 +1,9 @@
+# Copyright (c) 2026 Joerg Harzmann. NetworkManager helper, no voice task work.
+[Unit]
+Description=ELENA central constrained network configuration
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/elena-simulator/voice/central_network.py
+Nice=10
+TimeoutStartSec=90
+UMask=0077

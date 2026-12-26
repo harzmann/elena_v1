@@ -24,6 +24,8 @@ from .p100 import Collector
 from ..auth import internal_auth
 from ..settings import settings
 from ..logging_utils import protect_websocket_logs
+from ..internet_voice import voice_router, publish_call_state
+from ..db import factory
 
 protect_websocket_logs()
 
@@ -41,6 +43,7 @@ class Session:
     kind: str = "unknown"
     raw: str = ""
     operators: set = field(default_factory=set)
+    operator_endpoints: dict = field(default_factory=dict)
     pending: dict = field(default_factory=dict)
     lock: asyncio.Lock = field(default_factory=asyncio.Lock)
     collector: Collector = field(default_factory=Collector)
@@ -52,6 +55,9 @@ class Session:
     called: str = ""
     outgoing: bool = False
     closing: bool = False
+    sip_call_id: str = ""
+    ready_operators: set = field(default_factory=set)
+    p100_pending: bool = False
 
 
 class Controller:
@@ -78,7 +84,15 @@ class Controller:
         return response.json()
 
     async def state(self, session, value, operator_endpoint=None):
-        return await self.persist(
+        # A StasisStart snapshot can precede publication of protocol_id. Resolve
+        # the established PJSIP dialog before sending operator media state.
+        if not session.sip_call_id:
+            try:
+                result = await self.request("GET", f"channels/{session.channel}/variable", variable="CHANNEL(pjsip,call-id)")
+                session.sip_call_id = result.get("value", "")
+            except httpx.HTTPError:
+                log.warning("SIP dialog lookup unavailable for endpoint %s", session.endpoint)
+        persisted = await self.persist(
             "/internal/calls",
             {
                 "call_id": session.channel,
@@ -86,8 +100,17 @@ class Controller:
                 "state": value,
                 "outgoing": session.outgoing,
                 "operator_endpoint": operator_endpoint,
+                "sip_call_id": session.sip_call_id,
             },
         )
+        # Copyright (c) 2026 Jörg Harzmann. Keep media on the protocol loop and
+        # advertise only the call state acknowledged by the persistence API.
+        if (persisted.get("id") == session.channel
+                and persisted.get("endpoint") == session.endpoint
+                and persisted.get("state") == value
+                and (not persisted.get("ended_at") or value in {"ended", "interrupted"})):
+            publish_call_state(session.endpoint, session.sip_call_id, value)
+        return persisted
 
     def spawn(self, coro):
         task = asyncio.create_task(coro)
@@ -105,7 +128,7 @@ class Controller:
         if not match:
             await self.request("DELETE", f"channels/{channel['id']}")
             return
-        session = Session(channel["id"], match[1], "elena-" + str(uuid4()))
+        session = Session(channel["id"], match[1], "elena-" + str(uuid4()), sip_call_id=channel.get("protocol_id", ""))
         self.sessions[session.channel] = session
         try:
             # Keep capacity available for checking calls; never acknowledge an unpersisted alarm.
@@ -180,6 +203,9 @@ class Controller:
                 endpoint = await self.request("GET", "endpoints/PJSIP/" + operator)
                 if endpoint.get("state") != "online" or endpoint.get("channel_ids"):
                     continue
+                availability=await self.backend.get("/internal/operators/"+operator+"/available")
+                availability.raise_for_status()
+                if not availability.json().get("available"):continue
                 await self.dial_operator(session, operator)
             except (httpx.HTTPError, HTTPException):
                 continue
@@ -196,8 +222,15 @@ class Controller:
             await self.close(session, interrupted=True)
 
     async def telegram(self, session, raw):
-        if session.approved:
+        if session.approved or session.p100_pending:
             return
+        session.p100_pending = True
+        try:
+            await self._persist_telegram(session, raw)
+        finally:
+            session.p100_pending = False
+
+    async def _persist_telegram(self, session, raw):
         try:
             result = await self.persist(
                 "/internal/p100", {"call_id": session.channel, "endpoint": session.endpoint, "telegram": raw}
@@ -247,11 +280,12 @@ class Controller:
                 next_start = time.monotonic() + 0.2
                 while session.channel in self.sessions and session.media in self.media:
                     at = time.monotonic()
-                    if not session.approved and not session.collector.raw and not session.raw and at >= next_start:
+                    if not session.approved and not session.p100_pending and not session.collector.raw and not session.raw and at >= next_start:
                         session.tones.queue("D")
                         next_start = at + 2.5
-                    if session.tones.busy:
-                        await ws.send_bytes(encode_alaw(session.tones.render()))
+                    # Keep a paced PCMA stream during gaps and while waiting
+                    # for an operator. Silence is media, not a dead connection.
+                    await ws.send_bytes(encode_alaw(session.tones.render()))
                     await asyncio.sleep(0.02)
 
             sender = asyncio.create_task(send_tones())
@@ -279,6 +313,8 @@ class Controller:
                 await self.close(session, interrupted=True)
 
     async def dial_operator(self, session, operator, replace=False):
+        if any(operator in other.operator_endpoints.values() or any(pending.get("endpoint")==operator for pending in other.pending.values()) for other in self.sessions.values()):
+            raise HTTPException(409,"Operator hat bereits ein Gespräch oder Gesprächsangebot")
         if (
             not (session.operators or session.pending)
             and sum(bool(s.operators or s.pending) for s in self.sessions.values()) >= settings().max_voice_calls
@@ -312,6 +348,10 @@ class Controller:
             raise
 
     async def operator_answered(self, session, channel):
+        async with session.lock:
+            await self._operator_answered(session,channel)
+
+    async def _operator_answered(self, session, channel):
         pending = session.pending.pop(channel["id"], None)
         if not pending or session.closing:
             await self.request("DELETE", f"channels/{channel['id']}")
@@ -322,26 +362,53 @@ class Controller:
             await self.request("POST", f"bridges/{session.bridge}/addChannel", channel=session.channel)
         await self.request("POST", f"bridges/{session.bridge}/addChannel", channel=channel["id"])
         session.operators.add(channel["id"])
-        if session.media:
-            self.media.pop(session.media, None)
-            with contextlib.suppress(httpx.HTTPError):
-                await self.request("DELETE", f"channels/{session.media}")
-            session.media = ""
+        session.operator_endpoints[channel["id"]]=pending["endpoint"]
+        # Keep the paced silence source in the mixing bridge. SIP answer does
+        # not imply ICE/DTLS media is ready; the device's RTP watchdog must
+        # remain fed during handover, microphone pauses and renegotiation.
         if pending["replace"]:
             for old in previous:
                 with contextlib.suppress(httpx.HTTPError):
                     await self.request("DELETE", f"channels/{old}")
                 session.operators.discard(old)
-        await self.state(session, "connected", pending["endpoint"] if pending["replace"] or not previous else None)
+                session.operator_endpoints.pop(old,None)
+                session.ready_operators.discard(old)
+        await self.state(session, "connected" if session.ready_operators else "connecting")
 
     async def control(self, data):
         if not self.connected:
             raise HTTPException(503, "Asterisk-Verbindung fehlt")
+        if data.action=="operators":
+            endpoints=await self.request("GET","endpoints/PJSIP")
+            result={}
+            for endpoint in endpoints:
+                name=endpoint["resource"]
+                active=[session.channel for session in self.sessions.values() if name in session.operator_endpoints.values()]
+                pending=[session.channel for session in self.sessions.values() if any(item.get("endpoint")==name for item in session.pending.values())]
+                tracked={channel for session in self.sessions.values() for channel in [*session.operators,*session.pending]}
+                if any(channel not in tracked for channel in endpoint.get("channel_ids",[])):active.append("external")
+                ready=[session.channel for session in self.sessions.values() if any(session.operator_endpoints.get(channel)==name for channel in session.ready_operators)]
+                result[name]={"registered":endpoint.get("state")=="online","active":active,"pending":pending,"ready":ready}
+            return {"endpoints":result,"voice_capacity":settings().max_voice_calls,"voice_in_use":sum(bool(session.operators or session.pending) for session in self.sessions.values())}
+        if data.action=="cancel_offer":
+            session=self.sessions.get(data.call_id)
+            if not session:return {"released":True}
+            async with session.lock:
+                if data.operator in session.operator_endpoints.values() or session.operators and not session.operator_endpoints:
+                    raise HTTPException(409,"Aktives Gespräch kann nicht als Angebot freigegeben werden")
+                for identity,pending in list(session.pending.items()):
+                    if pending.get("endpoint")==data.operator:
+                        try:await self.request("DELETE","channels/"+identity)
+                        except httpx.HTTPStatusError as error:
+                            if error.response.status_code!=404:raise
+                        session.pending.pop(identity,None)
+            return {"released":True}
         if data.action == "incoming":
             for session in self.sessions.values():
-                if any(value.get("endpoint") == data.operator for value in session.pending.values()):
+                if data.operator in session.operator_endpoints.values() or any(value.get("endpoint") == data.operator for value in session.pending.values()):
                     return {
-                        "kind": session.kind,
+                        "kind": "callback" if session.outgoing else session.kind,
+                        "call_id":session.channel,
                         "caller_number": session.caller,
                         "called_number": session.called,
                         "service_name": session.service_name,
@@ -357,6 +424,15 @@ class Controller:
             try:
                 await self.state(session, "waiting")
                 await self.request("POST", "bridges", bridgeId=session.bridge, type="mixing,proxy_media")
+                # Callbacks also need paced RTP while the browser is still ringing.
+                session.media="media-"+str(uuid4());self.media[session.media]=session
+                self.started[session.media]=asyncio.Event()
+                await self.request("POST","channels/externalMedia",channelId=session.media,app="elena",
+                                   external_host="elena-protocol",transport="websocket",encapsulation="none",
+                                   format="alaw",transport_data="f(json)")
+                await asyncio.wait_for(self.started[session.media].wait(),5)
+                await self.request("POST",f"bridges/{session.bridge}/addChannel",channel=session.media)
+                self.started.pop(session.media,None)
                 session.pending["callback_operator"] = {"endpoint": data.operator}
                 await self.request(
                     "POST",
@@ -373,10 +449,25 @@ class Controller:
             return {"accepted": True, "call_id": identity}
         session = self.sessions.get(data.call_id)
         if not session:
+            if data.action == "hangup":
+                try:
+                    await self.request("GET", f"channels/{data.call_id}")
+                except httpx.HTTPStatusError as exc:
+                    if exc.response.status_code == 404:
+                        return {"accepted": True, "ended": True}
+                    raise
+                raise HTTPException(409, "Gespräch ist nicht mehr dem Telefoniedienst zugeordnet")
             raise HTTPException(404, "Aktives Gespräch nicht gefunden")
         async with session.lock:
             if data.action == "hangup":
                 await self.close(session)
+            elif data.action in {"media-ready", "media-lost"}:
+                channels={identity for identity,endpoint in session.operator_endpoints.items() if endpoint==data.operator}
+                if not channels or session.closing:
+                    raise HTTPException(409, "Kein angenommenes Gespräch an diesem Arbeitsplatz")
+                if data.action=="media-ready":session.ready_operators.update(channels)
+                else:session.ready_operators.difference_update(channels)
+                await self.state(session,"connected" if session.ready_operators else "connecting",data.operator)
             elif data.action in {"connect", "transfer", "conference"}:
                 if not session.approved or session.kind in {"check", "fault"}:
                     raise HTTPException(409, "P100-Identifikation noch nicht bestätigt")
@@ -401,17 +492,22 @@ class Controller:
         if session.closing:
             return
         session.closing = True
+        # End the device leg first; an operator BYE alone only leaves the bridge.
+        # Preserve the session on ARI failure so an explicit hangup can be retried.
+        channels = dict.fromkeys([session.channel, *session.operators, *session.pending, session.media])
+        try:
+            for path in [f"channels/{channel}" for channel in channels if channel not in {"", "callback_operator"}] + [f"bridges/{session.bridge}"]:
+                try:
+                    await self.request("DELETE", path)
+                except httpx.HTTPStatusError as exc:
+                    if exc.response.status_code != 404:
+                        raise
+        except httpx.HTTPError:
+            session.closing = False
+            raise
         self.sessions.pop(session.channel, None)
         self.media.pop(session.media, None)
         self.started.pop(session.media, None)
-        for channel in {session.channel, session.media, *session.operators, *session.pending.keys()} - {
-            "",
-            "callback_operator",
-        }:
-            with contextlib.suppress(httpx.HTTPError):
-                await self.request("DELETE", f"channels/{channel}")
-        with contextlib.suppress(httpx.HTTPError):
-            await self.request("DELETE", f"bridges/{session.bridge}")
         try:
             await self.state(session, "interrupted" if interrupted else "ended")
         except httpx.HTTPError:
@@ -438,6 +534,7 @@ class Controller:
             elif args[0] == "callback_device" and len(args) > 1:
                 session = self.sessions.get(args[1])
                 if session:
+                    session.sip_call_id=channel.get("protocol_id", "")
                     await self.request("POST", f"bridges/{session.bridge}/addChannel", channel=identity)
                     operator = session.pending.pop("callback_operator")["endpoint"]
                     await self.dial_operator(session, operator)
@@ -446,14 +543,21 @@ class Controller:
                 await self.close(self.sessions[identity])
             else:
                 for session in list(self.sessions.values()):
-                    if identity in session.operators:
-                        session.operators.remove(identity)
-                        if not session.operators:
-                            if session.kind == "service":
-                                await self.close(session)
+                    async with session.lock:
+                        if session.closing:
+                            continue
+                        if identity in session.operators:
+                            session.operators.remove(identity)
+                            session.operator_endpoints.pop(identity,None)
+                            session.ready_operators.discard(identity)
+                            if not session.operators:
+                                if session.kind == "service":
+                                    await self.close(session)
+                                else:
+                                    await self.state(session, "waiting")
                             else:
-                                await self.state(session, "waiting")
-                    session.pending.pop(identity, None)
+                                await self.state(session,"connected" if session.ready_operators else "connecting")
+                        session.pending.pop(identity, None)
 
     async def watch(self):
         cfg = settings()
@@ -475,14 +579,20 @@ class Controller:
             finally:
                 self.connected = False
                 for session in list(self.sessions.values()):
-                    await self.close(session, interrupted=True)
+                    try:
+                        await self.close(session, interrupted=True)
+                    except httpx.HTTPError:
+                        log.warning("Call teardown deferred until ARI recovers")
             await asyncio.sleep(3)
 
     async def expire(self):
         while True:
             for session in list(self.sessions.values()):
                 if time.monotonic() - session.created > (600 if session.approved else 20) or session.failures >= 3:
-                    await self.close(session, interrupted=not session.approved)
+                    try:
+                        await self.close(session, interrupted=not session.approved)
+                    except httpx.HTTPError:
+                        log.warning("Call teardown failed; retrying on next expiry pass")
             await asyncio.sleep(1)
 
 
@@ -492,6 +602,10 @@ controller = None
 @asynccontextmanager
 async def lifespan(app):
     global controller
+    if settings().voice_relay_enabled:
+        # Construct the small auth pool once before accepting concurrent WSS
+        # connections. Database work itself stays off the media event loop.
+        await asyncio.to_thread(factory)
     controller = Controller()
     tasks = []
     if settings().ari_enabled:
@@ -501,7 +615,8 @@ async def lifespan(app):
         task.cancel()
     await asyncio.gather(*tasks, return_exceptions=True)
     for session in list(controller.sessions.values()):
-        await controller.close(session, interrupted=True)
+        with contextlib.suppress(httpx.HTTPError):
+            await controller.close(session, interrupted=True)
     for task in list(controller.tasks):
         task.cancel()
     await asyncio.gather(*list(controller.tasks), return_exceptions=True)
@@ -510,6 +625,7 @@ async def lifespan(app):
 
 
 app = FastAPI(title="ELENA protocol service", lifespan=lifespan)
+app.include_router(voice_router)
 
 
 class Control(BaseModel):

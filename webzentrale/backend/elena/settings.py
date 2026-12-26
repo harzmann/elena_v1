@@ -1,5 +1,5 @@
 from functools import lru_cache
-from pydantic import model_validator
+from pydantic import Field, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -7,6 +7,8 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_prefix="ELENA_", env_file=".env", extra="ignore")
     environment: str = "production"
     database_url: str = "postgresql+psycopg://elena@postgres/elena"
+    database_pool_size: int = Field(default=5, ge=1, le=20)
+    database_max_overflow: int = Field(default=3, ge=0, le=10)
     oidc_issuer: str = "https://localhost/auth/realms/elena"
     oidc_jwks_url: str = ""
     oidc_audience: str = "elena-api"
@@ -33,11 +35,16 @@ class Settings(BaseSettings):
     min_free_bytes: int = 8 * 1024**3
     disk_path: str = "/data"
     raw_days: int = 30
+    ingest_max_age_days: int = 30
+    archive_72h_enabled: bool = False
+    identity_days: int = 30
+    measurement_hot_compaction_enabled: bool = False
     aggregate_months: int = 24
     history_days: int = 365
     turn_url: str = ""
     turn_secret: str = ""
     telephony_domain: str = ""
+    telephony_control_url: str = ""
     ws_origin: str = ""
     sip_management_enabled: bool = False
     sip_secret_key: str = ""
@@ -53,6 +60,8 @@ class Settings(BaseSettings):
 
     @model_validator(mode="after")
     def secure_defaults(self):
+        if not 3<=self.identity_days<=365 or self.ingest_max_age_days>self.identity_days:
+            raise ValueError('Identity horizon must cover the accepted late-data window (3..365 days)')
         if self.environment not in {"production", "development", "test"}:
             raise ValueError("Invalid environment")
         if self.environment == "production":

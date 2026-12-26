@@ -1,0 +1,60 @@
+// Copyright (c) 2026 Jörg Harzmann. Short comparison UI keeps gaps and simulation visible.
+import {test, expect} from "@playwright/test";
+
+test("Hourly and daily comparisons show gaps and export the selected short period", async ({page}) => {
+  await page.route('**/api/v1/operators/workspace', route => route.fulfill({json:{operators:[],queue:[],sessions:[],runtime_known:true,presence_seconds:45,server_time:new Date().toISOString()}}));
+  await page.goto("/");
+  await page.getByLabel("Lokales Entwicklungspasswort").fill(process.env.ELENA_E2E_PASSWORD!);
+  await page.getByRole("button",{name:"Entwicklungsumgebung öffnen"}).click();
+  await page.getByRole("button",{name:"Vertrieb & Potenziale",exact:true}).click();
+  await page.getByRole("combobox",{name:"Kundenbereich",exact:true}).click();
+  await page.getByRole("option",{name:"E2E Sales · Local test",exact:true}).click();
+  const demo=page.locator(".sales-asset").filter({hasText:"Pico fixture"});
+  await page.getByRole("combobox",{name:"Vergleichsfenster",exact:true}).click();
+  const hourly=page.waitForResponse(r=>r.url().includes('/sales/insights?')&&r.url().includes('unit=hour')&&r.status()===200);
+  await page.getByRole("option",{name:"Stundenvergleich",exact:true}).click();await hourly;
+  await expect(demo.getByRole("group",{name:"Zeitabdeckung: Aktueller Zeitraum"})).toBeVisible();
+  for(let i=0;i<3 && !(await demo.getByText(/Vergleichbare Fahrten:/).isVisible());i++) {
+    const previous=page.waitForResponse(r=>r.url().includes('/sales/insights?')&&r.url().includes('hour_end=')&&r.status()===200);
+    await page.getByRole("button",{name:"Stunde zurück",exact:true}).click();await previous;
+  }
+  await expect(demo.getByText(/Vergleichbare Fahrten:/)).toBeVisible();
+  await expect(demo.getByText("Daten stammen aus einer Simulation, z.B. Pico Fahrstuhlsimulator o.ä.",{exact:true})).toBeVisible();
+  await page.getByRole("combobox",{name:"Vergleichsfenster",exact:true}).click();
+  const daily=page.waitForResponse(r=>r.url().includes('/sales/insights?')&&r.url().includes('unit=day')&&r.status()===200);
+  await page.getByRole("option",{name:"Tagesvergleich",exact:true}).click();await daily;
+  const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(Date.now()-86400000)).map(p=>[p.type,p.value]));
+  const selected=page.waitForResponse(r=>r.url().includes('/sales/insights?')&&r.url().includes('unit=day')&&r.status()===200);
+  await page.getByLabel("Letzter Berichtstag",{exact:true}).fill(`${p.year}-${p.month}-${p.day}`);
+  const selectedData=await(await selected).json();
+  await expect(demo.getByText("Teilvergleich",{exact:true})).toBeVisible();
+  const coverage=demo.getByRole('group',{name:'Zeitabdeckung: Aktueller Zeitraum'});
+  await expect(coverage.getByLabel(/00:00.*Keine Daten/)).toBeVisible();
+  await expect(coverage.getByLabel(/00:00.*Fahrten: –/)).toBeVisible();
+  const pairDetails=demo.getByRole('region',{name:'Stundenpaare und Ausschlussgründe',exact:true});
+  const pico=selectedData.assets.find((asset:{name:string})=>asset.name==='Pico fixture');
+  await expect(pairDetails.locator('[data-included="true"]')).toHaveCount(pico.comparison.matched_hours);
+  await expect(pairDetails.locator('[data-included="false"]')).toHaveCount(pico.comparison.hour_pairs.filter((pair:{included:boolean})=>!pair.included).length);
+  const missingPair=pairDetails.locator('[data-included="false"]').filter({hasText:'Keine Messdaten im Zeitraum'});
+  await missingPair.scrollIntoViewIfNeeded();
+  await expect(missingPair.getByText('Ausgeschlossen',{exact:true})).toBeVisible();
+  const limitedPair=pairDetails.locator('[data-included="false"]').filter({hasText:'Zu wenig bestätigte Fahrtenzählerintervalle'});
+  await limitedPair.scrollIntoViewIfNeeded();
+  await expect(limitedPair.getByText(/50 %; erforderlich mindestens 90 %/)).toBeVisible();
+  await page.screenshot({path:'webzentrale/reports/sales-hours/browser-pairs.png',fullPage:true});
+  await page.getByRole('tab',{name:'Kundenbericht',exact:true}).click();
+  const request=page.waitForRequest(r=>r.method()==='POST'&&r.url().endsWith('/sales/reports'));
+  const download=page.waitForEvent('download');
+  await page.getByRole('button',{name:'Speichern und PDF herunterladen'}).click();
+  expect((await request).postDataJSON().unit).toBe('day');
+  await(await download).saveAs('webzentrale/reports/sales-hours/browser-daily-de.pdf');
+  await page.getByRole('combobox',{name:'Sprache',exact:true}).click();
+  await page.getByRole('option',{name:'English',exact:true}).click();
+  await page.getByRole('tab',{name:'Data & comparison',exact:true}).click();
+  await expect(demo.getByText('Partial comparison',{exact:true})).toBeVisible();
+  await expect(demo.getByRole('region',{name:'Hour pairs and exclusion reasons',exact:true})).toBeVisible();
+  await page.setViewportSize({width:390,height:844});
+  await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+  await page.getByRole('combobox',{name:'Language',exact:true}).click();
+  await page.getByRole('option',{name:'Deutsch',exact:true}).click();
+});

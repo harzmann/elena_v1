@@ -4,6 +4,16 @@
 
 Download offline HTML files and open them locally in a browser; their 3D resources are embedded.
 
+## Firmware status: Pi107f Ethernet Mini beta – development paused
+
+**Pi107f Ethernet is the only approved Mini beta** (`0.13.5-w5500-fix109`, ESP32-S3 Mini with W5500, **4 MHz SPI**). Approval applies to the unchanged tested binary, build `831b5282a90042ccdf6b3b8304cd3b0074b9add1e848490221c73a79df33e4ee`.
+
+[Download Mini beta](output/firmware_beta/Pi107f_Ethernet_Beta.zip) · [Setup and approval scope](output/firmware_beta/README.md) · [Machine-readable status](FIRMWARE_STATUS.json) · [All other firmware: test archive](output/archive/firmware_tests/README.md).
+
+**All other firmware versions are archived test versions and are not approved**, including WLAN, SIP/reference, diagnostic and earlier central/cabin variants. Sources and historical downloads remain traceable; a version number or successful build does not confer approval. Rebuilding the current development tree does not automatically reproduce the approved Pi107f beta.
+
+**Further firmware development is paused until an SPE prototype for both central and cabin units is available.** No firmware optimization or new firmware build is performed for this freeze. Existing evidence covers synthetic voice/network and restart tests; it does not establish acoustic/AEC or production acceptance.
+
 ## PCB variants: Standard JLCPCB and Premium
 
 **Standard JLCPCB** is the current four-copper-layer OPT-05 revision for the central unit, COP-E, COP-XE and 4G/LTE. It uses mechanical vias starting at 0.30 mm drill, two-sided soldermask tenting and normal SMT assembly; individual process confirmation is not a design prerequisite. Both COP variants receive power centrally through SPE; the external 55 V converter is documented and included separately in the cost model.
@@ -22,6 +32,30 @@ Download offline HTML files and open them locally in a browser; their 3D resourc
 | 8/8 DI/DO | No OPT-05 variant yet | [Six-layer design](hardware/elena_v02/KiCad/I/) |
 
 “Standard intercom” denotes the BoTouch form factor; “Standard JLCPCB” denotes the manufacturing variant. Native ERC/DRC, unconnected items and schematic parity each report zero findings for all four OPT-05 components. CAD checks do not replace functional and physical prototype qualification. Previous prototype and series revisions remain available below as archives.
+
+## PROTO-03 prototype hardware – archive
+
+[Historical fabrication packages, BOM/CPL, Gerbers and A3 PDFs](output/elena_prototyp_v03/README.md) · [Native KiCad sources](hardware/elena_prototyp_v03/README.md) · [JLCPCB quotation review](output/jlcpcb_proto03_angebotspruefung_20261217/README.md).
+
+FB700/FB701 are correctly assigned to Murata 0805 ferrite beads; the fuse MPN was an incorrect procurement mapping. 34 references across 17 new MPN groups were updated. ERC/DRC including warnings, unconnected items and schematic parity all pass with zero findings. Five PCBs, two assembled per board type. Updated files were uploaded for quotation; **nothing ordered or paid**. Central unit €623.02 and COP-XE €439.39 remain incomplete partial quotes with 28 open procurement groups in total. LTE €248.06 includes all 23 material groups. Shipping/taxes and supplier model/CAM/process approval remain outstanding. PROTO-02 is retained as historical evidence.
+
+## PROTO-02 prototype hardware
+
+[Updated fabrication packages for the central unit, COP-XE and 4G/LTE](output/elena_prototyp_v02/README.md): five PCBs per type, two assembled, including BOM/CPL, Gerbers, drills, A3 documents and [native KiCad sources](hardware/elena_prototyp_v02/README.md). COP-XE uses factory-wired, pluggable microphone and speaker parts; separate microphone/LED carrier PCBs are omitted. The new microphone requires MICBIAS=AVDD during codec initialisation. Historical initial package status; see PROTO-03 for the associated historical uploads, quotations and outstanding approvals.
+
+## SMT-04 SMD hardware
+
+The previous SMD conversion for the **central unit, COP-E, COP-XE and 4G/LTE** is documented in [SMT-04](hardware/elena_smt_v04/README.en.md): native KiCad sources, rearranged A3 schematics, true-scale PCB PDFs, manufacturing packages for 25 assembled boards each, and updated installation views. That older COP-XE revision includes separate SMD microphone and LED carriers. [CAD check summary](output/elena_smt_v04/SMT4_Release/Pruefuebersicht.json).
+
+SMT-04 uses SMD connectors and conventional filled/capped through vias. Speakers and wires still require mechanical final assembly. Supplier CAM/model alignment and physical qualification are required before series approval. The following V02/SER-02 documents and published enclosure viewers show earlier revisions; SMT-04 has its own source files and mounting instructions.
+
+## Cost-optimized series hardware SER-02
+
+[Central unit, COP-E, COP-XE and LTE: native KiCad projects and A3 dossiers](hardware/elena_serie_v02/README.en.md). Fully routed engineering CAD with clear ERC/DRC reports and mechanical through vias. The 25-unit prices are planning figures; prototype qualification and manufacturing approval remain open.
+
+## JLC-01 prototype manufacturing
+
+[Manufacturing packages for the central unit, standard intercom and LTE board](output/jlcpcb_fertigung_v01/README.md): five PCBs per PCB type, two assembled, including BOM, CPL, Gerbers, assembly panels and A3 drawings. [Native sources and SPE Class14 changes](hardware/elena_jlc_v01/README.md). This hardware revision requires the documented separate A2 power feed and matching commissioning parameters. No manufacturing order has been placed.
 
 ## Project description
 
@@ -145,7 +179,13 @@ The laboratory comprises a **Waveshare ESP32-S3-Touch-LCD-4.3B central unit** an
 
 Newer firmware adds an optional standard SIP profile for site integration; configuration and limitations are covered by the [interface notes](webzentrale/docs/SCHNITTSTELLEN.md). Published V09 binaries must be evaluated against their individual build records. Real control-centre interoperability and acoustic acceptance remain required.
 
-### Current delivery – 15 December 2026
+### V0.11.10 – Call setup and remote-audio indicator
+
+[Windows configuration and firmware](output/software_v11_10_callfix/) · [Update and test notes](docs/SOFTWARE_V11_10.md) · [Car indicator](output/software_v11_10_callfix/UI/fahrkorb_speaking.png) · [Machine-room indicator](output/software_v11_10_callfix/UI/maschinenraum_speaking.png).
+
+Corrected P100 acknowledgement after RTP silence gaps, media processing and station reconnection after a central restart. Both station variants show received control-centre audio using a large speaker pictogram. The central and car modules were updated and tested together; the user confirmed the audible test announcement and visible indicator on the car. Machine-room firmware and drawing previews were checked without physical machine-room hardware. Final optical acceptance of the earlier RGB display change remains separate.
+
+### Previous delivery – 15 December 2026
 
 [Verified Windows and firmware package](output/ELENA_Aktuell_20261215.zip) · [Central V0.11.8 and stations V0.11.7](docs/SOFTWARE_V11_8.md) · [Windows V0.11.5 guide](docs/SOFTWARE_V11_5.md) · [SIP connections](webzentrale/docs/SIP_ANSCHLUESSE.md).
 

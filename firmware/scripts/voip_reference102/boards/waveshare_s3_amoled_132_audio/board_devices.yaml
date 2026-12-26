@@ -1,0 +1,37 @@
+# Copyright (c) 2026 Joerg Harzmann.
+# Board Manager requires separate logical ADC/DAC devices for a duplex ES8311.
+# 0x30 is the codec_dev 8-bit address; the physical 7-bit address is 0x18.
+devices:
+  - name: audio_adc
+    type: audio_codec
+    chip: es8311
+    config:
+      adc_enabled: true
+      dac_cfg:
+        ref_enable: true
+      sys_cfg:
+        no_mclk: false
+      adc_cfg:
+        label: [FC, RE]
+    peripherals:
+      - name: i2s_audio_in
+      - name: i2c_master
+        address: 0x30
+        frequency: 400000
+  - name: audio_dac
+    type: audio_codec
+    chip: es8311
+    config:
+      dac_enabled: true
+      dac_cfg:
+        ref_enable: true
+      sys_cfg:
+        no_mclk: false
+    peripherals:
+      - name: gpio_power_amp
+        gain: 0.0
+        pa_active_level: 1
+      - name: i2s_audio_out
+      - name: i2c_master
+        address: 0x30
+        frequency: 400000

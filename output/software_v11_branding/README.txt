@@ -1,3 +1,6 @@
+ARCHIVIERTE TESTVERSION - Firmware dieses historischen Pakets ist nicht aktuell freigegeben.
+Aktuelle Mini-Beta: Pi107f Ethernet; siehe output/firmware_beta/README.md und FIRMWARE_STATUS.json.
+
 ﻿ELENA-Konfiguration V0.11.0 – Icons V3 und Original-Logo
 
 Das ZIP vollständig in einen neuen Ordner entpacken.

@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "development": {
+    "state": "paused",
+    "resume_condition": "SPE-Versuchstraeger fuer Zentrale und Fahrkorb verfuegbar"
+  },
+  "mini_beta": {
+    "name": "Pi107f Ethernet Beta",
+    "status": "approved_beta",
+    "version": "0.13.5-w5500-fix109",
+    "target": "fahrkorb_s3_w5500_fix109",
+    "build": "831b5282a90042ccdf6b3b8304cd3b0074b9add1e848490221c73a79df33e4ee",
+    "required_runtime": {
+      "ethernet_spi_mhz": 4,
+      "wifi": "off",
+      "codec": "PCMA64",
+      "protocol": 4,
+      "duplex": "full",
+      "prefill_frames": [
+        21,
+        17,
+        22
+      ]
+    },
+    "package": {
+      "path": "output/firmware_beta/Pi107f_Ethernet_Beta.zip",
+      "bytes": 3808097,
+      "sha256": "4325bee5598156903c3f82c36086aab3c0c0b2fe4da1710bc5471a54c3a1abb5",
+      "status": "approved_beta",
+      "file_count": 278
+    }
+  },
+  "other_firmware": {
+    "status": "archived_test",
+    "approval": false,
+    "scope": "All other Mini, Waveshare, ESP32 central and legacy firmware versions; source target names alone do not confer approval."
+  },
+  "test_archives": [
+    {
+      "path": "output/archive/firmware_tests/Mini105_TEST.zip",
+      "bytes": 3656161,
+      "sha256": "31d0db3dfc2e4a793ff5d1182478a28428d8b66a70da968a0b66e1858546013b",
+      "status": "archived_test",
+      "file_count": 256
+    },
+    {
+      "path": "output/archive/firmware_tests/Pi107c_WLAN_TEST.zip",
+      "bytes": 3694599,
+      "sha256": "922da05796ab3a6f9d47f7eb5c4354440aaa85fbe4117c5a5e72ba54aae19238",
+      "status": "archived_test",
+      "file_count": 265
+    },
+    {
+      "path": "output/archive/firmware_tests/Pi107d_SPI1_TEST.zip",
+      "bytes": 3746814,
+      "sha256": "47c9eebe27d4d40ca94e51f55dc047eb61f791b2f6322222d69dafd4b2bea840",
+      "status": "archived_test",
+      "file_count": 266
+    },
+    {
+      "path": "output/archive/firmware_tests/Pi107d2_SPI4_TEST.zip",
+      "bytes": 3748342,
+      "sha256": "8de5d6034680c39829eb55b1c2db507e5b6f668f37042f1cf55912cb99d9eb1c",
+      "status": "archived_test",
+      "file_count": 266
+    },
+    {
+      "path": "output/archive/firmware_tests/Pi107e_Diagnose_TEST.zip",
+      "bytes": 3762119,
+      "sha256": "2a6b6d4e03c6ddf82291591726d6b945fd7bbbf7a96b85795caff1d786dfb2de",
+      "status": "archived_test",
+      "file_count": 269
+    },
+    {
+      "path": "output/archive/firmware_tests/Pi107g_WLAN_TEST.zip",
+      "bytes": 3750947,
+      "sha256": "cd67984a5125b8d3aa68e50974b6ad6ac5967376620e02fa0aa1b8cb89038c75",
+      "status": "archived_test",
+      "file_count": 278
+    },
+    {
+      "path": "output/archive/firmware_tests/Aktueller_Entwicklungsstand_TEST.zip",
+      "bytes": 3132637,
+      "sha256": "53ab72ce4f4c2376524192545f6f5520d87ce2e911660b7c282ea1d6b98a03f7",
+      "status": "archived_test",
+      "file_count": 272
+    },
+    {
+      "path": "output/archive/firmware_tests/Historische_Firmware_TEST_01.zip",
+      "bytes": 13031687,
+      "sha256": "c81a0d6ca20b5d21422f6c337f77629557500947edb59b42bc231435207f5ad8",
+      "status": "archived_test",
+      "file_count": 61
+    },
+    {
+      "path": "output/archive/firmware_tests/Historische_Firmware_TEST_02.zip",
+      "bytes": 12556268,
+      "sha256": "acbe4f2af7ebcdfdab4b116e92c18f69b1169f8749796e7ce747108b68ea592b",
+      "status": "archived_test",
+      "file_count": 65
+    },
+    {
+      "path": "output/archive/firmware_tests/Historische_Firmware_TEST_03.zip",
+      "bytes": 6632076,
+      "sha256": "34a19bf5f62c4743fd15a5cfa324e57d54a13391fd0fd29b5bdc0f24fe5c26ff",
+      "status": "archived_test",
+      "file_count": 37
+    }
+  ],
+  "hardware_scope": "Mini synthetic Ethernet beta; not a new SPE/acoustic/AEC/series qualification",
+  "no_firmware_rebuild": true
+}

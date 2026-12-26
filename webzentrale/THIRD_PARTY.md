@@ -19,3 +19,5 @@ Eigener Code unterliegt der Projektlizenz im übergeordneten Verzeichnis. Fremdl
 | Python / Debian-Basisimages | PSF-Lizenz bzw. enthaltene Komponentenlizenzen |
 
 Die P100-/DSP-Testgrundlage stammt aus dem eigenen ELENA-Laborprojekt. Der Protokolldienst speichert keine Sprachdaten. Die Referenz 2N dient dem Funktionsvergleich; es wurde kein 2N-Programmcode übernommen.
+
+PDF-Kundenberichte verwenden die mit ReportLab gelieferte Schrift Bitstream Vera. Der vollständige Copyright- und Lizenzhinweis ist in `../LICENSES/Bitstream_Vera.txt`, im globalen Drittanbieterhinweis und in den PDF-Metadaten enthalten. pypdf wird ausschließlich zur PDF-Prüfung in der Testumgebung verwendet.

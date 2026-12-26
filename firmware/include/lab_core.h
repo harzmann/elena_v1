@@ -101,7 +101,7 @@ public:
 // 31-tap Hamming low-pass, cutoff 3.4 kHz at 16 kHz. Stateful 2:1 converter.
 class Resampler {
     float hist_[31]={},coeff_[31]={};int at_=0;
-    float filter(float x){hist_[at_]=x;double sum=0;for(int k=0;k<31;k++)sum+=hist_[(at_-k+31)%31]*coeff_[k];at_=(at_+1)%31;return sum;}
+    float filter(float x){hist_[at_]=x;float sum=0;for(int k=0;k<31;k++)sum+=hist_[(at_-k+31)%31]*coeff_[k];at_=(at_+1)%31;return sum;}
 public:
     Resampler(){double sum=0;for(int i=0;i<31;i++){int j=i-15;double v=j?sin(2*3.141592653589793*.2125*j)/(3.141592653589793*j):.425;coeff_[i]=v*(.54-.46*cos(2*3.141592653589793*i/30));sum+=coeff_[i];}for(auto& c:coeff_)c/=sum;}
     void reset(){memset(hist_,0,sizeof(hist_));at_=0;}
@@ -120,30 +120,63 @@ inline size_t rtp(uint8_t* out,const int16_t* pcm,uint16_t seq,uint32_t ts,uint3
     out[0]=0x80;out[1]=8;put16(out+2,seq);put32(out+4,ts);put32(out+8,ssrc);for(int i=0;i<FRAME;i++)out[12+i]=alaw(pcm[i]);return 12+FRAME;
 }
 // Small, bounded RTP reorder buffer (160 samples per PCMA packet only).
-class Jitter {
-    struct Slot{bool used=false;uint16_t seq=0;int16_t data[FRAME]={};};Slot slots_[8];
-    bool started_=false,ssrcSet_=false;uint16_t expected_=0;uint32_t ssrc_=0;int warm_=0;
+template<unsigned Capacity=16,unsigned MaxPrefill=9> class JitterBuffer {
+    struct Slot{bool used=false;uint16_t seq=0;int16_t data[FRAME]={};uint32_t receivedUs=0;};Slot slots_[Capacity];
+    bool started_=false,ssrcSet_=false,rebuffering_=false;uint16_t expected_=0,newest_=0;uint32_t ssrc_=0;int warm_=0,missing_=0;unsigned prefill_=3;
 public:
-    uint32_t lost=0,late=0,overflow=0;
-    void reset(){for(auto& s:slots_)s.used=false;started_=ssrcSet_=false;warm_=0;lost=late=overflow=0;}
-    bool push(const RtpView& v){
+    uint32_t lost=0,late=0,overflow=0,resyncs=0;
+    bool timing_=false,haveTransit_=false,haveRx_=false;uint16_t highestRx_=0;
+    uint32_t rxGaps=0,rxOld=0,rxDuplicates=0;uint32_t baseUs_=0,baseStamp_=0;
+    uint32_t waitCount=0,waitMaxUs=0,waitMinUs=UINT32_MAX;uint64_t waitTotalUs=0;
+    int32_t transitMinUs=0,transitMaxUs=0;
+    explicit JitterBuffer(unsigned prefill=3,bool timing=false):prefill_(std::max(3u,std::min(MaxPrefill,prefill))),timing_(timing){static_assert(Capacity>=MaxPrefill&&Capacity<=32,"Bounded jitter storage");}
+    void configure(unsigned prefill){prefill_=std::max(3u,std::min(MaxPrefill,prefill));reset();}
+    unsigned prefillFrames() const{return prefill_;}
+    unsigned capacityFrames() const{return Capacity;}
+    bool primed() const{return started_;}
+    uint16_t nextSequence() const{return expected_;}
+    unsigned queued() const{unsigned n=0;for(const auto& s:slots_)if(s.used)n++;return n;}
+    bool nextBuffered() const{for(const auto& s:slots_)if(s.used&&s.seq==expected_)return true;return false;}
+    void reset(){for(auto& s:slots_)s.used=false;started_=ssrcSet_=rebuffering_=false;warm_=missing_=0;lost=late=overflow=resyncs=0;waitCount=waitMaxUs=0;waitMinUs=UINT32_MAX;waitTotalUs=0;haveTransit_=haveRx_=false;rxGaps=rxOld=rxDuplicates=0;transitMinUs=transitMaxUs=0;}
+    bool push(const RtpView& v,uint32_t nowUs=0){
         if(v.pt!=8||v.size!=FRAME)return false;
-        if(!ssrcSet_){ssrc_=v.ssrc;ssrcSet_=true;expected_=v.seq;}
+        if(!ssrcSet_){ssrc_=v.ssrc;ssrcSet_=true;expected_=newest_=v.seq;}
         if(v.ssrc!=ssrc_)return false;
-        int16_t delta=int16_t(v.seq-expected_);if(started_&&delta<0){late++;return false;}
+        if(timing_){if(!haveRx_){highestRx_=v.seq;haveRx_=true;}else{int16_t d=int16_t(v.seq-highestRx_);if(d>0){rxGaps+=unsigned(d-1);highestRx_=v.seq;}else if(d<0)rxOld++;else rxDuplicates++;}}
+        if(timing_){if(!haveTransit_){baseUs_=nowUs;baseStamp_=v.timestamp;haveTransit_=true;}int32_t transit=int32_t(uint32_t(nowUs-baseUs_)-uint32_t(v.timestamp-baseStamp_)*125u);transitMinUs=std::min(transitMinUs,transit);transitMaxUs=std::max(transitMaxUs,transit);}
+        int16_t delta=int16_t(v.seq-expected_);
+        // A sender may suppress silence: playout keeps advancing, RTP sequence
+        // numbers do not. Rebuffer a fresh packet after sustained underflow;
+        // duplicates, old packets and another SSRC cannot restart the stream.
+        if(missing_>=8&&int16_t(v.seq-newest_)>0&&(delta<0||delta>32)){
+            for(auto& s:slots_)s.used=false;expected_=v.seq;started_=false;rebuffering_=true;warm_=missing_=0;delta=0;resyncs++;
+        }
+        if((started_||rebuffering_)&&delta<0){late++;return false;}
         if(delta>32||delta< -8){overflow++;return false;}
         if(!started_&&delta<0)expected_=v.seq;
         for(auto& s:slots_)if(s.used&&s.seq==v.seq)return false;
-        for(auto& s:slots_)if(!s.used){s.used=true;s.seq=v.seq;for(int i=0;i<FRAME;i++)s.data[i]=unalaw(v.data[i]);return true;}
+        bool full=true;for(const auto& s:slots_)if(!s.used){full=false;break;}
+        // Copyright (c) 2026 Joerg Harzmann. A delayed burst must not leave
+        // playout permanently behind a full queue. Only a fresh packet of the
+        // acquired stream can discard that backlog and start bounded playout.
+        if(full){
+            overflow++;
+            if(int16_t(v.seq-newest_)<=0)return false;
+            for(auto& s:slots_)s.used=false;
+            expected_=v.seq;started_=false;rebuffering_=true;warm_=missing_=0;resyncs++;
+        }
+        for(auto& s:slots_)if(!s.used){s.used=true;s.seq=v.seq;s.receivedUs=nowUs;if(int16_t(v.seq-newest_)>0)newest_=v.seq;for(int i=0;i<FRAME;i++)s.data[i]=unalaw(v.data[i]);return true;}
         overflow++;return false;
     }
-    bool pop(int16_t* out){
+    bool pop(int16_t* out,uint32_t nowUs=0){
         memset(out,0,FRAME*2);if(!ssrcSet_)return false;
-        if(!started_){if(++warm_<3)return false;started_=true;}
-        bool got=false;for(auto& s:slots_)if(s.used&&s.seq==expected_){memcpy(out,s.data,FRAME*2);s.used=false;got=true;break;}
-        if(!got)lost++;expected_++;return got;
+        if(!started_){if(unsigned(++warm_)<prefill_)return false;started_=true;rebuffering_=false;}
+        bool got=false;for(auto& s:slots_)if(s.used&&s.seq==expected_){memcpy(out,s.data,FRAME*2);s.used=false;got=true;if(timing_){uint32_t wait=nowUs-s.receivedUs;waitCount++;waitTotalUs+=wait;waitMaxUs=std::max(waitMaxUs,wait);waitMinUs=std::min(waitMinUs,wait);}break;}
+        if(got)missing_=0;else{lost++;if(missing_<8)missing_++;}expected_++;return got;
     }
 };
+
+using Jitter=JitterBuffer<>;
 
 enum class PState{Idle,WaitStart,Sending,WaitAck,Voice,Done,Failed};
 class P100Sender {

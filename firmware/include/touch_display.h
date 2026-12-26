@@ -7,10 +7,12 @@
 #include "device_config.h"
 #include "service_intercom.h"
 #if NODE_ROLE == 0
+#include "central_features76.h"
 #include "elena_logo10.h"
-#if !CONFIG_SPIRAM_XIP_FROM_PSRAM || !CONFIG_LCD_RGB_ISR_IRAM_SAFE
-#error "Central RGB display requires rebuilt SDK: PSRAM XIP and IRAM-safe RGB ISR (custom_sdkconfig)."
+#if !CONFIG_SPIRAM_XIP_FROM_PSRAM || !CONFIG_LCD_RGB_ISR_IRAM_SAFE || CONFIG_ESP32S3_DATA_CACHE_LINE_SIZE != 64
+#error "Central RGB display requires rebuilt SDK: PSRAM XIP, IRAM-safe RGB ISR and 64-byte data-cache lines (custom_sdkconfig)."
 #endif
+#include "central_rgb19.h"
 #endif
 namespace display08 {
 inline Arduino_ESP32QSPI* qspiBus=nullptr;
@@ -21,16 +23,7 @@ inline volatile uint32_t renderedFrames=0;
 inline std::atomic<bool> bufferedReady{false};
 inline std::atomic<bool> freezeRendering{false};
 #if NODE_ROLE == 0
-// Never clear the framebuffer currently scanned by the RGB DMA engine.
-// Compose a complete frame in PSRAM, then publish it with one bitmap transfer.
-class BufferedCentralCanvas : public Arduino_Canvas {
-public:
-    explicit BufferedCentralCanvas(Arduino_G* output):Arduino_Canvas(800,480,output){}
-    bool begin(int32_t speed=GFX_NOT_DEFINED) override {
-        if(!_framebuffer)_framebuffer=static_cast<uint16_t*>(heap_caps_aligned_alloc(64,800u*480u*2u,MALLOC_CAP_SPIRAM|MALLOC_CAP_8BIT));
-        return _framebuffer&&Arduino_Canvas::begin(speed);
-    }
-};
+inline display19::CentralCanvas* centralCanvas=nullptr;
 #else
 inline Arduino_CO5300* stationPanel=nullptr;
 // Compose in PSRAM, then transfer one complete RGB565 bitmap to panel GRAM.
@@ -61,12 +54,13 @@ inline void dateText(char* out,size_t n){
     snprintf(out,n,"%02d.%02d.%04d %02d:%02d:%02d %s",t.day,t.month,t.year,t.hour,t.minute,t.second,offset==7200?"CEST":"CET");
 }
 inline bool begin(const device::Config& c){
-    cfg=c;views=xQueueCreate(1,sizeof(touch08::View));actions=xQueueCreate(8,sizeof(touch08::Action));
+    cfg=c;
 #if NODE_ROLE == 0
-    // Two internal-RAM DMA bounce buffers prevent PSRAM render/copy bursts
-    // from starving the continuously clocked RGB peripheral (10 scanlines).
-    auto panel=new Arduino_ESP32RGBPanel(5,3,46,7,1,2,42,41,40,39,0,45,48,47,21,14,38,18,17,10,0,8,4,8,0,16,4,16,1,16000000,false,0,0,800*10);
-    gfx=new BufferedCentralCanvas(new Arduino_RGB_Display(800,480,panel,0,true));
+    if(!features76::display())return false;
+#endif
+    views=xQueueCreate(1,sizeof(touch08::View));actions=xQueueCreate(8,sizeof(touch08::Action));
+#if NODE_ROLE == 0
+    centralCanvas=new display19::CentralCanvas();gfx=centralCanvas;
 #else
     auto bus=new Arduino_ESP32QSPI(10,11,12,13,14,15);qspiBus=bus;
 #ifdef LAB_DUPLEX_V09
@@ -131,11 +125,13 @@ inline void simulatorStatusLine(){
     text(775-int(strlen(label))*12,370,label,2,color);
 }
 inline void centralDraw(){
-    gfx->fillRect(0,0,800,420,UI_BG);gfx->fillRect(0,0,800,58,UI_NAVY);
+    // Both alternating buffers need a complete background, including the
+    // navigation gaps and rounded corners below y=420.
+    gfx->fillScreen(UI_BG);gfx->fillRect(0,0,800,58,UI_NAVY);
 #if NODE_ROLE == 0
     gfx->draw16bitRGBBitmap(8,3,const_cast<uint16_t*>(logo10::pixels),40,52);
 #endif
-    text(64,18,"ELENA ZENTRALE V0.11.8",3);wifiHeader();telemetryHeader();callHeader();
+    text(64,18,"ELENA ZENTRALE V0.11.9",3);wifiHeader();telemetryHeader();callHeader();
     if(page==0){
         text(24,78,state.wifi?"WLAN verbunden":"WLAN getrennt",2,state.wifi?UI_GREEN:UI_YELLOW);text(465,78,state.ip);
         text(24,120,state.f?"Fahrkorb: ONLINE":"Fahrkorb: OFFLINE",2,state.f?UI_GREEN:UI_YELLOW);
@@ -238,6 +234,15 @@ inline void stationWifiHeader(){
     char label[16];if(state.wifi)snprintf(label,sizeof(label),"%d dBm",state.rssi);else snprintf(label,sizeof(label),"%s",state.wifiConfigured?"VERBIND.":"AUS");
     text(248,43,label,1,color);
 }
+inline void remoteSpeaker(){
+    // Large, steady speaker symbol; activity comes from the central audio path.
+    for(int radius:{28,40,52})gfx->drawCircle(218,205,radius,UI_WHITE);
+    gfx->fillRect(163,151,56,108,UI_BLUE);
+    gfx->fillRect(171,193,21,24,UI_WHITE);
+    gfx->fillTriangle(192,193,218,176,218,234,UI_WHITE);
+    gfx->fillTriangle(192,193,218,234,192,217,UI_WHITE);
+    text(149,262,"NOTRUFZENTRALE",2);text(170,285,"SPRICHT",3);
+}
 inline void stationDraw(){
     gfx->fillScreen(UI_BG);
     stationWifiHeader();
@@ -246,8 +251,10 @@ inline void stationDraw(){
 #if NODE_ROLE == 2
     bool active=(state.service||state.conference)&&available,waiting=state.pending;
     uint16_t color=active?UI_GREEN:waiting?UI_YELLOW:available&&(state.serviceReady||state.joinReady)?UI_BLUE:UI_NAVY;
+    bool remote=active&&state.mediaReady&&state.remoteSpeaking;if(remote)color=UI_BLUE;
     gfx->fillRoundRect(90,150,286,180,28,color);
-    if(active&&state.full){text(143,195,"FREI",3);text(143,246,"SPRECHEN",3);}
+    if(remote)remoteSpeaker();
+    else if(active&&state.full){text(143,195,"FREI",3);text(143,246,"SPRECHEN",3);}
     else if(active){text(161,195,"SPRECHEN",3);text(179,246,"HALTEN",3);}
     else if(waiting){text(121,195,"RUF WIRD",3);text(137,246,"AUFGEBAUT",3);}
     else{text(state.joinReady?143:161,174,state.joinReady?"KONFERENZ":"FAHRKORB",3);text(170,219,state.joinReady?"BEITRETEN":"ANRUFEN",3);text(134,267,"2 SEK HALTEN",3);}
@@ -262,10 +269,13 @@ inline void stationDraw(){
     }
 #else
     bool waiting=state.pending,active=state.active;uint16_t color=active?UI_GREEN:waiting?UI_YELLOW:available?UI_RED:UI_NAVY;
+    bool remote=active&&available&&state.mediaReady&&state.remoteSpeaking;if(remote)color=UI_BLUE;
     if(state.service){active=false;color=available?UI_RED:UI_NAVY;text(119,118,"SERVICE VERBUNDEN",2,UI_GREEN);}
     gfx->fillRoundRect(90,150,286,180,28,color);
-    text(active?125:waiting?121:145,195,active?(state.full?"FREI":state.talking?"LEITSTELLE":"BITTE") :waiting?"RUF WIRD":"NOTRUF",3);
-    text(active?145:waiting?137:124,246,active?(state.full?"SPRECHEN":state.talking?"SPRICHT":"SPRECHEN"):waiting?"AUFGEBAUT":"2 SEK HALTEN",3);
+    if(remote)remoteSpeaker();else{
+        text(active?125:waiting?121:145,195,active?(state.full?"FREI":state.talking?"LEITSTELLE":"BITTE") :waiting?(state.waitingOperator?"WARTE AUF":"RUF WIRD"):"NOTRUF",3);
+        text(active?145:waiting?137:124,246,active?(state.full?"SPRECHEN":state.talking?"SPRICHT":"SPRECHEN"):waiting?(state.waitingOperator?"ZENTRALE":"AUFGEBAUT"):"2 SEK HALTEN",3);
+    }
     gfx->fillRoundRect(115,308,236,10,3,UI_BG);gfx->fillRoundRect(115,308,236*hold.progress/1000,10,3,UI_WHITE);
     const char* footer=!state.configured?"USB konfigurieren":!state.wifi?"WLAN getrennt":!state.link?"Zentrale fehlt":!state.audio?"Audiofehler":state.service?(state.technicianTalking?"Techniker spricht":"Bitte sprechen"):state.failed?"Ruf fehlgeschlagen":active?"P100 bestaetigt":waiting?"Bitte warten":"Bereit";
     int x=(466-int(strlen(footer))*12)/2;text(x,352,footer,2,state.failed?UI_YELLOW:UI_WHITE);
@@ -293,6 +303,9 @@ inline void tap(touch08::Point p){
     }
 }
 inline void tick(){
+#if NODE_ROLE == 0
+    if(!features76::display())return;
+#endif
     if(views)xQueuePeek(views,&state,0);touch08::Point p;bool ok=board08::point(p);touchReady=ok;if(!ok)touchErrors++;
     p=touch08::transform(p,NODE_ROLE==0?800:466,NODE_ROLE==0?480:466,cfg.touch_transform);lastPoint=p;
 #if NODE_ROLE == 0
@@ -309,7 +322,9 @@ inline void tick(){
 #endif
     static uint32_t lastDraw=0;if(ready&&!freezeRendering.load()&&millis()-lastDraw>=250){lastDraw=millis();
 #if NODE_ROLE == 0
+        if(!centralCanvas->prepare())return;
         centralDraw();gfx->flush();renderedFrames++;
+        if(!centralCanvas->healthy()){ready=false;bufferedReady.store(false);}
 #else
         stationDraw();gfx->flush();renderedFrames++;
 #endif

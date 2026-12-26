@@ -1,0 +1,6 @@
+# Copyright (c) 2026 Joerg Harzmann.
+board: waveshare_s3_amoled_132_audio
+chip: esp32s3
+version: 1.0.0
+description: "ELENA reference: Waveshare ESP32-S3-Touch-AMOLED-1.32, audio only, N8R8"
+manufacturer: "Waveshare"

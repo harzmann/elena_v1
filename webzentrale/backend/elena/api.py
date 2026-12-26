@@ -11,10 +11,11 @@ import shutil
 import time
 from collections import defaultdict, deque
 from datetime import timedelta
+from typing import Literal
 from xml.sax.saxutils import escape
 import httpx
 import jwt
-from fastapi import FastAPI, Depends, HTTPException, UploadFile, File, Query, Header, WebSocket, WebSocketDisconnect
+from fastapi import FastAPI, Depends, HTTPException, UploadFile, File, Query, Header, WebSocket, WebSocketDisconnect, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.exception_handlers import request_validation_exception_handler
 from fastapi.encoders import jsonable_encoder
@@ -43,6 +44,14 @@ from .internet_voice import router as internet_voice_router
 from .service_numbers import router as service_numbers_router
 from .sip_connections import router as sip_connections_router, runtime as sip_runtime
 from .logging_utils import protect_websocket_logs
+from .user_preferences import router as preferences_router, language_for, store_language
+from .sales_api import router as sales_router
+from .customers import router as customers_router, visible_query as customer_query, payload as customer_payload
+from .asset_management import router as asset_management_router, payload as asset_payload, edit_asset as update_asset_metadata
+from .device_management import router as device_management_router, payload as device_payload
+from .operators import router as operators_router, internal_router as operator_internal_router
+from .archive_api import router as archive_router
+from .telephony_control import router as telephony_control_router
 
 protect_websocket_logs()
 
@@ -59,11 +68,21 @@ async def lifespan(app):
 
 app = FastAPI(
     title="ELENA Webzentrale",
-    version="0.12.0",
+    version="0.24.3",
     docs_url="/api/docs",
     openapi_url="/api/openapi.json",
     lifespan=lifespan,
 )
+
+
+@app.middleware("http")
+async def telemetry_arrival(request: Request, call_next):
+    """Copyright (c) 2026 Jörg Harzmann. One server arrival clock per immutable batch."""
+    if request.method == 'POST' and request.url.path in {'/api/v1/ingest/telemetry', '/api/v1/ingest/telemetry/batch'}:
+        # Capture before body validation/auth/processing. Retries keep the first
+        # persisted receipt through existing duplicate checks, never overwrite it.
+        request.state.telemetry_received_at = now()
+    return await call_next(request)
 
 
 @app.exception_handler(RequestValidationError)
@@ -82,12 +101,22 @@ app.include_router(internet_voice_router)
 
 app.include_router(service_numbers_router)
 app.include_router(sip_connections_router)
+app.include_router(preferences_router)
+app.include_router(sales_router)
+app.include_router(customers_router)
+app.include_router(asset_management_router)
+app.include_router(device_management_router)
+app.include_router(operators_router)
+app.include_router(operator_internal_router)
+app.include_router(archive_router)
+app.include_router(telephony_control_router)
 API = "/api/v1"
 login_attempts = defaultdict(deque)
 
 
 def public(row):
     excluded = {"credential_hash", "sip_secret"}
+    if isinstance(row,m.Device): excluded.update({"archived_by","archive_reason"})
     return {col.name: getattr(row, col.name) for col in row.__table__.columns if col.name not in excluded}
 
 
@@ -177,27 +206,19 @@ def me(actor: Actor = Depends(current_actor), db: Session = Depends(get_db)):
         "roles": sorted(actor.roles),
         "asset_ids": asset_ids(db, actor),
         "display_name": next((x.display_name for x in actor.memberships if x.display_name), actor.subject),
+        "language": language_for(db, actor.subject),
     }
 
 
 @app.get(API + "/customers")
 def customers(actor: Actor = Depends(current_actor), db: Session = Depends(get_db)):
-    query = select(m.Customer)
-    if not actor.global_access:
-        direct = [x.customer_id for x in actor.memberships if x.customer_id]
-        query = query.where(
-            or_(
-                m.Customer.id.in_(direct),
-                m.Customer.id.in_(select(m.Asset.customer_id).where(m.Asset.id.in_(asset_ids(db, actor)))),
-            )
-        )
-    return [public(x) for x in db.scalars(query.order_by(m.Customer.name))]
+    return [customer_payload(row,actor) for row in db.scalars(customer_query(db,actor).order_by(m.Customer.name))]
 
 
 @app.post(API + "/customers", status_code=201)
 def add_customer(data: s.CustomerInput, actor: Actor = Depends(current_actor), db: Session = Depends(get_db)):
     actor.require("operator_admin")
-    return public(services.create_customer(db, data, actor.subject))
+    return customer_payload(services.create_customer(db, data, actor.subject),actor,True)
 
 
 @app.get(API + "/assets")
@@ -205,10 +226,7 @@ def assets(actor: Actor = Depends(current_actor), db: Session = Depends(get_db))
     result = []
     technical_ids = set(asset_ids(db, actor, technical=True))
     for row in db.scalars(select(m.Asset).where(m.Asset.id.in_(asset_ids(db, actor))).order_by(m.Asset.name)):
-        item = public(row)
-        if row.id not in technical_ids:
-            item.pop("rescue_instructions", None)
-            item.pop("contacts", None)
+        item = asset_payload(db,actor,row,technical_ids)
         result.append(item)
     return result
 
@@ -220,31 +238,22 @@ def add_asset(data: s.AssetInput, actor: Actor = Depends(current_actor), db: Ses
         x.customer_id for x in actor.memberships if x.role == "customer_admin"
     }:
         fail(403, "Keine Kundenadministration für diesen Kunden")
-    if not db.get(m.Customer, data.customer_id):
+    customer_row = db.scalar(select(m.Customer).where(m.Customer.id == data.customer_id).with_for_update())
+    if not customer_row:
         fail(404, "Kunde nicht gefunden")
+    if customer_row.archived_at is not None:
+        fail(409, "Für neue Anlagen den archivierten Kunden zuerst wiederherstellen")
     row = m.Asset(**data.model_dump())
     db.add(row)
     db.flush()
     services.audit(db, actor.subject, "asset.created", row.id, row)
     db.commit()
-    return public(row)
+    return asset_payload(db,actor,row)
 
 
 @app.put(API + "/assets/{identity}")
-def edit_asset(identity: str, data: s.AssetInput, actor: Actor = Depends(current_actor), db: Session = Depends(get_db)):
-    row = require_asset(db, actor, identity)
-    actor.require("operator_admin", "customer_admin")
-    if data.customer_id != row.customer_id:
-        fail(422, "Kundenzuordnung kann nicht verändert werden")
-    if "operator_admin" not in actor.roles and row.customer_id not in {
-        x.customer_id for x in actor.memberships if x.role == "customer_admin"
-    }:
-        fail(403, "Keine Kundenadministration")
-    for key, value in data.model_dump().items():
-        setattr(row, key, value)
-    services.audit(db, actor.subject, "asset.updated", row.id, row)
-    db.commit()
-    return public(row)
+def edit_asset(identity: str, data: s.AssetChange, actor: Actor = Depends(current_actor), db: Session = Depends(get_db)):
+    return update_asset_metadata(db,actor,identity,data)
 
 
 @app.get(API + "/devices")
@@ -252,17 +261,7 @@ def devices(actor: Actor = Depends(current_actor), db: Session = Depends(get_db)
     result = []
     technical_ids = set(asset_ids(db, actor, technical=True))
     for row in db.scalars(select(m.Device).where(m.Device.asset_id.in_(asset_ids(db, actor))).order_by(m.Device.name)):
-        value = public(row)
-        from .internet_voice import active, slot_of
-
-        value["voice_online"] = slot_of(row.sip_endpoint) in active
-        value["online"] = bool(row.last_seen and now() - row.last_seen < timedelta(seconds=180))
-        value["check_overdue"] = row.check_calls_enabled and now() > row.check_due_at + timedelta(
-            minutes=row.check_grace_minutes
-        )
-        if row.asset_id not in technical_ids:
-            value.pop("sip_endpoint", None)
-            value.pop("p100_id", None)
+        value = device_payload(db,actor,row,technical_ids)
         result.append(value)
     return result
 
@@ -311,16 +310,44 @@ def rotate_token(identity: str, actor: Actor = Depends(current_actor), db: Sessi
 
 @app.post(API + "/ingest/telemetry")
 def telemetry(
-    data: s.TelemetryInput,
+    data: s.TelemetryEnvelope,
+    request: Request,
     device: m.Device = Depends(device_auth),
     db: Session = Depends(get_db),
     expected_device: str | None = Header(default=None, alias="X-ELENA-Device-Id"),
 ):
     if expected_device is not None and expected_device != device.id:
         fail(403, "Gerätezugang gehört nicht zur eingerichteten Geräte-ID")
-    result = services.ingest(db, device, data)
+    result = services.ingest(db, device, data, received=request.state.telemetry_received_at)
     db.commit()
     return result
+
+
+@app.get(API + "/ingest/capabilities")
+def ingest_capabilities(device: m.Device = Depends(device_auth)):
+    return {"telemetry_versions": [1, 2], "device_id": device.id,
+            "telemetry_batch": {"max_records": 64, "path": API + "/ingest/telemetry/batch"}}
+
+
+@app.post(API + "/ingest/telemetry/batch")
+def telemetry_batch(
+    data: s.TelemetryBatch,
+    request: Request,
+    device: m.Device = Depends(device_auth),
+    db: Session = Depends(get_db),
+    expected_device: str | None = Header(default=None, alias="X-ELENA-Device-Id"),
+):
+    """Copyright (c) 2026 Jörg Harzmann. Atomic durable batch acknowledgement."""
+    if expected_device is not None and expected_device != device.id:
+        fail(403, "Gerätezugang gehört nicht zur eingerichteten Geräte-ID")
+    # Never acknowledge a prefix of a failed transaction. Retried immutable events
+    # use the same deduplication and conflict checks as the single-record API.
+    results = [services.ingest(db, device, sample, received=request.state.telemetry_received_at) for sample in data.samples]
+    db.commit()
+    return {"accepted": True, "device_id": device.id,
+            "event_ids": [str(sample.event_id) for sample in data.samples],
+            "duplicates": sum(result["duplicate"] for result in results),
+            "excluded_previous_run":sum(bool(result.get('excluded')) for result in results)}
 
 
 @app.get(API + "/ingest/identity")
@@ -350,6 +377,8 @@ def check_monitoring(
             incident.status = "closed"
             incident.closed_at = incident.updated_at = now()
             incident.resolution = "Kontrollrufüberwachung durch Administration deaktiviert; kein Kontrollruf empfangen"
+            from .archive_store import queue_source
+            queue_source(db,'incident',incident.id)
     services.audit(
         db,
         actor.subject,
@@ -406,16 +435,17 @@ async def import_csv(
         samples = list(csv_samples(data.decode("utf-8-sig"), identity, boot_id))
     except (ValueError, KeyError, UnicodeError) as exc:
         fail(422, str(exc))
-    accepted = duplicate = 0
+    accepted = duplicate = excluded = 0
     for sample in samples:
         result = services.ingest(db, device, sample)
         duplicate += result["duplicate"]
-        accepted += not result["duplicate"]
+        excluded += bool(result.get('excluded'))
+        accepted += not result["duplicate"] and not result.get('excluded')
     services.audit(
         db, actor.subject, "csv.imported", identity, db.get(m.Asset, device.asset_id), {"rows": len(samples)}
     )
     db.commit()
-    return {"accepted": accepted, "duplicates": duplicate}
+    return {"accepted": accepted, "duplicates": duplicate,"excluded_previous_run":excluded}
 
 
 @app.post(API + "/ingest/i2c")
@@ -436,32 +466,66 @@ def import_i2c(
 
 
 @app.get(API + "/incidents")
-def incidents(include_closed: bool = False, actor: Actor = Depends(current_actor), db: Session = Depends(get_db)):
+def incidents(include_closed: bool = False, closed_only: bool = False, emergency_only: bool = False, queue_only: bool = False,
+              offset: int = Query(default=0,ge=0), limit: int = Query(default=250,ge=1,le=250),
+              q: str = Query(default="",max_length=200), customer_id: str | None = None,
+              category: Literal["alarm","identity","check_overdue","fault"] | None = None,
+              actor: Actor = Depends(current_actor), db: Session = Depends(get_db)):
     query = incident_query(db, actor)
-    if not include_closed:
+    if category:
+        query=query.where(m.Incident.category==category)
+    if customer_id:
+        query=query.where(m.Incident.asset_id.in_(select(m.Asset.id).where(m.Asset.customer_id==customer_id)))
+    if q.strip():
+        needle=q.strip().lower()
+        query=query.where(or_(func.lower(m.Incident.title).contains(needle,autoescape=True),
+            m.Incident.asset_id.in_(select(m.Asset.id).where(or_(func.lower(m.Asset.name).contains(needle,autoescape=True),func.lower(m.Asset.address).contains(needle,autoescape=True)))),
+            m.Incident.device_id.in_(select(m.Device.id).where(or_(func.lower(m.Device.name).contains(needle,autoescape=True),func.lower(m.Device.p100_id).contains(needle,autoescape=True))))))
+    if emergency_only:
+        query=query.where(m.Incident.category.in_(("alarm","identity")))
+    if queue_only:
+        query=query.where(or_(m.Incident.assigned_to.is_(None),m.Incident.id.in_(select(m.Call.incident_id).where(
+            m.Call.ended_at.is_(None),m.Call.state.in_(("identifying","waiting","connecting"))))))
+    if closed_only:
+        query=query.where(m.Incident.status.not_in(services.ACTIVE))
+    elif not include_closed:
         query = query.where(m.Incident.status.in_(services.ACTIVE))
-    return [public(x) for x in db.scalars(query.order_by(m.Incident.created_at.desc()).limit(250))]
+    return [public(x) for x in db.scalars(query.order_by(m.Incident.created_at if queue_only else m.Incident.created_at.desc(),m.Incident.id).offset(offset).limit(limit))]
 
 
 @app.get(API + "/incidents/{identity}")
 def incident_detail(identity: str, actor: Actor = Depends(current_actor), db: Session = Depends(get_db)):
     row = require_incident(db, actor, identity)
+    from .incident_history import history
+    notes=list(db.scalars(select(m.Note).where(m.Note.incident_id == identity).order_by(m.Note.created_at)))
     return {
         **public(row),
-        "notes": [
-            public(x)
-            for x in db.scalars(select(m.Note).where(m.Note.incident_id == identity).order_by(m.Note.created_at))
-        ],
+        "notes": [public(note) for note in notes],
+        "history": history(db,identity,notes),
         "calls": [public(x) for x in db.scalars(select(m.Call).where(m.Call.incident_id == identity))],
     }
 
 
 @app.post(API + "/incidents/{identity}/status")
-def change_status(
+async def change_status(
     identity: str, data: s.IncidentChange, actor: Actor = Depends(current_actor), db: Session = Depends(get_db)
 ):
     actor.require("operator_admin", "dispatcher", "service_manager", "technician")
     row = require_incident(db, actor, identity)
+    if data.status=="speaking":
+        fail(409,"Der Gesprächszustand wird durch die tatsächliche Telefonieverbindung gesetzt")
+    if data.status in {"rescued", "false_alarm", "closed"}:
+        services.validate_incident_change(db, row, data, actor)
+        active = list(db.scalars(select(m.Call.id).where(
+            m.Call.incident_id == identity, m.Call.ended_at.is_(None),
+            m.Call.state.in_(("identifying", "waiting", "connecting", "connected")),
+        )))
+        db.commit()  # The protocol service persists call end through a separate DB connection.
+        for call_id in active:
+            await protocol_control({"action": "hangup", "call_id": call_id})
+            services.audit(db, actor.subject, "call.hangup", call_id,
+                           detail={"incident_id": identity, "reason": "incident." + data.status})
+            db.commit()
     services.change_incident(db, row, data, actor)
     return public(row)
 
@@ -471,22 +535,34 @@ def add_note(identity: str, data: s.NoteInput, actor: Actor = Depends(current_ac
     incident = require_incident(db, actor, identity)
     row = m.Note(incident_id=identity, author=actor.subject, text=data.text)
     db.add(row)
+    db.flush()
     services.audit(
-        db, actor.subject, "incident.note", identity, db.get(m.Asset, incident.asset_id) if incident.asset_id else None
+        db, actor.subject, "incident.note", identity, db.get(m.Asset, incident.asset_id) if incident.asset_id else None,
+        {"note_id":row.id}
     )
     db.commit()
     return public(row)
 
 
 @app.get(API + "/calls")
-def calls(actor: Actor = Depends(current_actor), db: Session = Depends(get_db)):
+def calls(kind: Literal["alarm","check","fault","service","outgoing","unknown"] | None = None,
+          q: str = Query(default="",max_length=200), customer_id: str | None = None,
+          offset: int = Query(default=0,ge=0),limit: int = Query(default=250,ge=1,le=250),
+          actor: Actor = Depends(current_actor), db: Session = Depends(get_db)):
     actor.require("operator_admin", "dispatcher", "service_manager", "technician")
     query = select(m.Call)
     if not actor.roles & {"operator_admin", "dispatcher"}:
         query = query.where(
             m.Call.device_id.in_(select(m.Device.id).where(m.Device.asset_id.in_(asset_ids(db, actor, technical=True))))
         )
-    return [public(x) for x in db.scalars(query.order_by(m.Call.created_at.desc()).limit(250))]
+    if kind:query=query.where(m.Call.kind==kind)
+    if customer_id:
+        query=query.where(m.Call.device_id.in_(select(m.Device.id).join(m.Asset).where(m.Asset.customer_id==customer_id)))
+    if q.strip():
+        needle=q.strip().lower()
+        query=query.where(or_(func.lower(m.Call.id).contains(needle,autoescape=True),
+            m.Call.device_id.in_(select(m.Device.id).join(m.Asset).where(or_(func.lower(m.Device.name).contains(needle,autoescape=True),func.lower(m.Device.p100_id).contains(needle,autoescape=True),func.lower(m.Asset.name).contains(needle,autoescape=True),func.lower(m.Asset.address).contains(needle,autoescape=True))))))
+    return [public(x) for x in db.scalars(query.order_by(m.Call.created_at.desc(),m.Call.id).offset(offset).limit(limit))]
 
 
 async def protocol_control(payload):
@@ -529,12 +605,18 @@ def telephony_profile(actor: Actor = Depends(current_actor)):
 
 
 @app.get(API + "/telephony/incoming")
-async def incoming_phone(actor: Actor = Depends(current_actor)):
+async def incoming_phone(actor: Actor = Depends(current_actor),db:Session=Depends(get_db)):
     actor.require("operator_admin", "dispatcher")
     member = next((x for x in actor.memberships if x.sip_endpoint), None)
     if not member:
         fail(409, "Kein persönlicher SIP-Arbeitsplatz eingerichtet")
-    return await protocol_control({"action": "incoming", "operator": member.sip_endpoint})
+    result=await protocol_control({"action": "incoming", "operator": member.sip_endpoint})
+    call=db.get(m.Call,result.get("call_id")) if result.get("call_id") else None
+    device=db.get(m.Device,call.device_id) if call and call.device_id else None
+    asset=db.get(m.Asset,device.asset_id) if device else None
+    customer=db.get(m.Customer,asset.customer_id) if asset else None
+    result.update(incident_id=call.incident_id if call else None,asset_name=asset.name if asset else "",customer_name=customer.name if customer else "",address=asset.address if asset else "")
+    return result
 
 
 @app.post(API + "/calls/{identity}/{action}")
@@ -542,7 +624,7 @@ async def control_call(
     identity: str, action: str, target: str = "", actor: Actor = Depends(current_actor), db: Session = Depends(get_db)
 ):
     actor.require("operator_admin", "dispatcher")
-    if action not in {"connect", "hangup", "transfer", "conference"}:
+    if action not in {"connect", "hangup", "transfer", "conference", "media-ready", "media-lost"}:
         fail(404, "Aktion nicht gefunden")
     row = db.get(m.Call, identity)
     if not row:
@@ -550,9 +632,16 @@ async def control_call(
     member = next((x for x in actor.memberships if x.sip_endpoint), None)
     if not member:
         fail(409, "Kein persönlicher SIP-Arbeitsplatz eingerichtet")
+    if action=="connect":
+        workplace=db.scalar(select(m.OperatorSession).where(m.OperatorSession.subject==actor.subject,m.OperatorSession.phone_claimed).order_by(m.OperatorSession.last_seen.desc()))
+        if workplace:
+            from .operators import connect as workplace_connect
+            return await workplace_connect(identity,s.OperatorAction(session_id=workplace.id),actor,db)
+        if db.scalar(select(m.OperatorSession.id).where(m.OperatorSession.subject==actor.subject).limit(1)):
+            fail(409,"Headset prüfen, Telefon verbinden und Verfügbarkeit einschalten")
     if row.incident_id:
         incident = require_incident(db, actor, row.incident_id)
-        if incident.status == "new":
+        if incident.status == "new" and action == "connect":
             services.change_incident(db, incident, s.IncidentChange(status="assigned"), actor)
         elif incident.assigned_to != actor.subject and "operator_admin" not in actor.roles:
             fail(409, "Vorgang wird bereits bearbeitet")
@@ -637,8 +726,12 @@ def date_range(start, end):
     return start.replace(minute=0, second=0, microsecond=0), end
 
 
-def make_report(db, actor, start, end, customer_id):
+def make_report(db, actor, start, end, customer_id, asset_id=None):
     ids = asset_ids(db, actor)
+    if asset_id:
+        if asset_id not in ids:
+            fail(404, "Anlage nicht gefunden")
+        ids = [asset_id]
     if customer_id:
         ids = list(db.scalars(select(m.Asset.id).where(m.Asset.id.in_(ids), m.Asset.customer_id == customer_id)))
     return report(db, ids, *date_range(start, end))
@@ -649,10 +742,11 @@ def analytics(
     start: AwareDatetime | None = None,
     end: AwareDatetime | None = None,
     customer_id: str | None = None,
+    asset_id: str | None = None,
     actor: Actor = Depends(current_actor),
     db: Session = Depends(get_db),
 ):
-    return make_report(db, actor, start, end, customer_id)
+    return make_report(db, actor, start, end, customer_id, asset_id)
 
 
 @app.get(API + "/analytics/export.{extension}")
@@ -785,8 +879,9 @@ def export(
 @app.get(API + "/administration")
 def administration(actor: Actor = Depends(current_actor), db: Session = Depends(get_db)):
     actor.require("operator_admin")
+    languages = dict(db.execute(select(m.UserPreference.subject, m.UserPreference.language)).all())
     return {
-        "memberships": [public(x) for x in db.scalars(select(m.Membership))],
+        "memberships": [{**public(x), "language": languages.get(x.subject, "de")} for x in db.scalars(select(m.Membership))],
         "service_organizations": [public(x) for x in db.scalars(select(m.ServiceOrganization))],
         "grants": [public(x) for x in db.scalars(select(m.ServiceGrant))],
     }
@@ -799,8 +894,10 @@ def add_membership(data: s.MemberInput, actor: Actor = Depends(current_actor), d
     service_role = data.role in {"service_manager", "technician"}
     if customer_role != bool(data.customer_id) or service_role != bool(data.service_org_id):
         fail(422, "Rolle benötigt eine passende Kunden- oder Serviceorganisation")
-    row = m.Membership(**data.model_dump())
+    row = m.Membership(**data.model_dump(exclude={"language"}))
     db.add(row)
+    if data.language is not None:
+        store_language(db, data.subject, data.language)
     services.audit(db, actor.subject, "membership.created", data.subject)
     db.commit()
     return public(row)
@@ -960,9 +1057,11 @@ def p100(data: s.P100Input, db: Session = Depends(get_db)):
 
 
 @app.post("/internal/calls", dependencies=[Depends(internal_auth)])
-def internal_call(data: s.CallEvent, db: Session = Depends(get_db)):
+async def internal_call(data: s.CallEvent, db: Session = Depends(get_db)):
     services.lock(db, "call:" + data.call_id)
     row = db.get(m.Call, data.call_id)
+    previous_state=row.state if row else None
+    was_connected = row is not None and row.state == "connected"
     if row is None:
         device = db.scalar(select(m.Device).where(m.Device.sip_endpoint == data.endpoint, m.Device.enabled))
         row = m.Call(
@@ -975,6 +1074,8 @@ def internal_call(data: s.CallEvent, db: Session = Depends(get_db)):
         db.add(row)
     elif row.endpoint != data.endpoint:
         fail(409, "Sitzung gehört zu anderem Endpunkt")
+    elif row.ended_at is not None:
+        return public(row)  # Delayed bridge events must never revive an ended call.
     else:
         row.state = data.state
     if data.state == "connected" and data.operator_endpoint and row.incident_id:
@@ -988,11 +1089,28 @@ def internal_call(data: s.CallEvent, db: Session = Depends(get_db)):
         incident = db.get(m.Incident, row.incident_id)
         if member and incident and incident.status in {"new", "assigned", "speaking"}:
             incident.assigned_to, incident.status, incident.updated_at = member.subject, "speaking", now()
+    elif row.incident_id:
+        services.lock(db,"incident-state:"+row.incident_id)
+        incident=db.get(m.Incident,row.incident_id)
+        another=db.scalar(select(m.Call.id).where(m.Call.incident_id==row.incident_id,m.Call.id!=row.id,
+                         m.Call.ended_at.is_(None),m.Call.state=="connected").limit(1))
+        if incident and incident.status=="speaking" and not another:
+            incident.status="assigned";incident.updated_at=now()
+        if incident and was_connected and data.state in {"ended","interrupted"}:
+            services.audit(db,"protocol","incident.call_ended",incident.id,
+                           detail={"call_id":row.id,"reason":"Sprachverbindung beendet; Vorgang bleibt bis zum Abschluss offen."})
     if data.state in {"ended", "interrupted"}:
         row.ended_at = now()
         if not row.telegram and not data.outgoing and row.kind != "service":
             device = db.get(m.Device, row.device_id) if row.device_id else None
             incident = services.open_incident(db, device, "identity", "Anruf ohne gültige P100-Identifikation")
             row.incident_id = incident.id
+    from .case_archive import signal
+    from .archive_store import queue_source
+    if previous_state!=row.state:
+        signal(db,'call',row.id,'call.'+row.state,{'previous_state':previous_state,'state':row.state,
+            'operator_endpoint':data.operator_endpoint,'incident_id':row.incident_id})
+    queue_source(db,'call',row.id)
+    if row.incident_id:queue_source(db,'incident',row.incident_id)
     db.commit()
     return public(row)

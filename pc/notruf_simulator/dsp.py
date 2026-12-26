@@ -90,24 +90,46 @@ def parse_rtp(data):
 def delta16(a,b):return ((a-b+32768)&65535)-32768
 
 class Jitter:
-    def __init__(self):self.packets={};self.expected=None;self.ssrc=None;self.warm=0;self.lost=0;self.late=0;self.overflow=0
+    Capacity=16
+    def __init__(self,prefill_frames=9):
+        # Copyright (c) 2026 Joerg Harzmann. Match the central's measured jitter reserve.
+        if type(prefill_frames) is not int or not 3<=prefill_frames<=9:raise ValueError('RTP prefill: 3..9 frames')
+        self.prefill_frames=prefill_frames
+        self.packets={};self.expected=None;self.ssrc=None;self.warm=0;self.lost=0;self.late=0;self.overflow=0;self.resyncs=0
+        self.newest=None;self.missing=0;self.rebuffering=False;self.discarded_backlog=0
+    def _rebuffer(self,seq):
+        self.discarded_backlog+=len(self.packets)
+        self.packets.clear();self.expected=seq;self.warm=0;self.missing=0;self.rebuffering=True;self.resyncs+=1
     def push(self,packet):
         pt,seq,stamp,ssrc,data=parse_rtp(packet)
         if pt!=8 or len(data)!=FRAME:return False
-        if self.ssrc is None:self.ssrc=ssrc;self.expected=seq
+        if self.ssrc is None:self.ssrc=ssrc;self.expected=self.newest=seq
         if self.ssrc!=ssrc:return False
         d=delta16(seq,self.expected)
-        if self.warm>=3 and d<0:self.late+=1;return False
-        if not -8<=d<=32 or len(self.packets)>=8:self.overflow+=1;return False
-        if self.warm<3 and d<0:self.expected=seq
-        self.packets.setdefault(seq,decode_alaw(data));return True
+        # Copyright (c) 2026 Joerg Harzmann. A stalled observer must recover
+        # without accepting duplicates, another SSRC or an old backlog.
+        fresh=delta16(seq,self.newest)>0
+        if self.missing>=8 and fresh and (d<0 or d>32):self._rebuffer(seq);d=0
+        if (self.warm>=self.prefill_frames or self.rebuffering) and d<0:self.late+=1;return False
+        if not -8<=d<=32:self.overflow+=1;return False
+        if self.warm<self.prefill_frames and d<0:self.expected=seq
+        if seq in self.packets:return False
+        if len(self.packets)>=self.Capacity:
+            self.overflow+=1
+            if not fresh:return False
+            self._rebuffer(seq)
+        self.packets[seq]=decode_alaw(data)
+        if fresh:self.newest=seq
+        return True
     def pop(self):
         z=np.zeros(FRAME,dtype=np.int16)
         if self.expected is None:return z
-        self.warm+=1
-        if self.warm<3:return z
+        self.warm=min(self.warm+1,self.prefill_frames)
+        if self.warm<self.prefill_frames:return z
+        self.rebuffering=False
         pcm=self.packets.pop(self.expected,None);self.expected=(self.expected+1)&65535
-        if pcm is None:self.lost+=1;return z
+        if pcm is None:self.lost+=1;self.missing=min(self.missing+1,8);return z
+        self.missing=0
         return pcm
 
 class AudioIO:

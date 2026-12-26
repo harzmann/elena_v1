@@ -12,8 +12,25 @@
 namespace device {
 inline const char* roleName(){return NODE_ROLE==0?"ZENTRALE":NODE_ROLE==1?"FAHRKORB":"MASCHINENRAUM";}
 inline const char* version(){
+#ifdef ELENA_STATION_TIMELINE106
+    return "0.11.30-timeline107";
+#endif
 #ifdef LAB_DUPLEX_V09
-    return NODE_ROLE==0?"0.11.8":"0.11.7";
+#if NODE_ROLE == 0 || defined(ELENA_DIRECT_CABIN98)
+#ifdef ELENA_DIRECT_CABIN98
+    return "0.12.0-direct98";
+#else
+    return "0.11.35";
+#endif
+#else
+#if defined(ELENA_STATION_PCMA101)
+    return "0.11.28-pcma101";
+#elif defined(ELENA_SEQUENCE_AUDIT99)
+    return "0.11.27-seq99";
+#else
+    return "0.11.27";
+#endif
+#endif
 #elif defined(LAB_TOUCH_V08)
     return "0.8.2";
 #else
@@ -152,7 +169,7 @@ inline bool save(Config c){
 inline void publicConfig(const Config& c,JsonObject o){
     o["role"]=roleName();o["board"]=boardName();
     o["ip_mode"]=c.ip_mode?"static":"dhcp";o["static_ip"]=c.static_ip;o["netmask"]=c.netmask;o["gateway"]=c.gateway;o["dns"]=c.dns;
-#if NODE_ROLE == 0
+#if NODE_ROLE == 0 || defined(ELENA_DIRECT_CABIN98)
     o["simulator_enabled"]=bool(c.simulator_enabled);o["simulator_mode"]=c.simulator_mode;o["simulator_autostart"]=bool(c.simulator_autostart);
     o["elena_enabled"]=bool(c.elena_enabled);o["elena_interval_s"]=c.elena_interval_s;o["elena_host"]=c.elena_host;o["elena_device_id"]=c.elena_device_id;o["elena_token_set"]=bool(c.elena_token[0]);
 #endif
@@ -162,7 +179,7 @@ inline void publicConfig(const Config& c,JsonObject o){
 #ifdef LAB_DUPLEX_V09
     o["duplex_mode"]=c.duplex_mode?"full":"half";o["aec_enabled"]=bool(c.aec_enabled);o["aec_ref_lead_ms"]=c.aec_ref_lead_ms;
     o["sip_profile"]=c.sip_profile==3?"sip_account":c.sip_profile==2?"elena_cloud":c.sip_profile==1?"standard_vpn":"lab_v09";
-#if NODE_ROLE == 0
+#if NODE_ROLE == 0 || defined(ELENA_DIRECT_CABIN98)
     o["sip_registrar"]=c.sip_registrar;o["sip_domain"]=c.sip_domain;o["sip_user"]=c.sip_user;o["sip_auth_user"]=c.sip_auth_user;o["sip_password_set"]=bool(c.sip_password[0]);
     o["sip_p100"]=bool(c.sip_p100);o["sip_target"]=c.sip_target;o["sip_proxy"]=c.sip_proxy;o["sip_stun"]=c.sip_stun;o["sip_tls_ca_set"]=bool(c.sip_tls_ca[0]);
     o["sip_server_port"]=c.sip_server_port;o["sip_proxy_port"]=c.sip_proxy_port;o["sip_register_s"]=c.sip_register_s;o["sip_stun_port"]=c.sip_stun_port;
@@ -184,7 +201,7 @@ inline bool patch(const Config& old,JsonObjectConst obj,Config& c,String& error)
         else if(k=="netmask")ok=str(v,c.netmask,sizeof(c.netmask));
         else if(k=="gateway")ok=str(v,c.gateway,sizeof(c.gateway));
         else if(k=="dns")ok=str(v,c.dns,sizeof(c.dns));
-#if NODE_ROLE == 0
+#if NODE_ROLE == 0 || defined(ELENA_DIRECT_CABIN98)
         else if(k=="sip_p100"){ok=v.is<bool>();if(ok)c.sip_p100=v.as<bool>();}
         else if(k=="sip_registrar")ok=str(v,c.sip_registrar,sizeof(c.sip_registrar));
         else if(k=="sip_domain")ok=str(v,c.sip_domain,sizeof(c.sip_domain));
@@ -228,11 +245,19 @@ inline bool patch(const Config& old,JsonObjectConst obj,Config& c,String& error)
 #endif
 #ifdef LAB_DUPLEX_V09
         else if(k=="sip_profile"){
-            ok=NODE_ROLE==0&&v.is<const char*>()&&(String(v.as<const char*>())=="lab_v09"||String(v.as<const char*>())=="standard_vpn"||String(v.as<const char*>())=="elena_cloud"||String(v.as<const char*>())=="sip_account");
+            ok=(NODE_ROLE==0
+#ifdef ELENA_DIRECT_CABIN98
+                ||true
+#endif
+                )&&v.is<const char*>()&&(String(v.as<const char*>())=="lab_v09"||String(v.as<const char*>())=="standard_vpn"||String(v.as<const char*>())=="elena_cloud"||String(v.as<const char*>())=="sip_account");
             if(ok){String t=v.as<const char*>();c.sip_profile=t=="sip_account"?3:t=="elena_cloud"?2:t=="standard_vpn"?1:0;}
         }
         else if(k=="duplex_mode"){
-            ok=NODE_ROLE==0&&v.is<const char*>()&&(String(v.as<const char*>())=="half"||String(v.as<const char*>())=="full");
+            ok=(NODE_ROLE==0
+#ifdef ELENA_DIRECT_CABIN98
+                ||true
+#endif
+                )&&v.is<const char*>()&&(String(v.as<const char*>())=="half"||String(v.as<const char*>())=="full");
             if(ok)c.duplex_mode=String(v.as<const char*>())=="full";
         }
         else if(k=="aec_enabled"){ok=v.is<bool>();if(ok)c.aec_enabled=v.as<bool>();}
@@ -252,11 +277,14 @@ inline bool patch(const Config& old,JsonObjectConst obj,Config& c,String& error)
     const char* ipError=network10::validate(c.static_ip,c.netmask,c.gateway,c.dns);
     if(ipError)error=ipError;
     else if(c.ip_mode&&NODE_ROLE!=0&&String(c.static_ip)==c.central_ip)error="static_ip conflicts with central_ip";
-#if NODE_ROLE == 0
+#if NODE_ROLE == 0 || defined(ELENA_DIRECT_CABIN98)
     else if(!network10::hostname(c.elena_host))error="elena_host: DNS hostname required";
     else if(c.elena_device_id[0]&&!network10::uuid(c.elena_device_id))error="elena_device_id: lowercase UUID required";
     else if(c.elena_token[0]&&!network10::token(c.elena_token))error="elena_token: invalid device token";
     else if((c.elena_enabled||c.sip_profile==2)&&(!network10::uuid(c.elena_device_id)||!network10::token(c.elena_token)))error="ELENA device identity/token required";
+#endif
+#ifdef ELENA_DIRECT_CABIN98
+    else if(c.sip_profile!=2)error="Direct cabin requires elena_cloud profile";
 #endif
     else if(c.sip_profile==3&&(!network10::hostname(c.sip_registrar)&&!ipv4(c.sip_registrar)))error="SIP registrar: hostname/IP required";
     else if(c.sip_profile==3&&(!c.sip_user[0]||!c.sip_password[0]||!c.sip_target[0]))error="SIP user/password/target required";

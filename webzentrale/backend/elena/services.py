@@ -31,15 +31,23 @@ def audit(db, subject, action, target, asset=None, detail=None):
             detail=detail or {},
         )
     )
+    from .archive_store import queue_source
+    if action.startswith('incident.') or action=='operator.incident_takeover':queue_source(db,'incident',target)
+    elif action.startswith(('p100.','call.')):queue_source(db,'call',target)
+    elif action.startswith('command.'):queue_source(db,'command',target)
 
 
 def create_customer(db, data, subject):
     lock(db, "pilot-caps")
     if db.scalar(select(func.count()).select_from(Customer)) >= settings().max_customers:
         fail(409, "Pilotgrenze: maximal zehn Kunden")
-    row = Customer(**data.model_dump())
+    row = Customer(**data.model_dump(mode="json"))
     db.add(row)
-    db.flush()
+    try:
+        db.flush()
+    except IntegrityError:
+        db.rollback()
+        fail(409, "Kundennummer bereits vergeben")
     audit(db, subject, "customer.created", row.id)
     db.commit()
     return row
@@ -106,6 +114,10 @@ def ingest(db, device, data: TelemetryInput, received=None):
     received = received or now()
     lock(db, "device:" + device.id)
     db.refresh(device)  # Auth lookup may precede another ingestion transaction's commit.
+    from .simulation_run import previous_run
+    if previous_run(db,device,data,received=received):
+        return {'accepted':True,'duplicate':False,'excluded':True,
+                'reason':'previous_simulation_run','quality':['excluded_previous_simulation_run']}
     payload = data.model_dump(mode="json")
     digest = hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
     existing = db.scalar(
@@ -121,6 +133,19 @@ def ingest(db, device, data: TelemetryInput, received=None):
         if existing.digest != digest:
             fail(409, "Ereigniskennung oder Sequenz mit anderem Inhalt wiederverwendet")
         return {"accepted": True, "duplicate": True, "quality": existing.quality}
+    from .measurement_store import find_receipt,sequence_seen,boot_anchor,verify_duplicate_storage
+    try:
+        saved=find_receipt(db,device.id,str(data.event_id),data.boot_id,data.sequence)
+        if saved:
+            if saved['digest']!=digest:fail(409,"Ereigniskennung oder Sequenz mit anderem Inhalt wiederverwendet")
+            verify_duplicate_storage(db,saved)
+            return {"accepted":True,"duplicate":True,"quality":saved['quality']}
+        if sequence_seen(db,device.id,data.boot_id,data.sequence):
+            if data.measured_at and data.measured_at<received-timedelta(days=settings().ingest_max_age_days):
+                fail(422,"Messwert liegt außerhalb des Nachlieferungsfensters")
+            fail(503,"Dauerhafter Identitätsnachweis fehlt; Meldung lokal behalten")
+    except ValueError:
+        fail(503,"Identitätsindex kann nicht geprüft werden; Meldung lokal behalten")
     cfg = settings()
     if cfg.environment == "production" and shutil.disk_usage(cfg.disk_path).free < cfg.min_free_bytes + 1024**3:
         fail(507, "Telemetrie wegen knapper Speicherreserve zurückgestellt; lokal weiter puffern")
@@ -132,7 +157,7 @@ def ingest(db, device, data: TelemetryInput, received=None):
     elif effective > received + timedelta(minutes=5):
         effective = received
         quality.append("time_skew")
-    elif effective < received - timedelta(days=settings().raw_days):
+    elif effective < received - timedelta(days=settings().ingest_max_age_days):
         fail(422, "Messwert liegt außerhalb des Rohdatenfensters")
     if device.kind == "pico" or data.source == "simulator" or data.quality == "simulated":
         quality.append("simulated")
@@ -144,10 +169,23 @@ def ingest(db, device, data: TelemetryInput, received=None):
         .order_by(Telemetry.sequence.desc())
         .limit(1)
     )
+    anchor=boot_anchor(db,device.id,data.boot_id)
+    if anchor and (previous is None or anchor['sequence']>previous.sequence):
+        from .measurement_reader import record
+        previous=record(anchor)
     if previous and data.sequence > previous.sequence + 1:
         quality.append("sequence_gap")
-    db.add(
-        Telemetry(
+    metrics = data.metrics.model_dump(exclude_none=True)
+    metadata = None
+    if data.schema_version == 2:
+        metadata = {"acquisition": data.acquisition.model_dump(mode="json"),
+                    "points": {k: v.model_dump(mode="json") for k, v in data.points.items()},
+                    "raw_metrics": dict(metrics)}
+        for key, point in data.points.items():
+            if point.status != "valid" or data.acquisition.connection != "online":
+                metrics.pop(key, None)
+        metrics["_v2"] = metadata
+    stored=Telemetry(
             device_id=device.id,
             event_id=str(data.event_id),
             boot_id=data.boot_id,
@@ -157,30 +195,32 @@ def ingest(db, device, data: TelemetryInput, received=None):
             effective_at=effective,
             source=data.source,
             quality=sorted(set(quality)),
-            payload=data.metrics.model_dump(exclude_none=True),
+            payload=metrics,
             digest=digest,
         )
-    )
+    db.add(stored)
     device.last_seen = max(device.last_seen or received, received)
     if device.latest_at is None or effective > device.latest_at:
         device.latest_at = effective
         device.latest = {
-            "metrics": data.metrics.model_dump(exclude_none=True),
+            "metrics": {k: v for k, v in metrics.items() if k != "_v2"},
             "quality": sorted(set(quality)),
             "source": data.source,
             "measured_at": effective.isoformat(),
         }
+        if metadata is not None:
+            device.latest.update(schema_version=2, acquisition=metadata["acquisition"], points=metadata["points"])
     db.flush()
+    from .measurement_store import queue_row
+    queue_row(db,stored)
     mark_dirty(db, device.id, effective)
     # A late sample can change the next sample's counter delta, including in the next hour.
-    following = db.scalar(
-        select(Telemetry)
-        .where(Telemetry.device_id == device.id, Telemetry.effective_at > effective)
-        .order_by(Telemetry.effective_at)
-        .limit(1)
-    )
+    from .measurement_reader import boundary
+    following=boundary(db,device.id,effective,following=True)
     if following:
         mark_dirty(db, device.id, following.effective_at)
+    from .case_archive import invalidate_windows
+    invalidate_windows(db,device.id,effective)
     return {"accepted": True, "duplicate": False, "quality": sorted(set(quality))}
 
 
@@ -205,6 +245,8 @@ def open_incident(db, device, category, title):
     )
     db.add(row)
     db.flush()
+    from .case_archive import signal
+    signal(db,'incident',row.id,'incident.created',{'category':row.category,'title':row.title},at=row.created_at)
     return row
 
 
@@ -212,6 +254,18 @@ def receive_p100(db, data):
     try:
         message = decode(data.telegram)
     except ValueError as exc:
+        # A rejected identification is still a real attempt. Persist its original
+        # telegram/reason without pretending it was a valid control call.
+        lock(db,'call:'+data.call_id)
+        attempt=db.get(Call,data.call_id)
+        device=db.scalar(select(Device).where(Device.sip_endpoint==data.endpoint,Device.enabled))
+        if attempt is None:
+            attempt=Call(id=data.call_id,endpoint=data.endpoint,device_id=device.id if device else None)
+            db.add(attempt);db.flush()
+        if attempt.endpoint==data.endpoint:
+            audit(db,'protocol','p100.invalid',attempt.id,db.get(Asset,device.asset_id) if device else None,
+                  {'telegram':data.telegram,'reason':str(exc),'valid_control':False})
+            db.commit()
         fail(422, str(exc))
     lock(db, "call:" + data.call_id)
     call = db.get(Call, data.call_id)
@@ -229,6 +283,8 @@ def receive_p100(db, data):
     if not identified:
         incident = open_incident(db, device, "identity", "Unbekannter oder widersprüchlicher P100-Anrufer")
         call.incident_id, call.state = incident.id, "identifying"
+        audit(db,'protocol','p100.identity_rejected',call.id,db.get(Asset,device.asset_id) if device else None,
+              {'telegram':data.telegram,'reason':'identity_mismatch','valid_control':False})
         db.commit()
         return {"ack": False, "kind": "unknown", "incident_id": incident.id, "reason": "identity_mismatch"}
     kinds = {1: "alarm", 2: "fault", 3: "check"}
@@ -237,17 +293,26 @@ def receive_p100(db, data):
     if call.kind == "check":
         lock(db, "device:" + device.id)
         db.refresh(device)
+        expected_due=device.check_due_at
         device.last_check = now()
         device.check_due_at = device.last_check + timedelta(minutes=device.check_interval_minutes)
         call.state = "completed"
+        from .case_archive import signal
+        signal(db,'call',call.id,'control.received',{'telegram':data.telegram,'expected_due':expected_due,
+            'received_at':device.last_check,'interval_minutes':device.check_interval_minutes,
+            'grace_minutes':device.check_grace_minutes,'valid_control':True},at=device.last_check)
         overdue = db.scalar(
             select(Incident).where(
                 Incident.device_id == device.id, Incident.category == "check_overdue", Incident.status.in_(ACTIVE)
             )
         )
         if overdue:
+            previous = overdue.status
+            call.incident_id = overdue.id
             overdue.status, overdue.closed_at, overdue.updated_at = "closed", now(), now()
             overdue.resolution = "Gültiger Kontrollruf empfangen"
+            audit(db,"protocol","incident.check_received",overdue.id,db.get(Asset,device.asset_id),
+                  {"previous_status":previous,"final_status":"closed","reason":overdue.resolution})
     elif call.kind == "alarm":
         incident = open_incident(db, device, "alarm", "Notruf · " + device.name)
         call.incident_id, call.state = incident.id, "identifying"
@@ -267,27 +332,44 @@ TRANSITIONS = {
     "intervention": {"rescued", "false_alarm"},
     "rescued": {"closed"},
 }
+CHECK_TRANSITIONS = {
+    "new": {"assigned"},
+    "assigned": {"intervention", "closed"},
+    "speaking": {"intervention", "closed"},
+    "intervention": {"closed"},
+}
 
 
-def change_incident(db, row, data, actor):
+def validate_incident_change(db, row, data, actor):
     lock(db, "incident-state:" + row.id)
     db.refresh(row)
-    if data.status not in TRANSITIONS.get(row.status, set()):
+    transitions = CHECK_TRANSITIONS if row.category == "check_overdue" else TRANSITIONS
+    if data.status not in transitions.get(row.status, set()):
         fail(409, "Ungültiger Statuswechsel")
     if row.assigned_to and row.assigned_to != actor.subject and "operator_admin" not in actor.roles:
         fail(409, "Vorgang wird bereits von einer anderen Person bearbeitet")
     if data.status in {"closed", "false_alarm", "rescued"} and not data.reason.strip():
         fail(422, "Begründung oder Befreiungsbestätigung erforderlich")
-    row.status, row.updated_at = data.status, now()
+
+
+def change_incident(db, row, data, actor):
+    validate_incident_change(db, row, data, actor)
+    previous = row.status
+    row.status, row.updated_at = ("closed" if data.status == "rescued" else data.status), now()
     if data.status == "assigned":
         row.assigned_to = actor.subject
     if data.status == "rescued":
         row.rescued_at = now()
-    if data.status in {"closed", "false_alarm"}:
+    if data.status in {"closed", "false_alarm", "rescued"}:
         row.closed_at, row.resolution = now(), data.reason
+    note = None
     if data.reason:
-        db.add(Note(incident_id=row.id, author=actor.subject, text=data.reason))
-    audit(db, actor.subject, "incident." + data.status, row.id, db.get(Asset, row.asset_id) if row.asset_id else None)
+        note = Note(incident_id=row.id, author=actor.subject, text=data.reason)
+        db.add(note)
+        db.flush()
+    audit(db, actor.subject, "incident." + data.status, row.id, db.get(Asset, row.asset_id) if row.asset_id else None,
+          {"previous_status": previous, "final_status": row.status, "note_id": note.id if note else None,
+           "category":row.category})
     db.commit()
 
 

@@ -8,16 +8,17 @@ from datetime import timedelta
 import paho.mqtt.client as mqtt
 from fastapi import HTTPException
 from sqlalchemy import select
-from pydantic import ValidationError
+from pydantic import ValidationError, TypeAdapter
 from .api import save_command_result
 from .analytics import maintenance, process_dirty, retention
 from .db import factory, now
 from .models import Call, Command, Device
-from .schemas import CommandResult, TelemetryInput
+from .schemas import CommandResult, TelemetryEnvelope
 from .services import ingest
 from .settings import settings
 
 log = logging.getLogger("elena.worker")
+TELEMETRY_ENVELOPE=TypeAdapter(TelemetryEnvelope)
 
 
 def make_client():
@@ -48,7 +49,7 @@ def make_client():
                     raise ValueError("Unknown device")
                 payload = json.loads(msg.payload)
                 if parts[4] == "telemetry":
-                    result = ingest(db, device, TelemetryInput.model_validate(payload))
+                    result = ingest(db, device, TELEMETRY_ENVELOPE.validate_python(payload))
                     db.commit()
                     # End-to-end receipt lets the gateway retain data until durable DB storage.
                     client.publish(
@@ -127,7 +128,7 @@ def main():
     if client:
         client.connect_async(cfg.mqtt_host, cfg.mqtt_port, keepalive=30)
         client.loop_start()
-    last_maintenance = last_retention = 0
+    last_maintenance = last_retention = last_backfill = 0
     try:
         while running:
             try:
@@ -135,13 +136,25 @@ def main():
                     client.user_data_get()["retry"] = False
                     client.reconnect()
                 with factory()() as db:
-                    process_dirty(db)
-                    if client and client.is_connected():
-                        deliver_commands(db, client)
                     if time.monotonic() - last_maintenance > 30:
                         maintenance(db)
                         last_maintenance = time.monotonic()
-                    if time.monotonic() - last_retention > 3600:
+                    # Keep archive/backfill work bounded so control deadlines and
+                    # live call processing do not wait behind a large raw backlog.
+                    process_dirty(db,limit=2,cooldown_seconds=60)
+                    from .case_archive import process_sources, process_windows
+                    process_sources(db,limit=2)
+                    active=db.scalar(select(Call.id).where(Call.state.in_(['identifying','waiting','connecting','connected']),Call.ended_at.is_(None)).limit(1))
+                    if not active:
+                        from .measurement_store import process_handoff
+                        process_handoff(db)
+                    if not active:process_windows(db,limit=1)
+                    if not active and time.monotonic()-last_backfill>30:
+                        from .long_term import queue_backfill
+                        queue_backfill(db,limit=1);db.commit();last_backfill=time.monotonic()
+                    if client and client.is_connected():
+                        deliver_commands(db, client)
+                    if not active and time.monotonic() - last_retention > 60:
                         retention(db)
                         last_retention = time.monotonic()
             except Exception:

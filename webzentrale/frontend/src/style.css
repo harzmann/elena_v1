@@ -556,3 +556,9 @@ footer {
     display: none;
   }
 }
+
+@media (max-width: 600px) {
+  .topbar > .MuiStack-root:first-child > .MuiSvgIcon-root { display: none; }
+  .topbar > .MuiStack-root:last-child { gap: 8px; }
+  .topbar > .MuiStack-root:last-child > * { margin-left: 0; }
+}

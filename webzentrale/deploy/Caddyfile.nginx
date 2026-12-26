@@ -21,6 +21,16 @@
     header @portal Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' wss:; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
     @internal path /internal/*
     respond @internal 404
+    handle /api/v1/ingest/voice {
+        request_body {
+            max_size 3MB
+        }
+        header Cache-Control no-store
+        reverse_proxy protocol:8001 {
+            header_up X-Forwarded-Proto https
+            header_up X-Forwarded-Host {$DOMAIN}
+        }
+    }
     handle /api/* {
         request_body {
             max_size 3MB

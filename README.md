@@ -4,6 +4,16 @@
 
 Offline-HTML-Dateien herunterladen und lokal im Browser öffnen; die 3D-Ressourcen sind eingebettet.
 
+## Firmwarestatus: Mini-Beta Pi107f Ethernet – Entwicklung pausiert
+
+**Freigegebene Mini-Beta ist ausschließlich Pi107f Ethernet** (`0.13.5-w5500-fix109`, ESP32-S3-Mini mit W5500, **SPI 4 MHz**). Maßgeblich ist die unveränderte, getestete Binärdatei mit Buildkennung `831b5282a90042ccdf6b3b8304cd3b0074b9add1e848490221c73a79df33e4ee`.
+
+[Mini-Beta herunterladen](output/firmware_beta/Pi107f_Ethernet_Beta.zip) · [Einrichtung und Freigabeumfang](output/firmware_beta/README.md) · [Maschinenlesbarer Status](FIRMWARE_STATUS.json) · [Testarchiv aller anderen Firmwarestände](output/archive/firmware_tests/README.md).
+
+**Alle anderen Firmwareversionen sind archivierte Testversionen und nicht freigegeben**, einschließlich WLAN-, SIP-/Referenz-, Diagnose- und älterer Zentralen-/Sprechstellenstände. Quellen und historische Downloads bleiben nachvollziehbar erhalten; ihre Versionsnummer oder ein erfolgreicher Build stellt keine Freigabe dar. Ein Neubau aus dem aktuellen Entwicklungsbaum ist nicht automatisch die freigegebene Pi107f-Beta.
+
+**Die weitere Firmwareentwicklung ist bis auf Weiteres pausiert, bis ein Versuchsträger für Zentrale und Fahrkorb mit SPE zur Verfügung steht.** In diesem Stand erfolgen keine weitere Firmwareoptimierung und kein neuer Firmwarebuild. Die vorhandenen Nachweise umfassen synthetische Sprach-/Netzwerk- und Wiederanlauftests; eine akustische/AEC- oder Serienabnahme ist damit nicht verbunden.
+
 ## Platinenvarianten: Standard JLCPCB und Premium
 
 **Standard JLCPCB** bezeichnet den aktuellen OPT-05-Stand mit vier Kupferlagen für Zentrale, COP-E, COP-XE und 4G/LTE. Mechanische Vias ab 0,30 mm Bohrung, beidseitige Lötstoppabdeckung und normale SMT-Bestückung; eine individuelle Prozessbestätigung ist keine Designvoraussetzung. Beide COP-Varianten werden zentral über SPE versorgt; der externe 55-V-Wandler ist separat dokumentiert und kalkuliert.
@@ -23,11 +33,35 @@ Offline-HTML-Dateien herunterladen und lokal im Browser öffnen; die 3D-Ressourc
 
 „Standard-Sprechstelle“ bezeichnet die BoTouch-Bauform; „Standard JLCPCB“ bezeichnet die Fertigungsvariante. Native ERC/DRC einschließlich offener Verbindungen und Schaltplanparität sind für alle vier OPT-05-Baugruppen jeweils null. CAD-Prüfungen ersetzen die Funktions- und Musterqualifikation nicht. Frühere Prototypen- und Serienstände bleiben nachfolgend als Archiv erreichbar.
 
-## Internet-Telefonie V0.11
+## Prototypenstand PROTO-03 – Archiv
+
+[Historische Fertigungspakete, BOM/CPL, Gerber und A3-PDFs](output/elena_prototyp_v03/README.md) · [Native KiCad-Quellen](hardware/elena_prototyp_v03/README.md) · [JLCPCB-Angebotsprüfung](output/jlcpcb_proto03_angebotspruefung_20261217/README.md).
+
+FB700/FB701 sind korrekt als Murata-0805-Ferritperlen statt einer irrtümlich zugeordneten Sicherung beschafft. 34 Referenzen mit 17 neuen MPN-Gruppen wurden aktualisiert; ERC/DRC einschließlich Warnungen, offener Verbindungen und Schema-Parität jeweils 0. Je fünf PCBs, zwei bestückt. Die neuen Daten wurden zur Angebotsprüfung hochgeladen, **nichts bestellt oder bezahlt**. Zentrale 623,02 € und COP-XE 439,39 € sind unvollständige Teilangebote mit zusammen 28 offenen Beschaffungsgruppen; LTE 248,06 € enthält alle 23 Materialgruppen. Jeweils vor Versand/Steuern; Modell-, CAM- und Prozessfreigaben fehlen weiterhin. PROTO-02 bleibt als historischer Stand erhalten.
+
+## Prototypenstand PROTO-02
+
+[Bereinigte Fertigungspakete für Zentrale, COP-XE und 4G/LTE](output/elena_prototyp_v02/README.md): je fünf Leiterplatten, davon zwei bestückt, mit aktualisierten BOM/CPL, Gerbern, Bohrdaten, A3-Unterlagen und nativen [KiCad-Quellen](hardware/elena_prototyp_v02/README.md). COP-XE verwendet ein steckbares Mikrofon und einen steckbaren Lautsprecher; Mikrofon- und LED-Träger entfallen. Für das neue Mikrofon ist MICBIAS=AVDD bei der Codecinitialisierung erforderlich. Historischer Bereitstellungsstand; Lieferantenfreigabe und Musterprüfung waren offen. Der zugehörige historische Angebotsstand steht unter PROTO-03.
+
+## SMD-Hardware SMT-04
+
+Der bisherige SMD-Umbau für **Zentrale, COP-E, COP-XE und 4G/LTE** liegt unter [SMT-04](hardware/elena_smt_v04/README.md). Dort sind die nativen KiCad-Dateien, A3-Stromlaufpläne mit neu angeordneten Schaltzeichen, Layout-PDFs in 1:1, Fertigungspakete für je 25 Bestückungen und die aktualisierten Montageansichten verlinkt. COP-XE enthält in dieser älteren Revision zusätzliche SMD-Mikrofon- und LED-Träger. [Prüfübersicht](output/elena_smt_v04/SMT4_Release/Pruefuebersicht.json).
+
+SMT-04 verwendet SMD-Anschlüsse und konventionelle, verfüllte/kupferüberdeckte Durchkontaktierungen. Lautsprecher und Anschlussleitungen benötigen eine mechanische Endmontage. Hersteller-CAM/Bestückungsmodelle und physische Musterqualifikation bleiben vor Serienfreigabe erforderlich. Die nachfolgenden V02-/SER-02-Unterlagen und veröffentlichten Gehäuseansichten dokumentieren frühere Revisionen; für SMT-04 gelten die eigenen Quellen und Montagevorgaben.
+
+## Kostenoptimierte Serienhardware SER-02
+
+[Zentrale, COP-E, COP-XE und LTE: native KiCad-Projekte und A3-Unterlagen](hardware/elena_serie_v02/README.md). Vollständig gerouteter CAD-Stand mit fehlerfreien ERC-/DRC-Prüfungen und mechanischen Durchgangsvias. [Kostenplanung für je 25 Stück](output/elena_serie_v02/Serienkosten_DE.md); Prototyp- und Fertigungsfreigabe stehen aus.
+
+## Prototypenfertigung JLC-01
+
+[Fertigungspakete für Zentrale, Standard-Sprechstelle und 4G/LTE](output/jlcpcb_fertigung_v01/README.md): je PCB-Typ fünf Platinen, davon zwei bestückt, mit BOM, CPL, Gerbern, Bestückungsnutzen und A3-Zeichnungen. [Native Quellen und SPE-Klasse14-Änderungen](hardware/elena_jlc_v01/README.md). Dieser neue Hardwarestand benötigt die dokumentierte separate A2-Versorgung und passende Inbetriebnahmeparameter; es wurde keine Bestellung ausgelöst.
+
+## Internet-Telefonie V0.11 – archivierter Teststand
 
 Die Zentrale kann sich mit individuellem ELENA-Gerätezugang direkt über HTTPS-Port 443 mit der Webzentrale verbinden. Am Standortrouter sind dafür keine VPN-Einstellungen oder Portfreigaben nötig. Alternativ steht ein registrierendes SIP-Konto für Telefonanlagen zur Verfügung (IPv4/PCMA, UDP/TCP/TLS; RTP, kein ESP32-SRTP). Die unterstützten Profile und Grenzen beschreibt [SOFTWARE V0.11](docs/SOFTWARE_V11.md).
 
-Das [V0.11-Paket](output/software_v11/README.txt) enthält Firmware für alle drei Rollen und das Windows-Konfigurationsprogramm. [Einrichtung, Servicerufnummern und Operatorzuordnung](webzentrale/docs/INTERNET_TELEFONIE_V11.md).
+Das historische, nicht als aktuelle Firmware freigegebene [V0.11-Testpaket](output/software_v11/README.txt) enthält Firmware für alle drei Rollen und das Windows-Konfigurationsprogramm. [Einrichtung, Servicerufnummern und Operatorzuordnung](webzentrale/docs/INTERNET_TELEFONIE_V11.md).
 
 ## Projektbeschreibung
 
@@ -155,11 +189,17 @@ Der Laboraufbau besteht aus einer **Waveshare ESP32-S3-Touch-LCD-4.3B-Zentrale**
 
 Die neuere Firmware ergänzt ein optionales Standard-SIP-Profil für die Standortanbindung; Konfiguration und Grenzen sind in den [Schnittstellenhinweisen](webzentrale/docs/SCHNITTSTELLEN.md) beschrieben. Die veröffentlichten V09-Binärpakete sind anhand ihres jeweiligen Buildstands zu beurteilen. Reale Leitstellenkompatibilität und akustische Abnahme bleiben erforderlich.
 
-### Aktueller Auslieferungsstand – 15.12.2026
+### V0.11.10 – Ruftest und Sprechaktivitätsanzeige
 
-[Geprüftes Windows-/Firmwarepaket](output/ELENA_Aktuell_20261215.zip) · [Zentrale V0.11.8 / Sprechstellen V0.11.7](docs/SOFTWARE_V11_8.md) · [Windows-Bedienung V0.11.5](docs/SOFTWARE_V11_5.md) · [SIP-Anschlüsse](webzentrale/docs/SIP_ANSCHLUESSE.md).
+[Windows-Konfiguration und Firmware](output/software_v11_10_callfix/) · [Bedienung, Update und Prüfungen](docs/SOFTWARE_V11_10.md) · [Fahrkorb-Piktogramm](output/software_v11_10_callfix/UI/fahrkorb_speaking.png) · [Maschinenraum-Piktogramm](output/software_v11_10_callfix/UI/maschinenraum_speaking.png).
 
-Das Paket enthält die aktuellen fertigen Firmwaredateien für alle drei Rollen und die vollständige Windows-Anwendung. Binärkennungen, vollständige Dateiprüfsummen und Zuordnung zum aktuellen Quellstand sind geprüft. Firmware- und Windows-Quellen, Buildwerkzeuge, Pico-Netzwerkerweiterungen und die versionierten Anleitungen stehen in diesem Repository. Frühere Dokumente beschreiben ihren jeweiligen historischen Entwicklungsstand.
+P100-Bestätigung nach RTP-Sendepausen, Medienverarbeitung und Wiederanmeldung nach Zentralen-Neustart korrigiert. Fahrkorb und Maschinenraum zeigen empfangenes Leitstellen-Audio als großes Lautsprecher-Piktogramm mit „NOTRUFZENTRALE SPRICHT“. Zentrale und Fahrkorb sind aktualisiert und im Verbund geprüft; Testansage und Piktogramm am Fahrkorb vom Anwender bestätigt. Die Maschinenraum-Variante ist gebaut und grafisch geprüft; Hardware war nicht verfügbar. Die noch ausstehende optische Bewertung der RGB-Anzeige bleibt davon getrennt.
+
+### V0.11.9 – Prüfung am Versuchsträger
+
+[Windows-Konfiguration V0.11.9](output/software_v11_9_usb/ELENA-Konfiguration/ELENA-Konfiguration.exe) · [Bedienung und Änderungen V0.11.9](docs/SOFTWARE_V11_9.md) · [Internet-Zeitabgleich](docs/SOFTWARE_V11_8.md) · [SIP-Anschlüsse](webzentrale/docs/SIP_ANSCHLUESSE.md).
+
+Der Arbeitsstand enthält Zentrale und Windows-Anwendung V0.11.9 sowie die kompatiblen Sprechstellen V0.11.7. Neu sind die profilspezifische PC-IP-Sperre, die Speicheranzeige beim Verbundschlüssel, eine Stackkorrektur für den Verbundbetrieb und die RGB-Ausgabe mit zwei Bildspeichern, vollständigem Hintergrund und 64-Byte-SDK-Cachezeilen. Die technische Geräteprüfung einschließlich SD-Export ist bestanden; die optische Rückmeldung zur abschließenden SDK-Fassung steht noch aus. Das Auslieferungs-ZIP wird danach gepackt. [Prüfberichte](output/software_v11_9_usb/Pruefungen/) und versionierte Anleitungen stehen im Arbeitsbaum. Der [vorherige Auslieferungsstand](output/ELENA_Aktuell_20261215.zip) bleibt als historische Fassung erhalten.
 
 ### Aktualisierung V0.10 – Netzwerk, Simulator und ELENA
 
@@ -184,3 +224,19 @@ Es gelten die [Nutzungsbedingungen](LICENSE) und der [Copyright-Hinweis](COPYRIG
 Lizenz- und Zustimmungsanfragen: [GitHub-Profil harzmann](https://github.com/harzmann).
 
 Die Webzentrale unterstützt die vollständige [SIP-Anschlussverwaltung im Portal](webzentrale/docs/SIP_ANSCHLUESSE.md): Zugangsdaten, Aktivierung und Asterisk-Registrierungsstatus für Cloud-Hosting mit Cloud-TK und lokales Hosting mit einer TK-Anlage im selben Netzwerk. In beiden Fällen meldet sich ELENA als SIP-Client an der TK an.
+
+## Lokale Webbedienung der ESP32-S3-Zentrale V0.11.22
+
+Die Zentrale bietet Webkonfiguration, Diagnose und einen Aufzug im Stil des
+ELENA Simulation Lab. Zugriff im Betriebsnetz über `http://<Zentralen-IP>:8080`
+oder über den Service-AP, standardmäßig `http://192.168.88.1:8080`.
+Pi-kompatible Standardzugänge: WLAN **ELENA-Service / elena123**, Weblogin
+**admin / elena123**. Während Ruf- und Sprachbetrieb bleiben Änderungen gesperrt.
+Einrichtung, USB-Wiederherstellung und Prüfgrenzen stehen in der
+[Anleitung zur lokalen Webbedienung](docs/SERVICE_WEB_V011_17.md).
+Der [Prüfstand V0.11.22](docs/SERVICE_WEB_V011_22.md) dokumentiert die getrennten
+Cloud-Transportwege, den begrenzten RTP-Empfang und das überarbeitete
+Telemetriejournal. Die erneuten Sprach-Dauertests laufen; eine fehlerfreie
+Sprachfreigabe liegt wegen weiterhin beobachteter verspäteter Frames nicht vor.
+Das passende portable PC-Paket und die Geräteprüfungen liegen unter
+`output/software_v11_service_web`.

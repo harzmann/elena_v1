@@ -1,0 +1,8 @@
+#!/bin/sh
+# Copyright (c) 2026 Joerg Harzmann. Apply the idle-guarded receive setting after link activation.
+case "$2" in
+  up|reapply|dhcp4-change)
+    exec /usr/bin/python3 /opt/elena-simulator/voice/central_receive_setup.py --interface "$1"
+    ;;
+esac
+exit 0

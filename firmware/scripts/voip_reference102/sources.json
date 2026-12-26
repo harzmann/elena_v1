@@ -1,0 +1,26 @@
+{
+  "sip_cli": {
+    "url": "https://components.espressif.com/api/downloads/?object_id=710b2a4e-8fe8-45d2-8ce9-cad6af39b9a7&object_type=example",
+    "sha256": "2e27c5de89902f8598433133827a09fb8025d7ff6d6deddfd9c115fa52f32433",
+    "archive": "sip_cli.zip",
+    "subdirectory": "sip_cli"
+  },
+  "esp_board_manager-0.7.0": {
+    "url": "https://components.espressif.com/api/downloads/?object_type=component&object_id=edda5fc1-6056-4c04-aa48-7bbde65b8088",
+    "sha256": "27d9cc59f507f9aaeb7e5cf2db2764ea0ee0ff458920f0c48b6577deec277d30",
+    "archive": "esp_board_manager-0.7.0.zip",
+    "subdirectory": "esp_board_manager"
+  },
+  "esp_sip_service-0.5.0": {
+    "url": "https://components.espressif.com/api/downloads/?object_id=01f256b2-a77b-4286-bb14-4df4d49c55d4&object_type=component",
+    "sha256": "254003584a55e3a3cc43511eb58fdd90d557fa62a363e60b9d7b48898a90687d",
+    "archive": "esp_sip_service-0.5.0.zip",
+    "subdirectory": "esp_sip_service"
+  },
+  "esp_boards": {
+    "url": "https://components.espressif.com/api/downloads/?object_type=component&object_id=ab6a63fc-d060-4f25-b8ab-23c852552ae9",
+    "sha256": "4be2d48c42678614ac3104e9a00959a21259a866821f7ae2c07072d60150e2ae",
+    "archive": "esp_boards.zip",
+    "subdirectory": "esp_boards"
+  }
+}

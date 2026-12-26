@@ -1,3 +1,6 @@
+ARCHIVIERTE TESTVERSION - Firmware dieses historischen Pakets ist nicht aktuell freigegeben.
+Aktuelle Mini-Beta: Pi107f Ethernet; siehe output/firmware_beta/README.md und FIRMWARE_STATUS.json.
+
 ﻿ELENA Labor V0.11.5 – Gemeinsame Speicherleiste und RGB-SDK
 
 Paket vollständig in einen neuen Ordner entpacken. Alte Anwendung schließen.

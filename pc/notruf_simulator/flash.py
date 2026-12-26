@@ -1,11 +1,11 @@
 """Only called after the user selects a COM port and firmware role in the GUI."""
 from pathlib import Path
-import sys,contextlib,io
+import sys,contextlib,io,os
 
 def images(role):
     if role not in ('zentrale','fahrkorb','maschinenraum'):raise ValueError('Firmware-Rolle')
     if getattr(sys,'frozen',False):base=Path(sys._MEIPASS)/'firmware_bins'
-    else:base=Path(__file__).resolve().parents[2]/'output/software_v11/firmware'
+    else:base=Path(os.environ.get('ELENA_FIRMWARE_OUT',str(Path(__file__).resolve().parents[2]/'output/software_v11_10_callfix')))/'firmware'
     files=[base/role/'bootloader.bin',base/role/'partitions.bin',base/role/'firmware.bin']
     if not all(p.is_file() for p in files):raise FileNotFoundError('Firmwaredateien fehlen. Release-Paket vollständig entpacken bzw. zuerst Firmware bauen.')
     return files

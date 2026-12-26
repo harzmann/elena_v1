@@ -58,6 +58,7 @@ public:
  }
  uint32_t count()const{return opened?current.count:0;}
  bool peek(Message&message){return opened&&current.count&&io.read(1024+current.head*1024,&message,sizeof message)&&message.valid();}
+ bool peekAt(uint32_t index,Message&message){return opened&&index<current.count&&io.read(1024+((current.head+index)%cap)*1024,&message,sizeof message)&&message.valid();}
  bool append(const Message&message){
   if(!opened||failed||current.count==cap||!message.valid())return false;
   uint32_t at=(current.head+current.count)%cap;

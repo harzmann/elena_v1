@@ -1,4 +1,21 @@
-﻿ELENA Zentrale V0.11.8 / Sprechstellen V0.11.7
+AKTUELLER FIRMWARESTATUS: Freigegebene Mini-Beta ausschliesslich Pi107f Ethernet (SPI4MHz).
+Paket: output/firmware_beta/Pi107f_Ethernet_Beta.zip
+Einrichtung/Freigabeumfang: output/firmware_beta/README.md
+Alle anderen Firmwarestaende: ARCHIVIERTE TESTVERSIONEN, NICHT FREIGEGEBEN.
+Firmwareentwicklung pausiert bis SPE-Versuchstraeger fuer Zentrale und Fahrkorb verfuegbar ist.
+
+Nachfolgende Eintraege dokumentieren historische Teststaende:
+
+﻿ELENA Zentrale und Windows-Konfiguration V0.11.9 / Sprechstellen V0.11.7
+Paket V0.11.9: in Vorbereitung; optische Rueckmeldung zur 64-Byte-SDK-Fassung ausstehend.
+Programm: output/software_v11_9_usb/ELENA-Konfiguration/ELENA-Konfiguration.exe
+Bedienung: docs/SOFTWARE_V11_9.md
+PC-IP profilspezifisch gesperrt; Verbundschluessel-Speicherstatus sichtbar.
+Zentrale: Stackkorrektur, zwei RGB-Bildspeicher, vollstaendiger Hintergrund.
+Das vollstaendige Paket entpacken; der Ordner _internal gehoert zur Anwendung.
+Die tatsaechlichen Hardware- und Softwarepruefungen stehen im Paket.
+
+ELENA Zentrale V0.11.8 / Sprechstellen V0.11.7
 Paket: output/ELENA_Labor_V011_8_RTC_Sprechstellen.zip
 Programm: output/software_v11_rtc_station/ELENA-Konfiguration/ELENA-Konfiguration.exe
 Bedienung: docs/SOFTWARE_V11_8.md

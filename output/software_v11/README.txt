@@ -1,3 +1,6 @@
+ARCHIVIERTE TESTVERSION - Firmware dieses historischen Pakets ist nicht aktuell freigegeben.
+Aktuelle Mini-Beta: Pi107f Ethernet; siehe output/firmware_beta/README.md und FIRMWARE_STATUS.json.
+
 ELENA Labor V0.11.0
 
 Windows: Ordner ELENA-Konfiguration ÃƒÂ¶ffnen, ELENA-Konfiguration.exe starten.

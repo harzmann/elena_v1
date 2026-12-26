@@ -46,6 +46,8 @@ def main():
     for command in ["g++", "systemctl", "useradd"]:
         if not shutil.which(command):
             raise SystemExit("Abhängigkeit fehlt: " + command + "; siehe INSTALLATION.md")
+    if subprocess.run(["systemctl", "is-active", "--quiet", "elena-voice-lab.service"]).returncode == 0:
+        raise SystemExit("Aktiver Sprach-Testdienst: zuerst im kontrollierten Leerlauf beenden; Update zurückgestellt")
     previous = TARGET.with_name("elena-simulator.previous")
     if TARGET.exists():
         if TARGET.is_symlink() or TARGET.resolve() != Path("/opt/elena-simulator"):
@@ -56,12 +58,19 @@ def main():
     with tempfile.TemporaryDirectory(prefix="elena-native-") as temporary:
         subprocess.run([sys.executable, str(HERE / "build_native.py"), "--output", temporary], check=True)
         library = Path(temporary) / "libelena_lifts.so"
+        voice_library = Path(temporary) / "libelena_voice.so"
         if native_record(library) != record["identity"]:
             raise SystemExit("Fertige Bibliothek passt nicht zum Release")
         loaded = ctypes.CDLL(str(library))
         loaded.hs_identity.restype = ctypes.c_char_p
         if loaded.hs_identity().decode() != "ELENA-ID/1:" + json.dumps(record["identity"], sort_keys=True, separators=(",", ":")) + ":END-ELENA-ID":
             raise SystemExit("Geladene Bibliothek meldet eine andere Binäridentität")
+        if native_record(voice_library) != record["identity"]:
+            raise SystemExit("Sprachbibliothek passt nicht zum Release")
+        loaded_voice = ctypes.CDLL(str(voice_library))
+        loaded_voice.voice_identity.restype = ctypes.c_char_p
+        if loaded_voice.voice_identity() != loaded.hs_identity():
+            raise SystemExit("Geladene Sprachbibliothek meldet eine andere Identität")
         subprocess.run(["systemctl", "stop", "elena-simulator.service"], check=False)
         try:
             account = pwd.getpwnam("elena-simulator")
@@ -82,6 +91,8 @@ def main():
         (TARGET / "build").mkdir()
         shutil.copyfile(library, TARGET / "build/libelena_lifts.so")
         (TARGET / "build/libelena_lifts.so").chmod(0o644)
+        shutil.copyfile(voice_library, TARGET / "build/libelena_voice.so")
+        (TARGET / "build/libelena_voice.so").chmod(0o644)
     DATA.mkdir(mode=0o700, parents=True, exist_ok=True)
     DATA.chmod(0o700)
     os.chown(DATA, account.pw_uid, account.pw_gid)
@@ -91,6 +102,7 @@ def main():
         os.chown(config, account.pw_uid, account.pw_gid)
     verify(TARGET)
     receipt = {"identity": record["identity"], "native_sha256": sha(TARGET / "build/libelena_lifts.so"),
+               "voice_sha256": sha(TARGET / "build/libelena_voice.so"),
                "machine": platform.machine(), "python": platform.python_version()}
     (TARGET / "build/build-receipt.json").write_text(json.dumps(receipt, indent=2) + "\n")
     (TARGET / "build/build-receipt.json").chmod(0o644)
@@ -98,6 +110,15 @@ def main():
     shutil.copyfile(TARGET / "elena-vcan.service", "/etc/systemd/system/elena-vcan.service")
     for name in ["elena-service-ap.service","elena-service-ap.path"]:
         shutil.copyfile(TARGET/name,Path("/etc/systemd/system")/name)
+    try:
+        voice_account = pwd.getpwnam("elena-voice-lab")
+    except KeyError:
+        subprocess.run(["useradd", "--system", "--home-dir", "/var/lib/elena-voice-lab", "--shell", "/usr/sbin/nologin", "elena-voice-lab"], check=True)
+        voice_account = pwd.getpwnam("elena-voice-lab")
+    voice_data = Path("/var/lib/elena-voice-lab")
+    voice_data.mkdir(mode=0o700, exist_ok=True); voice_data.chmod(0o700)
+    os.chown(voice_data, voice_account.pw_uid, voice_account.pw_gid)
+    shutil.copyfile(TARGET/"voice/elena-voice-lab.service", "/etc/systemd/system/elena-voice-lab.service")
     subprocess.run(["systemctl", "daemon-reload"], check=True)
     subprocess.run(["systemctl", "enable", "--now", "elena-service-ap.path"], check=True)
     subprocess.run(["systemctl", "enable", "--now", "elena-simulator.service"], check=True)

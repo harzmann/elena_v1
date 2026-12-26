@@ -82,10 +82,10 @@ def test_provisioned_internet_device_has_individual_token_and_no_manual_sip(clie
     assert client.get("/api/v1/ingest/voice-profile", headers=credentials).status_code == 403
 
 
-def test_unauthenticated_and_wrong_identity_websockets_are_rejected(client, dataset, monkeypatch):
+def test_unauthenticated_and_wrong_identity_websockets_are_rejected(voice_client, dataset, monkeypatch):
     monkeypatch.setattr(settings(), "voice_relay_enabled", True)
     with pytest.raises(WebSocketDisconnect):
-        with client.websocket_connect("/api/v1/ingest/voice"):
+        with voice_client.websocket_connect("/api/v1/ingest/voice"):
             pass
 
 

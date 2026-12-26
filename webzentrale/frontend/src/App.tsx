@@ -1,4 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { AssetManagement } from "./AssetManagement";
+import { DeviceManagement } from "./DeviceManagement";
+import DeviceOverview from "./DeviceOverview";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import {
   Alert,
@@ -88,16 +91,24 @@ import {
   type Me,
   type Report,
 } from "./api";
-import Phone from "./Phone";
+import Phone, {type PhoneControl} from "./Phone";
+import EmergencyCalls from "./EmergencyCalls";
 import ServiceNumbers from "./ServiceNumbers";
+import TelephonyControl from "./TelephonyControl";
 import SipConnections from "./SipConnections";
 import LegalNotice from "./LegalNotice";
+import UsageWidget from "./UsageWidget";
+import SalesDashboard from "./SalesDashboard";
+import Customers from "./Customers";
+import LanguageSelect from "./LanguageSelect";
+import { getLocale, setLanguage, t, useLanguage, type Language } from "./i18n";
 
 const statusNames: Record<string, string> = {
   new: "Neu",
   assigned: "Übernommen",
   speaking: "Im Gespräch",
   intervention: "Intervention",
+  check_review: "In Prüfung",
   rescued: "Befreiung bestätigt",
   closed: "Abgeschlossen",
   false_alarm: "Fehlalarm",
@@ -109,6 +120,8 @@ const statusNames: Record<string, string> = {
   expired: "Abgelaufen",
   waiting: "Wartet",
   connected: "Verbunden",
+  connecting: "Audio wird verbunden",
+  call_ended: "Gespräch beendet",
   identifying: "Identifikation",
   ended: "Beendet",
   interrupted: "Unterbrochen",
@@ -116,20 +129,24 @@ const statusNames: Record<string, string> = {
 };
 const fmt = (value?: string) =>
   value
-    ? new Intl.DateTimeFormat("de-DE", {
+    ? new Intl.DateTimeFormat(getLocale(), {
         dateStyle: "short",
         timeStyle: "short",
         timeZone: "Europe/Berlin",
       }).format(new Date(value))
     : "–";
 const num = (value: number) =>
-  new Intl.NumberFormat("de-DE", { maximumFractionDigits: 1 }).format(value);
+  new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 1 }).format(value);
 const technicalRoles = [
   "operator_admin",
   "dispatcher",
   "service_manager",
   "technician",
 ];
+function roleLabel(role: string) {
+  const names: Record<string, string> = {operator_admin: "Betreiberadministrator", dispatcher: "Disponent", sales: "Vertrieb", service_manager: "Serviceleitung", technician: "Techniker", customer_admin: "Kundenadministrator", customer_reader: "Kundenleser"};
+  return t(names[role] || role);
+}
 function Label({ children }: { children: ReactNode }) {
   return <Typography className="eyebrow">{children}</Typography>;
 }
@@ -144,7 +161,7 @@ function Status({ value }: { value: string }) {
   return (
     <Chip
       size="small"
-      label={statusNames[value] || value}
+      label={t(statusNames[value] || value)}
       color={
         ["new", "interrupted", "rejected"].includes(value)
           ? "error"
@@ -215,50 +232,6 @@ function Panel({
     </Paper>
   );
 }
-function Bars({ values }: { values: Record<string, number> }) {
-  const hours = Array.from({ length: 24 }, () => 0);
-  for (const [date, value] of Object.entries(values)) {
-    const hour = Number(
-      new Intl.DateTimeFormat("de-DE", {
-        hour: "numeric",
-        hourCycle: "h23",
-        timeZone: "Europe/Berlin",
-      })
-        .formatToParts(new Date(date))
-        .find((p) => p.type === "hour")?.value,
-    );
-    hours[hour] += value;
-  }
-  const max = Math.max(1, ...hours);
-  return (
-    <Box className="chart">
-      <Box className="chart-bars">
-        {hours.map((value, hour) => (
-          <Tooltip
-            key={hour}
-            title={`${hour}:00–${hour + 1}:00 · ${num(value)} Fahrten`}
-          >
-            <Box className="bar-slot">
-              <Box
-                className="bar"
-                style={{ height: Math.max(value ? 4 : 1, (value / max) * 140) }}
-              />
-              <span>{hour % 4 === 0 ? String(hour).padStart(2, "0") : ""}</span>
-            </Box>
-          </Tooltip>
-        ))}
-      </Box>
-      <Stack direction="row" justifyContent="space-between">
-        <Typography variant="caption" color="text.secondary">
-          Tageszeit · Europe/Berlin
-        </Typography>
-        <Typography variant="caption" color="text.secondary">
-          Fahrten nach Tagesstunde
-        </Typography>
-      </Stack>
-    </Box>
-  );
-}
 
 function SignIn({ config, onLogin }: { config: Config; onLogin: () => void }) {
   const [password, setPassword] = useState(""),
@@ -280,35 +253,32 @@ function SignIn({ config, onLogin }: { config: Config; onLogin: () => void }) {
   }
   return (
     <Box className="login-page">
+      <Box sx={{ position: "absolute", right: 24, top: 20 }}><LanguageSelect onChange={setLanguage} /></Box>
       <Box className="login-art">
         <div className="login-logo-panel"><img src="/elena-logo.png" alt="ELENA · Elevator Network Assistent" /></div>
-        <Typography variant="h3">Jede Verbindung zählt.</Typography>
+        <Typography variant="h3">{t("Jede Verbindung zählt.")}</Typography>
         <Typography>
-          Notruf, Anlagenzustand und Nutzung.
-          <br />
-          Ein gemeinsamer Überblick für dein Team.
-        </Typography>
+          {t(" Notruf, Anlagenzustand und Nutzung. ")}<br />
+          {t(" Ein gemeinsamer Überblick für dein Team. ")}</Typography>
         <Label>ELENA · Elevator Network Assistent</Label>
       </Box>
       <Box className="login-form">
         <img className="login-mobile-logo" src="/elena-logo.png" alt="ELENA · Elevator Network Assistent" />
         <Chip label="PILOT" size="small" variant="outlined" />
         <Typography variant="h4" mt={3}>
-          Willkommen in der Zentrale
-        </Typography>
+          {t(" Willkommen in der Zentrale ")}</Typography>
         <Typography color="text.secondary" mt={1} mb={4}>
-          Melde dich für deinen freigegebenen Anlagenbereich an.
-        </Typography>
+          {t(" Melde dich für deinen freigegebenen Anlagenbereich an. ")}</Typography>
         {error && (
           <Alert severity="error" sx={{ mb: 2 }}>
-            {error}
+            {t(error)}
           </Alert>
         )}
         {config.dev_auth ? (
           <>
             <TextField
               fullWidth
-              label="Lokales Entwicklungspasswort"
+              label={t("Lokales Entwicklungspasswort")}
               type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
@@ -322,7 +292,7 @@ function SignIn({ config, onLogin }: { config: Config; onLogin: () => void }) {
               disabled={busy || !password}
               onClick={enter}
             >
-              {busy ? "Anmeldung läuft …" : "Entwicklungsumgebung öffnen"}
+              {busy ? t("Anmeldung läuft …") : t("Entwicklungsumgebung öffnen")}
             </Button>
           </>
         ) : (
@@ -332,8 +302,7 @@ function SignIn({ config, onLogin }: { config: Config; onLogin: () => void }) {
             size="large"
             onClick={() => login()}
           >
-            Sicher anmelden
-          </Button>
+            {t(" Sicher anmelden ")}</Button>
         )}
         <Typography
           variant="caption"
@@ -341,9 +310,7 @@ function SignIn({ config, onLogin }: { config: Config; onLogin: () => void }) {
           display="block"
           mt={4}
         >
-          Pilotumgebung · Noch keine Freigabe als alleinige produktive
-          Notrufzentrale.
-        </Typography>
+          {t(" Pilotumgebung · Noch keine Freigabe als alleinige produktive Notrufzentrale. ")}</Typography>
       </Box>
     </Box>
   );
@@ -356,7 +323,7 @@ export default function App() {
   useEffect(() => {
     fetch("/api/v1/public/config")
       .then((r) => {
-        if (!r.ok) throw new Error("Backend nicht erreichbar");
+        if (!r.ok) throw new Error(t("Backend nicht erreichbar"));
         return r.json();
       })
       .then(async (c) => {
@@ -368,7 +335,7 @@ export default function App() {
   if (bootError)
     return (
       <Box p={5}>
-        <Alert severity="error">{bootError}</Alert>
+        <Alert severity="error">{t(bootError)}</Alert>
       </Box>
     );
   if (!config)
@@ -385,6 +352,10 @@ export default function App() {
 }
 
 function Workspace({ config }: { config: Config }) {
+  const language = useLanguage();
+  const [savingLanguage, setSavingLanguage] = useState(false);
+  const [operatorsOpen, setOperatorsOpen] = useState(false);
+  const phoneControl=useRef<PhoneControl|null>(null);
   const qc = useQueryClient(),
     [page, setPage] = useState("overview"),
     [customer, setCustomer] = useState(""),
@@ -395,10 +366,29 @@ function Workspace({ config }: { config: Config }) {
     [live, setLive] = useState(false),
     [mobile, setMobile] = useState(false),
     [legalOpen, setLegalOpen] = useState(false);
+  const [assetPeriod, setAssetPeriod] = useState<{start:string;end:string;days:number}>();
+  const [assetStatus, setAssetStatus] = useState("active");
+  useEffect(() => setAssetPeriod(undefined), [page]);
   const [asset, setAsset] = useState<Asset>(),
     [incident, setIncident] = useState<string>(),
     [dialog, setDialog] = useState("");
   const me = useQuery({ queryKey: ["me"], queryFn: () => api<Me>("/me") });
+  useEffect(() => {
+    if (me.data) setLanguage(me.data.language || "de");
+  }, [me.data?.subject, me.data?.language]);
+  async function changeLanguage(next: Language) {
+    const previous = language;
+    setSavingLanguage(true);
+    setLanguage(next);
+    try {
+      const saved = await api<{ language: Language }>("/me/preferences", { method: "PATCH", body: JSON.stringify({ language: next }) });
+      qc.setQueryData<Me>(["me"], (current) => current && { ...current, language: saved.language });
+      void qc.invalidateQueries({ queryKey: ["administration"] });
+    } catch (failure) {
+      setLanguage(previous);
+      setError((failure as Error).message);
+    } finally { setSavingLanguage(false); }
+  }
   const tech = me.data?.roles.some((x) => technicalRoles.includes(x)),
     admin = me.data?.roles.includes("operator_admin"),
     dispatcher = me.data?.roles.some((x) =>
@@ -414,6 +404,9 @@ function Workspace({ config }: { config: Config }) {
     queryFn: () => api<Asset[]>("/assets"),
     enabled: !!me.data,
   });
+  useEffect(() => {
+    if (assets.data) setAsset(current => current ? assets.data.find(row => row.id === current.id) : undefined);
+  }, [assets.data]);
   const devices = useQuery({
     queryKey: ["devices"],
     queryFn: () => api<Device[]>("/devices"),
@@ -462,12 +455,14 @@ function Workspace({ config }: { config: Config }) {
     activeIncidents = (incidents.data || []).filter(
       (i) => !i.asset_id || ids.has(i.asset_id),
     );
+  const directoryAssets = visibleAssets.filter(row => assetStatus === "all" || (assetStatus === "archived" ? !!row.archived_at : !row.archived_at));
+  const directoryIds = new Set(directoryAssets.map(row => row.id));
   const data = analytics.data,
     online = visibleDevices.filter((d) => d.online).length,
     overdue = visibleDevices.filter((d) => d.check_overdue).length;
   const reportAssets = data?.assets || [];
   const refresh = () => qc.invalidateQueries();
-  async function action(run: () => Promise<unknown>, message = "Gespeichert") {
+  async function action(run: () => Promise<unknown>, message = t("Gespeichert")) {
     try {
       await run();
       setSuccess(message);
@@ -494,6 +489,7 @@ function Workspace({ config }: { config: Config }) {
           qc.invalidateQueries({ queryKey: ["devices"] });
           qc.invalidateQueries({ queryKey: ["calls"] });
           qc.invalidateQueries({ queryKey: ["incident"] });
+          qc.invalidateQueries({ queryKey: ["operator-workspace"] });
         };
         socket.onclose = () => {
           setLive(false);
@@ -513,54 +509,61 @@ function Workspace({ config }: { config: Config }) {
   }, [me.data?.subject, qc]);
   const titles: Record<string, [string, string]> = {
     overview: [
-      "Deine Zentrale im Überblick",
-      "Notrufe, Anlagen und Nutzung an einem Ort.",
+      t("Deine Zentrale im Überblick"),
+      t("Notrufe, Anlagen und Nutzung an einem Ort."),
     ],
-    assets: ["Anlagenpark", "Alle freigegebenen Aufzüge und Datenlogger."],
+    assets: [t("Anlagenpark"), t("Alle freigegebenen Aufzüge und Datenlogger.")],
+    devices: [t("Geräteübersicht"), t("Geräte kundenübergreifend finden und verwalten.")],
+    emergencies: [t("Vorgänge"),t("Notrufe, Kontrollrufe und technische Meldungen bearbeiten und nachverfolgen.")],
     service: [
-      "Service & Diagnose",
-      "Zustände verstehen und Maßnahmen vorbereiten.",
+      t("Service & Diagnose"),
+      t("Zustände verstehen und Maßnahmen vorbereiten."),
     ],
     usage: [
-      "Nutzung & Auslastung",
-      "Fahrten, Haltestellen und Lastprofile deiner Anlagen.",
+      t("Nutzung & Auslastung"),
+      t("Fahrten, Haltestellen und Lastprofile deiner Anlagen."),
     ],
     sales: [
-      "Vertrieb & Potenziale",
-      "Nachvollziehbare Hinweise für das nächste Kundengespräch.",
+      t("Vertrieb & Potenziale"),
+      t("Nachvollziehbare Hinweise für das nächste Kundengespräch."),
     ],
-    customers: ["Kunden", "Ansprechpartner und zugeordnete Anlagen."],
-    admin: ["Administration", "Zugriffe und Anlagenfreigaben verwalten."],
+    customers: [t("Kunden"), t("Ansprechpartner und zugeordnete Anlagen.")],
+    admin: ["Administration", t("Zugriffe und Anlagenfreigaben verwalten.")],
+    configuration: [t("Konfiguration"), t("Telefonie und SIP-Anschlüsse verwalten.")],
   };
   const nav = [
     {
       id: "overview",
-      label: tech ? "Leitstand" : "Übersicht",
+      label: tech ? t("Leitstand") : t("Übersicht"),
       icon: <DashboardOutlined />,
     },
-    { id: "assets", label: "Anlagenpark", icon: <ElevatorOutlined /> },
+    { id: "assets", label: t("Anlagenpark"), icon: <ElevatorOutlined /> },
+    { id: "devices", label: t("Geräteübersicht"), icon: <GraphicEq /> },
+    ...(tech ? [{id:"emergencies",label:t("Vorgänge"),icon:<NotificationsNone/>}]:[]),
+    ...(dispatcher ? [{id:"operators",label:t("Operatoren & Notrufe"),icon:<SupportAgent/>}] : []),
     ...(tech
       ? [
           {
             id: "service",
-            label: "Service & Diagnose",
+            label: t("Service & Diagnose"),
             icon: <BuildOutlined />,
           },
         ]
       : []),
-    { id: "usage", label: "Nutzung & Auslastung", icon: <Timeline /> },
+    { id: "usage", label: t("Nutzung & Auslastung"), icon: <Timeline /> },
     ...(me.data?.roles.some((x) => ["sales", "operator_admin"].includes(x))
       ? [
           {
             id: "sales",
-            label: "Vertrieb & Potenziale",
+            label: t("Vertrieb & Potenziale"),
             icon: <InsightsOutlined />,
           },
         ]
       : []),
-    { id: "customers", label: "Kunden", icon: <Apartment /> },
+    { id: "customers", label: t("Kunden"), icon: <Apartment /> },
     ...(admin
-      ? [{ id: "admin", label: "Administration", icon: <SecurityOutlined /> }]
+      ? [{ id: "configuration", label: t("Konfiguration"), icon: <BuildOutlined /> },
+         { id: "admin", label: "Administration", icon: <SecurityOutlined /> }]
       : []),
   ];
   const sidebar = (
@@ -574,8 +577,7 @@ function Workspace({ config }: { config: Config }) {
         <div className="sidebar-logo-panel"><img src="/elena-logo.png" alt="ELENA" /></div>
         <Box>
           <Typography fontWeight={750} fontSize={15} letterSpacing={0.2}>
-            Webzentrale
-          </Typography>
+            {t(" Webzentrale ")}</Typography>
           <Typography fontSize={10} color="#a0b0bb" letterSpacing={2}>
             PILOT
           </Typography>
@@ -585,15 +587,13 @@ function Workspace({ config }: { config: Config }) {
         <span className="live-dot" />
         <Box>
           <Typography fontSize={12} fontWeight={600}>
-            Pilotzentrale
-          </Typography>
+            {t(" Pilotzentrale ")}</Typography>
           <Typography fontSize={10} color="#8fa6b6">
-            {config.max_devices} Geräte · {config.max_customers} Kunden
-          </Typography>
+            {config.max_devices} {t(" Geräte · ")}{config.max_customers} {t(" Kunden ")}</Typography>
         </Box>
         <Chip label="PILOT" size="small" />
       </Box>
-      <Label>ARBEITSBEREICH</Label>
+      <Label>{t("ARBEITSBEREICH")}</Label>
       <Box component="nav" mt={1}>
         {nav.map((n) => (
           <button
@@ -601,6 +601,7 @@ function Workspace({ config }: { config: Config }) {
             aria-label={n.label}
             className={"nav-button " + (page === n.id ? "active" : "")}
             onClick={() => {
+              if (n.id === "operators") { setOperatorsOpen(true); setMobile(false); return; }
               setPage(n.id);
               setMobile(false);
             }}
@@ -623,14 +624,14 @@ function Workspace({ config }: { config: Config }) {
           }}
         >
           <CopyrightOutlined />
-          <span>Copyright & Lizenz</span>
+          <span>{t("Copyright & Lizenz")}</span>
         </button>
       </Box>
       <Box className="sidebar-bottom">
         <Box className="connection">
           <span className={"live-dot " + (!live ? "offline" : "")} />
           <Typography fontSize={11}>
-            {live ? "Liveverbindung aktiv" : "Verbindung wird aufgebaut"}
+            {live ? t("Liveverbindung aktiv") : t("Verbindung wird aufgebaut")}
           </Typography>
         </Box>
         <Divider sx={{ borderColor: "#2b3c48", my: 2 }} />
@@ -642,20 +643,20 @@ function Workspace({ config }: { config: Config }) {
           </Avatar>
           <Box flex={1}>
             <Typography fontSize={12}>
-              {me.data?.display_name || "Anmeldung"}
+              {me.data?.display_name || t("Anmeldung")}
             </Typography>
             <Typography fontSize={10} color="#90a5b4">
               {admin
                 ? "Administration"
                 : dispatcher
-                  ? "Disposition"
-                  : "Portalzugang"}
+                  ? t("Disposition")
+                  : t("Portalzugang")}
             </Typography>
           </Box>
           <IconButton
             size="small"
             sx={{ color: "#a9bdca" }}
-            aria-label="Abmelden"
+            aria-label={t("Abmelden")}
             onClick={() => logout()}
           >
             <Logout fontSize="small" />
@@ -667,8 +668,8 @@ function Workspace({ config }: { config: Config }) {
   if (me.isError)
     return (
       <Box p={5}>
-        <Alert severity="error">{me.error.message}</Alert>
-        <Button onClick={() => logout()}>Abmelden</Button>
+        <Alert severity="error">{t(me.error.message)}</Alert>
+        <Button onClick={() => logout()}>{t("Abmelden")}</Button>
       </Box>
     );
   return (
@@ -683,30 +684,30 @@ function Workspace({ config }: { config: Config }) {
             <IconButton
               className="mobile-menu"
               onClick={() => setMobile(true)}
-              aria-label="Menü öffnen"
+              aria-label={t("Menü öffnen")}
             >
               <Menu />
             </IconButton>
             <Typography variant="body2" color="text.secondary">
-              Arbeitsbereich
-            </Typography>
+              {t(" Arbeitsbereich ")}</Typography>
             <ChevronRight sx={{ fontSize: 16, color: "#a2afb7" }} />
             <Typography variant="body2">
               {nav.find((n) => n.id === page)?.label}
             </Typography>
           </Stack>
           <Stack direction="row" alignItems="center" spacing={2}>
-            {dispatcher && <Phone onError={setError} />}
+            <LanguageSelect onChange={changeLanguage} disabled={savingLanguage || !me.data} />
+            {dispatcher && <Phone controlsRef={phoneControl} onError={setError} consoleOpen={operatorsOpen} onConsoleOpen={()=>setOperatorsOpen(true)} onConsoleClose={()=>setOperatorsOpen(false)} onIncident={(id)=>{setAsset(undefined);setMobile(false);setIncident(id);}} />}
             <Chip
               className="pilot-chip"
               size="small"
-              label="Pilotbetrieb"
+              label={t("Pilotbetrieb")}
               sx={{ bgcolor: "#fff4db", color: "#9b6b16" }}
             />
-            <Tooltip title="Aktive Vorgänge">
+            <Tooltip title={t("Aktive Vorgänge")}>
               <IconButton
                 onClick={() => setPage("overview")}
-                aria-label="Aktive Vorgänge"
+                aria-label={t("Aktive Vorgänge")}
               >
                 <NotificationsNone />
               </IconButton>
@@ -731,14 +732,14 @@ function Workspace({ config }: { config: Config }) {
             </Box>
             <Stack direction="row" spacing={1} alignItems="center">
               <Typography variant="caption" color="text.secondary">
-                {new Intl.DateTimeFormat("de-DE", {
+                {new Intl.DateTimeFormat(getLocale(), {
                   day: "numeric",
                   month: "long",
                   year: "numeric",
                 }).format(new Date())}
               </Typography>
               <IconButton
-                aria-label="Daten aktualisieren"
+                aria-label={t("Daten aktualisieren")}
                 onClick={() => refresh()}
               >
                 <Sync fontSize="small" />
@@ -747,9 +748,7 @@ function Workspace({ config }: { config: Config }) {
           </Stack>
           {operations.data?.disk_warning && (
             <Alert severity="warning" sx={{ mb: 2 }}>
-              Speicherreserve knapp. Aufbewahrung und Speicherbelegung
-              prüfen.
-            </Alert>
+              {t(" Speicherreserve knapp. Aufbewahrung und Speicherbelegung prüfen. ")}</Alert>
           )}
           {[
             assets.error,
@@ -761,34 +760,34 @@ function Workspace({ config }: { config: Config }) {
             .filter(Boolean)
             .map((e, i) => (
               <Alert key={i} severity="error" sx={{ mb: 1 }}>
-                {(e as Error).message}
+                {t((e as Error).message)}
               </Alert>
             ))}
-          <Stack
+          {!["devices","emergencies"].includes(page) && <Stack
             className="filterbar"
             direction={{ xs: "column", sm: "row" }}
             spacing={1.5}
             mb={3}
           >
             <FormControl size="small" sx={{ minWidth: 230 }}>
-              <InputLabel>Kundenbereich</InputLabel>
+              <InputLabel>{t("Kundenbereich")}</InputLabel>
               <Select
-                inputProps={{ "aria-label": "Kundenbereich" }}
-                label="Kundenbereich"
+                inputProps={{ "aria-label": t("Kundenbereich") }}
+                label={t("Kundenbereich")}
                 value={customer}
                 onChange={(e) => setCustomer(e.target.value)}
               >
-                <MenuItem value="">Alle freigegebenen Kunden</MenuItem>
+                <MenuItem value="">{t("Alle freigegebenen Kunden")}</MenuItem>
                 {customers.data?.map((c) => (
                   <MenuItem key={c.id} value={c.id}>
-                    {c.name}
+                    {c.name}{c.archived_at ? " · "+t("Archiviert") : ""}
                   </MenuItem>
                 ))}
               </Select>
             </FormControl>
             <TextField
               size="small"
-              placeholder="Anlage oder Standort suchen …"
+              placeholder={t(page === "customers" ? "Kunde, Kundennummer oder Ort suchen …" : "Anlage oder Standort suchen …")}
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               slotProps={{
@@ -802,81 +801,83 @@ function Workspace({ config }: { config: Config }) {
               }}
               sx={{ flex: 1, minWidth: 200 }}
             />
-            <FormControl size="small" sx={{ minWidth: 160 }}>
-              <InputLabel>Zeitraum</InputLabel>
+            {page !== "sales" && page !== "customers" && (<FormControl size="small" sx={{ minWidth: 160 }}>
+              <InputLabel>{t("Zeitraum")}</InputLabel>
               <Select
-                inputProps={{ "aria-label": "Zeitraum" }}
-                label="Zeitraum"
+                inputProps={{ "aria-label": t("Zeitraum") }}
+                label={t("Zeitraum")}
                 value={days}
                 onChange={(e) => setDays(Number(e.target.value))}
               >
-                <MenuItem value={1}>Letzte 24 Stunden</MenuItem>
-                <MenuItem value={7}>Letzte 7 Tage</MenuItem>
-                <MenuItem value={30}>Letzte 30 Tage</MenuItem>
-                <MenuItem value={365}>Letzte 12 Monate</MenuItem>
+                <MenuItem value={1}>{t("Letzte 24 Stunden")}</MenuItem>
+                <MenuItem value={7}>{t("Letzte 7 Tage")}</MenuItem>
+                <MenuItem value={30}>{t("Letzte 30 Tage")}</MenuItem>
+                <MenuItem value={365}>{t("Letzte 12 Monate")}</MenuItem>
               </Select>
-            </FormControl>
-          </Stack>
+            </FormControl>)}
+          </Stack>}
+          {page === "devices" && <DeviceOverview devices={allDevices} assets={allAssets} customers={customers.data || []} loading={devices.isPending || assets.isPending || customers.isPending} error={devices.isError || assets.isError || customers.isError} onAsset={setAsset} onRegister={admin ? ()=>setDialog("device") : undefined} />}
+          {page==="emergencies" && <EmergencyCalls assets={allAssets} devices={allDevices} customers={customers.data||[]} dispatcher={!!dispatcher} onIncident={setIncident} onQueue={()=>setOperatorsOpen(true)} onConnect={id=>action(()=>phoneControl.current!.connectCall(id))}/>}
           {page === "overview" && (
             <>
               <Box className="metrics-grid">
                 <Metric
-                  label={tech ? "Aktive Vorgänge" : "Freigegebene Anlagen"}
+                  label={tech ? t("Aktive Vorgänge") : t("Freigegebene Anlagen")}
                   value={tech ? activeIncidents.length : visibleAssets.length}
                   detail={
                     tech
-                      ? "Offene Alarme und Servicemeldungen"
-                      : "In deinem Kundenbereich"
+                      ? t("Offene Alarme und Servicemeldungen")
+                      : t("In deinem Kundenbereich")
                   }
                   icon={tech ? <SupportAgent /> : <ElevatorOutlined />}
                   tone={activeIncidents.length ? "red" : "green"}
                 />
                 <Metric
-                  label="Geräte erreichbar"
+                  label={t("Geräte erreichbar")}
                   value={
                     <>
                       {online}
                       <small> / {visibleDevices.length}</small>
                     </>
                   }
-                  detail="Telemetrie innerhalb von drei Minuten"
+                  detail={t("Telemetrie innerhalb von drei Minuten")}
                   icon={<GraphicEq />}
                 />
                 <Metric
-                  label="Kontrollrufe überfällig"
+                  label={t("Kontrollrufe überfällig")}
                   value={overdue}
                   detail={
                     overdue
-                      ? "Überwachung erfordert Aufmerksamkeit"
-                      : "Keine überschrittenen Kontrollruffristen"
+                      ? t("Überwachung erfordert Aufmerksamkeit")
+                      : t("Keine überschrittenen Kontrollruffristen")
                   }
                   icon={<ShieldOutlined />}
                   tone={overdue ? "amber" : "green"}
                 />
                 <Metric
-                  label="Erfasste Fahrten"
+                  label={t("Erfasste Fahrten")}
                   value={num(data?.trips || 0)}
-                  detail={`Im gewählten Zeitraum · ${days} Tage`}
+                  detail={t("Im gewählten Zeitraum · {0} Tage", {"0": days})}
                   icon={<Timeline />}
                 />
               </Box>
               <Box className="overview-grid">
                 <Panel
                   title={
-                    tech ? "Vorgänge mit Handlungsbedarf" : "Deine Anlagen"
+                    tech ? t("Vorgänge mit Handlungsbedarf") : t("Deine Anlagen")
                   }
                   subtitle={
                     tech
-                      ? "Notrufe und technische Meldungen"
-                      : "Freigegebene Standorte"
+                      ? t("Notrufe und technische Meldungen")
+                      : t("Freigegebene Standorte")
                   }
                   action={
                     <Chip
                       size="small"
                       label={
                         tech
-                          ? `${activeIncidents.length} offen`
-                          : `${visibleAssets.length} Anlagen`
+                          ? t("{0} offen", {"0": activeIncidents.length})
+                          : t("{0} Anlagen", {"0": visibleAssets.length})
                       }
                       color={activeIncidents.length ? "error" : "default"}
                       variant="outlined"
@@ -908,7 +909,7 @@ function Workspace({ config }: { config: Config }) {
                               color="text.secondary"
                             >
                               {allAssets.find((a) => a.id === i.asset_id)
-                                ?.address || "Identifikation prüfen"}{" "}
+                                ?.address || t("Identifikation prüfen")}{" "}
                               · {fmt(i.created_at)}
                             </Typography>
                           </Box>
@@ -917,7 +918,7 @@ function Workspace({ config }: { config: Config }) {
                         </Box>
                       ))
                     ) : (
-                      <Empty>Alle Vorgänge sind bearbeitet.</Empty>
+                      <Empty>{t("Alle Vorgänge sind bearbeitet.")}</Empty>
                     )
                   ) : (
                     visibleAssets.slice(0, 4).map((a) => (
@@ -938,49 +939,37 @@ function Workspace({ config }: { config: Config }) {
                     ))
                   )}
                 </Panel>
-                <Panel
-                  title="Nutzung im Tagesverlauf"
-                  subtitle="Fahrten über alle ausgewählten Anlagen"
-                  action={
-                    <Chip
-                      size="small"
-                      label={`${days} Tage`}
-                      variant="outlined"
-                    />
-                  }
-                >
-                  <Bars values={data?.by_hour || {}} />
-                </Panel>
+                <UsageWidget values={data?.by_hour || {}} days={days} loading={analytics.isPending} error={analytics.isError} />
               </Box>
               <AssetTable
                 assets={visibleAssets.slice(0, 5)}
                 devices={allDevices}
                 reports={reportAssets}
                 onSelect={setAsset}
-                heading="Anlagen im Blick"
+                heading={t("Anlagen im Blick")}
                 action={
                   <Button
                     size="small"
                     endIcon={<ArrowForward />}
                     onClick={() => setPage("assets")}
                   >
-                    Alle Anlagen
-                  </Button>
+                    {t(" Alle Anlagen ")}</Button>
                 }
               />
               {tech && (
                 <Panel
-                  title="Anrufhistorie"
-                  subtitle="Notruf, Kontrollruf, Serviceanruf und Rückruf"
+                  title={t("Anrufhistorie")}
+                  subtitle={t("Notruf, Kontrollruf, Serviceanruf und Rückruf")}
                 >
                   <TableContainer>
                     <Table size="small">
                       <TableHead>
                         <TableRow>
-                          <TableCell>Zeitpunkt</TableCell>
-                          <TableCell>Gerät</TableCell>
-                          <TableCell>Art</TableCell>
-                          <TableCell>Status</TableCell>
+                          <TableCell>{t("Zeitpunkt")}</TableCell>
+                          <TableCell>{t("Gerät")}</TableCell>
+                          <TableCell>{t("Art")}</TableCell>
+                          <TableCell>{t("Status")}</TableCell>
+                          <TableCell>{t("Vorgang")}</TableCell>
                         </TableRow>
                       </TableHead>
                       <TableBody>
@@ -989,21 +978,22 @@ function Workspace({ config }: { config: Config }) {
                             <TableCell>{fmt(c.created_at)}</TableCell>
                             <TableCell>
                               {allDevices.find((d) => d.id === c.device_id)
-                                ?.name || (c.kind === "service" ? `${c.service_name} · ${c.caller_number || "Anonym"} → ${c.called_number}` : "Unbekannt")}
+                                ?.name || (c.kind === "service" ? `${c.service_name} · ${c.caller_number || t("Anonym")} → ${c.called_number}` : t("Unbekannt"))}
                             </TableCell>
                             <TableCell>
                               {{
-                                service: "Serviceanruf",
-                                alarm: "Notruf",
-                                check: "Kontrollruf",
-                                fault: "Störung",
-                                outgoing: "Rückruf",
-                                unknown: "Unbekannt",
+                                service: t("Serviceanruf"),
+                                alarm: t("Notruf"),
+                                check: t("Kontrollruf"),
+                                fault: t("Störung"),
+                                outgoing: t("Rückruf"),
+                                unknown: t("Unbekannt"),
                               }[c.kind] || c.kind}
                             </TableCell>
                             <TableCell>
                               <Status value={c.state} />
                             </TableCell>
+                            <TableCell>{c.incident_id ? <Button size="small" aria-label={`${t("Vorgang öffnen")}: ${fmt(c.created_at)}`} onClick={()=>setIncident(c.incident_id)}>{t("Öffnen")}</Button> : "–"}</TableCell>
                           </TableRow>
                         ))}
                       </TableBody>
@@ -1015,20 +1005,23 @@ function Workspace({ config }: { config: Config }) {
           )}
           {page === "assets" && (
             <>
-              <Stack direction="row" justifyContent="space-between" mb={2}>
+              <Stack direction={{xs:"column",md:"row"}} gap={2} justifyContent="space-between" mb={2}>
                 <Typography variant="body2" color="text.secondary">
-                  {visibleAssets.length} Anlagen · {visibleDevices.length}{" "}
-                  Geräte
-                </Typography>
-                <Stack direction="row" spacing={1}>
+                  {directoryAssets.length} {t(" Anlagen · ")}{visibleDevices.filter(row=>directoryIds.has(row.asset_id)).length}{" "}
+                  {t(" Geräte ")}</Typography>
+                <Stack direction="row" flexWrap="wrap" gap={1}>
+                  <TextField select size="small" label={t("Anlagenstatus")} value={assetStatus} onChange={event=>setAssetStatus(event.target.value)} sx={{minWidth:180}}>
+                    <MenuItem value="active">{t("Aktive Anlagen")}</MenuItem>
+                    <MenuItem value="archived">{t("Archivierte Anlagen")}</MenuItem>
+                    <MenuItem value="all">{t("Alle Anlagen")}</MenuItem>
+                  </TextField>
                   {admin && (
                     <Button
                       variant="outlined"
                       startIcon={<Add />}
                       onClick={() => setDialog("device")}
                     >
-                      Gerät registrieren
-                    </Button>
+                      {t(" Gerät registrieren ")}</Button>
                   )}
                   {(admin || me.data?.roles.includes("customer_admin")) && (
                     <Button
@@ -1036,17 +1029,16 @@ function Workspace({ config }: { config: Config }) {
                       startIcon={<Add />}
                       onClick={() => setDialog("asset")}
                     >
-                      Anlage hinzufügen
-                    </Button>
+                      {t(" Anlage hinzufügen ")}</Button>
                   )}
                 </Stack>
               </Stack>
               <AssetTable
-                assets={visibleAssets}
+                assets={directoryAssets}
                 devices={allDevices}
                 reports={reportAssets}
                 onSelect={setAsset}
-                heading="Anlagenverzeichnis"
+                heading={t("Anlagenverzeichnis")}
               />
             </>
           )}
@@ -1054,35 +1046,35 @@ function Workspace({ config }: { config: Config }) {
             <>
               <Box className="metrics-grid">
                 <Metric
-                  label="Geräte erreichbar"
+                  label={t("Geräte erreichbar")}
                   value={online}
-                  detail={`${visibleDevices.length - online} ohne aktuelle Telemetrie`}
+                  detail={t("{0} ohne aktuelle Telemetrie", {"0": visibleDevices.length - online})}
                   icon={<GraphicEq />}
                 />
                 <Metric
-                  label="Kontrollrufe"
+                  label={t("Kontrollrufe")}
                   value={overdue}
-                  detail="Überfällige Prüfverbindungen"
+                  detail={t("Überfällige Prüfverbindungen")}
                   icon={<ShieldOutlined />}
                   tone={overdue ? "amber" : "green"}
                 />
                 <Metric
-                  label="Störungsmessungen"
+                  label={t("Störungsmessungen")}
                   value={reportAssets.reduce((n, a) => n + a.fault_samples, 0)}
-                  detail="Messungen, keine Anzahl einzelner Fehler"
+                  detail={t("Messungen, keine Anzahl einzelner Fehler")}
                   icon={<ErrorOutline />}
                   tone="amber"
                 />
                 <Metric
-                  label="Datenabdeckung"
+                  label={t("Datenabdeckung")}
                   value={`${num(reportAssets.length ? reportAssets.reduce((n, a) => n + a.coverage_pct, 0) / reportAssets.length : 0)} %`}
-                  detail="Anteil durch Messintervalle belegter Zeit"
+                  detail={t("Anteil durch Messintervalle belegter Zeit")}
                   icon={<Timeline />}
                 />
               </Box>
               <Panel
-                title="Gerätezustand"
-                subtitle="Telemetrie und Kontrollrufe werden unabhängig überwacht"
+                title={t("Gerätezustand")}
+                subtitle={t("Telemetrie und Kontrollrufe werden unabhängig überwacht")}
               >
                 {visibleDevices.map((d) => (
                   <Box key={d.id} className="device-row">
@@ -1091,26 +1083,27 @@ function Workspace({ config }: { config: Config }) {
                     >
                       <ElevatorOutlined />
                     </Box>
-                    <Box flex={1}>
+                    <Box sx={{ flex: "1 1 200px", minWidth: 0 }}>
                       <Typography fontWeight={600} variant="body2">
                         {d.name}
                       </Typography>
                       <Typography color="text.secondary" variant="caption">
                         {allAssets.find((a) => a.id === d.asset_id)?.name}
                         <br />
-                        Letzter Kontrollruf: {fmt(d.last_check)}
+                        {t(" Letzter Kontrollruf: ")}{fmt(d.last_check)}
                       </Typography>
+                      <DeviceManagement device={d} />
                     </Box>
                     <Chip
                       size="small"
-                      label={d.online ? "Telemetrie aktuell" : "Daten fehlen"}
+                      label={d.online ? t("Telemetrie aktuell") : t("Daten fehlen")}
                       color={d.online ? "success" : "default"}
                       variant="outlined"
                     />
                     {d.check_overdue && (
                       <Chip
                         size="small"
-                        label="Kontrollruf überfällig"
+                        label={t("Kontrollruf überfällig")}
                         color="warning"
                       />
                     )}
@@ -1121,8 +1114,7 @@ function Workspace({ config }: { config: Config }) {
                         setAsset(allAssets.find((a) => a.id === d.asset_id))
                       }
                     >
-                      Diagnose
-                    </Button>
+                      {t(" Diagnose ")}</Button>
                   </Box>
                 ))}
               </Panel>
@@ -1132,10 +1124,9 @@ function Workspace({ config }: { config: Config }) {
             <>
               <Stack direction="row" justifyContent="space-between" mb={2}>
                 <Box>
-                  <Typography variant="h6">Nutzungsbericht</Typography>
+                  <Typography variant="h6">{t("Nutzungsbericht")}</Typography>
                   <Typography variant="caption" color="text.secondary">
-                    Messwerte mit Quellen- und Qualitätsangaben
-                  </Typography>
+                    {t(" Messwerte mit Quellen- und Qualitätsangaben ")}</Typography>
                 </Box>
                 <Stack direction="row" spacing={1}>
                   {["csv", "pdf"].map((ext) => (
@@ -1150,7 +1141,7 @@ function Workspace({ config }: { config: Config }) {
                               "/analytics/export." + ext + reportQuery,
                               ext,
                             ),
-                          "Bericht exportiert",
+                          t("Bericht exportiert"),
                         )
                       }
                     >
@@ -1161,40 +1152,35 @@ function Workspace({ config }: { config: Config }) {
               </Stack>
               <Box className="metrics-grid">
                 <Metric
-                  label="Fahrten"
+                  label={t("Fahrten")}
                   value={num(data?.trips || 0)}
-                  detail="Aus plausiblen Zähleränderungen"
+                  detail={t("Aus plausiblen Zähleränderungen")}
                   icon={<Timeline />}
                 />
                 <Metric
-                  label="Messungen"
+                  label={t("Messungen")}
                   value={num(data?.samples || 0)}
-                  detail="Im gewählten Auswertungszeitraum"
+                  detail={t("Im gewählten Auswertungszeitraum")}
                   icon={<GraphicEq />}
                 />
                 <Metric
-                  label="Anlagen"
+                  label={t("Anlagen")}
                   value={reportAssets.length}
-                  detail="Mit freigegebenem Zugriff"
+                  detail={t("Mit freigegebenem Zugriff")}
                   icon={<ElevatorOutlined />}
                 />
                 <Metric
-                  label="Simulationsmessungen"
+                  label={t("Simulationsmessungen")}
                   value={num(data?.quality.simulated || 0)}
-                  detail="Als Simulation gekennzeichnet"
+                  detail={t("Als Simulation gekennzeichnet")}
                   icon={<InsightsOutlined />}
                 />
               </Box>
               <Box className="overview-grid">
+                <UsageWidget values={data?.by_hour || {}} days={days} loading={analytics.isPending} error={analytics.isError} />
                 <Panel
-                  title="Zeitliche Nutzung"
-                  subtitle="Fahrten nach Tagesstunde"
-                >
-                  <Bars values={data?.by_hour || {}} />
-                </Panel>
-                <Panel
-                  title="Haltestellen"
-                  subtitle="Zuordenbare Fahrtenankünfte"
+                  title={t("Haltestellen")}
+                  subtitle={t("Zuordenbare Fahrtenankünfte")}
                 >
                   <Box p={2.5}>
                     {Object.entries(data?.floor_arrivals || {}).map(
@@ -1202,7 +1188,7 @@ function Workspace({ config }: { config: Config }) {
                         <Box key={floor} mb={1.5}>
                           <Stack direction="row" justifyContent="space-between">
                             <Typography variant="body2">
-                              Haltestelle {floor}
+                              {t(" Haltestelle ")}{floor}
                             </Typography>
                             <Typography variant="body2" fontWeight={600}>
                               {num(count)}
@@ -1226,14 +1212,14 @@ function Workspace({ config }: { config: Config }) {
                 devices={allDevices}
                 reports={reportAssets}
                 onSelect={setAsset}
-                heading="Nutzung je Anlage"
+                heading={t("Nutzung je Anlage")}
               />
               <Alert severity="info">
-                {data?.limitations.join(" · ") ||
-                  "Noch keine Messdaten verfügbar."}
+                {data?.limitations.map(value => t(value)).join(" · ") ||
+                  t("Noch keine Messdaten verfügbar.")}
               </Alert>
               <Box mt={2}>
-                <Label>Datenqualität und Quellen</Label>
+                <Label>{t("Datenqualität und Quellen")}</Label>
                 <Stack direction="row" gap={1} flexWrap="wrap" mt={1}>
                   {Object.entries(data?.quality || {}).map(([k, v]) => (
                     <Chip
@@ -1244,124 +1230,18 @@ function Workspace({ config }: { config: Config }) {
                     />
                   ))}
                   {Object.keys(data?.sources || {}).map((k) => (
-                    <Chip key={k} label={"Quelle: " + k} size="small" />
+                    <Chip key={k} label={t("Quelle: ") + k} size="small" />
                   ))}
                 </Stack>
               </Box>
             </>
           )}
-          {page === "sales" && (
-            <>
-              <Alert severity="info" sx={{ mb: 3 }}>
-                Hinweise basieren auf technischen Regeln und dokumentierten
-                Messungen. Sie sind keine Ausfallprognose und enthalten keine
-                Gesprächsinhalte.
-              </Alert>
-              {data?.opportunities.length ? (
-                data.opportunities.map((o) => (
-                  <Panel
-                    key={o.asset_id}
-                    title={o.name}
-                    subtitle={
-                      customers.data?.find(
-                        (c) =>
-                          c.id ===
-                          allAssets.find((a) => a.id === o.asset_id)
-                            ?.customer_id,
-                      )?.name
-                    }
-                    action={
-                      <Button
-                        endIcon={<ArrowOutward />}
-                        onClick={() =>
-                          setAsset(allAssets.find((a) => a.id === o.asset_id))
-                        }
-                      >
-                        Anlage ansehen
-                      </Button>
-                    }
-                  >
-                    <Box px={2.5} pb={2.5}>
-                      {o.reasons.map((reason) => (
-                        <Stack key={reason} direction="row" gap={1} mb={1}>
-                          <CheckCircleOutline
-                            color="primary"
-                            fontSize="small"
-                          />
-                          <Typography variant="body2">{reason}</Typography>
-                        </Stack>
-                      ))}
-                      <Typography variant="caption" color="text.secondary">
-                        {o.basis} · Zeitraum: {days} Tage
-                      </Typography>
-                    </Box>
-                  </Panel>
-                ))
-              ) : (
-                <Panel title="Keine aktuellen Bedarfshinweise">
-                  <Empty>
-                    Im gewählten Zeitraum wurden keine Hinweise aus den
-                    hinterlegten Regeln abgeleitet.
-                  </Empty>
-                </Panel>
-              )}
-            </>
-          )}
+          {page === "sales" && <SalesDashboard customerId={customer} customers={customers.data || []} search={search} onAsset={(id, window) => { setAsset(allAssets.find(a => a.id === id)); setAssetPeriod(window); }} />}
           {page === "customers" && (
-            <>
-              <Stack direction="row" justifyContent="space-between" mb={2}>
-                <Typography variant="body2" color="text.secondary">
-                  {customers.data?.length || 0} von maximal{" "}
-                  {config.max_customers} Kunden
-                </Typography>
-                {admin && (
-                  <Button
-                    variant="contained"
-                    startIcon={<Add />}
-                    onClick={() => setDialog("customer")}
-                  >
-                    Kunde hinzufügen
-                  </Button>
-                )}
-              </Stack>
-              <Box className="customer-grid">
-                {customers.data
-                  ?.filter((c) => !customer || c.id === customer)
-                  .map((c) => (
-                    <Panel
-                      key={c.id}
-                      title={c.name}
-                      subtitle="Kundenbereich"
-                      action={<Apartment color="primary" />}
-                    >
-                      <Box px={2.5} pb={2.5}>
-                        <Typography
-                          variant="body2"
-                          color="text.secondary"
-                          mb={2}
-                        >
-                          {c.contact || "Kein Ansprechpartner hinterlegt"}
-                        </Typography>
-                        <Chip
-                          label={`${allAssets.filter((a) => a.customer_id === c.id).length} Anlagen`}
-                          size="small"
-                        />
-                        <Button
-                          fullWidth
-                          sx={{ mt: 2 }}
-                          endIcon={<ArrowForward />}
-                          onClick={() => {
-                            setCustomer(c.id);
-                            setPage("assets");
-                          }}
-                        >
-                          Anlagen anzeigen
-                        </Button>
-                      </Box>
-                    </Panel>
-                  ))}
-              </Box>
-            </>
+            <Customers customers={customers.data || []} assets={allAssets} customerId={customer} search={search} maxCustomers={config.max_customers} canCreate={!!admin} onAssets={id=>{setCustomer(id);setPage("assets");}} />
+          )}
+          {page === "configuration" && admin && (
+            <><TelephonyControl action={action}/><SipConnections action={action}/><ServiceNumbers action={action}/></>
           )}
           {page === "admin" && admin && (
             <><Administration
@@ -1374,8 +1254,7 @@ function Workspace({ config }: { config: Config }) {
           <footer>
             <span>ELENA · Elevator Network Assistent</span>
             <span>
-              Pilot · Keine automatische Sprach- oder Videoaufzeichnung
-            </span>
+              {t(" Pilot · Keine automatische Sprach- oder Videoaufzeichnung ")}</span>
           </footer>
         </main>
       </Box>
@@ -1385,7 +1264,7 @@ function Workspace({ config }: { config: Config }) {
         onClose={() => setError("")}
       >
         <Alert severity="error" onClose={() => setError("")}>
-          {error}
+          {t(error)}
         </Alert>
       </Snackbar>
       <Snackbar
@@ -1393,16 +1272,19 @@ function Workspace({ config }: { config: Config }) {
         autoHideDuration={3500}
         onClose={() => setSuccess("")}
       >
-        <Alert severity="success">{success}</Alert>
+        <Alert severity="success">{t(success)}</Alert>
       </Snackbar>
       <AssetDrawer
         asset={asset}
+        days={assetPeriod?.days || days}
+        start={assetPeriod?.start || data?.start}
+        end={assetPeriod?.end || data?.end}
         devices={allDevices}
-        report={reportAssets.find((r) => r.asset_id === asset?.id)}
+        report={assetPeriod ? undefined : reportAssets.find((r) => r.asset_id === asset?.id)}
         tech={!!tech}
         dispatcher={!!dispatcher}
         administrator={!!admin}
-        onClose={() => setAsset(undefined)}
+        onClose={() => {setAsset(undefined);setAssetPeriod(undefined);}}
         action={action}
       />
       <IncidentDrawer
@@ -1410,7 +1292,8 @@ function Workspace({ config }: { config: Config }) {
         assets={allAssets}
         devices={allDevices}
         dispatcher={!!dispatcher}
-        onClose={() => setIncident(undefined)}
+        onConnect={id=>action(()=>phoneControl.current!.connectCall(id))}
+        onClose={() => setIncident(current=>current===incident ? undefined : current)}
         action={action}
       />
       <CreationDialog
@@ -1446,11 +1329,11 @@ function AssetTable({
         <Table>
           <TableHead>
             <TableRow>
-              <TableCell>Anlage / Standort</TableCell>
-              <TableCell>Status</TableCell>
-              <TableCell align="right">Fahrten</TableCell>
-              <TableCell align="right">Last Ø</TableCell>
-              <TableCell align="right">Abdeckung</TableCell>
+              <TableCell>{t("Anlage / Standort")}</TableCell>
+              <TableCell>{t("Status")}</TableCell>
+              <TableCell align="right">{t("Fahrten")}</TableCell>
+              <TableCell align="right">{t("Last Ø")}</TableCell>
+              <TableCell align="right">{t("Abdeckung")}</TableCell>
               <TableCell />
             </TableRow>
           </TableHead>
@@ -1484,6 +1367,7 @@ function AssetTable({
                         <Typography variant="body2" fontWeight={600}>
                           {a.name}
                         </Typography>
+                        {a.archived_at && <Chip size="small" label={t("Archiviert")} sx={{my:0.5}} />}
                         <Typography variant="caption" color="text.secondary">
                           {a.address || a.building}
                         </Typography>
@@ -1495,12 +1379,12 @@ function AssetTable({
                       size="small"
                       label={
                         warn
-                          ? "Kontrollruf prüfen"
+                          ? t("Kontrollruf prüfen")
                           : ok
-                            ? "Telemetrie aktuell"
+                            ? t("Telemetrie aktuell")
                             : ds.length
-                              ? "Daten fehlen"
-                              : "Kein Gerät"
+                              ? t("Daten fehlen")
+                              : t("Kein Gerät")
                       }
                       color={warn ? "warning" : ok ? "success" : "default"}
                       variant="outlined"
@@ -1526,7 +1410,7 @@ function AssetTable({
           </TableBody>
         </Table>
       </TableContainer>
-      {!assets.length && <Empty>Noch keine Anlagen in diesem Bereich.</Empty>}
+      {!assets.length && <Empty>{t("Noch keine Anlagen in diesem Bereich.")}</Empty>}
     </Panel>
   );
 }
@@ -1534,8 +1418,11 @@ function AssetTable({
 type Action = (run: () => Promise<unknown>, message?: string) => Promise<void>;
 function AssetDrawer({
   asset,
+  days,
+  start,
+  end,
   devices,
-  report,
+  report: summary,
   tech,
   dispatcher,
   administrator,
@@ -1543,6 +1430,9 @@ function AssetDrawer({
   action,
 }: {
   asset?: Asset;
+  days: number;
+  start?: string;
+  end?: string;
   devices: Device[];
   report?: AssetReport;
   tech: boolean;
@@ -1551,6 +1441,15 @@ function AssetDrawer({
   onClose: () => void;
   action: Action;
 }) {
+  const [deviceStatus, setDeviceStatus] = useState("all");
+  useEffect(() => setDeviceStatus("all"), [asset?.id]);
+  const usage = useQuery({
+    queryKey: ["asset-usage", asset?.id, start, end],
+    queryFn: () => api<Report>("/analytics?" + new URLSearchParams({asset_id: asset!.id, start: start!, end: end!})),
+    enabled: !!asset && !!start && !!end,
+    refetchInterval: 60000,
+  });
+  const report = usage.data?.assets[0] || summary;
   return (
     <Drawer anchor="right" open={!!asset} onClose={onClose}>
       <Box className="detail-drawer">
@@ -1559,8 +1458,8 @@ function AssetDrawer({
           justifyContent="space-between"
           alignItems="center"
         >
-          <Label>ANLAGENKARTE</Label>
-          <IconButton onClick={onClose} aria-label="Anlagenkarte schließen">
+          <Label>{t("ANLAGENKARTE")}</Label>
+          <IconButton onClick={onClose} aria-label={t("Anlagenkarte schließen")}>
             <Close />
           </IconButton>
         </Stack>
@@ -1570,14 +1469,15 @@ function AssetDrawer({
         <Typography color="text.secondary" variant="body2" mt={1}>
           {asset?.address}
         </Typography>
+        {asset && <AssetManagement key={asset.id} asset={asset} />}
         <Divider sx={{ my: 3 }} />
         <Stack direction="row" spacing={3} mb={3}>
           <Box>
-            <Label>Fahrten</Label>
+            <Label>{t("Fahrten")}</Label>
             <Typography variant="h5">{num(report?.trips || 0)}</Typography>
           </Box>
           <Box>
-            <Label>Last Ø</Label>
+            <Label>{t("Last Ø")}</Label>
             <Typography variant="h5">
               {report?.average_load_pct != null
                 ? num(report.average_load_pct) + " %"
@@ -1585,26 +1485,26 @@ function AssetDrawer({
             </Typography>
           </Box>
           <Box>
-            <Label>Abdeckung</Label>
+            <Label>{t("Abdeckung")}</Label>
             <Typography variant="h5">
               {num(report?.coverage_pct || 0)} %
             </Typography>
           </Box>
         </Stack>
+        <Box mb={3}><UsageWidget values={usage.data?.by_hour || {}} days={days} asset loading={usage.isPending} error={usage.isError} /></Box>
         {asset?.rated_load_kg && (
           <Typography variant="body2" color="text.secondary" mb={2}>
-            Nennlast: {asset.rated_load_kg} kg · Baujahr:{" "}
+            {t(" Nennlast: ")}{asset.rated_load_kg} {t(" kg · Baujahr:")}{" "}
             {asset.commissioned_year || "unbekannt"}
           </Typography>
         )}
         {tech && (
           <>
             <Typography variant="h6" mb={1}>
-              Befreiung & Ansprechpartner
-            </Typography>
+              {t(" Befreiung & Ansprechpartner ")}</Typography>
             <Alert severity="info" sx={{ mb: 2, whiteSpace: "pre-wrap" }}>
               {asset?.rescue_instructions ||
-                "Keine Befreiungsanweisung hinterlegt."}
+                t("Keine Befreiungsanweisung hinterlegt.")}
             </Alert>
             {asset?.contacts?.map((c, i) => (
               <Typography key={i} variant="body2" mb={1}>
@@ -1615,10 +1515,15 @@ function AssetDrawer({
         )}
         <Divider sx={{ my: 3 }} />
         <Typography variant="h6" mb={2}>
-          Geräte & Diagnose
-        </Typography>
+          {t(" Geräte & Diagnose ")}</Typography>
+        <TextField select size="small" label={t("Geräteanzeige")} value={deviceStatus} onChange={event=>setDeviceStatus(event.target.value)} fullWidth sx={{mb:2}}>
+          <MenuItem value="all">{t("Alle Geräte")}</MenuItem>
+          <MenuItem value="active">{t("Nicht archivierte Geräte")}</MenuItem>
+          <MenuItem value="archived">{t("Archivierte Geräte")}</MenuItem>
+        </TextField>
+        {deviceStatus !== "all" && <Alert severity="info" sx={{mb:2}}>{t("Der Filter betrifft nur diese Geräteliste. Die Überwachung berücksichtigt weiterhin alle Geräte.")}</Alert>}
         {devices
-          .filter((d) => d.asset_id === asset?.id)
+          .filter((d) => d.asset_id === asset?.id && (deviceStatus === "all" || (deviceStatus === "archived" ? !!d.archived_at : !d.archived_at)))
           .map((d) => (
             <DeviceCard
               key={d.id}
@@ -1630,9 +1535,7 @@ function AssetDrawer({
             />
           ))}
         <Typography variant="caption" color="text.secondary">
-          Messwerte zeigen den zuletzt empfangenen Zustand. Fehlende Daten
-          bedeuten keinen nachgewiesenen Stillstand.
-        </Typography>
+          {t(" Messwerte zeigen den zuletzt empfangenen Zustand. Fehlende Daten bedeuten keinen nachgewiesenen Stillstand. ")}</Typography>
       </Box>
     </Drawer>
   );
@@ -1681,7 +1584,7 @@ function DeviceCard({
             parameters: values,
             ttl_seconds: 300,
           }),
-        "Konfigurationsauftrag angelegt",
+        t("Konfigurationsauftrag angelegt"),
       );
       setConfigure(false);
     } catch (e) {
@@ -1689,42 +1592,45 @@ function DeviceCard({
     }
   }
   return (
-    <Paper variant="outlined" sx={{ p: 2, mb: 2 }}>
+    <Paper className="device-card" variant="outlined" sx={{ p: 2, mb: 2 }}>
       <Stack direction="row" justifyContent="space-between" mb={1}>
         <Typography fontWeight={650}>{d.name}</Typography>
         <Chip
           size="small"
-          label={d.online ? "Erreichbar" : "Keine aktuellen Daten"}
+          label={d.online ? t("Erreichbar") : t("Keine aktuellen Daten")}
           color={d.online ? "success" : "default"}
           variant="outlined"
         />
       </Stack>
       <Typography variant="caption" color="text.secondary">
         {d.analytics_primary
-          ? "Auswertungsquelle · "
-          : "Zusätzliche Diagnosequelle · "}
-        {d.kind.toUpperCase()} · Letzte Telemetrie {fmt(d.last_seen)}
+          ? t("Auswertungsquelle · ")
+          : t("Zusätzliche Diagnosequelle · ")}
+        {d.kind.toUpperCase()} {t(" · Letzte Telemetrie ")}{fmt(d.last_seen)}
         <br />
-        {d.check_calls_enabled ? `Kontrollruf fällig: ${fmt(d.check_due_at)}` : "Kontrollrufüberwachung deaktiviert"}
+        {d.check_calls_enabled ? t("Kontrollruf fällig: {0}", {"0": fmt(d.check_due_at)}) : t("Kontrollrufüberwachung deaktiviert")}
       </Typography>
-      {tech && d.kind === "elena" && d.sip_endpoint?.startsWith("internet") && <Typography variant="body2" sx={{mt:1}}>Internettelefonie: {d.voice_online ? "verbunden" : "nicht verbunden"}</Typography>}
-      {administrator && d.kind === "elena" && !d.sip_endpoint?.startsWith("internet") && <Button sx={{mt:1}} size="small" onClick={()=>action(()=>post(`/devices/${d.id}/internet-voice`,{}),"Internettelefonie eingerichtet. Im Technikerprogramm ELENA über Internet wählen und vorhandenen Gerätezugang verwenden.")}>Internettelefonie einrichten</Button>}
+      {(d.manufacturer || d.model || d.serial_number || d.installation_location) && <Typography variant="body2" sx={{mt:1,overflowWrap:"anywhere"}}>{[d.manufacturer,d.model,d.serial_number,d.installation_location].filter(Boolean).join(" · ")}</Typography>}
+      {d.notes && <Typography variant="body2" sx={{mt:1,whiteSpace:"pre-wrap",overflowWrap:"anywhere"}}>{d.notes}</Typography>}
+      <DeviceManagement device={d} />
+      {tech && d.kind === "elena" && d.sip_endpoint?.startsWith("internet") && <Typography variant="body2" sx={{mt:1}}>{t("Internettelefonie: ")}{d.voice_online ? t("verbunden") : t("nicht verbunden")}</Typography>}
+      {administrator && d.kind === "elena" && !d.sip_endpoint?.startsWith("internet") && <Button sx={{mt:1}} size="small" onClick={()=>action(()=>post(`/devices/${d.id}/internet-voice`,{}),t("Internettelefonie eingerichtet. Im Technikerprogramm ELENA über Internet wählen und vorhandenen Gerätezugang verwenden."))}>{t("Internettelefonie einrichten")}</Button>}
       {d.latest?.quality?.includes("simulated") && (
         <Alert
           icon={<InsightsOutlined fontSize="small" />}
           severity="info"
           sx={{ mt: 1, fontSize: 12 }}
         >
-          Simulierte Messwerte
-        </Alert>
+          {t(" Simulierte Messwerte ")}</Alert>
       )}
       <Box className="measurements">
+        {d.latest?.acquisition && <Box><Typography variant="caption">V2 · {d.latest.acquisition.protocol}</Typography><Typography variant="body2">{d.latest.acquisition.connection} · {d.latest.acquisition.profile} / {d.latest.acquisition.revision}</Typography></Box>}
         {Object.entries(d.latest?.metrics || {}).map(([key, value]) => (
           <Box key={key}>
             <Typography variant="caption" color="text.secondary">
               {key}
             </Typography>
-            <Typography variant="body2">{String(value)}</Typography>
+            <Typography variant="body2">{typeof value === 'object' ? JSON.stringify(value) : String(value)}</Typography>
           </Box>
         ))}
       </Box>
@@ -1741,16 +1647,14 @@ function DeviceCard({
                     parameters: {},
                     ttl_seconds: 300,
                   }),
-                "Diagnose angefordert",
+                t("Diagnose angefordert"),
               )
             }
           >
-            Diagnose
-          </Button>
+            {t(" Diagnose ")}</Button>
           {(administrator || !dispatcher) && (
             <Button size="small" onClick={() => setConfigure(true)}>
-              Konfigurieren
-            </Button>
+              {t(" Konfigurieren ")}</Button>
           )}
           <Button
             size="small"
@@ -1762,34 +1666,31 @@ function DeviceCard({
                     parameters: {},
                     ttl_seconds: 300,
                   }),
-                "Testverbindung angefordert",
+                t("Testverbindung angefordert"),
               )
             }
           >
-            Testverbindung
-          </Button>
+            {t(" Testverbindung ")}</Button>
           {(administrator || !dispatcher) && (
             <Button
               size="small"
               startIcon={<UploadFile />}
               onClick={() => setCsv(true)}
             >
-              CSV importieren
-            </Button>
+              {t(" CSV importieren ")}</Button>
           )}
           {administrator && !d.analytics_primary && (
-            <Tooltip title="Diese Quelle wird für den gesamten ausgewählten Berichtszeitraum verwendet.">
+            <Tooltip title={t("Diese Quelle wird für den gesamten ausgewählten Berichtszeitraum verwendet.")}>
               <Button
                 size="small"
                 onClick={() =>
                   action(
                     () => post(`/devices/${d.id}/analytics-primary`),
-                    "Auswertungsquelle geändert",
+                    t("Auswertungsquelle geändert"),
                   )
                 }
               >
-                Für Auswertungen verwenden
-              </Button>
+                {t(" Für Auswertungen verwenden ")}</Button>
             </Tooltip>
           )}
           {dispatcher && (
@@ -1798,12 +1699,11 @@ function DeviceCard({
               onClick={() =>
                 action(
                   () => post(`/devices/${d.id}/callback`),
-                  "Rückruf wird aufgebaut",
+                  t("Rückruf wird aufgebaut"),
                 )
               }
             >
-              Rückruf
-            </Button>
+              {t(" Rückruf ")}</Button>
           )}
         </Stack>
       )}
@@ -1824,15 +1724,13 @@ function DeviceCard({
           </Stack>
         ))}
       <Dialog open={configure} onClose={() => setConfigure(false)} fullWidth>
-        <DialogTitle>Notrufgerät konfigurieren</DialogTitle>
+        <DialogTitle>{t("Notrufgerät konfigurieren")}</DialogTitle>
         <DialogContent>
           <Alert severity="info" sx={{ mb: 2 }}>
-            Änderungen werden bestätigt ausgeführt und während eines Notrufs
-            zurückgestellt. Keine Fahr- oder Türbefehle.
-          </Alert>
-          {localError && <Alert severity="error">{localError}</Alert>}
+            {t(" Änderungen werden bestätigt ausgeführt und während eines Notrufs zurückgestellt. Keine Fahr- oder Türbefehle. ")}</Alert>
+          {localError && <Alert severity="error">{t(localError)}</Alert>}
           <TextField
-            label="Konfigurationsparameter (JSON)"
+            label={t("Konfigurationsparameter (JSON)")}
             multiline
             minRows={5}
             fullWidth
@@ -1841,31 +1739,28 @@ function DeviceCard({
           />
         </DialogContent>
         <DialogActions>
-          <Button onClick={() => setConfigure(false)}>Abbrechen</Button>
+          <Button onClick={() => setConfigure(false)}>{t("Abbrechen")}</Button>
           <Button variant="contained" onClick={send}>
-            Auftrag senden
-          </Button>
+            {t(" Auftrag senden ")}</Button>
         </DialogActions>
       </Dialog>
       {administrator && d.kind !== "elena" && (
         <FormControlLabel
           sx={{ ml: 2 }}
-          label="Kontrollrufe überwachen"
+          label={t("Kontrollrufe überwachen")}
           control={<Switch checked={d.check_calls_enabled} onChange={(_, enabled) => action(
             () => api(`/devices/${d.id}/check-monitoring`, {method: "PATCH", body: JSON.stringify({enabled})}),
-            enabled ? "Kontrollrufüberwachung aktiviert" : "Kontrollrufüberwachung deaktiviert",
+            enabled ? t("Kontrollrufüberwachung aktiviert") : t("Kontrollrufüberwachung deaktiviert"),
           )} />}
         />
       )}
       <Dialog open={csv} onClose={() => setCsv(false)} fullWidth>
-        <DialogTitle>Pico-CSV importieren</DialogTitle>
+        <DialogTitle>{t("Pico-CSV importieren")}</DialogTitle>
         <DialogContent>
           <Typography variant="body2" mb={2}>
-            Eine eindeutige Bootkennung pro zusammengehörigem Simulatorlauf
-            verwenden. Wiederholte Importe bleiben ohne Doppelzählung.
-          </Typography>
+            {t(" Eine eindeutige Bootkennung pro zusammengehörigem Simulatorlauf verwenden. Wiederholte Importe bleiben ohne Doppelzählung. ")}</Typography>
           <TextField
-            label="Bootkennung"
+            label={t("Bootkennung")}
             fullWidth
             value={boot}
             onChange={(e) => setBoot(e.target.value)}
@@ -1878,7 +1773,7 @@ function DeviceCard({
           />
         </DialogContent>
         <DialogActions>
-          <Button onClick={() => setCsv(false)}>Abbrechen</Button>
+          <Button onClick={() => setCsv(false)}>{t("Abbrechen")}</Button>
           <Button
             disabled={!file || !boot}
             onClick={() =>
@@ -1890,11 +1785,10 @@ function DeviceCard({
                   { method: "POST", body: form },
                 );
                 setCsv(false);
-              }, "CSV importiert")
+              }, t("CSV importiert"))
             }
           >
-            Importieren
-          </Button>
+            {t(" Importieren ")}</Button>
         </DialogActions>
       </Dialog>
     </Paper>
@@ -1906,6 +1800,7 @@ function IncidentDrawer({
   assets,
   devices,
   dispatcher,
+  onConnect,
   onClose,
   action,
 }: {
@@ -1913,6 +1808,7 @@ function IncidentDrawer({
   assets: Asset[];
   devices: Device[];
   dispatcher: boolean;
+  onConnect: (id:string)=>void;
   onClose: () => void;
   action: Action;
 }) {
@@ -1920,6 +1816,7 @@ function IncidentDrawer({
     [reason, setReason] = useState(""),
     [next, setNext] = useState(""),
     [target, setTarget] = useState("");
+  useEffect(()=>{setNote("");setReason("");setNext("");setTarget("");},[identity]);
   const detail = useQuery({
       queryKey: ["incident", identity],
       queryFn: () => api<IncidentDetail>("/incidents/" + identity),
@@ -1929,47 +1826,53 @@ function IncidentDrawer({
     i = detail.data,
     a = assets.find((a) => a.id === i?.asset_id),
     call = i?.calls.find((c) =>
-      ["waiting", "connected", "identifying"].includes(c.state),
+      !c.ended_at && ["waiting", "connecting", "connected", "identifying"].includes(c.state),
     );
   const transitions: Record<string, string[]> = {
     new: ["assigned", "false_alarm"],
-    assigned: ["speaking", "intervention", "rescued", "false_alarm"],
+    assigned: ["intervention", "rescued", "false_alarm"],
     speaking: ["intervention", "rescued", "false_alarm"],
     intervention: ["rescued", "false_alarm"],
     rescued: ["closed"],
   };
+  const checkOverdue=i?.category==="check_overdue";
+  const checkTransitions:Record<string,string[]>={new:["assigned"],assigned:["intervention","closed"],speaking:["intervention","closed"],intervention:["closed"]};
+  const checkActionNames:Record<string,string>={assigned:"Prüfung übernehmen",intervention:"Prüfung starten",closed:"Kontrollrufprüfung abschließen"};
+  const checkHistoryNames:Record<string,string>={assigned:"Prüfung übernommen",intervention:"Prüfung gestartet",closed:"Kontrollrufprüfung abgeschlossen"};
+  const actionLabel=(status:string)=>checkOverdue?(checkActionNames[status]||statusNames[status]):statusNames[status];
+  const historyLabel=(status:string)=>status==="check_received"?"Gültiger Kontrollruf empfangen":checkOverdue?(checkHistoryNames[status]||statusNames[status]||status):statusNames[status]||status;
   return (
     <Drawer anchor="right" open={!!identity} onClose={onClose}>
       <Box className="detail-drawer">
         <Stack direction="row" justifyContent="space-between">
-          <Label>VORGANG</Label>
-          <IconButton onClick={onClose} aria-label="Vorgang schließen">
+          <Label>{t("VORGANG")}</Label>
+          <IconButton onClick={onClose} aria-label={t("Vorgang schließen")}>
             <Close />
           </IconButton>
         </Stack>
-        {detail.error && <Alert severity="error">{detail.error.message}</Alert>}
+        {detail.error && <Alert severity="error">{t(detail.error.message)}</Alert>}
         {i && (
           <>
             <Stack direction="row" spacing={1} mt={2} mb={2}>
-              <Status value={i.status} />
-              <Chip label={i.category} size="small" />
+              <Status value={checkOverdue&&i.status==="intervention"?"check_review":i.status==="speaking"&&call?.state!=="connected"?"assigned":i.status} />
+              <Chip label={t(checkOverdue?"Kontrollruf überfällig":i.category)} size="small" />
             </Stack>
             <Typography variant="h5">{i.title}</Typography>
             <Typography variant="body2" color="text.secondary" mt={1}>
               {fmt(i.created_at)} ·{" "}
               {devices.find((d) => d.id === i.device_id)?.name ||
-                "Identifikation offen"}
+                t("Identifikation offen")}
             </Typography>
             <Divider sx={{ my: 3 }} />
             <Typography variant="h6">
-              {a?.name || "Anlage noch nicht identifiziert"}
+              {a?.name || t("Anlage noch nicht identifiziert")}
             </Typography>
             <Typography variant="body2" my={1}>
               {a?.address}
             </Typography>
             <Alert severity="info" sx={{ my: 2, whiteSpace: "pre-wrap" }}>
               {a?.rescue_instructions ||
-                "Anlage und Befreiungsanweisung prüfen."}
+                t("Anlage und Befreiungsanweisung prüfen.")}
             </Alert>
             {a?.contacts?.map((c, index) => (
               <Typography key={index} variant="body2">
@@ -1979,53 +1882,46 @@ function IncidentDrawer({
             {dispatcher && (
               <Box my={3}>
                 <Typography variant="caption" color="text.secondary">
-                  Browsertelefon über die Kopfzeile verbinden.
-                </Typography>
+                  {t(call ? (call.state==="connected"?"Sprachverbindung aktiv":call.state==="connecting"?"Audio wird verbunden":call.state==="identifying"?"P100-Identifikation läuft":"Sprachverbindung wartet") : "Kein aktives Gespräch")}</Typography>
                 {call && (
                   <Stack direction="row" gap={1} mt={2} flexWrap="wrap">
                     <Button
                       variant="contained"
-                      onClick={() =>
-                        action(
-                          () => post(`/calls/${call.id}/connect`),
-                          "Gespräch wird zum Arbeitsplatz vermittelt",
-                        )
-                      }
+                      disabled={call.state!=="waiting"}
+                      onClick={() => onConnect(call.id)}
                     >
-                      Gespräch übernehmen
-                    </Button>
+                      {t(" Gespräch übernehmen ")}</Button>
                     <Button
                       color="error"
                       onClick={() =>
                         action(
                           () => post(`/calls/${call.id}/hangup`),
-                          "Gespräch beendet",
+                          t("Gespräch beendet"),
                         )
                       }
                     >
-                      Auflegen
-                    </Button>
+                      {t(" Auflegen ")}</Button>
                     <TextField
                       size="small"
-                      label="SIP-Zielplatz"
+                      label={t("SIP-Zielplatz")}
                       value={target}
                       onChange={(e) => setTarget(e.target.value)}
                     />
                     {["transfer", "conference"].map((kind) => (
                       <Button
                         key={kind}
-                        disabled={!target}
+                        disabled={!target||call.state!=="connected"}
                         onClick={() =>
                           action(
                             () =>
                               post(
                                 `/calls/${call.id}/${kind}?target=${encodeURIComponent(target)}`,
                               ),
-                            "Vermittlung gestartet",
+                            t("Vermittlung gestartet"),
                           )
                         }
                       >
-                        {kind === "transfer" ? "Weitergeben" : "Konferenz"}
+                        {kind === "transfer" ? t("Weitergeben") : t("Konferenz")}
                       </Button>
                     ))}
                   </Stack>
@@ -2033,10 +1929,9 @@ function IncidentDrawer({
               </Box>
             )}
             <Typography variant="h6" mt={3} mb={1}>
-              Bearbeitung
-            </Typography>
+              {t(" Bearbeitung ")}</Typography>
             <Stack direction="row" flexWrap="wrap" gap={1}>
-              {(transitions[i.status] || []).map((status) => (
+              {((checkOverdue?checkTransitions:transitions)[i.status] || []).map((status) => (
                 <Button
                   key={status}
                   variant={status === "assigned" ? "contained" : "outlined"}
@@ -2048,21 +1943,20 @@ function IncidentDrawer({
                     } else
                       action(
                         () => post(`/incidents/${i.id}/status`, { status }),
-                        "Status aktualisiert",
+                        t("Status aktualisiert"),
                       );
                   }}
                 >
-                  {statusNames[status]}
+                  {t(actionLabel(status))}
                 </Button>
               ))}
             </Stack>
             <Typography variant="h6" mt={3} mb={2}>
-              Verlauf & Notizen
-            </Typography>
-            {i.notes.map((n) => (
+              {t(" Verlauf & Notizen ")}</Typography>
+            {(i.history || i.notes.map(n=>({...n,action:"note",author_name:n.author}))).map((n) => (
               <Box key={n.id} className="note">
                 <Typography variant="caption" color="text.secondary">
-                  {fmt(n.created_at)} · {n.author}
+                  {fmt(n.created_at)} · {t(n.action === "note" ? "Notiz" : n.action === "operator.incident_takeover" ? "Administrative Übernahme" : historyLabel(n.action))} · {n.author_name || n.author}
                 </Typography>
                 <Typography variant="body2" whiteSpace="pre-wrap">
                   {n.text}
@@ -2070,7 +1964,7 @@ function IncidentDrawer({
               </Box>
             ))}
             <TextField
-              label="Notiz hinzufügen"
+              label={t("Notiz hinzufügen")}
               multiline
               minRows={2}
               fullWidth
@@ -2084,18 +1978,23 @@ function IncidentDrawer({
                 action(async () => {
                   await post(`/incidents/${i.id}/notes`, { text: note });
                   setNote("");
-                }, "Notiz gespeichert")
+                }, t("Notiz gespeichert"))
               }
             >
-              Notiz speichern
-            </Button>
+              {t(" Notiz speichern ")}</Button>
           </>
         )}
         <Dialog open={!!next} onClose={() => setNext("")} fullWidth>
-          <DialogTitle>{statusNames[next]}</DialogTitle>
+          <DialogTitle>{t(actionLabel(next))}</DialogTitle>
           <DialogContent>
+          {checkOverdue&&next==="closed"&&<Alert severity="warning" sx={{mt:1}}>{t("Der Abschluss dokumentiert die Bearbeitung, keinen eingegangenen Kontrollruf. Die Fristüberwachung bleibt aktiv. Bei weiterhin überfälligem Kontrollruf wird erneut eine Störung gemeldet.")}</Alert>}
+          {["rescued", "false_alarm", "closed"].includes(next) && call && (
+            <Alert severity="info" sx={{ mt: 1 }}>
+              {t("Mit der Bestätigung werden der Vorgang abgeschlossen und alle zugehörigen Sprachverbindungen beendet.")}
+            </Alert>
+          )}
             <TextField
-              label="Begründung / Befreiungsbestätigung"
+              label={t(checkOverdue?"Begründung / durchgeführte Maßnahmen":"Begründung / Befreiungsbestätigung")}
               autoFocus
               fullWidth
               multiline
@@ -2106,7 +2005,7 @@ function IncidentDrawer({
             />
           </DialogContent>
           <DialogActions>
-            <Button onClick={() => setNext("")}>Abbrechen</Button>
+            <Button onClick={() => setNext("")}>{t("Abbrechen")}</Button>
             <Button
               disabled={!reason.trim()}
               variant="contained"
@@ -2117,11 +2016,12 @@ function IncidentDrawer({
                     reason,
                   });
                   setNext("");
-                }, "Status gespeichert")
+                  setReason("");
+                  onClose();
+                }, t("Status gespeichert"))
               }
             >
-              Bestätigen
-            </Button>
+              {t(" Bestätigen ")}</Button>
           </DialogActions>
         </Dialog>
       </Box>
@@ -2190,27 +2090,25 @@ function CreationDialog({
         return;
       }
       onClose();
-    }, "Datensatz angelegt");
+    }, t("Datensatz angelegt"));
   }
   return (
     <Dialog open={!!kind} onClose={onClose} fullWidth maxWidth="sm">
       <DialogTitle>
         {token
-          ? "Gerätezugang einmalig sichern"
+          ? t("Gerätezugang einmalig sichern")
           : {
-              customer: "Kunde hinzufügen",
-              asset: "Anlage hinzufügen",
-              device: "Gerät registrieren",
+              customer: t("Kunde hinzufügen"),
+              asset: t("Anlage hinzufügen"),
+              device: t("Gerät registrieren"),
             }[kind]}
       </DialogTitle>
       <DialogContent>
         {token ? (
           <>
             <Alert severity="warning">
-              Diesen Gerätezugang einmalig speichern und im lokalen Konfigurationsprogramm importieren.
-              ELENA über Internet benötigt keine VPN-Einrichtung und keine Portfreigaben am Standort.
-            </Alert>
-            <TextField fullWidth label="Geräte-ID" value={deviceIdentity} slotProps={{input:{readOnly:true}}} sx={{mt:2}} />
+              {t(" Diesen Gerätezugang einmalig speichern und im lokalen Konfigurationsprogramm importieren. ELENA über Internet benötigt keine VPN-Einrichtung und keine Portfreigaben am Standort. ")}</Alert>
+            <TextField fullWidth label={t("Geräte-ID")} value={deviceIdentity} slotProps={{input:{readOnly:true}}} sx={{mt:2}} />
             <TextField
               fullWidth
               multiline
@@ -2221,43 +2119,43 @@ function CreationDialog({
             <Button sx={{mt:2}} onClick={() => {
               const url = URL.createObjectURL(new Blob([JSON.stringify({schema_version:1, device_id:deviceIdentity, device_token:token, elena_host:window.location.hostname, ...((values.kind || "elena") === "elena" && values.voice_connection !== "manual" ? {sip_profile:"elena_cloud",p100_id:values.p100_id} : {})}, null, 2)], {type:"application/json"}));
               const link = document.createElement("a");link.href=url;link.download=`elena-device-${deviceIdentity}.json`;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
-            }}>Gerätezugang lokal speichern</Button>
+            }}>{t("Gerätezugang lokal speichern")}</Button>
           </>
         ) : (
           <>
             {field("name", "Name")}
-            {kind === "customer" && field("contact", "Kontakt")}
+            {kind === "customer" && field("contact", t("Kontakt"))}
             {kind === "asset" && (
               <>
                 <FormControl fullWidth sx={{ mt: 2 }}>
-                  <InputLabel>Kunde</InputLabel>
+                  <InputLabel>{t("Kunde")}</InputLabel>
                   <Select
-                    inputProps={{ "aria-label": "Kunde" }}
-                    label="Kunde"
+                    inputProps={{ "aria-label": t("Kunde") }}
+                    label={t("Kunde")}
                     value={values.customer_id || ""}
                     onChange={(e) =>
                       setValues({ ...values, customer_id: e.target.value })
                     }
                   >
-                    {customers.map((c) => (
+                    {customers.filter(c=>!c.archived_at).map((c) => (
                       <MenuItem key={c.id} value={c.id}>
                         {c.name}
                       </MenuItem>
                     ))}
                   </Select>
                 </FormControl>
-                {field("building", "Gebäude")}
-                {field("address", "Adresse")}
-                {field("rescue_instructions", "Befreiungshinweise")}
+                {field("building", t("Gebäude"))}
+                {field("address", t("Adresse"))}
+                {field("rescue_instructions", t("Befreiungshinweise"))}
               </>
             )}
             {kind === "device" && (
               <>
                 <FormControl fullWidth sx={{ mt: 2 }}>
-                  <InputLabel>Anlage</InputLabel>
+                  <InputLabel>{t("Anlage")}</InputLabel>
                   <Select
-                    inputProps={{ "aria-label": "Anlage" }}
-                    label="Anlage"
+                    inputProps={{ "aria-label": t("Anlage") }}
+                    label={t("Anlage")}
                     value={values.asset_id || ""}
                     onChange={(e) =>
                       setValues({ ...values, asset_id: e.target.value })
@@ -2271,46 +2169,43 @@ function CreationDialog({
                   </Select>
                 </FormControl>
                 <FormControl fullWidth sx={{ mt: 2 }}>
-                  <InputLabel>Gerätetyp</InputLabel>
+                  <InputLabel>{t("Gerätetyp")}</InputLabel>
                   <Select
-                    inputProps={{ "aria-label": "Gerätetyp" }}
-                    label="Gerätetyp"
+                    inputProps={{ "aria-label": t("Gerätetyp") }}
+                    label={t("Gerätetyp")}
                     value={values.kind || "elena"}
                     onChange={(e) =>
                       setValues({ ...values, kind: e.target.value })
                     }
                   >
                     <MenuItem value="elena">ELENA</MenuItem>
-                    <MenuItem value="pico">Pico-Simulator</MenuItem>
-                    <MenuItem value="logger">Datenlogger</MenuItem>
+                    <MenuItem value="pico">{t("Pico-Simulator")}</MenuItem>
+                    <MenuItem value="logger">{t("Datenlogger")}</MenuItem>
                   </Select>
                 </FormControl>
-                {field("p100_id", "P100-Kennung (8 Ziffern, optional)")}
+                {field("p100_id", t("P100-Kennung (8 Ziffern, optional)"))}
                 {(values.kind || "elena") === "elena" && (
-                  <FormControl fullWidth sx={{mt:2}}><InputLabel>Sprachverbindung</InputLabel>
-                    <Select label="Sprachverbindung" value={values.voice_connection || "elena_internet"} onChange={(e)=>setValues({...values,voice_connection:e.target.value})}>
-                      <MenuItem value="elena_internet">ELENA über Internet</MenuItem>
-                      <MenuItem value="manual">Vorhandene SIP-Anbindung</MenuItem>
+                  <FormControl fullWidth sx={{mt:2}}><InputLabel>{t("Sprachverbindung")}</InputLabel>
+                    <Select label={t("Sprachverbindung")} value={values.voice_connection || "elena_internet"} onChange={(e)=>setValues({...values,voice_connection:e.target.value})}>
+                      <MenuItem value="elena_internet">{t("ELENA über Internet")}</MenuItem>
+                      <MenuItem value="manual">{t("Vorhandene SIP-Anbindung")}</MenuItem>
                     </Select>
                   </FormControl>
                 )}
-                {values.voice_connection === "manual" && field("sip_endpoint", "Vorhandener SIP-Endpunkt")}
-                {(values.kind || "elena") === "elena" && values.voice_connection !== "manual" && <Alert severity="info" sx={{mt:2}}>Gerätezugang importieren, Internetverbindung herstellen und speichern. Sprache und P100 werden verschlüsselt zur Webzentrale übertragen. Eine achtstellige P100-Kennung ist erforderlich.</Alert>}
+                {values.voice_connection === "manual" && field("sip_endpoint", t("Vorhandener SIP-Endpunkt"))}
+                {(values.kind || "elena") === "elena" && values.voice_connection !== "manual" && <Alert severity="info" sx={{mt:2}}>{t("Gerätezugang importieren, Internetverbindung herstellen und speichern. Sprache und P100 werden verschlüsselt zur Webzentrale übertragen. Eine achtstellige P100-Kennung ist erforderlich.")}</Alert>}
                 <Typography variant="body2" sx={{mt:2}}>
-                  Bei Pico-Simulatoren und Datenloggern ist die Kontrollrufüberwachung zunächst deaktiviert.
-                  Sie lässt sich auf der Gerätekarte einschalten, wenn das Gerät echte Kontrollrufe liefert.
-                </Typography>
+                  {t(" Bei Pico-Simulatoren und Datenloggern ist die Kontrollrufüberwachung zunächst deaktiviert. Sie lässt sich auf der Gerätekarte einschalten, wenn das Gerät echte Kontrollrufe liefert. ")}</Typography>
               </>
             )}
           </>
         )}
       </DialogContent>
       <DialogActions>
-        <Button onClick={onClose}>{token ? "Schließen" : "Abbrechen"}</Button>
+        <Button onClick={onClose}>{token ? t("Schließen") : t("Abbrechen")}</Button>
         {!token && (
           <Button variant="contained" disabled={!values.name} onClick={save}>
-            Anlegen
-          </Button>
+            {t(" Anlegen ")}</Button>
         )}
       </DialogActions>
     </Dialog>
@@ -2323,6 +2218,7 @@ interface AdministrationData {
     subject: string;
     role: string;
     display_name: string;
+    language: Language;
     customer_id?: string;
     service_org_id?: string;
   }[];
@@ -2370,7 +2266,7 @@ function Administration({
       <Select
         inputProps={{ "aria-label": label }}
         label={label}
-        value={v[key] || ""}
+        value={v[key] || (key === "language" ? data.data?.memberships.find(member => member.subject === v.subject)?.language || "de" : "")}
         onChange={(e) => setV({ ...v, [key]: e.target.value })}
       >
         {options.map((x) => (
@@ -2390,6 +2286,7 @@ function Administration({
           subject: v.subject,
           role: v.role,
           display_name: v.name || "",
+          language: v.language || (data.data?.memberships.some(member => member.subject === v.subject) ? undefined : "de"),
           customer_id: v.role?.startsWith("customer_") ? v.customer_id : null,
           service_org_id: ["technician", "service_manager"].includes(v.role)
             ? v.service_org_id
@@ -2404,14 +2301,14 @@ function Administration({
             : null,
         });
       setMode("");
-    }, "Zugriff gespeichert");
+    }, t("Zugriff gespeichert"));
   }
   return (
     <>
-      {data.error && <Alert severity="error">{data.error.message}</Alert>}
+      {data.error && <Alert severity="error">{t(data.error.message)}</Alert>}
       <Panel
-        title="Benutzerberechtigungen"
-        subtitle="Anmeldung über Keycloak; Anlagenrechte werden hier vergeben"
+        title={t("Benutzerberechtigungen")}
+        subtitle={t("Anmeldung über Keycloak; Anlagenrechte werden hier vergeben")}
         action={
           <Button
             startIcon={<Add />}
@@ -2420,17 +2317,17 @@ function Administration({
               setMode("member");
             }}
           >
-            Berechtigung hinzufügen
-          </Button>
+            {t(" Berechtigung hinzufügen ")}</Button>
         }
       >
         <TableContainer>
           <Table>
             <TableHead>
               <TableRow>
-                <TableCell>Person / OIDC-Kennung</TableCell>
-                <TableCell>Rolle</TableCell>
-                <TableCell>Kundenbereich</TableCell>
+                <TableCell>{t("Person / OIDC-Kennung")}</TableCell>
+                <TableCell>{t("Rolle")}</TableCell>
+                <TableCell>{t("Sprache")}</TableCell>
+                <TableCell>{t("Kundenbereich")}</TableCell>
                 <TableCell />
               </TableRow>
             </TableHead>
@@ -2447,13 +2344,18 @@ function Administration({
                       {x.subject}
                     </Typography>
                   </TableCell>
-                  <TableCell>{x.role}</TableCell>
+                  <TableCell>{roleLabel(x.role)}</TableCell>
+                  <TableCell>
+                    <LanguageSelect compact={false} value={x.language || "de"} label={t("Sprache für ") + (x.display_name || x.subject)} onChange={(next) => action(async () => {
+                      await api("/administration/users/" + encodeURIComponent(x.subject) + "/preferences", { method: "PATCH", body: JSON.stringify({ language: next }) });
+                    }, t("Sprache gespeichert"))} />
+                  </TableCell>
                   <TableCell>
                     {customers.find((c) => c.id === x.customer_id)?.name ||
                       data.data.service_organizations.find(
                         (o) => o.id === x.service_org_id,
                       )?.name ||
-                      "Betreiber"}
+                      t("Betreiber")}
                   </TableCell>
                   <TableCell>
                     <Button
@@ -2463,12 +2365,11 @@ function Administration({
                         action(
                           () =>
                             api("/memberships/" + x.id, { method: "DELETE" }),
-                          "Berechtigung entzogen",
+                          t("Berechtigung entzogen"),
                         )
                       }
                     >
-                      Entziehen
-                    </Button>
+                      {t(" Entziehen ")}</Button>
                   </TableCell>
                 </TableRow>
               ))}
@@ -2477,8 +2378,8 @@ function Administration({
         </TableContainer>
       </Panel>
       <Panel
-        title="Serviceunternehmen & Freigaben"
-        subtitle="Anlagenzugriff auch über mehrere Kunden hinweg"
+        title={t("Serviceunternehmen & Freigaben")}
+        subtitle={t("Anlagenzugriff auch über mehrere Kunden hinweg")}
         action={
           <Stack direction="row">
             <Button
@@ -2487,8 +2388,7 @@ function Administration({
                 setMode("organization");
               }}
             >
-              Servicefirma anlegen
-            </Button>
+              {t(" Servicefirma anlegen ")}</Button>
             <Button
               startIcon={<Add />}
               onClick={() => {
@@ -2496,8 +2396,7 @@ function Administration({
                 setMode("grant");
               }}
             >
-              Anlage freigeben
-            </Button>
+              {t(" Anlage freigeben ")}</Button>
           </Stack>
         }
       >
@@ -2514,7 +2413,7 @@ function Administration({
                   )?.name
                 }{" "}
                 ·{" "}
-                {g.expires_at ? "bis " + fmt(g.expires_at) : "ohne Ablaufdatum"}
+                {g.expires_at ? t("bis ") + fmt(g.expires_at) : t("ohne Ablaufdatum")}
               </Typography>
             </Box>
             <Button
@@ -2522,37 +2421,37 @@ function Administration({
               onClick={() =>
                 action(
                   () => api("/service-grants/" + g.id, { method: "DELETE" }),
-                  "Freigabe entzogen",
+                  t("Freigabe entzogen"),
                 )
               }
             >
-              Entziehen
-            </Button>
+              {t(" Entziehen ")}</Button>
           </Box>
         ))}
         {!data.data?.grants.length && (
-          <Empty>Noch keine Anlagenfreigaben eingerichtet.</Empty>
+          <Empty>{t("Noch keine Anlagenfreigaben eingerichtet.")}</Empty>
         )}
       </Panel>
       <Dialog open={!!mode} onClose={() => setMode("")} fullWidth>
         <DialogTitle>
           {
             {
-              member: "Berechtigung hinzufügen",
-              organization: "Serviceunternehmen anlegen",
-              grant: "Anlage freigeben",
+              member: t("Berechtigung hinzufügen"),
+              organization: t("Serviceunternehmen anlegen"),
+              grant: t("Anlage freigeben"),
             }[mode]
           }
         </DialogTitle>
         <DialogContent>
-          {mode === "organization" && input("name", "Firmenname")}
+          {mode === "organization" && input("name", t("Firmenname"))}
           {mode === "member" && (
             <>
-              {input("subject", "Keycloak Benutzer-ID (sub)")}
-              {input("name", "Anzeigename")}
+              {input("subject", t("Keycloak Benutzer-ID (sub)"))}
+              {input("name", t("Anzeigename"))}
+              {select("language", t("Voreingestellte Sprache"), [{ id: "de", name: "Deutsch" }, { id: "en", name: "English" }])}
               {select(
                 "role",
-                "Rolle",
+                t("Rolle"),
                 [
                   "operator_admin",
                   "dispatcher",
@@ -2561,14 +2460,14 @@ function Administration({
                   "technician",
                   "customer_admin",
                   "customer_reader",
-                ].map((id) => ({ id, name: id })),
+                ].map((id) => ({ id, name: roleLabel(id) })),
               )}
               {v.role?.startsWith("customer_") &&
-                select("customer_id", "Kunde", customers)}
+                select("customer_id", t("Kunde"), customers)}
               {["technician", "service_manager"].includes(v.role) &&
                 select(
                   "service_org_id",
-                  "Serviceunternehmen",
+                  t("Serviceunternehmen"),
                   data.data?.service_organizations || [],
                 )}
             </>
@@ -2577,22 +2476,21 @@ function Administration({
             <>
               {select(
                 "service_org_id",
-                "Serviceunternehmen",
+                t("Serviceunternehmen"),
                 data.data?.service_organizations || [],
               )}
-              {select("asset_id", "Anlage", assets)}
-              {input("expires_at", "Ablaufdatum optional (ISO 8601)")}
+              {select("asset_id", t("Anlage"), assets)}
+              {input("expires_at", t("Ablaufdatum optional (ISO 8601)"))}
             </>
           )}
         </DialogContent>
         <DialogActions>
-          <Button onClick={() => setMode("")}>Abbrechen</Button>
+          <Button onClick={() => setMode("")}>{t("Abbrechen")}</Button>
           <Button
             variant="contained"
             onClick={() => save().catch((e) => onError(e.message))}
           >
-            Speichern
-          </Button>
+            {t(" Speichern ")}</Button>
         </DialogActions>
       </Dialog>
     </>

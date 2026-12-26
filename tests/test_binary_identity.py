@@ -87,11 +87,38 @@ class BinaryIdentityTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "does not match"):
                 binary.verify(self.directory, "firmware", path, "other")
 
+    def test_pico_final_bin_must_match_complete_uf2(self):
+        record = {**self.record, "component": "firmware", "target": "pico2_w"}
+        data = b"\x00" + binary.wrapped(record).encode() + b"\x00"
+        path = self.directory/'pico.bin'
+        path.write_bytes(data)
+        blocks = []
+        count = (len(data)+255)//256
+        for i in range(count):
+            block = bytearray(512)
+            struct.pack_into('<8I',block,0,0x0a324655,0x9e5d5157,0x2000,0x10000000+i*256,256,i,count,0xe48bff59)
+            block[32:288] = data[i*256:(i+1)*256].ljust(256,b'\x00')
+            struct.pack_into('<I',block,508,0x0ab16f30)
+            blocks.append(bytes(block))
+        uf2 = path.with_suffix('.uf2');uf2.write_bytes(b''.join(blocks))
+        with mock.patch.object(binary,'identity',return_value=record):
+            self.assertEqual(binary.verify(self.directory,'firmware',path,'pico2_w')['identity'],record)
+            path.write_bytes(data[:-1]+b'x')
+            with self.assertRaisesRegex(ValueError,'reconstruct'):
+                binary.verify(self.directory,'firmware',path,'pico2_w')
+            path.write_bytes(data);uf2.write_bytes(b''.join(blocks[:-1]))
+            with self.assertRaisesRegex(ValueError,'Incomplete'):
+                binary.verify(self.directory,'firmware',path,'pico2_w')
+
     def test_source_hash_ignores_crlf_but_detects_code_changes(self):
         for name in binary.COMMON:
             target = self.directory / name
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(ROOT / name, target)
+        for name in ['tools/build_firmware_v11.py', 'tools/provenance_gate.py', 'tools/verify_build_artifacts.py', 'simulator_rp2040/CMakeLists.txt', 'simulator_rp2040/dependencies.lock.json', 'simulator_rp2040/tools/build_pico2w.py', 'simulator_rp2040/tools/build_branding.py']:
+            target = self.directory / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(ROOT/name, target)
         (self.directory / "firmware/src").mkdir(parents=True)
         (self.directory / "firmware/platformio.ini").write_text("[env]\n", encoding="utf-8")
         (self.directory / "firmware/partitions.csv").write_text("fixture\n", encoding="utf-8")

@@ -1,0 +1,27 @@
+# Copyright (c) 2026 Joerg Harzmann. Voice and emergency service precede optional UI.
+[Unit]
+Description=ELENA Pi central - cabin and pilot voice
+After=network.target time-sync.target elena-central-rx.service
+Wants=network.target elena-central-rx.service
+StartLimitIntervalSec=0
+
+[Service]
+User=elena-central
+Group=elena-central
+ExecStart=/usr/bin/python3 /opt/elena-simulator/voice/central.py
+Restart=always
+RestartSec=2
+Nice=-10
+CPUWeight=1000
+OOMScoreAdjust=-500
+RuntimeDirectory=elena-central
+RuntimeDirectoryMode=0770
+UMask=0007
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/etc/elena-central
+
+[Install]
+WantedBy=multi-user.target

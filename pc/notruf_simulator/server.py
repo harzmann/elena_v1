@@ -1,5 +1,6 @@
 """Single-call SIP UAS + RTP + automated P100 receiver and fault injection."""
-import json, socket, select, time, threading, secrets, queue, math
+import json, socket, select, threading, secrets, queue, math
+from time import perf_counter as media_clock
 from pathlib import Path
 from dataclasses import dataclass
 from datetime import datetime,timezone
@@ -8,6 +9,7 @@ import numpy as np
 from . import sip
 from .dsp import ToneStream,Dtmf,Jitter,rtp,AudioIO,FRAME
 from .p100 import Collector
+from .voice_priority26 import VoicePriority
 
 MODES={'normal':'Normal quittieren','nack_once':'Einmal Wiederholung anfordern','drop_ack':'Keine Quittung','delay_ack':'Quittung verzögern','nack_always':'Immer Wiederholung anfordern','drop_call':'Verbindung nach Telegramm trennen','busy':'Besetzt (486)'}
 
@@ -32,6 +34,7 @@ class Simulator:
         self.running=False;self.thread=None;self.sip_socket=None;self.rtp_socket=None;self.audio=None;self.dialog=None;self.rtp_received=0;self.rtp_accepted=0
         self.phase='GESTOPPT';self.talk=False;self.station=1;self.digits='';self.tones=ToneStream();self.detector=Dtmf();self.collector=Collector();self.jitter=Jitter()
         self.scheduled=[];self.acks_sent=0;self.call_packets=0;self.tx_seq=0;self.tx_stamp=0;self.ssrc=0;self._lock=threading.Lock();self._log=None;self.transactions={}
+        self.rtp_priority=None;self.sip_priority=None
     def emit(self,event,**fields):
         item=dict(time=datetime.now(timezone.utc).isoformat(timespec='milliseconds'),event=event,**fields)
         self.events.append(item)
@@ -52,6 +55,7 @@ class Simulator:
             self.sip_socket=socket.socket(socket.AF_INET,socket.SOCK_DGRAM);self.sip_socket.bind((s.bind_ip,s.sip_port));self.sip_socket.setblocking(False)
             self.rtp_socket=socket.socket(socket.AF_INET,socket.SOCK_DGRAM);self.rtp_socket.bind((s.bind_ip,s.rtp_port));self.rtp_socket.setblocking(False)
             s.sip_port=self.sip_socket.getsockname()[1];s.rtp_port=self.rtp_socket.getsockname()[1]
+            self.rtp_priority=VoicePriority();self.sip_priority=VoicePriority()
             if s.audio:self.audio=AudioIO(s.input_device,s.output_device);self.audio.start()
             dest=Path(s.log_dir);dest.mkdir(parents=True,exist_ok=True)
             self._log=(dest/('simulator_'+datetime.now().strftime('%Y%m%d_%H%M%S')+'_'+secrets.token_hex(2)+'.jsonl')).open('a',encoding='utf-8')
@@ -66,6 +70,8 @@ class Simulator:
         if self.thread:self.thread.join(3)
         if self.thread and self.thread.is_alive():raise RuntimeError('Simulator beendet sich noch')
     def _cleanup(self):
+        for priority in (self.rtp_priority,self.sip_priority):
+            if priority:priority.close()
         if self.audio:
             try:self.audio.stop()
             finally:self.audio=None
@@ -73,14 +79,16 @@ class Simulator:
             if s:s.close()
         self.sip_socket=self.rtp_socket=None
         if self._log:self._log.close();self._log=None
-    def _send(self,data,addr):self.sip_socket.sendto(data,addr)
+    def _send(self,data,addr):
+        if self.sip_priority:self.sip_priority.ensure(self.sip_socket,addr)
+        self.sip_socket.sendto(data,addr)
     def _reply(self,m,addr,code,reason,body='',extra=''):
         tag=self.dialog['tag'] if self.dialog and self.dialog['id']==m.headers['call-id'] else 'lab'
         data=sip.response(m,code,reason,tag,body,extra);self._send(data,addr)
         if code>=200:
             key=(addr,m.headers['call-id'],m.headers['via'],m.cseq,m.method)
             if len(self.transactions)>=128:self.transactions.pop(next(iter(self.transactions)))
-            self.transactions[key]=(time.monotonic(),data)
+            self.transactions[key]=(media_clock(),data)
         return data
     def _closed(self,reason):
         self.emit('call_closed',reason=reason);self.dialog=None;self.phase='WARTET AUF ANRUF';self.talk=False;self.scheduled=[];self.tones.clear();self.collector.reset()
@@ -93,7 +101,7 @@ class Simulator:
         to=h['to']
         if ';tag=' not in to:to+=';tag='+d['tag']
         msg=(f"{method} {uri} SIP/2.0\r\nVia: SIP/2.0/UDP {self.settings.bind_ip}:{self.settings.sip_port};branch=z9hG4bK{secrets.token_hex(6)};rport\r\nMax-Forwards: 1\r\nFrom: {to}\r\nTo: {h['from']}\r\nCall-ID: {d['id']}\r\nCSeq: {d['cseq']} {method}\r\n"+(f'Content-Type: {content_type}\r\n' if content_type else '')+f"Content-Length: {len(body.encode('utf-8'))}\r\n\r\n"+body).encode('utf-8')
-        self._send(msg,d['addr']);d['pending'][(d['cseq'],method)]=dict(data=msg,next=time.monotonic()+.5,tries=0)
+        self._send(msg,d['addr']);d['pending'][(d['cseq'],method)]=dict(data=msg,next=media_clock()+.5,tries=0)
     def _control(self):
         if self.dialog and self.phase=='SPRACHE':
             d=self.dialog
@@ -117,7 +125,7 @@ class Simulator:
         self.emit('media_config',**v,ready=self.phase=='SPRACHE')
     def _hangup(self):
         if self.dialog:
-            self._request('BYE');self.phase='BEENDEN';self.dialog['close_at']=time.monotonic()+5
+            self._request('BYE');self.phase='BEENDEN';self.dialog['close_at']=media_clock()+5
     def _sip(self,data,addr,now):
         if addr[0]!=self.settings.allowed_ip:return
         try:m=sip.parse(data)
@@ -144,6 +152,7 @@ class Simulator:
                 if m.headers.get('content-type','').lower()!='application/sdp' or 'record-route' in m.headers:raise ValueError('SDP/Route')
                 rtp_addr=sip.audio_address(m.body,self.settings.allowed_ip)
             except ValueError:self._reply(m,addr,488,'Not Acceptable Here');return
+            if self.rtp_priority:self.rtp_priority.ensure(self.rtp_socket,rtp_addr)
             self.dialog=d=dict(id=cid,tag=secrets.token_hex(8),addr=addr,rtp=rtp_addr,invite=m,ack=False,answer=b'',answer_at=now+.5,answer_delay=.5,expires=now+32,cseq=9000,pending={},control_at=now+1,last_media=now)
             self._reply(m,addr,100,'Trying')
             body=sip.sdp(self.settings.bind_ip,self.settings.rtp_port,secrets.randbits(31))
@@ -171,7 +180,17 @@ class Simulator:
         if m.method!='ACK':self._reply(m,addr,501,'Not Implemented')
     def _digit(self,ch,now):
         self.digits=(self.digits+ch)[-120:];self.emit('dtmf',digit=ch)
-        if self.phase=='SPRACHE' or self.phase=='BEENDEN':return
+        if self.phase=='BEENDEN':return
+        if self.phase=='SPRACHE':
+            # Copyright (c) 2026 Joerg Harzmann. A lost A must not strand the sender
+            # while this peer already considers the same call ready for speech.
+            d=self.dialog
+            if not d or now>d.get('p100_repeat_until',0):return
+            try:repeat=self.collector.digit(ch,now)
+            except ValueError:self.collector.reset();return
+            if repeat is not None and repeat.semantic_ok and repeat.raw==d.get('p100_accepted_raw'):
+                self._schedule_tone('A',now+.25);self.emit('p100_repeat_ack',raw=repeat.raw)
+            return
         was_empty=not self.collector.raw
         try:t=self.collector.digit(ch,now)
         except ValueError:self.collector.reset();self._schedule_tone('C',now+.25);return
@@ -185,7 +204,9 @@ class Simulator:
         if mode=='drop_ack':self.phase='P100 OHNE QUITTUNG';return
         delay=self.settings.delay_ack if mode=='delay_ack' else .25
         self._schedule_tone('A',now+delay)
-        if t.kind==1:self.scheduled.append((now+delay+.45,'voice',None))
+        if t.kind==1:
+            self.dialog['p100_accepted_raw']=t.raw;self.dialog['p100_repeat_until']=now+20
+            self.scheduled.append((now+delay+.45,'voice',None))
         self.phase='P100 QUITTIERUNG'
     def _schedule_tone(self,ch,at):self.scheduled.append((at,'tone',ch))
     def _tick(self,now):
@@ -226,12 +247,14 @@ class Simulator:
         self.rtp_socket.sendto(rtp(out,self.tx_seq,self.tx_stamp,self.ssrc),d['rtp']);self.tx_seq=(self.tx_seq+1)&65535;self.tx_stamp=(self.tx_stamp+FRAME)&0xffffffff
     def snapshot(self):
         d=self.dialog or {}
-        return dict(running=self.running,phase=self.phase,talk=self.talk,station=self.station,digits=self.digits,telegrams=len(self.telegrams),acks=self.acks_sent,rtp_lost=self.jitter.lost,rtp_late=self.jitter.late,audio_xruns=self.audio.xruns if self.audio else 0,duplex_mode=d.get('duplex_mode','half'),conference=d.get('conference',False),media_epoch=d.get('media_epoch',0),full_capable=self.full_capable())
+        return dict(running=self.running,phase=self.phase,talk=self.talk,station=self.station,digits=self.digits,telegrams=len(self.telegrams),acks=self.acks_sent,rtp_lost=self.jitter.lost,rtp_late=self.jitter.late,rtp_overflow=self.jitter.overflow,rtp_resyncs=self.jitter.resyncs,rtp_discarded_backlog=self.jitter.discarded_backlog,rtp_prefill_ms=(self.jitter.prefill_frames-1)*20,audio_xruns=self.audio.xruns if self.audio else 0,duplex_mode=d.get('duplex_mode','half'),conference=d.get('conference',False),media_epoch=d.get('media_epoch',0),full_capable=self.full_capable(),rtp_priority=dict(self.rtp_priority.status) if self.rtp_priority else {},sip_priority=dict(self.sip_priority.status) if self.sip_priority else {})
     def _run(self):
-        next_audio=time.monotonic()
+        # Windows Python 3.11 monotonic() can have a 15.625-ms tick. QPC keeps
+        # the 20-ms media cadence and SIP deadlines on one precise elapsed clock.
+        next_audio=media_clock()
         try:
             while self.running:
-                now=time.monotonic()
+                now=media_clock()
                 while True:
                     try:name,args=self.commands.get_nowait()
                     except queue.Empty:break
@@ -252,7 +275,7 @@ class Simulator:
                             try:
                                 if self.jitter.push(data):self.dialog['last_media']=now;self.rtp_accepted+=1
                             except (ValueError,IndexError):pass
-                now=time.monotonic();self._tick(now)
+                now=media_clock();self._tick(now)
                 if now>=next_audio:
                     self._media(now);next_audio+=.02
                     if now-next_audio>.1:next_audio=now+.02;self.emit('scheduler_slip')

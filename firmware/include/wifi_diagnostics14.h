@@ -1,6 +1,7 @@
 #pragma once
 #include <WiFi.h>
 #include <esp_wifi.h>
+#include <esp_heap_caps.h>
 #include <atomic>
 #include "device_config.h"
 #include "wifi_diagnostics_policy14.h"
@@ -63,6 +64,7 @@ inline void publish(touch08::View& v,const device::Config& c,bool applied){
     strlcpy(v.wifiGateway,WiFi.gatewayIP().toString().c_str(),sizeof(v.wifiGateway));strlcpy(v.wifiDNS,WiFi.dnsIP().toString().c_str(),sizeof(v.wifiDNS));v.wifiScanRSSI=scanRSSI;v.wifiChannel=channel;
 }
 inline void json(JsonObject o,const device::Config& c,bool applied){
+    uint8_t protocols=0;bool protocolsKnown=esp_wifi_get_protocol(WIFI_IF_STA,&protocols)==ESP_OK;o["protocols"]=protocolsKnown?int(protocols):-1;o["internal_free"]=heap_caps_get_free_size(MALLOC_CAP_INTERNAL|MALLOC_CAP_8BIT);o["internal_largest"]=heap_caps_get_largest_free_block(MALLOC_CAP_INTERNAL|MALLOC_CAP_8BIT);o["internal_minimum"]=heap_caps_get_minimum_free_size(MALLOC_CAP_INTERNAL|MALLOC_CAP_8BIT);wifi_ps_type_t ps;bool powerKnown=esp_wifi_get_ps(&ps)==ESP_OK;o["power_save"]=powerKnown?int(ps):-1;
     auto f=finding(c,applied);o["phase"]=f.phase;o["result"]=f.result;o["hint"]=f.hint;o["running"]=running;o["ssid"]=c.ssid;o["ssid_set"]=bool(c.ssid[0]);o["password_set"]=bool(c.wifi_password[0]);o["link_key_set"]=device::hexKey(c.link_key);
     o["wifi_configured"]=device::wifiConfigured(c);o["network_applied"]=applied;o["associated"]=associated.load();o["driver_status"]=int(WiFi.status());o["last_disconnect_reason"]=disconnectReason.load();o["disconnects"]=disconnectCount.load();
     o["scan_completed"]=scanned;o["scan_failed"]=scanFailed;o["ssid_found"]=found;o["channel"]=channel;o["scan_rssi"]=scanRSSI;o["enterprise"]=enterprise;o["ip"]=WiFi.localIP().toString();o["gateway"]=WiFi.gatewayIP().toString();o["dns"]=WiFi.dnsIP().toString();

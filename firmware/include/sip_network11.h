@@ -7,10 +7,12 @@
 #include "voice_queue11.h"
 #include "device_config.h"
 #include "sip_lite.h"
+#include "media_qos24.h"
 namespace sipnet11 {
 inline device::Config config;inline voice11::Queues io;
 inline uint32_t signalingIP=0,advertisedIP=0;inline uint16_t advertisedSip=0,advertisedRtp=0;
 inline std::atomic<uint32_t> mediaIP{0};inline std::atomic<uint16_t> mediaPort{0};inline std::atomic<int> phase{0};
+inline std::atomic<int> rtpPriority{-1},sipPriority{-1};
 inline std::string hash(const std::string& algorithm,const std::string& input){
     uint8_t bytes[32];size_t n=algorithm=="SHA-256"?32:16;
     int result=n==32?mbedtls_sha256((const uint8_t*)input.data(),input.size(),bytes,0):mbedtls_md5((const uint8_t*)input.data(),input.size(),bytes);
@@ -49,14 +51,15 @@ inline void task(void*){
         const char* peerHost=config.sip_proxy[0]?config.sip_proxy:config.sip_registrar;
         uint16_t peerPort=config.sip_proxy[0]?config.sip_proxy_port:config.sip_server_port;
         IPAddress peer;bool ok=WiFi.hostByName(peerHost,peer)==1;WiFiUDP sip,rtp;NetworkClient plain;NetworkClientSecure secure;NetworkClient* stream=nullptr;
-        if(ok)ok=rtp.begin(config.rtp_port);IPAddress mapped=WiFi.localIP();uint16_t sipPort=config.sip_port,rtpPort=config.rtp_port;
+        if(ok){ok=rtp.begin(config.rtp_port);if(ok)rtpPriority=media24::prioritizeDatagramPort(config.rtp_port);}IPAddress mapped=WiFi.localIP();uint16_t sipPort=config.sip_port,rtpPort=config.rtp_port;
         if(ok&&config.sip_transport==0){ok=sip.begin(config.sip_port);
+            if(ok)sipPriority=media24::prioritizeDatagramPort(config.sip_port);
             if(ok&&config.sip_stun[0]){IPAddress server;ok=WiFi.hostByName(config.sip_stun,server)==1;
                 IPAddress sipMap,rtpMap;if(ok)ok=stun(sip,server,config.sip_stun_port,sipMap,sipPort)&&stun(rtp,server,config.sip_stun_port,rtpMap,rtpPort)&&sipMap==rtpMap;if(ok)mapped=sipMap;}
         }else if(ok){
             stream=config.sip_transport==2?static_cast<NetworkClient*>(&secure):&plain;stream->setTimeout(2000);
             if(config.sip_transport==2){secure.setCACert(config.sip_tls_ca);secure.setHandshakeTimeout(5);}
-            ok=stream->connect(peerHost,peerPort,5000);if(ok)stream->setNoDelay(true);
+            ok=stream->connect(peerHost,peerPort,5000);if(ok){sipPriority=media24::prioritizeSocket(stream->fd());stream->setNoDelay(true);}
         }
         if(ok){
             signalingIP=uint32_t(peer);advertisedIP=uint32_t(mapped);advertisedSip=sipPort;advertisedRtp=rtpPort;io.generation++;io.ready=true;phase=2;backoff=1;cache.clear();cache[peerHost]=peer;

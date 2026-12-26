@@ -90,7 +90,7 @@ inline int liftIndicatorFloor(int position,int floor,int direction){
 struct View {
     bool configured=false,wifi=false,link=false,audio=false,f=false,m=false,pc=false,pending=false,active=false,talking=false,failed=false;
     bool service=false,serviceReady=false,serviceBusy=false,technicianTalking=false;
-    bool full=false,conference=false,joinReady=false,mediaReady=false,fallback=false,aec=false;
+    bool full=false,conference=false,joinReady=false,mediaReady=false,fallback=false,aec=false,remoteSpeaking=false;
     uint8_t inputs=255,outputs=0;bool rtc=false,sd=false,io=false,mirror=true;
     uint32_t lost=0,auth=0,uptime=0,utc=0;bool timeFresh=false;int16_t rssi=0;char ip[16]={},phase[24]={},message[64]={};
     bool staticIP=false,simulator=false,simRunning=false,simPaused=false,simEmergency=false,simBlocked=false,elena=false;
@@ -103,6 +103,7 @@ struct View {
     enum class Call:uint8_t {Idle,Connecting,Emergency,Service,Test};
     Telemetry telemetry=Telemetry::Off;Call call=Call::Idle;
     bool ntpSynced=false,ntpTimeOnly=false;
+    bool waitingOperator=false;
     bool simClockBlocked=false,simTimeHold=false,elenaTimeBlocked=false,elenaStoredUntimed=false;
 };
 inline View::Telemetry telemetryIndicator(bool enabled,bool wifi,bool storageFault,bool checking,bool sending,bool paused,bool fault,bool identity,bool acknowledged,uint32_t ageMs,uint32_t intervalMs){

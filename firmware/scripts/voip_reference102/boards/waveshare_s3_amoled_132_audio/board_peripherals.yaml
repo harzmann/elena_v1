@@ -1,0 +1,53 @@
+# Copyright (c) 2026 Joerg Harzmann.
+# Derived from Espressif's shared ES8311 two-slot TDM/Philips profile. Pin source:
+# ELENA measured Waveshare audio_duplex09.h / audio_touch132.h / touch_board.h.
+peripherals:
+  - name: gpio_codec_power
+    type: gpio
+    role: io
+    config:
+      pin: 16
+      mode: GPIO_MODE_OUTPUT
+      default_level: 1
+  - name: gpio_power_amp
+    type: gpio
+    role: io
+    config:
+      pin: 46
+      mode: GPIO_MODE_OUTPUT
+      default_level: 0
+  - name: i2c_master
+    type: i2c
+    role: master
+    config:
+      port: 0
+      pins:
+        sda: 47
+        scl: 48
+  - name: i2s_audio_out
+    type: i2s
+    role: master
+    format: tdm-out
+    config: &audio_bus
+      port: 0
+      sample_rate_hz: 16000
+      mclk_multiple: 256
+      data_bit_width: 16
+      slot_bit_width: I2S_SLOT_BIT_WIDTH_AUTO
+      slot_mode: I2S_SLOT_MODE_STEREO
+      total_slot: 2
+      slot_mask: I2S_TDM_SLOT0
+      ws_width: 16
+      pins:
+        mclk: 38
+        bclk: 39
+        ws: 41
+        dout: 42
+        din: 40
+  - name: i2s_audio_in
+    type: i2s
+    role: master
+    format: tdm-in
+    config:
+      <<: *audio_bus
+      slot_mask: I2S_TDM_SLOT0 | I2S_TDM_SLOT1

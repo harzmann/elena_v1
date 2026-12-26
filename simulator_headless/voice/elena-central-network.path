@@ -1,0 +1,8 @@
+# Copyright (c) 2026 Joerg Harzmann. Fixed network operation queue.
+[Unit]
+Description=ELENA central network request watcher
+[Path]
+PathExists=/var/lib/elena-central-web/network-request.json
+Unit=elena-central-network.service
+[Install]
+WantedBy=multi-user.target

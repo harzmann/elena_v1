@@ -1,3 +1,6 @@
+ARCHIVIERTE TESTVERSION - Firmware dieses historischen Pakets ist nicht aktuell freigegeben.
+Aktuelle Mini-Beta: Pi107f Ethernet; siehe output/firmware_beta/README.md und FIRMWARE_STATUS.json.
+
 # Notruf-Labor V0.9.0 – Touch-Versuchsträger
 
 Aktuell: **Halbduplex / Vollduplex mit Stations-AEC und zuschaltbarer Dreierkonferenz**.

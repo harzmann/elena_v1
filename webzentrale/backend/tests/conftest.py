@@ -70,6 +70,14 @@ def client(db):
 
 
 @pytest.fixture
+def voice_client(db, monkeypatch):
+    from elena.protocol.server import app as protocol_app
+    monkeypatch.setattr(settings(), "ari_enabled", False)
+    with TestClient(protocol_app) as connection:
+        yield connection
+
+
+@pytest.fixture
 def dataset(db):
     a, b = Customer(name="Alpha"), Customer(name="Beta")
     db.add_all([a, b])

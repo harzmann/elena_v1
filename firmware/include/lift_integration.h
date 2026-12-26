@@ -25,8 +25,8 @@ public:
         else if(c==Clear)model.clear();else if(c>=Floor0&&c<=Floor4)model.call(c-Floor0);else model.inject(lift::Fault(c-Fault1+1));return true;
     }
     void emergency(bool active,uint32_t now){if(active&&!emergencyActive&&enabled)emergencyHold=true;emergencyActive=active;if(emergencyHold)last=now;}
-    void tick(uint32_t now){
-        if(!enabled||emergencyHold||!timeReady){last=now;return;}
+    void tick(uint32_t now,bool callBusy=false){
+        if(callBusy||!enabled||emergencyHold||!timeReady){last=now;return;}
         uint32_t elapsed=now-last;if(elapsed>100){overruns++;last=now-100;elapsed=100;}
         while(elapsed>=20){model.tick(20);last+=20;elapsed-=20;}
     }

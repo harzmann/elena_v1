@@ -113,3 +113,6 @@ API void core_standard(void* p,int enabled){auto& sip=((Core*)p)->sip;sip.standa
 API int core_callback_ready(void* p){auto& sip=((Core*)p)->sip;bool ready=sip.incomingReady;sip.incomingReady=false;return ready;}
 
 API void core_config_seed(void* p,const char* ip,const char* peer,unsigned sip,unsigned peerSip,unsigned rtp,unsigned seed){((Core*)p)->sip.configure(ip,peer,sip,peerSip,rtp,seed);}
+
+// Keep service policy coverage in the existing native test build entry points.
+#include "native_web23.cpp"
