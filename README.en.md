@@ -1,5 +1,11 @@
 # ELENA – Elevator Network Assistent
 
+## Project description
+
+ELENA is a development project for elevator emergency calls, voice communication, networking and installation analytics. It combines a central unit, intercom stations, optional I/O and cellular modules, a Pico elevator simulator and a web control centre. “Elevator Network Assistent” is the project's product name.
+
+This repository contains KiCad schematics and PCB layouts, A3 documents, enclosure and installation designs, interactive 3D views, firmware, laboratory software and the web control centre. Each component has its own revision. The production hardware design, Waveshare laboratory setup and simulator are separate development stages. Passing CAD or software checks does not approve safety-related elevator operation. Physical fit, acoustics, EMC and system acceptance remain subject to the respective test reports.
+
 [Deutsch](README.md) · [ChangeLog](CHANGELOG.md) · [3D views](https://harzmann.github.io/elena_v1/) · [Web control centre pilot](https://elena.fleeton.info/)
 
 Download offline HTML files and open them locally in a browser; their 3D resources are embedded.
@@ -31,37 +37,7 @@ Download offline HTML files and open them locally in a browser; their 3D resourc
 | Standard intercom – BoTouch | No OPT-05 variant yet | [Six-layer main PCB and two-layer microphone PCB](hardware/elena_sprechstelle_v01/README.md) |
 | 8/8 DI/DO | No OPT-05 variant yet | [Six-layer design](hardware/elena_v02/KiCad/I/) |
 
-“Standard intercom” denotes the BoTouch form factor; “Standard JLCPCB” denotes the manufacturing variant. Native ERC/DRC, unconnected items and schematic parity each report zero findings for all four OPT-05 components. CAD checks do not replace functional and physical prototype qualification. Previous prototype and series revisions remain available below as archives.
-
-## PROTO-03 prototype hardware – archive
-
-[Historical fabrication packages, BOM/CPL, Gerbers and A3 PDFs](output/elena_prototyp_v03/README.md) · [Native KiCad sources](hardware/elena_prototyp_v03/README.md) · [JLCPCB quotation review](output/jlcpcb_proto03_angebotspruefung_20261217/README.md).
-
-FB700/FB701 are correctly assigned to Murata 0805 ferrite beads; the fuse MPN was an incorrect procurement mapping. 34 references across 17 new MPN groups were updated. ERC/DRC including warnings, unconnected items and schematic parity all pass with zero findings. Five PCBs, two assembled per board type. Updated files were uploaded for quotation; **nothing ordered or paid**. Central unit €623.02 and COP-XE €439.39 remain incomplete partial quotes with 28 open procurement groups in total. LTE €248.06 includes all 23 material groups. Shipping/taxes and supplier model/CAM/process approval remain outstanding. PROTO-02 is retained as historical evidence.
-
-## PROTO-02 prototype hardware
-
-[Updated fabrication packages for the central unit, COP-XE and 4G/LTE](output/elena_prototyp_v02/README.md): five PCBs per type, two assembled, including BOM/CPL, Gerbers, drills, A3 documents and [native KiCad sources](hardware/elena_prototyp_v02/README.md). COP-XE uses factory-wired, pluggable microphone and speaker parts; separate microphone/LED carrier PCBs are omitted. The new microphone requires MICBIAS=AVDD during codec initialisation. Historical initial package status; see PROTO-03 for the associated historical uploads, quotations and outstanding approvals.
-
-## SMT-04 SMD hardware
-
-The previous SMD conversion for the **central unit, COP-E, COP-XE and 4G/LTE** is documented in [SMT-04](hardware/elena_smt_v04/README.en.md): native KiCad sources, rearranged A3 schematics, true-scale PCB PDFs, manufacturing packages for 25 assembled boards each, and updated installation views. That older COP-XE revision includes separate SMD microphone and LED carriers. [CAD check summary](output/elena_smt_v04/SMT4_Release/Pruefuebersicht.json).
-
-SMT-04 uses SMD connectors and conventional filled/capped through vias. Speakers and wires still require mechanical final assembly. Supplier CAM/model alignment and physical qualification are required before series approval. The following V02/SER-02 documents and published enclosure viewers show earlier revisions; SMT-04 has its own source files and mounting instructions.
-
-## Cost-optimized series hardware SER-02
-
-[Central unit, COP-E, COP-XE and LTE: native KiCad projects and A3 dossiers](hardware/elena_serie_v02/README.en.md). Fully routed engineering CAD with clear ERC/DRC reports and mechanical through vias. The 25-unit prices are planning figures; prototype qualification and manufacturing approval remain open.
-
-## JLC-01 prototype manufacturing
-
-[Manufacturing packages for the central unit, standard intercom and LTE board](output/jlcpcb_fertigung_v01/README.md): five PCBs per PCB type, two assembled, including BOM, CPL, Gerbers, assembly panels and A3 drawings. [Native sources and SPE Class14 changes](hardware/elena_jlc_v01/README.md). This hardware revision requires the documented separate A2 power feed and matching commissioning parameters. No manufacturing order has been placed.
-
-## Project description
-
-ELENA is a development project for elevator emergency calls, voice communication, networking and installation analytics. It combines a central unit, intercom stations, optional I/O and cellular modules, a Pico elevator simulator and a web control centre. “Elevator Network Assistent” is the project's product name.
-
-This repository contains KiCad schematics and PCB layouts, A3 documents, enclosure and installation designs, interactive 3D views, firmware, laboratory software and the web control centre. Each component has its own revision. The production hardware design, Waveshare laboratory setup and simulator are separate development stages. Passing CAD or software checks does not approve safety-related elevator operation. Physical fit, acoustics, EMC and system acceptance remain subject to the respective test reports.
+“Standard intercom” denotes the BoTouch form factor; “Standard JLCPCB” denotes the manufacturing variant. Native ERC/DRC, unconnected items and schematic parity each report zero findings for all four OPT-05 components. CAD checks do not replace functional and physical prototype qualification. Previous prototype and series revisions remain archived in their respective hardware and output directories.
 
 ## ELENA central unit
 
@@ -166,30 +142,24 @@ Pilot for up to ten customers and 25 devices in total, providing installation ma
 
 This is a pilot deployment. Site connectivity, real audio paths/headsets, extended load/failure operation and external backup/restore remain subject to [acceptance testing](webzentrale/docs/PRUEFUNGEN.md). It is not approved as the sole production emergency call centre.
 
+The web control centre supports full [SIP connection management in the portal](webzentrale/docs/SIP_ANSCHLUESSE.md): credentials, activation and Asterisk registration status for cloud hosting with a cloud PBX, or local hosting with a PBX on the same network. In both cases, ELENA registers with the PBX as a SIP client.
+
 ## ELENA laboratory setup using Waveshare development hardware
 
-The laboratory comprises a **Waveshare ESP32-S3-Touch-LCD-4.3B central unit** and two **ESP32-S3-Touch-AMOLED-1.32 intercom stations** for the car and machine room. Laboratory station connectivity uses Wi-Fi; the SPE production PCBs are a separate hardware design. Machine-room service calls, car emergency calls, half-duplex PTT and AEC-dependent full-duplex/conference operation are documented in the V09 software release.
+The laboratory setup uses a **Waveshare ESP32-S3-Touch-LCD-4.3B central unit** and **ESP32-S3-Touch-AMOLED-1.32 intercom stations** for the car and machine room. The firmware provides emergency call initiation and P100 signalling, bidirectional voice with half-duplex PTT or AEC-assisted full duplex, touch operation, USB/Wi-Fi configuration and diagnostics. The ESP32 central-unit variant also provides web configuration, a service AP, an elevator simulator, telemetry and SD logging. Emergency calls and voice take priority over laboratory and service functions.
+
+The latest Waveshare car-station firmware tested in the Pi comparison is **`0.11.30-timeline107`**, target `fahrkorb_132_timeline107`: PCMA at 64 kbit/s in each direction throughout the voice path, audio timestamps and packet loss concealment (PLC). In this setup, the station connects through office Wi-Fi to the Pi central unit, which connects to the Hetzner pilot control centre; this differs from the ESP32 central-unit setup (`0.11.35`). [Latest firmware sources in the test archive](output/archive/firmware_tests/Aktueller_Entwicklungsstand_TEST.zip) · [Firmware sources and variants](firmware/) · [Pi107b endurance and restart tests](docs/PI107_AUDIO_TIMELINE_PLC.md). The source archive contains no directly flashable BIN files. **Waveshare firmware remains an unapproved test version**; the Pi107f Mini beta applies exclusively to the Mini/W5500 setup. Firmware development is paused until an SPE prototype is available.
 
 | Document | Link |
 |---|---|
 | Central unit, car and machine-room assembly | [V09 assembly guide – PDF](output/elena_v02/Unterlagen/aufbau_touch_v09/Aufbauanleitung_NotrufLabor_V09.pdf) |
+| V0.10 installation and functional testing | [Step-by-step guide – PDF](output/inbetriebnahme_waveshare_v10/Installation_Waveshare_ELENA_V010.pdf) – flash firmware, configure USB/Wi-Fi, set up the ELENA portal and check functions |
+| V0.10 test record | [22 test items to complete – CSV](output/inbetriebnahme_waveshare_v10/Pruefprotokoll_V010.csv) |
 | Software and operating modes | [V09 commissioning](docs/SOFTWARE_V09.md) · [User manual – PDF](output/elena_v02/Unterlagen/software_handbuch_v09/Benutzerhandbuch_NotrufLabor_V09.pdf) |
 | Wiring and concept | [A3 wiring diagrams](output/elena_v02/Unterlagen/esp32s3_versuchsaufbau_v01/Verdrahtungsplaene_ESP32S3_A3.pdf) · [V09 customer concept](output/elena_v02/Unterlagen/kundenkonzept_touch_v09/Kundenkonzept_NotrufLabor_V09.pdf) |
 | Sources and tests | [Firmware](firmware/) · [PC laboratory software](pc/) · [Tests](tests/) · [V09 test scope](docs/TESTUMFANG_V09.md) |
 
-Newer firmware adds an optional standard SIP profile for site integration; configuration and limitations are covered by the [interface notes](webzentrale/docs/SCHNITTSTELLEN.md). Published V09 binaries must be evaluated against their individual build records. Real control-centre interoperability and acoustic acceptance remain required.
-
-### V0.11.10 – Call setup and remote-audio indicator
-
-[Windows configuration and firmware](output/software_v11_10_callfix/) · [Update and test notes](docs/SOFTWARE_V11_10.md) · [Car indicator](output/software_v11_10_callfix/UI/fahrkorb_speaking.png) · [Machine-room indicator](output/software_v11_10_callfix/UI/maschinenraum_speaking.png).
-
-Corrected P100 acknowledgement after RTP silence gaps, media processing and station reconnection after a central restart. Both station variants show received control-centre audio using a large speaker pictogram. The central and car modules were updated and tested together; the user confirmed the audible test announcement and visible indicator on the car. Machine-room firmware and drawing previews were checked without physical machine-room hardware. Final optical acceptance of the earlier RGB display change remains separate.
-
-### Previous delivery – 15 December 2026
-
-[Verified Windows and firmware package](output/ELENA_Aktuell_20261215.zip) · [Central V0.11.8 and stations V0.11.7](docs/SOFTWARE_V11_8.md) · [Windows V0.11.5 guide](docs/SOFTWARE_V11_5.md) · [SIP connections](webzentrale/docs/SIP_ANSCHLUESSE.md).
-
-The archive contains finished firmware for all three roles and the complete Windows application. Binary identities, complete file hashes and their match to the current source have been verified. This repository includes the current sources, build tools, Pico network updates and versioned documentation. Earlier documents describe their historical development state.
+The assembly guides each describe their historical version. The separate [native SIP/SRTP reference trial](docs/VOIP_REFERENCE102_WAVESHARE.md) is also archived and has no approval. The SPE production PCBs are a separate hardware revision; physical acoustic and system acceptance remain required.
 
 ## Licence notice
 
